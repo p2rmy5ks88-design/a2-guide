@@ -1,13 +1,13 @@
 /* Premium interactive board-first replacement for the legacy Dominion/Empire lab pages.
    Actual approved GLB track, independent playing pieces, purchases, upgrades,
    auctions, rents, real turns, saves, and Career inbox report. No old saves touched. */
-import {createBoard} from './approved-board-renderer.js';
+import {createBoard} from './square-board-renderer.js';
 import * as R from './approved-board-rules.js';
 const $=id=>document.getElementById(id),Q=new URLSearchParams(location.search);
 const board=Q.get('board')==='empire'?'empire':'dominion';
 const base='./assets/approved-replacements/'+board,saveKey='skylineApprovedReplacement:'+board+':v1';
 const career=Q.get('career')==='1',name=board==='dominion'?'SKYLINE DOMINION':'CROWN EMPIRE';
-const tag=board==='dominion'?'THE HEX RING BOARD':'CROWN PLAZA PROPERTY BOARD';
+const tag=board==='dominion'?'THE CAPITAL CITY BOARD':'THE ROYAL CITY BOARD';
 const about=board==='dominion'?'Six royal districts around the central Dominion Tower. Roll, own, upgrade and trade.':'Gold-framed royal estates around Crown Plaza. Buy, build, collect rent and rule the empire.';
 const seatColors=['#f2c457','#43a4ff','#53d884','#c16ef5'],emblems=['🦁','🦅','🐎','⛵'];
 let source=null,spaces=null,s=null,three=null,busy=false,noticeTimer=null,boardUI=null;

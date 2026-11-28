@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'skyline-estates/lib/approved-board-*.js'
+      - 'skyline-estates/lib/square-board-renderer.js'
       - 'skyline-estates/approved-career-board.html'
       - 'skyline-estates/presentation/approved-board.css'
       - 'skyline-estates/tests/approved-board-browser.cjs'
@@ -11,6 +12,7 @@ on:
   pull_request:
     paths:
       - 'skyline-estates/lib/approved-board-*.js'
+      - 'skyline-estates/lib/square-board-renderer.js'
       - 'skyline-estates/approved-career-board.html'
       - 'skyline-estates/presentation/approved-board.css'
       - 'skyline-estates/tests/approved-board-browser.cjs'
