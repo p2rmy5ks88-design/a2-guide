@@ -1,0 +1,160 @@
+/* Skyline Estates: classic square board for Skyline Dominion (48 spaces) and Crown Empire (32 spaces).
+   Owner decision 29 Nov 2026: both Career boards use the classic Skyline board look: a square track with cream
+   tiles, a colour band on the inner edge, names that read from outside the board, corner squares and a city in
+   the middle. Same interface as approved-board-renderer.js, so the rules, saves and app are unchanged.
+   Spaces, names, prices and colours come from board_data.json; the old GLB board is not used. Tokens and the
+   building stages still load from the board's assets. A Meshy centrepiece can be dropped in later as
+   centrepiece.glb in the board's asset folder; until then a hand-built one is used. */
+import * as THREE from '../lib/three.module.min.js';
+import {GLTFLoader} from '../lib/GLTFLoader.js';
+const TOKEN_KEYS=['lion','eagle','horse','ship'];
+const STRUCTURES=['stage_0_plot.glb','stage_1_lowrise.glb','stage_2_midrise.glb','stage_3_highrise.glb','stage_4_skyscraper.glb','stage_5_hotel.glb'];
+const PALETTE={gold:'#f2c14a',purple:'#9b5de5',blue:'#3a86ff',red:'#e63946',green:'#2a9d58',cream:'#e9dcb8',pink:'#f15bb5',orange:'#f4a259',rose:'#e0607e',teal:'#1aa0a0',brown:'#8a5a32',navy:'#1d3557'};
+// Classic board colours, plus each board's own centre theme.
+const THEME={
+ dominion:{title:'SKYLINE',sub:'DOMINION',tag:'THE CAPITAL CITY BOARD',cell:'#f3e7c6',line:'#8a7a55',ink:'#1b150c',frame:'#1d3557',trim:'#c9a24a',park:'#86cc5c',park2:'#6dbb4a',plaza:'#e9e2cf',water:'#3db2df',accent:'#1d3557',sea:'#2aa3d6',island:'#ecd49b'},
+ empire:{title:'CROWN',sub:'EMPIRE',tag:'THE ROYAL CITY BOARD',cell:'#f3e7c6',line:'#8a7a55',ink:'#1b150c',frame:'#6b1d2a',trim:'#d4ab3c',park:'#7cc46a',park2:'#5fae55',plaza:'#efe4cc',water:'#4fb3e6',accent:'#6b1d2a',sea:'#2a8fc0',island:'#e8d29a'}};
+const ICON={start:'➜',gate:'🏛',market:'📈',tax:'💰',chance:'❔',palace:'👑',transit:'🚆',utility:'💧',garden:'🌳',event:'⭐',jail:'🔒',parking:'🅿',civic:'🏛'};
+const money=n=>!n?'':n>=1e6?'SC '+(Math.round(n/1e5)/10)+'M':'SC '+Math.round(n/1000)+'K';
+export async function createBoard({canvas,board,source,base,quality='high',onSelect=()=>{}}){
+ const T=THEME[board]||THEME.dominion,N=source.spaces.length,n=N/4;
+ if(!Number.isInteger(n))throw Error('Square board needs a space count divisible by 4');
+ const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false,powerPreference:'high-performance'});
+ renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;renderer.shadowMap.enabled=quality!=='low';renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+ const scene=new THREE.Scene(),light=()=>document.documentElement.classList.contains('light');
+ const setSky=()=>{const c=new THREE.Color(light()?'#bfe4fa':'#1c2f4d');scene.background=c;scene.fog=new THREE.Fog(c,34,70)};setSky();
+ new MutationObserver(setSky).observe(document.documentElement,{attributes:true,attributeFilter:['class']});
+ const camera=new THREE.PerspectiveCamera(source.board_camera?.fov_deg||34,1,.1,200);
+ scene.add(new THREE.HemisphereLight('#e8f4ff','#5a4a2c',1.15));
+ const sun=new THREE.DirectionalLight('#fff1d6',2.2);sun.position.set(-12,22,10);sun.castShadow=renderer.shadowMap.enabled;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-16,right:16,top:16,bottom:-16,near:1,far:60});sun.shadow.bias=-.0008;scene.add(sun);
+ // ---------- layout: corners at 0, n, 2n, 3n; start bottom-right; play runs left along the bottom (classic) ----------
+ const S=20,C=2.5,W=(S-2*C)/(n-1),H=S/2;
+ const tiles=[];
+ for(let i=0;i<N;i++){const side=Math.floor(i/n),k=i%n;let x,z,w=W,d=C,ang,nx,nz;
+  if(k===0){w=C;const cx=[H-C/2,-(H-C/2),-(H-C/2),H-C/2][side],cz=[H-C/2,H-C/2,-(H-C/2),-(H-C/2)][side];x=cx;z=cz;ang=[0,Math.PI/2,Math.PI,-Math.PI/2][side];nx=[0,-1,0,1][side];nz=[1,0,-1,0][side]}
+  else{const t=H-C-W*(k-.5);if(side===0){x=t;z=H-C/2}else if(side===1){x=-(H-C/2);z=t}else if(side===2){x=-t;z=-(H-C/2)}else{x=H-C/2;z=-t}
+   ang=[0,Math.PI/2,Math.PI,-Math.PI/2][side];nx=[0,-1,0,1][side];nz=[1,0,-1,0][side]}
+  tiles.push({i,x,z,w,d,ang,nx,nz,corner:k===0,side})}
+ // ---------- the printed board ----------
+ const PX=quality==='low'?2048:3072,sc=PX/S,cv=document.createElement('canvas');cv.width=cv.height=PX;const g=cv.getContext('2d');
+ const FONT=`'Outfit','Manrope',system-ui,-apple-system,sans-serif`;
+ g.fillStyle=T.cell;g.fillRect(0,0,PX,PX);
+ // centre
+ const ic=C*sc,inner=PX-2*ic;g.save();g.translate(ic,ic);
+ const grad=g.createLinearGradient(0,0,0,inner);grad.addColorStop(0,T.park);grad.addColorStop(1,T.park2);g.fillStyle=grad;g.fillRect(0,0,inner,inner);
+ let seed=board==='empire'?7:3;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+ for(let k=0;k<420;k++){g.fillStyle=`rgba(${rnd()<.5?'40,110,50':'170,220,120'},${.08+rnd()*.12})`;g.beginPath();g.arc(rnd()*inner,rnd()*inner,6+rnd()*26,0,7);g.fill()}
+ const m=inner/2;g.fillStyle=T.plaza;
+ if(board==='empire'){// royal gardens: cross paths, parterres and a round fountain court
+  g.fillRect(m-60,40,120,inner-80);g.fillRect(40,m-60,inner-80,120);
+  for(const [qx,qy] of [[1,1],[-1,1],[1,-1],[-1,-1]]){g.save();g.translate(m+qx*inner*.24,m+qy*inner*.24);g.fillStyle='#2f7a3e';g.fillRect(-inner*.16,-inner*.14,inner*.32,inner*.28);g.fillStyle=T.park;g.fillRect(-inner*.14,-inner*.12,inner*.28,inner*.24);
+   const cols=['#e84a6f','#f2c14a','#9b6ad6','#ff8a4a'];for(let k=0;k<70;k++){g.fillStyle=cols[k%4];g.beginPath();g.arc((rnd()-.5)*inner*.24,(rnd()-.5)*inner*.2,7,0,7);g.fill()}g.restore()}
+  g.fillStyle=T.plaza;g.beginPath();g.arc(m,m,inner*.17,0,7);g.fill();const wg=g.createRadialGradient(m,m,10,m,m,inner*.14);wg.addColorStop(0,'#9fe0f5');wg.addColorStop(1,T.water);g.fillStyle=wg;g.beginPath();g.arc(m,m,inner*.14,0,7);g.fill();g.strokeStyle=T.trim;g.lineWidth=10;g.stroke();
+ }else{// capital city: ring road around a central plaza with a river and four city blocks
+  g.fillStyle=T.water;g.beginPath();g.moveTo(0,inner*.08);g.bezierCurveTo(inner*.3,0,inner*.6,inner*.18,inner,inner*.06);g.lineTo(inner,inner*.13);g.bezierCurveTo(inner*.6,inner*.26,inner*.3,inner*.07,0,inner*.15);g.fill();
+  g.strokeStyle='#5f646b';g.lineWidth=70;g.lineJoin='round';g.strokeRect(inner*.16,inner*.16,inner*.68,inner*.68);g.strokeStyle='#f4f0e2';g.lineWidth=6;g.setLineDash([36,30]);g.strokeRect(inner*.16,inner*.16,inner*.68,inner*.68);g.setLineDash([]);
+  g.fillStyle=T.plaza;g.beginPath();g.arc(m,m,inner*.15,0,7);g.fill();g.strokeStyle=T.trim;g.lineWidth=10;g.stroke();
+  for(let k=0;k<12;k++){const a=k/12*Math.PI*2;g.strokeStyle='rgba(29,53,87,.35)';g.lineWidth=5;g.beginPath();g.moveTo(m+Math.cos(a)*inner*.05,m+Math.sin(a)*inner*.05);g.lineTo(m+Math.cos(a)*inner*.14,m+Math.sin(a)*inner*.14);g.stroke()}
+ }
+ // logo banner, like the classic board
+ g.save();g.translate(m,inner*.74);g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';
+ g.font=`900 ${Math.round(inner*.1)}px ${FONT}`;g.lineWidth=Math.round(inner*.018);g.strokeStyle=T.accent;g.strokeText(T.title,0,0);g.fillStyle=T.trim;g.fillText(T.title,0,0);
+ const bw=inner*.46,bh=inner*.065,by=inner*.085;g.fillStyle=T.accent;g.beginPath();g.roundRect(-bw/2,by-bh/2,bw,bh,bh*.3);g.fill();g.fillStyle='#fff';g.font=`800 ${Math.round(bh*.55)}px ${FONT}`;g.fillText(T.sub,0,by);
+ g.fillStyle=T.accent;g.font=`800 ${Math.round(inner*.022)}px ${FONT}`;g.fillText(T.tag,0,by+bh*.9);g.restore();
+ g.restore();
+ // inner frame line
+ g.strokeStyle=T.line;g.lineWidth=6;g.strokeRect(ic,ic,inner,inner);
+ // tiles, drawn in a local frame where the outer edge is at the bottom so names read from outside the board
+ const wrap=(text,maxW,font)=>{g.font=font;const words=text.split(/\s+/),lines=[''];for(const w of words){const t=lines.at(-1)?lines.at(-1)+' '+w:w;if(g.measureText(t).width>maxW&&lines.at(-1))lines.push(w);else lines[lines.length-1]=t}return lines};
+ for(const t of tiles){const sp=source.spaces[t.i],tw=t.w*sc,td=t.d*sc;g.save();g.translate((t.x+H)*sc,(t.z+H)*sc);g.rotate(t.ang);
+  g.fillStyle=T.cell;g.fillRect(-tw/2,-td/2,tw,td);g.strokeStyle=T.line;g.lineWidth=4;g.strokeRect(-tw/2,-td/2,tw,td);g.textAlign='center';g.textBaseline='middle';g.fillStyle=T.ink;
+  const own=sp.kind==='property'||(sp.price_sc>0&&!['tax'].includes(sp.kind)&&sp.kind!=='start');
+  if(t.corner){const icon=sp.kind==='start'?'GO':ICON[sp.kind]||'★';g.font=`900 ${Math.round(td*.3)}px ${FONT}`;if(sp.kind==='start'){g.fillStyle='#e63946'}g.fillText(icon,0,-td*.08);g.fillStyle=T.ink;
+   const L=wrap(sp.name.toUpperCase(),tw*.86,`800 ${Math.round(td*.095)}px ${FONT}`);L.slice(0,2).forEach((l,j)=>g.fillText(l,0,td*.26+j*td*.11));if(sp.kind==='start'){g.font=`700 ${Math.round(td*.07)}px ${FONT}`;g.fillText('COLLECT SALARY',0,td*.42)}}
+  else{const band=own&&sp.kind==='property';if(band){g.fillStyle=PALETTE[sp.palette]||T.accent;g.fillRect(-tw/2,-td/2,tw,td*.22);g.strokeStyle=T.line;g.strokeRect(-tw/2,-td/2,tw,td*.22)}
+   g.fillStyle=T.ink;const top=band?-td*.5+td*.22:-td*.5,fs=Math.round(Math.min(tw*.19,td*.12));
+   if(!band){g.font=`${Math.round(td*.2)}px ${FONT}`;g.fillText(ICON[sp.kind]||'★',0,top+td*.2)}
+   let f=fs,L;for(;f>12;f-=2){L=wrap(sp.name.toUpperCase(),tw*.88,`800 ${f}px ${FONT}`);if(L.length<=3&&L.every(l=>g.measureText(l).width<=tw*.9))break}const y0=top+(band?td*.13:td*.42);L.slice(0,3).forEach((l,j)=>g.fillText(l,0,y0+j*f*1.15));
+   const price=money(sp.price_sc);if(price){g.font=`700 ${Math.round(fs*.95)}px ${FONT}`;g.fillText((sp.kind==='tax'?'PAY ':'')+price,0,td*.4)}}
+  g.restore()}
+ const boardTex=new THREE.CanvasTexture(cv);boardTex.colorSpace=THREE.SRGBColorSpace;boardTex.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
+ const mat=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.7,...o});
+ const boardRoot=new THREE.Group();scene.add(boardRoot);
+ const top=new THREE.Mesh(new THREE.BoxGeometry(S,.3,S),[mat(T.cell),mat(T.cell),new THREE.MeshStandardMaterial({map:boardTex,roughness:.85}),mat(T.cell),mat(T.cell),mat(T.cell)]);top.position.y=-.15;top.receiveShadow=true;boardRoot.add(top);
+ const frame=new THREE.Mesh(new THREE.BoxGeometry(S+1,.42,S+1),mat(T.frame,{roughness:.55}));frame.position.y=-.24;frame.receiveShadow=true;boardRoot.add(frame);
+ const trim=new THREE.Mesh(new THREE.BoxGeometry(S+.5,.36,S+.5),mat(T.trim,{metalness:.5,roughness:.35}));trim.position.y=-.19;boardRoot.add(trim);
+ const island=new THREE.Mesh(new THREE.CylinderGeometry(S*.98,S*1.06,.6,64),mat(T.island,{roughness:1}));island.position.y=-.72;island.receiveShadow=true;scene.add(island);
+ const sea=new THREE.Mesh(new THREE.PlaneGeometry(200,200),new THREE.MeshStandardMaterial({color:T.sea,roughness:.4,metalness:.1}));sea.rotation.x=-Math.PI/2;sea.position.y=-.95;scene.add(sea);
+ // palms around the island
+ const palm=(x,z,s)=>{const p=new THREE.Group();p.position.set(x,-.42,z);p.scale.setScalar(s);const trunk=new THREE.Mesh(new THREE.CylinderGeometry(.06,.1,1.6,6),mat('#8a6a42'));trunk.position.y=.8;p.add(trunk);
+  for(let k=0;k<6;k++){const leaf=new THREE.Mesh(new THREE.ConeGeometry(.14,1,4),mat('#3f9a4a'));leaf.position.set(Math.cos(k)*.38,1.55,Math.sin(k)*.38);leaf.rotation.set(Math.sin(k)*1.1,0,-Math.cos(k)*1.1);p.add(leaf)}scene.add(p)};
+ for(let k=0;k<16;k++){const a=k/16*Math.PI*2+.2,r=S*.62+(k%3)*.9;palm(Math.cos(a)*r,Math.sin(a)*r,.9+(k%2)*.3)}
+ // ---------- centrepiece (Meshy model if present, else hand-built) ----------
+ const loader=new GLTFLoader(),load=url=>new Promise((ok,fail)=>loader.load(base+'/'+url,gl=>{gl.scene.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});ok(gl.scene)},undefined,fail));
+ const centre=new THREE.Group();centre.position.z=-1.2;scene.add(centre);let meshyCentre=false;
+ if(source.centrepiece)try{const cp=await load(source.centrepiece);const b=new THREE.Box3().setFromObject(cp),sz=b.getSize(new THREE.Vector3());cp.scale.setScalar(5.2/Math.max(sz.x,sz.z,.01));cp.position.y=-b.min.y*cp.scale.x;centre.add(cp);meshyCentre=true}catch(e){}
+ if(!meshyCentre){const gold=mat(T.trim,{metalness:.7,roughness:.3}),white=mat('#f4f1e8'),glass=mat(board==='empire'?'#c9e4f2':'#9ec5e0',{metalness:.3,roughness:.2});
+  if(board==='empire'){// palace: tiered drum, colonnade, gold dome and crown
+   const base1=new THREE.Mesh(new THREE.CylinderGeometry(1.7,1.8,.35,40),white);base1.position.y=.18;centre.add(base1);
+   for(let k=0;k<16;k++){const a=k/16*Math.PI*2,col=new THREE.Mesh(new THREE.CylinderGeometry(.07,.07,1.1,10),white);col.position.set(Math.cos(a)*1.35,.9,Math.sin(a)*1.35);centre.add(col)}
+   const drum=new THREE.Mesh(new THREE.CylinderGeometry(1.45,1.45,.22,40),white);drum.position.y=1.55;centre.add(drum);const dome=new THREE.Mesh(new THREE.SphereGeometry(1.15,40,20,0,Math.PI*2,0,Math.PI/2),gold);dome.position.y=1.65;centre.add(dome);
+   const crown=new THREE.Group();crown.position.y=2.85;const band=new THREE.Mesh(new THREE.CylinderGeometry(.42,.42,.22,24,1,true),gold);crown.add(band);for(let k=0;k<6;k++){const a=k/6*Math.PI*2,pt=new THREE.Mesh(new THREE.ConeGeometry(.09,.32,6),gold);pt.position.set(Math.cos(a)*.42,.25,Math.sin(a)*.42);crown.add(pt);const gem=new THREE.Mesh(new THREE.SphereGeometry(.05,10,8),mat(['#e63946','#3a86ff','#2a9d58'][k%3],{metalness:.3,roughness:.2}));gem.position.set(Math.cos(a)*.43,0,Math.sin(a)*.43);crown.add(gem)}centre.add(crown);
+   for(const [x,z] of [[-4.2,-4.2],[4.2,-4.2],[-4.2,4.2],[4.2,4.2]]){const t=new THREE.Mesh(new THREE.ConeGeometry(.45,1.4,10),mat('#2f7a3e'));t.position.set(x,.7,z);centre.add(t)}
+  }else{// capital tower with glass shaft, gold crown and spire, ringed by smaller towers
+   const tiers=[[1.2,1.6],[1,1.4],[.82,1.2],[.64,1]];let y=0;tiers.forEach(([w,h],k)=>{const b=new THREE.Mesh(new THREE.BoxGeometry(w,h,w),k%2?white:glass);b.position.y=y+h/2;centre.add(b);const ring=new THREE.Mesh(new THREE.BoxGeometry(w+.08,.07,w+.08),gold);ring.position.y=y+h;centre.add(ring);y+=h});
+   const spire=new THREE.Mesh(new THREE.ConeGeometry(.22,1.3,8),gold);spire.position.y=y+.65;centre.add(spire);
+   for(let k=0;k<8;k++){const a=k/8*Math.PI*2+.4,h=1.1+(k%3)*.5,b=new THREE.Mesh(new THREE.BoxGeometry(.6,h,.6),k%2?white:glass);b.position.set(Math.cos(a)*3.1,h/2,Math.sin(a)*3.1);centre.add(b)}
+   for(let k=0;k<10;k++){const a=k/10*Math.PI*2,t=new THREE.Mesh(new THREE.SphereGeometry(.32,10,8),mat('#3f8a4a'));t.position.set(Math.cos(a)*4.4,.45,Math.sin(a)*4.4);centre.add(t)}
+  }
+  centre.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}})}
+ // ---------- tiles for picking, tokens and buildings ----------
+ const spaceMeshes=new Map(),clickable=[],pickMat=new THREE.MeshBasicMaterial({visible:false});
+ for(const t of tiles){const w=t.side%2&&!t.corner?C:t.w,d=t.side%2&&!t.corner?t.w:C;const pm=new THREE.Mesh(new THREE.BoxGeometry(t.corner?C:w,.06,t.corner?C:d),pickMat);pm.position.set(t.x,.03,t.z);pm.userData.spaceId=t.i;scene.add(pm);spaceMeshes.set(t.i,pm);clickable.push(pm)}
+ const tokenRoots=[];for(let i=0;i<4;i++){const mesh=await load('tokens/'+TOKEN_KEYS[i]+'.glb');const bb=new THREE.Box3().setFromObject(mesh),dim=bb.getSize(new THREE.Vector3()),norm=.8/Math.max(dim.x,dim.y,dim.z,.01);mesh.scale.setScalar(norm);
+  const pawn=new THREE.Group();pawn.add(mesh);mesh.position.y=-bb.min.y*norm+.07;const baseMesh=new THREE.Mesh(new THREE.CylinderGeometry(.2,.24,.07,20),mat([0xe8a629,0x297ccc,0x228455,0x824db2][i],{metalness:.22,roughness:.43}));baseMesh.position.y=.035;pawn.add(baseMesh);pawn.userData.seat=i;tokenRoots.push(pawn);scene.add(pawn)}
+ const prefabs=[];for(let i=0;i<STRUCTURES.length;i++)try{prefabs[i]=await load('buildings/'+STRUCTURES[i])}catch(e){if(i<5)throw e}
+ const along=t=>t.side%2?[0,1]:[1,0];
+ const pawnAt=(idx,seat)=>{const t=tiles[idx],o=(seat%2?.28:-.28)*Math.min(1,t.w/1.2),q=seat<2?.05:.42,[ax,az]=along(t);return new THREE.Vector3(t.x+ax*o+t.nx*q*(t.corner?.6:1),.02,t.z+az*o+t.nz*q*(t.corner?.6:1))};
+ const buildAt=idx=>{const t=tiles[idx];return new THREE.Vector3(t.x-t.nx*(C*.3),0,t.z-t.nz*(C*.3))};
+ const structures=new Map();
+ const renderTokens=players=>players.forEach(p=>{const mesh=tokenRoots[p.id];if(!mesh)return;mesh.visible=!p.bankrupt;if(!mesh.userData.inMotion)mesh.position.copy(pawnAt(p.pos,p.id))});
+ const resetBuildings=properties=>{for(const [i,p] of Object.entries(properties)){const idx=+i,old=structures.get(idx);if(p.owner<0){if(old){scene.remove(old);structures.delete(idx)}continue}
+   if(old?.userData.stage===p.stage&&old?.userData.owner===p.owner)continue;if(old)scene.remove(old);const prefab=prefabs[Math.min(p.stage,prefabs.length-1)];if(!prefab)continue;
+   const obj=prefab.clone(true),b=new THREE.Box3().setFromObject(obj).getSize(new THREE.Vector3());obj.scale.setScalar(Math.min(W*.62,.9)/Math.max(b.x,b.z,1));obj.position.copy(buildAt(idx));obj.rotation.y=tiles[idx].ang;obj.userData={stage:p.stage,owner:p.owner};scene.add(obj);structures.set(idx,obj)}
+  for(const [i,obj] of [...structures.entries()])if(!properties[i]||properties[i].owner<0){scene.remove(obj);structures.delete(i)}};
+ // ---------- selection and camera ----------
+ const selectedMark=new THREE.Mesh(new THREE.RingGeometry(.5,.6,40),new THREE.MeshBasicMaterial({color:0xffe787,side:THREE.DoubleSide,transparent:true,opacity:.95,depthTest:false}));selectedMark.rotation.x=-Math.PI/2;selectedMark.renderOrder=50;selectedMark.visible=false;scene.add(selectedMark);
+ let selected=0,mode='whole',moving=false,overviewZoom=1;const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)');
+ const target=new THREE.Vector3(0,0,0),desired=new THREE.Vector3(),OV_POS=new THREE.Vector3(0,S*1.18,S*1.02),OV_T=new THREE.Vector3(0,0,.4);
+ // The square board has its own overview; publish it so callers that read board_camera see the real camera.
+ source.board_camera=Object.assign({},source.board_camera,{overview_position:OV_POS.toArray(),target:OV_T.toArray()});
+ let worldW=0,worldH=0,last=performance.now(),lastRender=0,raf=0;
+ const choose=idx=>{selected=idx;const t=tiles[idx];selectedMark.visible=true;selectedMark.scale.setScalar(Math.min(t.w,C)/1.2);selectedMark.position.set(t.x,.05,t.z)};
+ const overview=()=>{mode='whole';target.copy(OV_T)};
+ const close=idx=>{choose(idx);mode='close';const t=tiles[idx];target.set(t.x,.3,t.z)};
+ const calcEye=()=>{if(mode==='whole')return OV_POS;const t=tiles[selected],d=7.6,a=50*Math.PI/180;return new THREE.Vector3(target.x+t.nx*d*Math.cos(a),target.y+d*Math.sin(a),target.z+t.nz*d*Math.cos(a))};
+ function tick(now){raf=requestAnimationFrame(tick);if(document.hidden)return;if(now-lastRender<(moving?16:50))return;lastRender=now;const dt=Math.min(.1,(now-last)/1000||.016);last=now;const al=1-Math.exp(-dt*7);
+  desired.copy(calcEye());camera.position.lerp(desired,al);const v=camera.userData.look||OV_T.clone();v.lerp(target,al);camera.userData.look=v;
+  camera.zoom=THREE.MathUtils.lerp(camera.zoom,mode==='whole'?overviewZoom:1,al);camera.updateProjectionMatrix();camera.up.set(0,1,0);camera.lookAt(v);camera.updateMatrixWorld();
+  selectedMark.material.opacity=.78+.18*Math.sin(now*.004);renderer.render(scene,camera)}
+ camera.position.copy(OV_POS);camera.lookAt(OV_T);target.copy(OV_T);
+ const ray=new THREE.Raycaster(),ndc=new THREE.Vector2();
+ const onPointer=e=>{if(moving)return;const r=canvas.getBoundingClientRect();ndc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ndc,camera);const hits=ray.intersectObjects(clickable,false);if(hits.length){const idx=hits[0].object.userData.spaceId;choose(idx);onSelect(idx)}};
+ canvas.addEventListener('pointerup',onPointer,{passive:true});
+ const fitCam=camera.clone();
+ const resize=()=>{const r=canvas.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,quality==='high'?3:quality==='medium'?2:1.5);worldW=Math.max(1,r.width);worldH=Math.max(1,r.height);
+  renderer.setPixelRatio(dpr);renderer.setSize(worldW,worldH,false);camera.aspect=worldW/worldH;camera.updateProjectionMatrix();
+  fitCam.aspect=camera.aspect;fitCam.zoom=1;fitCam.position.copy(OV_POS);fitCam.lookAt(OV_T);fitCam.updateProjectionMatrix();fitCam.updateMatrixWorld();let ex=0,ey=0;
+  for(const [x,z] of [[-H-.5,-H-.5],[H+.5,-H-.5],[-H-.5,H+.5],[H+.5,H+.5]]){const p=new THREE.Vector3(x,0,z).project(fitCam);ex=Math.max(ex,Math.abs(p.x));ey=Math.max(ey,Math.abs(p.y))}
+  overviewZoom=Math.min(1.6,.94/Math.max(ex,ey,.01))};
+ addEventListener('resize',resize);resize();choose(0);raf=requestAnimationFrame(tick);
+ const sync=state=>{renderTokens(state.players);resetBuildings(state.properties);choose(state.selected)};
+ const move=async(seat,route,duration=135)=>{const mesh=tokenRoots[seat];if(!mesh||!route?.length)return;moving=true;mesh.userData.inMotion=true;const track=seat===0&&!reduceMotion.matches;
+  try{let prev=mesh.position.clone();for(const tileId of route){const next=pawnAt(tileId,seat),start=performance.now();if(track){choose(tileId);mode='close'}
+    await new Promise(done=>{const step=now=>{const t=Math.min(1,(now-start)/Math.max(20,duration)),k=t*t*(3-2*t);mesh.position.lerpVectors(prev,next,k);mesh.position.y+=reduceMotion.matches?0:.24*Math.sin(Math.PI*k);if(track)target.set(mesh.position.x,.3,mesh.position.z);if(t<1)requestAnimationFrame(step);else done()};requestAnimationFrame(step)});
+    prev=next.clone();if(track)close(tileId)}}finally{mesh.userData.inMotion=false;moving=false}};
+ const projectTile=id=>{const t=tiles[id],p=new THREE.Vector3(t.x,0,t.z).project(camera),r=canvas.getBoundingClientRect();return{x:r.left+(p.x+1)*r.width/2,y:r.top+(1-p.y)*r.height/2,visible:p.z>-1&&p.z<1}};
+ const stats=()=>({spaces:spaceMeshes.size,buffer:[canvas.width,canvas.height],css:[worldW,worldH],dpr:renderer.getPixelRatio(),selected,mode,playingAssets:true,squareBoard:true,meshyCentre,detailAssets:true,tokens:tokenRoots.length,stagePrefabs:prefabs.filter(Boolean).length,structuresShown:structures.size,cameraUp:camera.up.toArray(),physicalDevice:false});
+ const destroy=()=>{cancelAnimationFrame(raf);canvas.removeEventListener('pointerup',onPointer);removeEventListener('resize',resize);renderer.dispose()};
+ return {source,boardRoot,scene,camera,renderer,spaceMeshes,sync,choose,overview,close,move,resize,projectTile,stats,destroy};
+}

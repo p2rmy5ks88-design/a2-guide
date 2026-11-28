@@ -39,17 +39,17 @@ const BOARDS=Object.freeze([
   requires:[{kind:'qualifiedWins',board:'circuit',count:2},{kind:'challenges',board:'circuit',tag:'district',count:3}],lengths:[],
   preview:{headline:'Complete Landmark Chains and build a city legacy.',geometry:'33-space double loop with three shared hubs',movement:'Choose the Riverside or Highland loop at Start',
    building:'Plot to House 4, then a Landmark Residence with the full colour group.',victory:'Most Legacy Points after 15 turns.',status:'released',design:'crossroads-capital.html'}},
- {id:'dominion',tier:4,name:'Skyline Dominion',difficulty:'Advanced',strategy:'Hex Ring property trading',playable:false,ruleset:null,
+ {id:'dominion',tier:4,name:'Skyline Dominion',difficulty:'Advanced',strategy:'Capital City property trading',playable:false,ruleset:null,
   requires:[{kind:'qualifiedWins',board:'crossroads',count:2},{kind:'challenges',board:'crossroads',tag:'landmark',count:3}],lengths:[],
   // Approved 48-space Hex Ring replacement; Quick remains experimental.
   alpha:{ruleset:'skyline-approved-board-v1',lengths:['standard','extended','quick'],experimental:['quick'],defaultLength:'standard'},
-  preview:{headline:'Buy and upgrade royal properties around the Hex Ring.',geometry:'48-space flat-top hexagonal ring, six royal districts and central Dominion Tower',movement:'Roll two dice and move clockwise with visible 3D tokens',
+  preview:{headline:'Buy and upgrade royal properties around the Capital City board.',geometry:'48-space classic square board around the Dominion Tower',movement:'Roll two dice and move clockwise with visible 3D tokens',
    building:'Build Plot, Low-rise, Mid-rise, High-rise and Skyscraper on properties you own.',victory:'Highest cash plus property and upgrade value after 12 / 18 / 24 rounds.',status:'replacement-review',design:'approved-career-board.html?board=dominion'}},
  {id:'empire',tier:5,name:'Crown Empire',difficulty:'Expert',strategy:'Crown Plaza property trading',playable:false,ruleset:null,
   requires:[{kind:'qualifiedWins',board:'dominion',count:2},{kind:'challenges',board:'dominion',tag:'negotiation',count:1}],lengths:[],
   // Approved 32-space Crown Plaza replacement; Quick remains experimental.
   alpha:{ruleset:'skyline-approved-board-v1',lengths:['standard','extended','quick'],experimental:['quick'],defaultLength:'standard'},
-  preview:{headline:'Build a royal property empire around Crown Plaza.',geometry:'32-space gold-framed crown board surrounding central royal gardens',movement:'Roll two dice and travel the clockwise royal-estate route',
+  preview:{headline:'Build a royal property empire around Crown Plaza.',geometry:'32-space classic square board around the royal gardens',movement:'Roll two dice and travel the clockwise royal-estate route',
    building:'Upgrade owned properties through the Hotel stage for higher rent.',victory:'Highest cash plus property and upgrade value after 12 / 20 / 28 rounds.',status:'replacement-review',design:'approved-career-board.html?board=empire'}}
 ].map(b=>Object.freeze({...b,requires:Object.freeze(b.requires.map(r=>Object.freeze({...r}))),preview:Object.freeze({...b.preview})})));
 const BY_ID=Object.fromEntries(BOARDS.map(b=>[b.id,b]));
