@@ -30,7 +30,7 @@ function sendCareerResult(){if(!career||!s||s.phase!=='over'||s.endReason!=='hig
  try{localStorage.setItem('skylineCareerInbox:'+facts.matchId,JSON.stringify(facts));localStorage.removeItem(saveKey)}catch(e){console.warn('Career inbox save failed',e)}}
 function seatHtml(p,compact=false){return compact?
  `<div class="player-chip ${p.id===s.turn&&s.phase!=='over'?'active':''}" style="--seat:${seatColors[p.id]}"><span class="icon">${emblems[p.id]}</span><div class="details">${p.id===0?'You':p.name.replace(' (CPU)','')}<small>${money(p.cash)}</small></div></div>`:
- `<div class="seat ${p.id===s.turn&&s.phase!=='over'?'active':''}" style="--seat:${seatColors[p.id]}"><span class="emblem">${emblems[p.id]}</span><span class="who">${p.name}</span><span class="money">${money(p.cash)}</span></div>`}
+ `<div class="seat ${p.id===s.turn&&s.phase!=='over'?'active':''}" style="--seat:${seatColors[p.id]}"><span class="emblem">${emblems[p.id]}</span><span class="who">${p.id===0?'You':p.name.replace(' (CPU)','')}</span><span class="money">${money(p.cash)}</span></div>`}
 function rankedSeats(){return R.score(s,spaces).map(p=>s.players[p.id])}
 function updateCards(){const players=rankedSeats();$('roster').innerHTML=players.map(x=>seatHtml(x)).join('');$('seatSummary').innerHTML=players.map(x=>seatHtml(x,true)).join('');
  $('round').textContent=`🎲 Round ${s.round} / ${s.maxRounds}`;
@@ -75,7 +75,7 @@ function redraw(){if(!s||!three)return;three.sync(s);updateCards();detailsTile()
  store();
 }
 function afterAction(){redraw();notice(s.log.at(-1)?.message||'Action recorded')}
-async function takeRoll(){if(busy||s.phase!=='roll')return;busy=true;try{
+async function takeRoll(){if(busy||s.phase!=='roll')return;busy=true;picked=false;try{
  const cash0=s.players[0].cash,result=R.roll(s,spaces);SkylineFeel.play('dice');$('turn').textContent=`🎲 Rolled ${result.dice.join(' + ')}`;
  // Always move through the actual ordered 3D board spaces.
  if(result.steps.length)await three.move(0,result.steps,stepMs(true));
@@ -114,7 +114,8 @@ function closeFromMenu(bankruptcy){
 }
 $('declareBankruptcy').onclick=()=>closeFromMenu(true);
 $('endMatch').onclick=()=>closeFromMenu(false);
-function tileSelected(id){if(!s||busy)return;s.selected=id;three.choose(id);redraw()}
+let picked=false;
+function tileSelected(id){if(!s||busy)return;s.selected=id;picked=true;three.choose(id);redraw()}
 async function start(state){
  s=state;$('setup').hidden=true;notice('Loading the 3D board…',10000);
  try{three=await createBoard({canvas:$('board'),board,source,base,quality:Q.get('quality')||'high',onSelect:tileSelected});
@@ -131,7 +132,7 @@ async function assistRun(){if(assisting)return;assisting=true;try{while(s&&s.tur
  catch(e){notice(e.message||String(e),3000)}finally{assisting=false;try{SkylineAssist.refresh()}catch(e){}}}
 window.SkylineAssist&&SkylineAssist.connect({seat:0,mount:{parent:$('hudTop'),before:document.getElementById('boardRadio')||$('menuBtn')},myTurn:()=>!!s&&s.turn===0&&s.phase!=='over'&&!busy,turnKey:()=>s?s.round+':'+s.turn:'',over:()=>!s||s.phase==='over',run:assistRun,
  hint:()=>{const a=assistPlan();return a?({roll:'Roll the dice',buy:'Buy '+a.name,build:'Upgrade '+a.name,end:'End your turn'})[a.type]:''}});
-{const _rd=redraw;redraw=function(){const r=_rd.apply(this,arguments);try{SkylineAssist.turnEnded();if(SkylineAssist.on(0)&&!assisting)setTimeout(assistRun,0)}catch(e){}return r}}
+{const _rd=redraw;redraw=function(){const r=_rd.apply(this,arguments);try{if(s&&s.phase==='roll'&&!picked)document.body.classList.remove('peek');else if(s)document.body.classList.toggle('peek',s.phase==='decide'||picked);if(s&&s.phase!=='decide'&&!picked)document.body.classList.remove('peek')}catch(e){}try{SkylineAssist.turnEnded();if(SkylineAssist.on(0)&&!assisting)setTimeout(assistRun,0)}catch(e){}return r}}
 window.__skylineApproved={state:()=>s,renderer:()=>three,spaces,board,source,roll:takeRoll,endTurn:takeEnd,select:tileSelected};
    if(s.selected!==0)three.choose(s.selected);three.overview();redraw();notice('Tap a tile or roll the dice to begin.',3200)
    startGuide();
