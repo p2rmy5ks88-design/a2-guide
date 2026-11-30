@@ -132,7 +132,7 @@ export async function createBoard({canvas,board,source,base,quality='high',onSel
  const choose=idx=>{selected=idx;const t=tiles[idx];selectedMark.visible=true;selectedMark.scale.setScalar(Math.min(t.w,C)/1.2);selectedMark.position.set(t.x,.05,t.z)};
  const overview=()=>{mode='whole';target.copy(OV_T)};
  const close=idx=>{choose(idx);mode='close';const t=tiles[idx];target.set(t.x,.3,t.z)};
- const calcEye=()=>{if(mode==='whole')return OV_POS;const t=tiles[selected],d=7.6,a=50*Math.PI/180;return new THREE.Vector3(target.x+t.nx*d*Math.cos(a),target.y+d*Math.sin(a),target.z+t.nz*d*Math.cos(a))};
+ const calcEye=()=>{if(mode==='whole')return OV_POS;const t=tiles[selected],d=11,a=54*Math.PI/180;return new THREE.Vector3(target.x+t.nx*d*Math.cos(a),target.y+d*Math.sin(a),target.z+t.nz*d*Math.cos(a))};
  function tick(now){raf=requestAnimationFrame(tick);if(document.hidden)return;if(now-lastRender<(moving?16:50))return;lastRender=now;const dt=Math.min(.1,(now-last)/1000||.016);last=now;const al=1-Math.exp(-dt*7);
   desired.copy(calcEye());camera.position.lerp(desired,al);const v=camera.userData.look||OV_T.clone();v.lerp(target,al);camera.userData.look=v;
   camera.zoom=THREE.MathUtils.lerp(camera.zoom,mode==='whole'?overviewZoom:1,al);camera.updateProjectionMatrix();camera.up.set(0,1,0);camera.lookAt(v);camera.updateMatrixWorld();

@@ -55,7 +55,7 @@ const ok=(name,value,extra)=>{assert.ok(value,name+' '+JSON.stringify(extra||'')
  await p.waitForFunction(()=>window.__skylineApproved?.renderer()?.stats().spaces>0,null,{timeout:120000});
  const stateAfter=await p.evaluate(()=>({pos:__skylineApproved.state().players[0].pos,property:__skylineApproved.state().properties[__skylineApproved.state().players[0].pos]?.stage}));
  ok('resume restores exact new-board position and built property',stateBefore.pos===stateAfter.pos&&stateBefore.property===stateAfter.property);
- const view=await p.evaluate(()=>({bodyOverflow:document.documentElement.scrollWidth>innerWidth+2,buttons:[...document.querySelectorAll('#side button')].filter(x=>!x.disabled).every(x=>x.getBoundingClientRect().height>=43.5)}));
+ const view=await p.evaluate(()=>({bodyOverflow:document.documentElement.scrollWidth>innerWidth+2,buttons:[...document.querySelectorAll('#side button')].filter(x=>!x.disabled&&x.offsetParent).every(x=>x.getBoundingClientRect().height>=43.5)}));
  ok('landscape controls fit and preserve 44pt hit targets',!view.bodyOverflow&&view.buttons,view);
  await p.locator('#notice').waitFor({state:'hidden',timeout:15000});
  await p.screenshot({path:path.join(output,board+'-956x440-gameplay.png'),timeout:90000,animations:'disabled'});
@@ -63,14 +63,14 @@ const ok=(name,value,extra)=>{assert.ok(value,name+' '+JSON.stringify(extra||'')
  await p.setViewportSize({width:844,height:390});
  await p.evaluate(()=>{for(const [k,v]of Object.entries({'--safe-l':'47px','--safe-r':'47px','--safe-b':'21px'}))document.documentElement.style.setProperty(k,v)});
  await p.waitForTimeout(400);
- const fit=await p.evaluate(()=>{const ids=['boardBox','side','bottom','menuBtn'];return ids.map(id=>{const r=document.getElementById(id).getBoundingClientRect();return{id,x:r.left,right:r.right,top:r.top,bottom:r.bottom,ok:r.left>=46&&r.right<=innerWidth-46&&r.top>=0&&r.bottom<=innerHeight}})});
+ const fit=await p.evaluate(()=>{const ids=['side','bottom','menuBtn','roster','hudTop'];/* the board itself is full-bleed like the classic board (30 Nov 2026); controls stay inside the safe area */return ids.map(id=>{const r=document.getElementById(id).getBoundingClientRect();return{id,x:r.left,right:r.right,top:r.top,bottom:r.bottom,ok:r.left>=46&&r.right<=innerWidth-46&&r.top>=0&&r.bottom<=innerHeight}})});
  ok('844x390 iPhone safe-area board/HUD elements remain visible',fit.every(x=>x.ok),fit);
  const tabletop=await p.evaluate(()=>{
   const board=document.getElementById('boardBox').getBoundingClientRect();
   const roster=document.getElementById('roster');
-  return {boardWidth:board.width,viewport:innerWidth,rosterHidden:getComputedStyle(roster).display==='none',players:document.querySelectorAll('#seatSummary .player-chip').length};
+  return {boardWidth:board.width,viewport:innerWidth,stripHidden:getComputedStyle(document.getElementById('seatSummary')).display==='none',players:document.querySelectorAll('#roster .seat').length};
  });
- ok('board-first: substantial playable 3D area, four players in bottom strip, no redundant sidebar',tabletop.boardWidth>=tabletop.viewport*.58&&tabletop.rosterHidden&&tabletop.players===4,tabletop);
+ ok('board-first (classic layout, 30 Nov 2026): full-width 3D board, four players in the left list, no bottom strip',tabletop.boardWidth>=tabletop.viewport*.95&&tabletop.stripHidden&&tabletop.players===4,tabletop);
  await p.screenshot({path:path.join(output,board+'-844x390-safe.png'),timeout:90000,animations:'disabled'});
  await p.locator('#menuBtn').click();
  p.once('dialog',dialog=>dialog.dismiss());
