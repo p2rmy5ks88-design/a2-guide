@@ -22,6 +22,7 @@ html.light #skyAssist button,html.light #skyAssist .sa-hint{background:#fffffff2
 #skyAssist.inline .sa-hint{position:fixed;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top,0px) + 70px);z-index:40;white-space:nowrap;max-width:70vw;overflow:hidden;text-overflow:ellipsis}
 #skyAssist.top{top:calc(env(safe-area-inset-top,0px) + 12px);bottom:auto;right:auto;left:50%;transform:translateX(-50%);flex-direction:row}#skyAssist.top .sa-hint{position:fixed;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top,0px) + 70px);white-space:nowrap}
 #skyAssist.compact button{width:46px;height:46px;min-height:0;padding:0;border-radius:14px;font-size:18px;display:grid;place-items:center}`;
+addEventListener('resize',()=>{try{refresh()}catch(e){}});
 function ensure(){if(el)return el;const opt=board||{};const st=document.createElement('style');st.textContent=css;document.head.append(st);
  el=document.createElement('div');el.id='skyAssist';el.innerHTML='<div class="sa-hint" hidden></div><div class="sa-row"><button type="button" class="sa-mode" aria-label="Auto-assist mode"></button><button type="button" class="sa-go"></button></div>';
  if(opt.mount&&opt.mount.parent){el.classList.add('inline');if(opt.compact)el.classList.add('compact');if(opt.compact){el.querySelector('.sa-row').style.flexDirection='column'}opt.mount.parent.insertBefore(el,opt.mount.before||null)}else{if(opt.position==='top')el.classList.add('top');document.body.append(el)}
@@ -33,7 +34,7 @@ function setMode(m){mode=m;try{localStorage.setItem(KEY,m)}catch(e){}if(m!=='aut
 function active(){if(!board||!board.myTurn())return false;return mode==='auto'||once!==null&&once===board.turnKey()}
 function refresh(){if(!board)return;const e=ensure(),mine=board.myTurn(),on=active(),over=board.over&&board.over();
  e.style.display=over?'none':'';const go=e.querySelector('.sa-go'),md=e.querySelector('.sa-mode'),hint=e.querySelector('.sa-hint');
- const compact=!!board.compact;go.textContent=compact?(on?'■':'✦'):on?'■ Stop assist':'✦ Assist';go.setAttribute('aria-label',on?'Stop assist':'Assist this turn');go.classList.toggle('on',on);go.disabled=!on&&!mine;go.title=on?'Take back control':'Let the AI play this turn for you';
+ const compact=!!board.compact||(e.classList.contains('inline')&&innerWidth<1000);e.classList.toggle('compact',compact);go.textContent=compact?(on?'■':'✦'):on?'■ Stop assist':'✦ Assist';go.setAttribute('aria-label',on?'Stop assist':'Assist this turn');go.classList.toggle('on',on);go.disabled=!on&&!mine;go.title=on?'Take back control':'Let the AI play this turn for you';
  md.textContent=compact?{off:'○',hints:'💡',auto:'⟳'}[mode]:{off:'Hints off',hints:'Hints',auto:'Auto ⟳'}[mode];md.setAttribute('aria-label','Auto-assist mode: '+{off:'hints off',hints:'hints',auto:'plays every turn'}[mode]);md.classList.toggle('on',mode==='auto');md.title='Tap to switch: Hints → Auto (plays every turn) → Off';
  let h='';if(mine&&!on&&mode==='hints'&&board.hint){try{h=board.hint()||''}catch(err){}}hint.hidden=!h;if(h)hint.textContent='💡 '+h}
 window.SkylineAssist=Object.freeze({

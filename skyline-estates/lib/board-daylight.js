@@ -44,7 +44,7 @@ html.light #detailsDrawer h3,html.light dialog h2{color:#8a6414!important}
 html.light .pill span{color:inherit!important}
 html.light #decision .tag,html.light .panel .tag{color:#526781!important}
 html.light body,html.light #shell,html.light #bg{background:linear-gradient(180deg,#f6f8fb,#e3e9f1)!important}
-html.light #gameName,html.light #heading h1{color:#13284a!important}html.light #subtitle,html.light #heading small{color:#9a6c12!important}
+html.light #gameName,html.light #heading h1{color:#13284a!important}html.light #subtitle,html.light #heading small{color:#7a5410!important;text-shadow:none!important}html.light #heading h1{text-shadow:0 1px 0 #ffffffcc!important}
 html.light #notice,html.light #toast{background:#ffffffee!important;color:#13284a!important;border-color:#c9a24a!important}`;
 const st=document.createElement('style');st.id='board-daylight';st.textContent=css;
 (document.head||document.documentElement).append(st);

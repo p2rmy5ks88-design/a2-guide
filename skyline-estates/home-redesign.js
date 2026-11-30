@@ -180,7 +180,8 @@ const css=`
 #title .hd-stage.v2 .hd-main{position:relative;width:100%;display:flex;align-items:center;gap:calc(.9*var(--hd-u));height:max(48px,calc(6*var(--hd-u)));padding:0 calc(1.5*var(--hd-u)) 0 calc(1*var(--hd-u));border-radius:99px;border:1.5px solid #fff1b8;cursor:pointer;color:#241703;
  background:linear-gradient(180deg,#fff2bf 0%,#f6d27a 30%,#e3ad3f 62%,#b98123 100%);box-shadow:inset 0 2px 0 rgba(255,255,255,.65),inset 0 -3px 0 rgba(120,70,10,.35),0 6px 20px rgba(0,0,0,.45),0 0 0 1px rgba(90,55,8,.45);transition:transform .15s,filter .15s}
 #title .hd-stage.v2 .hd-main:hover{filter:brightness(1.05)}#title .hd-stage.v2 .hd-main:active{transform:scale(.985)}
-#title .hd-stage.v2 .hd-main:focus-visible,#title .hd-stage.v2 .hd-gmbtn:focus-visible,#title .hd-stage.v2 .hd-card:focus-visible,#title .hd-stage.v2 .hd-gm button:focus-visible,#title .hd-stage.v2 .hd-main .dice{flex:none;width:max(36px,calc(4.6*var(--hd-u)));height:max(32px,calc(4*var(--hd-u)));background:url(art/hd-dice.png) center/contain no-repeat;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
+#title .hd-stage.v2 .hd-main:focus-visible,#title .hd-stage.v2 .hd-gmbtn:focus-visible,#title .hd-stage.v2 .hd-card:focus-visible,#title .hd-stage.v2 .hd-gm button:focus-visible{outline:3px solid #fff3c4;outline-offset:2px}
+#title .hd-stage.v2 .hd-main .dice{flex:none;width:max(36px,calc(4.6*var(--hd-u)));height:max(32px,calc(4*var(--hd-u)));background:url(art/hd-dice.png) center/contain no-repeat;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
 #title .hd-stage.v2 .hd-main .lbl{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding-left:calc(.9*var(--hd-u));border-left:1.5px solid rgba(90,55,8,.35);text-align:left}
 #title .hd-stage.v2 .hd-main b{font:800 max(17px,calc(2.2*var(--hd-u)))/1.05 var(--display,'Outfit',system-ui,sans-serif);white-space:nowrap}
 #title .hd-stage.v2 .hd-main small{max-width:100%;font:700 max(10px,calc(.9*var(--hd-u)))/1.15 var(--body,'Manrope',system-ui,sans-serif);color:#4a3208;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -247,6 +248,32 @@ html.light #title .hd-goal *,html.light #title .hd-card *{color:inherit;text-sha
 html.light #title .hd-goal small,html.light #title .hd-card small,html.light #title .hd-goal .th,html.light #title .hd-card .th{color:#9a7424!important}
 html.light #title .hd-gmbtn{background:rgba(255,255,255,.9)!important;color:#13284a!important;border-color:rgba(19,40,74,.18)!important;box-shadow:0 4px 14px rgba(19,40,74,.12)!important;text-shadow:none!important}
 html.light #title .hd-gmbtn *{color:inherit}html.light #title .hd-gmbtn svg{color:#13284a;fill:currentColor}
+
+/* ---------- UI review fixes (30 Nov 2026) ---------- */
+/* Home city title: the app's display font instead of a missing serif */
+#title .hd-stage .hd-city h1{font-family:var(--display,'Outfit'),system-ui,sans-serif!important;font-weight:800!important;letter-spacing:.06em!important}
+/* Selected segmented buttons in Settings stay readable in both themes */
+#title .seg button.on{color:#fff!important}
+/* Season track: SC bonus readable in Daylight */
+html.light #title .sc-reward{color:#1f7a42!important}
+/* Daily: LEVEL label inside the level ring in Daylight; drop the duplicate streak line */
+html.light #title .plv small{color:#7a5410!important}
+#title .tab-daily .phead>.small{display:none}
+/* Shop: Preview chip readable on light and dark cards */
+#title .ipv{color:#fff!important;background:rgba(10,23,36,.78)!important;border-color:rgba(255,255,255,.35)!important}
+/* Home: Career progress readable in Daylight */
+html.light #title #hdCareer small{color:#7a5410!important;opacity:1!important}
+/* Spotlight title may use two lines instead of being cut */
+@media(min-height:420px){#title .hd-spot b{white-space:normal!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.1}}
+html.light #title .rf-fast-head b{color:#fff2d1!important}
+/* Portfolio: My Estate first; an empty Showcases list becomes one short line at the end */
+#title .sec-portfolio .em-hero{order:-2}#title .sec-portfolio .showcase-history{order:9}
+#title .sec-portfolio .showcase-history:not(:has(img,canvas,figure,article,li)) p,#title .sec-portfolio .showcase-history:not(:has(img,canvas,figure,article,li)) small{display:none}
+/* Pages never hide content under the bottom bar */
+#title .home.hd-dock #pane{padding-bottom:calc(var(--hd-dockh,64px) + 22px)!important;scroll-padding-bottom:calc(var(--hd-dockh,64px) + 22px)}
+/* Bottom bar: the selected pill fully contains its label */
+#title .home.hd-dock .hd-di{padding-bottom:5px!important;justify-content:center!important}
+#title .home.hd-dock .hd-di span{margin-top:1px!important;line-height:1.05!important}
 `;
 const st=document.createElement('style');st.id='hd-style';st.textContent=css;document.head.append(st);
 

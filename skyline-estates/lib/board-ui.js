@@ -19,7 +19,7 @@ const fmtCC=n=>(Math.round(n)||0).toLocaleString('en-US')+' CC';
 const css=`
 #holdings{padding:6px 8px 7px;font-size:11px}#holdings .hh{display:flex;align-items:center;justify-content:space-between;margin-bottom:3px}
 #holdings .hh b{font-size:10.5px;letter-spacing:.08em;color:#f6d47c;text-transform:uppercase}#holdings .hh button{min-height:44px;padding:2px 10px;font-size:11.5px;border-radius:9px}
-#holdings .g{display:flex;align-items:center;gap:5px;min-height:20px;cursor:pointer}#holdings .g .nm{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#e9f0f8;font-weight:700}
+#holdings .g{display:flex;align-items:center;gap:5px;min-height:20px;cursor:pointer}#holdings .g .nm{flex:1;min-width:0;white-space:normal;overflow:hidden;line-height:1.15;color:#e9f0f8;font-weight:700}
 #holdings .pips{display:flex;gap:3px}#holdings .pip{width:11px;height:11px;border-radius:3px;border:1.5px solid #ffffff55;background:transparent;box-sizing:border-box}
 #holdings .pip.me{border-color:transparent}#holdings .cnt{font-weight:800;color:#f6d47c;min-width:24px;text-align:right}
 #holdings .list{max-height:min(150px,calc(100vh - 300px));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
