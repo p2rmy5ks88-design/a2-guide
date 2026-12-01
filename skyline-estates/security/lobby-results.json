@@ -1,0 +1,73 @@
+{
+  "checks": [
+    {
+      "name": "current acknowledged seats are immutable and separate from source state",
+      "passed": true
+    },
+    {
+      "name": "own choice is saved once with no client tier or identity",
+      "passed": true
+    },
+    {
+      "name": "stale button and injected fields cannot create a new operation",
+      "passed": true
+    },
+    {
+      "name": "guest, single-seat and unsupported settings cannot start",
+      "passed": true
+    },
+    {
+      "name": "duplicate token rejection is recovered before another choice",
+      "passed": true
+    },
+    {
+      "name": "lost selection reply and new client recover same saved choice",
+      "passed": true
+    },
+    {
+      "name": "lost start reply recovers committed game without new entropy or bonuses",
+      "passed": true
+    },
+    {
+      "name": "undelivered start is retired before a fresh start",
+      "passed": true
+    },
+    {
+      "name": "failed fresh read preserves acknowledged receipt until recovery",
+      "passed": true
+    },
+    {
+      "name": "failed or revoked refresh blocks cached controls",
+      "passed": true
+    },
+    {
+      "name": "account changes cannot recover or clear the old account intent",
+      "passed": true
+    },
+    {
+      "name": "changed host disables a cached Start after a fresh revision",
+      "passed": true
+    },
+    {
+      "name": "older and inconsistent lobby responses never replace a newer view",
+      "passed": true
+    },
+    {
+      "name": "malformed seats, actor membership and setup flags are rejected",
+      "passed": true
+    },
+    {
+      "name": "closing a held read prevents late rendering",
+      "passed": true
+    },
+    {
+      "name": "handoff may detach while retaining the authenticated client",
+      "passed": true
+    },
+    {
+      "name": "waiting room never settles game or another-room operations",
+      "passed": true
+    }
+  ],
+  "failure": null
+}

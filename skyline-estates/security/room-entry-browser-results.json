@@ -1,0 +1,50 @@
+{
+  "checks": [
+    {
+      "name": "lost create reply leaves one room and a recoverable secret-free journal",
+      "passed": true
+    },
+    {
+      "name": "reload restores the same room and private invitation without duplicate creation",
+      "passed": true
+    },
+    {
+      "name": "wrong-origin invitation is rejected before membership changes",
+      "passed": true
+    },
+    {
+      "name": "host replaces invitation and old link stops admitting new members",
+      "passed": true
+    },
+    {
+      "name": "lost invited join commits one seat and keeps no invite in recovery storage",
+      "passed": true
+    },
+    {
+      "name": "reloaded guest recovers accepted membership without another join or revision",
+      "passed": true
+    },
+    {
+      "name": "both entry screens hand off to authenticated waiting-room controls",
+      "passed": true
+    },
+    {
+      "name": "entry grants no profile currency or XP",
+      "passed": true
+    },
+    {
+      "name": "host transfer exposes replacement invitation controls to the new host",
+      "passed": true
+    },
+    {
+      "name": "lost leave reply recovers even after the owner has left the room",
+      "passed": true
+    },
+    {
+      "name": "a committed action with revoked room access clears safely without granting entry",
+      "passed": true
+    }
+  ],
+  "browserErrors": [],
+  "failure": null
+}

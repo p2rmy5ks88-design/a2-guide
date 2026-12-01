@@ -1,0 +1,58 @@
+{
+  "checks": [
+    {
+      "name": "host and phone guest see acknowledged seats and only host can Start",
+      "passed": true
+    },
+    {
+      "name": "unchanged refresh preserves keyboard focus and current selection",
+      "passed": true
+    },
+    {
+      "name": "lost selection reply leaves recovery instead of another mutation",
+      "passed": true
+    },
+    {
+      "name": "reload recovers token choice without applying it twice",
+      "passed": true
+    },
+    {
+      "name": "rejected duplicate token is reconciled back to acknowledged choice",
+      "passed": true
+    },
+    {
+      "name": "lost host start reply commits only one canonical game",
+      "passed": true
+    },
+    {
+      "name": "failed handoff stays recoverable without starting another game",
+      "passed": true
+    },
+    {
+      "name": "guest hands off to existing board without a local game initializer",
+      "passed": true
+    },
+    {
+      "name": "host reload recovers start before handing the same client to the board",
+      "passed": true
+    },
+    {
+      "name": "committed first player uses the original board roll control",
+      "passed": true
+    },
+    {
+      "name": "unsupported rules visibly disable Start without sampling entropy",
+      "passed": true
+    },
+    {
+      "name": "revoked membership prevents cached Start or automatic game entry",
+      "passed": true
+    },
+    {
+      "name": "removing waiting controls cancels refresh and cannot enter a game later",
+      "passed": true
+    }
+  ],
+  "browserErrors": [],
+  "failure": null
+}
