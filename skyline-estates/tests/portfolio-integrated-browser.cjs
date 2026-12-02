@@ -13,7 +13,7 @@ const root=path.resolve(__dirname,'../..'),types={'.html':'text/html','.js':'tex
   await page.route('https://**/*',route=>route.abort());
   await page.goto('http://127.0.0.1:'+server.address().port+'/skyline-estates/index.html');
   await page.locator('#boot').waitFor({state:'detached',timeout:25000});
-  await page.evaluate(()=>homeTab('portfolio'));
+  await page.evaluate(()=>(homeTab('portfolio'),SkylineEstatePortfolio.showClassic()));
   const overview=await page.evaluate(()=>{
    const snap=SkylineEstateSnapshot(),album=document.querySelector('.em-album'),quick=document.querySelector('.rf-fastbar'),hero=document.querySelector('.em-hero');
    return{districts:album?.querySelectorAll('[data-em-district]').length,source:snap.groups.length,owns:snap.ownedCount,shownOwned:hero?.querySelector('.em-total strong')?.textContent,
@@ -45,7 +45,7 @@ const root=path.resolve(__dirname,'../..'),types={'.html':'text/html','.js':'tex
         {name:'GalleryTester',tok:TOKENS[0],col:PCOL[0],ai:false},
         {name:'Rival',tok:TOKENS[1],col:PCOL[1],ai:true}
       ]});
-      G.phase='pre';G.turn=0;save();showTitle();homeTab('portfolio');
+      G.phase='pre';G.turn=0;save();showTitle();(homeTab('portfolio'),SkylineEstatePortfolio.showClassic());
       return{match:SkylineEstateSnapshot().hasSavedMatch,cash:loadSave()?.players[0]?.cash};
     });
     verify('Saved match enables in-match construction shortcut',saved.match&&await page.locator('.em-match-open').count()===1,saved);
