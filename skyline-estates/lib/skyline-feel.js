@@ -35,6 +35,14 @@ function haptic(kind){const style=HAPTIC[kind];if(!style||!on('haptics'))return;
  try{const C=window.Capacitor,P=C&&C.isNativePlatform&&C.isNativePlatform()&&C.Plugins&&C.Plugins.SkylineHaptics;
   if(P){P.impact({style}).catch(()=>{});return}
   if(navigator.vibrate)navigator.vibrate(style==='success'?[20,40,30]:style==='warning'?[30,30,30]:style==='medium'?18:10)}catch(e){}}
+// Haptic language (Dec 2026): short named patterns so each moment feels different without looking.
+const PATTERN={rentPaid:[['warning',0],['heavy',200]],rentGot:[['light',0],['light',90],['medium',180]],passGo:[['success',0]],bankrupt:[['heavy',0],['heavy',170],['heavy',340]],
+ doubles:[['light',0],['medium',110]],hot:[['medium',0],['heavy',120],['heavy',240]],jail:[['warning',0],['heavy',240]],hotel:[['medium',0],['heavy',150],['success',330]],tick:[['light',0]],tickMed:[['medium',0]],release:[['heavy',0]]};
+function impact(style){try{const C=window.Capacitor,P=C&&C.isNativePlatform&&C.isNativePlatform()&&C.Plugins&&C.Plugins.SkylineHaptics;
+ if(P){P.impact({style}).catch(()=>{});return}
+ if(navigator.vibrate)navigator.vibrate(style==='success'?[20,40,30]:style==='warning'?[30,30,30]:style==='heavy'?28:style==='medium'?18:10)}catch(e){}}
+function pattern(name){const seq=PATTERN[name];if(!seq||!on('haptics'))return;const end=Math.max(...seq.map(x=>x[1]));lastHaptic=Date.now()+end+80;
+ seq.forEach(([style,ms])=>ms?setTimeout(()=>impact(style),ms):impact(style))}
 function play(kind){if(on('sfx')&&SOUND[kind]){try{if(bus)bus.gain.value=vol();SOUND[kind]()}catch(e){}}haptic(kind)}
 const mine=(pid,me)=>pid!=null&&pid===me;
 function event(e,me=0){if(!e)return;switch(e.type){
@@ -47,5 +55,5 @@ function event(e,me=0){if(!e)return;switch(e.type){
  case 'bankrupt':return mine(e.pid,me)?play('bad'):undefined;
  case 'over':return play(e.winner===me||(e.winners&&e.winners.includes&&e.winners.includes(me))?'win':'tap');
 }}
-window.SkylineFeel=Object.freeze({play,haptic,event});
+window.SkylineFeel=Object.freeze({play,haptic,event,pattern,patterns:Object.keys(PATTERN)});
 })();
