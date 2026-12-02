@@ -4,7 +4,8 @@
    cheer, sulk and dance in console board games.
    Hooks the existing gesture events (figG: turn start, buy, rent paid/received, pass GO, build, trade, jail,
    game end), so the audited game rules are untouched. Off with Settings › Gameplay › Avatar reactions,
-   with Quick turns / fast simulation, and calmer with reduced motion. */
+   with Quick turns / fast simulation, and calmer with reduced motion. AI captions come from SkylinePersona when loaded;
+   haptics come from lib/board-feel.js patterns. */
 (function(){'use strict';
 if(typeof figG!=='function'||window.SkylineReactions)return;
 const css=`#reactLayer{position:fixed;inset:0;pointer-events:none;z-index:30;overflow:hidden}
@@ -48,7 +49,9 @@ const KIND={
  think:{em:'🤔',cap:['Hmm…','Noted.','Small change.'],ms:1700},
  jail:{em:'🚓',cap:['Busted!','Not the Lockup!','I’m innocent!'],ms:2400},
  dance:{em:'🏆',cap:['Champion!','I win!','Skyline mogul!'],ms:5200},
- clapEnd:{em:'👏',cap:['Well played!','Good game!'],ms:3200}};
+ clapEnd:{em:'👏',cap:['Well played!','Good game!'],ms:3200},
+ doubles:{em:'🔥',cap:['Doubles!','Hot dice!','Again!'],ms:1500},
+ speed:{em:'🚨',cap:['Speeding!','Three doubles?!','Pulled over!'],ms:2200}};
 const last={};let live={};
 function avatarSrc(p){try{const A=window.SkylineAvatars;const id=A?A.resolve(p.ch||(typeof isLocalHuman==='function'&&isLocalHuman(p)&&PREF.eq&&PREF.eq.char)||p.name):'avatar_01';return 'avatars/small/skyline_'+id+'_96.png'}catch(e){return 'avatars/small/skyline_avatar_01_96.png'}}
 // World position of a player's token on screen, from the board's own camera matrix.
@@ -60,10 +63,9 @@ function show(pid,kind,dur){if(PREF.reactions===false||!G||FAST||document.hidden
  if(live[pid]){live[pid].remove();delete live[pid]}
  const el=document.createElement('div');el.className='rx in k-'+(kind==='clapEnd'?'clap':kind);el.style.setProperty('--c',p.col||'#efc85f');
  el.innerHTML=`<div class="av"><img alt="" src="${avatarSrc(p)}" onerror="this.src='avatars/small/skyline_avatar_01_96.png'"><span class="em">${K.em}</span></div><span class="cap"></span><i class="tail"></i>`;
- el.querySelector('.cap').textContent=K.cap[Math.floor(Math.random()*K.cap.length)];layer.append(el);live[pid]=el;
+ let line=null;try{line=window.SkylinePersona&&SkylinePersona.line(p,kind)}catch(e){}el.querySelector('.cap').textContent=line||K.cap[Math.floor(Math.random()*K.cap.length)];layer.append(el);live[pid]=el;
  const life=Math.max(K.ms,(dur||0)*1000);let alive=true;
  const place=()=>{if(!alive)return;const s=screenOf(pid);if(s){const same=Object.keys(live).map(Number).filter(q=>G.players[q]&&G.players[q].pos===p.pos).sort((a,b)=>a-b),k=same.indexOf(pid),dx=same.length>1?(k-(same.length-1)/2)*72:0;const hw=(el.offsetWidth||90)/2+8,h=(el.offsetHeight||100)+24;el.style.left=Math.min(innerWidth-hw,Math.max(hw,s.x+dx))+'px';el.style.top=Math.min(innerHeight-8,Math.max(h,s.y))+'px';el.style.visibility=''}else el.style.visibility='hidden';requestAnimationFrame(place)};place();
- try{if(typeof isLocalHuman==='function'&&isLocalHuman(p)&&window.SkylineFeel)SkylineFeel.haptic(kind==='sulk'||kind==='jail'?'bad':'buy')}catch(e){}
  setTimeout(()=>{el.classList.add('out');setTimeout(()=>{alive=false;el.remove();if(live[pid]===el)delete live[pid]},300)},life)}
 // Map the board's gesture events to reactions. Rolling ('point') is too frequent to show; turn-start waves only for people.
 {const _f=figG;figG=function(pid,g,dur){try{_f.apply(this,arguments)}catch(e){}try{
