@@ -2221,7 +2221,7 @@ const unmCost=i=>G&&G.set&&G.set.interest===false?SQ[i].p/2:Math.ceil(SQ[i].p/2*
 const lvl=()=>LV[G.set.ai]||LV.normal;
 
 function newGame(cfg){
-  G={v:1,tokenPowerVersion:3,players:cfg.players.map((c,i)=>({id:i,uid:c.uid||null,name:c.name,tok:c.tok,col:c.col,ai:c.ai,cash:cfg.cash,pos:0,inJail:false,jailTurns:0,goojf:[],tl:c.tl||1,estate:{...(c.estate||{})},fin:c.fin||null,ch:c.ch||null,bankrupt:false,lastOffer:-9,declined:{}})),
+  G={v:1,tokenPowerVersion:3,players:cfg.players.map((c,i)=>({id:i,uid:c.uid||null,name:c.name,tok:c.tok,col:c.col,ai:c.ai,cash:cfg.cash,pos:0,inJail:false,jailTurns:0,goojf:[],tl:c.tl||1,estate:{...(c.estate||{})},ep:{...(c.ep||{})},fin:c.fin||null,ch:c.ch||null,bankrupt:false,lastOffer:-9,declined:{}})),
     own:SQ.map(()=>({o:-1,h:0,m:false})),turn:0,round:1,chance:shuffle([...Array(16).keys()]),esusu:shuffle([...Array(16).keys()]),
     pot:0,houses:36,hotels:12,set:cfg.set,log:[],logN:0,over:false,phase:'busy'};
   if(cfg.set.mode==='quick'){const pool=shuffle(SQ.map((_,i)=>i).filter(buyable));G.players.forEach(p=>{for(let k=0;k<2;k++){const i=pool.pop();G.own[i].o=p.id}})}
@@ -2229,9 +2229,17 @@ function newGame(cfg){
 
 function estateTier(p,i){return G&&G.tokenPowerVersion>=3&&G.set.perks!==false&&SQ[i]?.t==='prop'?Math.max(1,Math.min(5,p?.estate?.[i]||1)):1}
 function estateExtras(p){return !!(G&&G.tokenPowerVersion>=3&&G.set.perks!==false&&p&&G.own.some((o,i)=>o.o===p.id&&!o.m&&estateTier(p,i)===5))}
+/* Estate perks (Dec 2026): ep[square] packs property mastery (bits 0-1: 0 none, 1 Bronze, 2 Silver, 3 Gold) and the Mythic perk
+   chosen for that deed (bits 2-3: 0 none, 1 re-roll, 2 Lucky Pass, 3 Payday). All of it rides the Collection perks house rule. */
+function estateEp(p,i){const v=p?.ep?.[i];return Number.isInteger(v)&&v>=0&&v<=15?v:0}
+function estateMastery(p,i){return G&&G.tokenPowerVersion>=3&&G.set.perks!==false&&SQ[i]?.t==='prop'?estateEp(p,i)&3:0}
+function estateSetBonus(p,g){return !!(G&&G.tokenPowerVersion>=3&&G.set.perks!==false&&p&&GROUPS[g]&&GROUPS[g].every(j=>estateTier(p,j)>=3))}
+function estatePerks(p,R){if(!estateExtras(p))return R;const out={...R,rr:Math.min(3,R.rr+1),shield:1};let pay=0;
+  G.own.forEach((o,i)=>{if(o.o!==p.id||o.m||estateTier(p,i)!==5)return;const k=estateEp(p,i)>>2;if(k===1)out.rr=Math.min(3,out.rr+1);else if(k===2)out.pass=Math.min(2,(out.pass||0)+1);else if(k===3)pay=Math.min(.15,pay+.05)});
+  if(pay)out.pay=(out.pay||0)+pay;return out}
 function rentFor(i,dsum,o2={}){
   const s=SQ[i],o=G.own[i];if(o.o<0||o.m)return 0;
-  if(s.t==='prop'){const base=o.h?s.r[o.h]:s.r[0]*(ownsAll(o.o,s.g)?2:1),boost=[0,0,.05,.1,.15,.25][estateTier(P(o.o),i)];return Math.round(base*(1+boost))}
+  if(s.t==='prop'){const base=o.h?s.r[o.h]:s.r[0]*(ownsAll(o.o,s.g)?2:1),boost=[0,0,.05,.1,.15,.25][estateTier(P(o.o),i)]+[0,0,.03,.05][estateMastery(P(o.o),i)];return Math.round(base*(1+boost))}
   if(s.t==='rail'){const n=RAILS.filter(j=>G.own[j].o===o.o).length;return RAIL_RENT[n-1]*(o2.railMult||1)}
   if(s.t==='util'){const n=UTILS.filter(j=>G.own[j].o===o.o).length;return dsum*(o2.utilX||UTIL_X[n-1])}
   return 0;
@@ -3126,6 +3134,7 @@ let saveWarning='';
 function saveNotice(message){if(saveWarning===message)return;saveWarning=message;console.warn('[Skyline save] '+message);if(!FAST)toast(message)}
 function validateSave(g){
   if(g?.tokenPowerVersion!=null&&![2,3].includes(g.tokenPowerVersion))return false;
+  if(g?.tokenPowerVersion===3&&Array.isArray(g.players)&&g.players.some(p=>p?.ep!=null&&(typeof p.ep!=='object'||Array.isArray(p.ep)||Object.keys(p.ep).length>40||Object.entries(p.ep).some(([k,v])=>!/^([0-9]|[1-3][0-9])$/.test(k)||!Number.isInteger(v)||v<0||v>15))))return false;
   if(g?.tokenPowerVersion===3&&(!Array.isArray(g.players)||g.players.some(p=>p?.estate!=null&&(typeof p.estate!=='object'||Array.isArray(p.estate)||Object.keys(p.estate).length>40||Object.entries(p.estate).some(([k,v])=>!/^([0-9]|[1-3][0-9])$/.test(k)||!Number.isInteger(v)||v<1||v>5)))))return false;
   const obj=x=>x&&typeof x==='object'&&!Array.isArray(x),num=x=>Number.isFinite(x)&&x>=0,int=(x,a,b)=>Number.isInteger(x)&&x>=a&&x<=b;
   if(!obj(g)||g.v!==1||g.over!==false||g.sim||g.online||!Array.isArray(g.players)||!int(g.players.length,2,6))return false;
@@ -3575,7 +3584,7 @@ const PKEY='skylinePrefs';
 const PREF=(()=>{try{return JSON.parse(localStorage.getItem(PKEY)||'{}')||{}}catch(e){return{}}})();
 let forgeWalletSeenCoins=PREF.coins;
 function savePref(){try{const disk=JSON.parse(localStorage.getItem(PKEY)||'{}');if(disk.cloudOwner===PREF.cloudOwner&&disk.cityForgeWallet&&JSON.stringify(disk.cityForgeWallet)!==JSON.stringify(PREF.cityForgeWallet)){const delta=Number.isSafeInteger(PREF.coins)&&Number.isSafeInteger(forgeWalletSeenCoins)?PREF.coins-forgeWalletSeenCoins:0;PREF.coins=Math.max(0,disk.coins+delta);PREF.cityForgeWallet=disk.cityForgeWallet}localStorage.setItem(PKEY,JSON.stringify(PREF));forgeWalletSeenCoins=PREF.coins}catch(e){}}
-const RULE_INFO=[['minigames','Mini-games','A quiz about the country you’re playing in, its board and the world on Lucky Break and City Hall squares, and Catch the Cash in the local currency when you land on Start or the Rest Stop.'],['perks','Collection perks','Earned token powers and property rarity bonuses. Mythic properties add one shared re-roll (maximum 3) and first-rent protection; only owned, unmortgaged streets count. Switch off for a level playing field.'],['ffa','Free-for-all building','Build houses and towers on any street you own. No full colour set needed.'],['events','City events','Every two rounds something happens in the city you’re playing: its own weather, local happenings like power cuts or rail strikes only where they really occur, building booms, lucky draws and the city’s own festival.'],['speedDie','Turbo die','After your first lap, roll a third die: add 1–4, the star draws a Lucky Break card, the taxi rides to the next transit hub.'],['pot','Rest Stop jackpot','Taxes and fees pile up at the Rest Stop. Land there to scoop them.'],['goDouble','Double payday','Land exactly on Start to collect a double payday.'],['jailRent','No rent from the Lockup','Owners sitting in the Lockup can’t collect rent.'],['auction','Auctions','Property nobody buys goes to auction.'],['even','Even building','Build and sell evenly across a colour set.'],['interest','Mortgage interest','Redeeming costs the mortgage plus 10%.']];
+const RULE_INFO=[['minigames','Mini-games','A quiz about the country you’re playing in, its board and the world on Lucky Break and City Hall squares, and Catch the Cash in the local currency when you land on Start or the Rest Stop.'],['perks','Collection perks','Earned token powers and property rarity bonuses: rarity and mastery raise rent, a district at Epic or better pays back half of its first house, and owned, unmortgaged Mythic streets add a shared re-roll (maximum 3), first-rent protection and each deed’s chosen Mythic perk. Switch off for a level playing field.'],['ffa','Free-for-all building','Build houses and towers on any street you own. No full colour set needed.'],['events','City events','Every two rounds something happens in the city you’re playing: its own weather, local happenings like power cuts or rail strikes only where they really occur, building booms, lucky draws and the city’s own festival.'],['speedDie','Turbo die','After your first lap, roll a third die: add 1–4, the star draws a Lucky Break card, the taxi rides to the next transit hub.'],['pot','Rest Stop jackpot','Taxes and fees pile up at the Rest Stop. Land there to scoop them.'],['goDouble','Double payday','Land exactly on Start to collect a double payday.'],['jailRent','No rent from the Lockup','Owners sitting in the Lockup can’t collect rent.'],['auction','Auctions','Property nobody buys goes to auction.'],['even','Even building','Build and sell evenly across a colour set.'],['interest','Mortgage interest','Redeeming costs the mortgage plus 10%.']];
 const CASH_OPTS=[1200,1600,2000];
 const SUPPORT_EMAIL=(window.SKYLINE_CONFIG&&window.SKYLINE_CONFIG.supportEmail)||'';
 const PRIVACY_URL='https://p2rmy5ks88-design.github.io/a2-guide/skyline-estates/privacy.html';
@@ -4085,7 +4094,7 @@ async function upgradeCollection(kind,key,expected,city){const run=()=>{
 function captureEstate(g,me){const city=CITY_DATA[g.set?.city]?g.set.city:'skyline',C=CITY_DATA[city];let prop=0,rail=0,util=0;
  const rows=SQ.map((s,i)=>{const o=g.own[i],name=s.t==='prop'?C.props[prop++][0]:s.t==='rail'?C.rails[rail++][0]:s.t==='util'?C.utils[util++][0]:s.n;if(!['prop','rail','util'].includes(s.t))return null;
  const all=s.g?GROUPS[s.g]:[],full=all.length&&all.every(j=>g.own[j].o===o.o),base=s.t==='prop'?(o.h?s.r[o.h]:s.r[0]*(full?2:1)):s.t==='rail'?RAIL_RENT[o.o<0?0:g.own.filter((q,j)=>SQ[j].t==='rail'&&q.o===o.o).length-1]:7*UTIL_X[o.o<0?0:Math.max(0,g.own.filter((q,j)=>SQ[j].t==='util'&&q.o===o.o).length-1)];
- const rarity=g.tokenPowerVersion>=3?g.players[o.o]?.estate?.[i]||1:1,boost=g.set.perks!==false&&s.t==='prop'?[0,0,.05,.1,.15,.25][rarity]:0;
+ const rarity=g.tokenPowerVersion>=3?g.players[o.o]?.estate?.[i]||1:1,mast=g.tokenPowerVersion>=3?(g.players[o.o]?.ep?.[i]|0)&3:0,boost=g.set.perks!==false&&s.t==='prop'?[0,0,.05,.1,.15,.25][rarity]+[0,0,.03,.05][mast]:0;
  return{i,name,type:s.t,group:s.g||s.t,groupName:C.gname[s.g]||(s.t==='rail'?'Transit hubs':'Utilities'),colour:GC[s.g]||'#80a0b0',price:s.p,houseCost:s.h||0,owner:o.o,ownerName:o.o>=0?g.players[o.o].name:'Bank',h:o.h,m:o.m,baseRent:s.t==='prop'?s.r[0]:base,scheduledRent:o.o<0||o.m?0:Math.round(base*(1+boost)),rarity,owned:o.o===me.id}}).filter(Boolean);
  const owned=rows.filter(r=>r.owned),netWorth=me.cash+owned.reduce((n,r)=>n+(r.m?r.price/2:r.price)+r.h*r.houseCost,0);
  return{version:1,city,cityName:C.name,player:me.name,playerId:me.id,token:me.tok,cash:me.cash,netWorth,round:g.round,over:g.over,rent:me.st?.rent||0,rows,at:Date.now(),perks:g.set.perks!==false,powerVersion:g.tokenPowerVersion||1}
@@ -4094,7 +4103,7 @@ function captureEstate(g,me){const city=CITY_DATA[g.set?.city]?g.set.city:'skyli
 
 
 const perksOn=()=>!G||G.set.perks!==false;
-const perkOf=p=>{const lv=perksOn()&&p&&Number.isInteger(p.tl)?Math.max(1,Math.min(TL_MAX,p.tl)):1;if(G&&G.tokenPowerVersion!==2&&G.tokenPowerVersion!==3)return TOKEN_LV[lv];const R=tokenPower(p?.tok,lv);return estateExtras(p)?{...R,rr:Math.min(3,R.rr+1),shield:1}:R};
+const perkOf=p=>{const lv=perksOn()&&p&&Number.isInteger(p.tl)?Math.max(1,Math.min(TL_MAX,p.tl)):1;if(G&&G.tokenPowerVersion!==2&&G.tokenPowerVersion!==3)return TOKEN_LV[lv];const R=tokenPower(p?.tok,lv);return estatePerks(p,R)};
 function payday(p){return Math.round(PAYDAY*(1+perkOf(p).pay))}
 
 /* ---- premium cosmetics ---- */
@@ -4777,7 +4786,7 @@ function miniOK(p){return G.set.minigames&&!FAST&&isLocalHuman(p)&&!p.auto&&!G.o
 const _pay=pay;pay=async function(p,amt,to,kind){const ok=await _pay(p,amt,to,kind);if(ok&&to&&kind==='rent'){const s=st(to);s.rent+=amt;s.maxRent=Math.max(s.maxRent,amt);if(mine(to)){cityScan()}}return ok};
 const _bankrupt=bankrupt;bankrupt=function(p,to){_bankrupt(p,to);if(to){st(to).bankrupted++;if(mine(to)){addXP(100,`Bankrupted ${p.name}`);cityScan()}}};
 const _buyProp=buyProp;buyProp=function(p,i,price){_buyProp(p,i,price);st(p).buys++;if(mine(p)){collectEstate(p,i);missionScan()}};
-const _build=build;build=function(pid,i){_build(pid,i);const p=P(pid);if(evNow()==='boom'){const rf=SQ[i].h/2;p.cash+=rf;float(pid,rf)}const s=st(p);if(G.own[i].h===5){s.hotels++;if(mine(p)&&!FAST)fireworks()}else s.houses++;if(mine(p)){cityScan();ffaScan(p,i)}};
+const _build=build;build=function(pid,i){const c0=P(pid).cash;_build(pid,i);const p=P(pid);if(evNow()==='boom'){const rf=SQ[i].h/2;p.cash+=rf;float(pid,rf)}else if(SQ[i].t==='prop'&&c0-p.cash===SQ[i].h&&estateSetBonus(p,SQ[i].g)&&GROUPS[SQ[i].g].reduce((n,j)=>n+(G.own[j].o===pid?G.own[j].h:0),0)===1){const rf=Math.floor(SQ[i].h/2);p.cash+=rf;float(pid,rf);if(typeof log==='function')log(`${p.name}’s district set bonus pays back ${fmt(rf)} on the first house`)}const s=st(p);if(G.own[i].h===5){s.hotels++;if(mine(p)&&!FAST)fireworks()}else s.houses++;if(mine(p)){cityScan();ffaScan(p,i)}};
 function ffaScan(p,i){if(!FFA()||!trackable())return;const g=SQ[i].g,full=ownsAll(p.id,g);if(!full)achAward('ffa_house')}
 const _sendToJail=sendToJail;sendToJail=async function(p){const pk=perkOf(p);if(pk.pass&&(p.passUsed||0)<pk.pass){p.passUsed=(p.passUsed||0)+1;log(`${p.name} used a Lucky Pass and stays out of the Lockup`);if(!FAST)toast(`🍀 ${p.name}’s Lucky Pass! No Lockup this time.`);renderRoster();return}
   st(p).jail++;if(mine(p))bumpCity('jail');await _sendToJail(p);if(mine(p))cityScan()};
@@ -5155,7 +5164,7 @@ function requestGameFullscreen(){
 function startFromSetup(T,slots,overrideSet){const act=slotPlayers(slots||setup.slots);
   if(act.length<2){const m=T.querySelector('#tMsg');if(m)m.textContent='Pick at least two players.';return}
   const toks=new Set();act.forEach(s=>{if(toks.has(s.tok))s.tok=unlockedTokens().find(t=>!toks.has(t)&&!act.some(a=>a.tok===t))||s.tok;toks.add(s.tok)});
-  initAudio();const gameSet=Object.assign(cfgSet(),overrideSet||{});if(gameSet.mode==='timed')gameSet.championship=1;newGame({cash:setup.cash,set:gameSet,players:act.map(s=>({name:(s.name||'').trim()||NAMES[s.i],tok:s.tok,col:PCOL[s.i],ai:s.type==='ai',tl:s.i===0&&s.type==='human'?tokLv(s.tok):1,estate:s.i===0&&s.type==='human'?estateForCity(setup.city):{},fin:s.i===0&&s.type==='human'?myFinish():null,roof:s.i===0&&s.type==='human'?myRoof():null,owner:s.i===0&&s.type==='human',ch:pickChar(s,act)}))});
+  initAudio();const gameSet=Object.assign(cfgSet(),overrideSet||{});if(gameSet.mode==='timed')gameSet.championship=1;newGame({cash:setup.cash,set:gameSet,players:act.map(s=>({name:(s.name||'').trim()||NAMES[s.i],tok:s.tok,col:PCOL[s.i],ai:s.type==='ai',tl:s.i===0&&s.type==='human'?tokLv(s.tok):1,estate:s.i===0&&s.type==='human'?estateForCity(setup.city):{},ep:s.i===0&&s.type==='human'?estatePerkMap(setup.city):{},fin:s.i===0&&s.type==='human'?myFinish():null,roof:s.i===0&&s.type==='human'?myRoof():null,owner:s.i===0&&s.type==='human',ch:pickChar(s,act)}))});
   requestGameFullscreen();
   startWith(G)}
 const myFinish=()=>PREF.eq.fin&&itemOwned('fin',PREF.eq.fin)?PREF.eq.fin:null;
@@ -7007,6 +7016,9 @@ window.__sim=async function(n=20,players=4,opts={}){
 document.addEventListener('focusout',e=>{if(e.target&&/^(INPUT|TEXTAREA)$/.test(e.target.tagName))setTimeout(()=>{if(!document.activeElement||!/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)){window.scrollTo(0,0);document.documentElement.scrollLeft=0;document.body.scrollTop=0}},80)});
 
 /* ================= ONLINE SAFETY ================= */
+function estatePerkMap(city,profile=PREF){const out={},m=profile.estateMastery?.[city]||{},k=profile.estatePerk?.[city]||{},r=estateForCity(city,profile);
+ for(const i of PROP_IDX){const n=Number.isInteger(m[i])?m[i]:0,lv=n>=15?3:n>=8?2:n>=3?1:0,pk=r[i]===5&&[1,2,3].includes(k[i])?k[i]:0;if(lv||pk)out[i]=lv|pk<<2}return out}
+// Online seats carry rarity only until the trusted service with estate-perk support is redeployed; local matches carry ep.
 function seatExtras(tok,city=setup.city){return{tl:tokLv(tok),estate:estateForCity(city),fin:myFinish(),ch:myChar()}}
 const isBlocked=u=>!!u&&(PREF.blocked||[]).some(b=>b.u===u);
 async function reportPlayer(s,code){if(!s)return;const nm=cleanName(s.name);
@@ -7315,7 +7327,7 @@ try{const h=window.claude?.hot;if(h&&h.ready)h.ready(boot);else boot(h?.data??{}
 setTimeout(()=>{try{const c=(new URLSearchParams(location.search).get('join')||'').toUpperCase();if(!/^[A-Z0-9]{5}$/.test(c)||!FIRE)return;history.replaceState(null,'',location.pathname);if(!G||G.over)openOnline(c)}catch(e){}},1200);
 </script>
 <script src="./reference-redesign.js"></script>
-<script src="./home-redesign.js"></script><script src="./lib/board-assist.js"></script><script src="./lib/classic-assist.js"></script><script src="./lib/board-reactions.js"></script><script src="./lib/career.js"></script><script src="./lib/landmarks.js"></script><script src="./lib/collection-tokens.js"></script>
+<script src="./home-redesign.js"></script><script src="./lib/board-assist.js"></script><script src="./lib/classic-assist.js"></script><script src="./lib/board-reactions.js"></script><script src="./lib/estate-portfolio.js"></script><script src="./lib/career.js"></script><script src="./lib/landmarks.js"></script><script src="./lib/collection-tokens.js"></script>
 <script src="./lib/cloud-config.js"></script>
 <script src="./lib/account-controller.js"></script>
 <script src="./lib/account-firebase.js"></script>

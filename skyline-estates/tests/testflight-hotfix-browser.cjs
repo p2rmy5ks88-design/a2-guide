@@ -22,7 +22,7 @@ const mime={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript'
  const card=await p.evaluate(()=>{const html=()=>{modal({html:'<div class="endgrid"></div>',btns:[{k:'x',label:'OK'}]});const out=document.querySelector('#modals').innerHTML;document.querySelector('#modals').innerHTML='';return out};
   const win=html();const keep=G;G={...keep,scAssisted:true,progDone:false,sim:false};const before=PREF.trophies;progressGameEnd(G.players[0]);const practice=html();const after=PREF.trophies;G=keep;return{win,practice,unchanged:before===after}});
  check('results show earned trophies, or the exact reason a match is ineligible',/data-trophy-result="30"/.test(card.win)&&/\+30 🏆/.test(card.win)&&/data-trophy-result="ineligible"/.test(card.practice)&&/Assisted practice/.test(card.practice)&&card.unchanged);
- await p.evaluate(()=>homeTab('portfolio'));await p.locator('.rf-fast-open').click();
+ await p.evaluate(()=>(homeTab('portfolio'),SkylineEstatePortfolio.showClassic()));await p.locator('.rf-fast-open').click();
  check('earned SC building upgrades are offered with the actual SC cost',await p.locator('.rf-fast-upgrade').first().isEnabled()&&(await p.locator('.rf-fast-hub').innerText()).includes('SC 30M'));
  await p.screenshot({path:path.join(out,`sc-buildings-${engine}-${native?'native':'web'}.png`)});
  await p.locator('.rf-fast-upgrade').first().click();await p.getByRole('button',{name:'Cancel',exact:true}).click();check('cancel keeps SC and Coins',await p.evaluate(d=>SkylineEarnedCash.balance()===d.sc&&PREF.coins===d.coins,result));

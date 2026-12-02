@@ -15,7 +15,7 @@ const mime={'.html':'text/html','.js':'text/javascript','.svg':'image/svg+xml','
   await page.goto('http://127.0.0.1:'+server.address().port+'/skyline-estates/index.html');
   await page.locator('#boot').waitFor({state:'detached',timeout:20000});
   const data=await page.evaluate(()=>{
-   const sq=PROP_IDX[0];PREF.coins=24000;SkylineSCWallet.create(localStorage).record("upgrade-test",24000,"test","Test SC");PREF.tokWins[TOKENS[0]]=16;PREF.estateOwned=PREF.estateOwned||{};PREF.estateOwned.skyline=[sq];setup.city='skyline';savePref();homeTab('portfolio');
+   const sq=PROP_IDX[0];PREF.coins=24000;SkylineSCWallet.create(localStorage).record("upgrade-test",24000,"test","Test SC");PREF.tokWins[TOKENS[0]]=16;PREF.estateOwned=PREF.estateOwned||{};PREF.estateOwned.skyline=[sq];setup.city='skyline';savePref();(homeTab('portfolio'),SkylineEstatePortfolio.showClassic());
    return{square:sq,coins:PREF.coins,sc:SkylineEarnedCash.balance(),rarity:propertyRarity('skyline',sq),wins:careerWins()};
   });
   const bar=page.locator('.rf-fastbar');
@@ -36,12 +36,12 @@ const mime={'.html':'text/html','.js':'text/javascript','.svg':'image/svg+xml','
   await page.locator('.rf-fast-detail').click();
   const detail=await page.evaluate(d=>({tab:document.querySelector('.rf-mobile-view-select select')?.value,propertyName:document.querySelector('.rf-property h2')?.textContent,expected:CITY_DATA.skyline.props[PROP_IDX.indexOf(d.square)][0],button:!!document.querySelector('[data-estate-upgrade]'),mobileGrowth:document.querySelector('.rf-mobile-growth')?.open}),data);
   check('one-step Details opens correct property growth',detail.tab==='growth'&&detail.propertyName===detail.expected&&detail.button&& (vp.width>850||detail.mobileGrowth===true),detail);
-  await page.evaluate(()=>homeTab('portfolio'));
+  await page.evaluate(()=>(homeTab('portfolio'),SkylineEstatePortfolio.showClassic()));
   await page.locator('.rf-fast-open').click();
   if(vp.width<=850)await page.getByLabel('Portfolio view',{exact:true}).selectOption('assets');
   else await page.locator('[data-estate-tab=assets]').first().click();
   check('normal portfolio tab leaves Upgrade Center',await page.locator('.rf-fast-hub').count()===0);
-  await page.evaluate(()=>homeTab('portfolio'));
+  await page.evaluate(()=>(homeTab('portfolio'),SkylineEstatePortfolio.showClassic()));
   const noOverflow=await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1);
   check('portfolio remains within viewport '+vp.width,noOverflow);
   if(vp.width===1920||vp.width===844)await page.screenshot({path:path.join(process.env.RUNNER_TEMP||'/tmp','skyline-portfolio-fast-'+vp.width+'.png')});
