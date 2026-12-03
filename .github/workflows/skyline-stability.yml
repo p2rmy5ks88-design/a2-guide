@@ -71,6 +71,7 @@ jobs:
           t 'node skyline-estates/tests/board-feel-browser.cjs'
           t 'node skyline-estates/tests/physics-dice-browser.cjs'
           t 'node skyline-estates/tests/learn-fm-browser.cjs'
+          t 'node skyline-estates/tests/ventures-scatter-browser.cjs'
           t 'node skyline-estates/tests/testflight-hotfix-browser.cjs'
           t 'node skyline-estates/tests/portfolio-integrated-browser.cjs'
           t 'node skyline-estates/tests/gameplay-ux-browser.cjs'

@@ -28,10 +28,10 @@ const BOARDS=Object.freeze([
  // Board 2 is City Ventures — The Living Market (owner decision 20 Nov 2026, replaces Skyline Circuit). The id stays
  // 'circuit' so existing Career records and unlocks carry over. Quick (10 turns) earns mastery XP only.
  {id:'circuit',tier:2,name:'City Ventures',difficulty:'Normal',strategy:'Six power corners',playable:false,ruleset:null,
-  alpha:{ruleset:'city-ventures-v1',lengths:['standard','quick'],experimental:['quick'],defaultLength:'standard'},
+  alpha:{ruleset:'city-ventures-v2',rulesets:['city-ventures-v1','city-ventures-v2'],lengths:['standard','quick'],experimental:['quick'],defaultLength:'standard'},
   requires:[{kind:'tutorial',board:'origins'},{kind:'qualifiedWins',board:'origins',count:2}],lengths:[],
-  preview:{headline:'Six power corners change the market for everyone.',geometry:'37-space hexagon with six power corners',movement:'Dice around one clockwise route',
-   building:'Own 2 of a district for Low/Mid-rise; all 3 for a Landmark.',victory:'Highest City Value after 18 turns.',status:'released',design:'city-ventures.html'}},
+  preview:{headline:'Each colour is split across the board. Link your streets with an electric chain.',geometry:'Classic 40-space board with every colour spread over different sides',movement:'Roll two dice and move clockwise',
+   building:'Own a whole colour to build, as on the classic board.',victory:'Richest player after 24 rounds (Quick: 16).',status:'released',design:'index.html'}},
  // Board 3: Crossroads Capital — Landmark Chase (owner decision 21 Nov 2026), between City Ventures and Dominion.
  // It takes over Dominion's old requirements; Dominion now needs Crossroads wins and claimed Landmarks.
  {id:'crossroads',tier:3,name:'Crossroads Capital',difficulty:'Intermediate',strategy:'Landmark Chains',playable:false,ruleset:null,
@@ -102,7 +102,7 @@ function qualify(f,ctx={}){
  if(!f||!isPlayable(b,ctx))reasons.push('not-career');
  // A board played through its alpha must report its own rules version and a length the board offers.
  const alpha=!b||b.playable?null:alphaOn(b,ctx)?b.alpha:null;
- if(alpha&&f.ruleset!==alpha.ruleset)reasons.push('wrong-ruleset');
+ if(alpha&&!(alpha.rulesets||[alpha.ruleset]).includes(f.ruleset))reasons.push('wrong-ruleset');
  if(alpha&&!alpha.lengths.includes(f.length))reasons.push('unknown-length');
  if(f&&(f.sim||f.fast))reasons.push('simulated');
  if(f&&f.online)reasons.push('online');
@@ -188,11 +188,15 @@ function gather(w){
  const st=owner?.st||{},activity=['buys','houses','hotels','trades','go','aucWins'].reduce((n,k)=>n+(st[k]||0),0);
  let score=0;try{score=typeof skylineChampionshipScore==='function'&&owner?skylineChampionshipScore(owner).total:(owner?netWorth(owner):0)}catch(e){}
  return{board:G.set.career,matchId:G.masteryId,sim:!!G.sim,fast:!!FAST,online:!!G.online,assisted:!!G.scAssisted,over:!!G.over,ownerHuman:!!owner&&!owner.ai,
-  startedAt,endedAt:Date.now(),rounds:G.round,activity,won:!!owner&&owner===w,score,aiOpponents:G.players.filter(p=>p.ai).length,aiLevel:G.set.ai}}
+  startedAt,endedAt:Date.now(),rounds:G.round,activity,won:!!owner&&owner===w,score,aiOpponents:G.players.filter(p=>p.ai).length,aiLevel:G.set.ai,
+  ...(G.set.career==='circuit'?{ruleset:'city-ventures-v2',length:G.set.careerLength,
+   // District challenge: every colour you own in full at the end of the match.
+   challenges:owner?Object.keys(GROUPS).filter(g=>GROUPS[g].every(i=>G.own[i].o===owner.id)).map(g=>({id:'cv-district-'+g,tag:'district'})):[]}:{})}}
 let last=null,inbox=[];
 // Established board rewards apply to counted matches. Dominion and Empire pay for qualifying wins.
 const BOARD_REWARDS={
  'city-ventures-v1':{x:5,name:'City Ventures',icon:'💹'},
+ 'city-ventures-v2':{x:5,name:'City Ventures',icon:'💹'},
  'crossroads-lc-v1':{x:6,name:'Crossroads Capital',icon:'🏛'}
 };
 const APPROVED_WIN_REWARDS={
@@ -225,7 +229,7 @@ if(enabled){
  // The end-of-match code saves the whole profile, so a stale in-memory career record would overwrite a newer saved one.
  // Adopt the saved record first (unless it is from a newer version, which stays exactly as stored), then record.
  const oldEnd=progressGameEnd;progressGameEnd=function(w){let s=null;
-  try{if(G&&G.set&&G.set.career==='origins'){s=loadStored();if(!s.readOnly)PREF.career=s}}catch(e){s=null}
+  try{if(G&&G.set&&(G.set.career==='origins'||G.set.career==='circuit')){s=loadStored();if(!s.readOnly)PREF.career=s}}catch(e){s=null}
   const r=oldEnd.apply(this,arguments);
   try{if(s){const f=gather(w);last=C.record(s,f,ctx());if(last.ok)store(s);setTimeout(()=>careerNote(last),2600)}}catch(e){last={ok:false,reason:'error',message:String(e)}}return r};
 }
@@ -247,10 +251,17 @@ function startOrigins(length='standard'){
  ensureOriginsBoard();
  const me=setup.slots[0],over=Object.assign({career:'origins',careerLength:length,ai:setup.ai==='easy'?'normal':setup.ai},L.mode==='timed'?{mode:'timed',rounds:L.rounds,championship:1}:{mode:'classic'});
  startFromSetup($('#pane')||document.body,setup.slots.map((x,i)=>({...x,type:i===0?'human':i<4?'ai':'off',tok:i===0?me.tok:x.tok})),over);return true}
+// City Ventures (Career Board 2, owner decision 3 Dec 2026): the classic board and rules, with every colour's
+// streets scattered over different sides and an electric chain between the ones you own (lib/ventures-scatter.js).
+function startVentures(length='standard'){
+ const s=load();if(s.unlocked.circuit==null)return false;
+ const rounds=length==='quick'?16:24,me=setup.slots[0];
+ const over={career:'circuit',careerLength:length,layout:'scatter',ai:setup.ai==='easy'?'normal':setup.ai,mode:'timed',rounds,championship:1};
+ startFromSetup($('#pane')||document.body,setup.slots.map((x,i)=>({...x,type:i===0?'human':i<4?'ai':'off',tok:i===0?me.tok:x.tok})),over);return true}
 // Temporary functional entry point (testing only, flag on). The final Career screen comes from the approved design package.
 // Career screen (owner request 20 Nov 2026): one card per board with its own Play button, then a short length step.
 const LENGTH_CHOICES={
- circuit:[['standard','Standard','18 turns · counts for unlocks'],['quick','Quick','10 turns · mastery XP only']],
+ circuit:[['standard','Standard','24 rounds · counts for unlocks'],['quick','Quick','16 rounds · mastery XP only']],
  crossroads:[['standard','Standard','15 turns · counts for unlocks'],['quick','Quick','9 turns · mastery XP only']],
  origins:[['quick','Quick','20 rounds · about 15 min'],['standard','Standard','30 rounds · about 25 min'],['extended','Extended','40 rounds · about 35 min'],['unlimited','Unlimited','Play until one player is left']],
  alpha:[['standard','Standard','Full match · counts for unlocks'],['extended','Extended','Longer match · counts for unlocks'],['quick','Quick','Short practice · mastery XP only']]};
@@ -262,10 +273,11 @@ crossroads:`<b>Goal:</b> the most Legacy Points after 15 turns (Quick: 9).<br><b
 <b>The double loop:</b> at Start choose the Riverside or Highland loop. Both meet at the Skybridge Bonus, the Grand Exchange and Start / Payday (200 CC).<br><br>
 <b>Every landing matters:</b> acquire, reserve or auction; Open House or upgrade your own; Scout or deal after paying rent; Metro Express; City Moments; tax and fees can buy Legacy Points. Each chapter has a public City Headline worth bonus points.<br><br>
 <b>Score:</b> Legacy Points + 2 per colour group + 1 per House 3+ building + 1 per 500 CC net worth.<br><br>
-<b>Rewards:</b> Crossroads Capital pays <b>6× the usual match coins and SC</b>. Standard wins and claimed Landmarks unlock Skyline Dominion.`,circuit:`<b>Goal:</b> the highest City Value after 18 turns (Quick: 10). City Value = cash + property values + 80% of upgrades + 200 CC per full district + 150 CC per Landmark.<br><br>
-<b>Your turn:</b> roll, move round the hexagon, then buy the space or send it to auction. Own 2 of a district’s 3 properties to build Low-rise and Mid-rise; own all 3 for a Landmark (+25% district rent).<br><br>
-<b>The six power corners:</b> <b>Start</b> — 200 CC when you pass; land exactly for a Charter (cheaper build, purchase or rent). <b>Free Lounge</b> — Rent Shield or keep an Opportunity card. <b>Civic Review</b> — Development Drive (−20% builds) or Tenant Protection (−30% rent) for one round. <b>Market Boom</b> — one district’s rent +50% or −40% for one round. <b>Skyline Exchange</b> — open an auction or a Deal Desk trade (+50 CC each). <b>Transit Hub</b> — ride to any station for 75 CC or collect a Transit Dividend.<br><br>
-<b>Rewards:</b> City Ventures pays <b>5× the usual match coins and SC</b>. Standard wins count toward unlocking Skyline Dominion; owning a whole district at the end completes a district challenge.`};
+<b>Rewards:</b> Crossroads Capital pays <b>6× the usual match coins and SC</b>. Standard wins and claimed Landmarks unlock Skyline Dominion.`,circuit:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
+<b>The twist:</b> this is the classic board, but the three streets of each colour are split over different sides of the board, always with other streets between them. You have to travel the whole board to finish a colour.<br><br>
+<b>⚡ Chain:</b> own two streets of one colour and an electric chain links them across the board; own the whole colour and the chain closes and glows brighter. A whole colour works exactly as on the classic board: double rent and you can build.<br><br>
+<b>Rules:</b> roll, move, buy or auction, pay rent, build and trade as on the classic board.<br><br>
+<b>Rewards:</b> City Ventures pays <b>5× the usual match coins and SC</b>. Standard wins count toward unlocking Crossroads Capital; owning a whole colour at the end completes a district challenge.`};
 const BOARD_ICON={origins:'🏙️',circuit:'💹',crossroads:'🌉',dominion:'🏛️',empire:'👑'};
 function boardCard(b){
  const play=b.status==='playable',done=b.mastery||{};
@@ -287,8 +299,9 @@ async function open(){
  if(len==='back')return open();
  if(len==='rules'){await modal({cls:'wide career-rules',html:`<div class="mh">${BOARD_ICON[bid]||''} ${esc(b.name)} — How to play</div><div class="mtxt" style="text-align:left;font-size:14px;line-height:1.45">${BOARD_RULES[bid]}</div>`,btns:[{k:'x',label:'Got it',primary:true}]});return open()}
  if(!len)return;
- const page={circuit:'./city-ventures.html',crossroads:'./crossroads-capital.html',dominion:'./approved-career-board.html?board=dominion',empire:'./approved-career-board.html?board=empire'};
+ const page={crossroads:'./crossroads-capital.html',dominion:'./approved-career-board.html?board=dominion',empire:'./approved-career-board.html?board=empire'};
  if(page[bid]){const u=new URL(page[bid],location.href);u.searchParams.set('career','1');u.searchParams.set('length',len);location.href=u.href;}
+ else if(bid==='circuit')startVentures(len);
  else startOrigins(len);
 }
 // Career Board 1 (owner decisions 19–20 Nov 2026): Career Origins matches are shown on the approved Origins 3D board.
