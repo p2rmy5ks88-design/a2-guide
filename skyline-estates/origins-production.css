@@ -250,3 +250,7 @@
   display:none;
  }
 }
+/* Standard classic layout for the Career Origins board (3 Dec 2026): the classic game's own panels and menus
+   are used as they are; only the 3D board is swapped. The old overlay HUD stays for the review lab. */
+.origins-classic-hud #ui{z-index:4}
+#orgBadge{display:none!important}
