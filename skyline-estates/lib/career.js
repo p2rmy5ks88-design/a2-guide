@@ -275,7 +275,7 @@ crossroads:`<b>Goal:</b> the most Legacy Points after 15 turns (Quick: 9).<br><b
 <b>Score:</b> Legacy Points + 2 per colour group + 1 per House 3+ building + 1 per 500 CC net worth.<br><br>
 <b>Rewards:</b> Crossroads Capital pays <b>6× the usual match coins and SC</b>. Standard wins and claimed Landmarks unlock Skyline Dominion.`,circuit:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
 <b>The twist:</b> this is the classic board, but the three streets of each colour are split over different sides of the board, always with other streets between them. You have to travel the whole board to finish a colour.<br><br>
-<b>⚡ Chain:</b> own two streets of one colour and an electric chain links them across the board; own the whole colour and the chain closes and glows brighter. A whole colour works exactly as on the classic board: double rent and you can build.<br><br>
+<b>⚡ Chain:</b> own two streets of one colour and both become charged: lightning crackles on them and they take <b>+25% rent</b>, and a rival who lands there gets zapped. Own the whole colour and it works as on the classic board: double rent, you can build, and the lightning strikes harder.<br><br>
 <b>Rules:</b> roll, move, buy or auction, pay rent, build and trade as on the classic board.<br><br>
 <b>Rewards:</b> City Ventures pays <b>5× the usual match coins and SC</b>. Standard wins count toward unlocking Crossroads Capital; owning a whole colour at the end completes a district challenge.`};
 const BOARD_ICON={origins:'🏙️',circuit:'💹',crossroads:'🌉',dominion:'🏛️',empire:'👑'};

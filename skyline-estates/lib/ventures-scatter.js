@@ -78,11 +78,16 @@ function draw(now){raf=requestAnimationFrame(draw);if(!on()||document.hidden||!$
   if(t<.55)boltDown(top,p,z.col,4.2,1-t);ctx.globalAlpha=(1-t)*.8;ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(p[0],p[1],10+t*46,0,Math.PI*2);ctx.fill();
   for(let k=0;k<10;k++){const a=k/10*Math.PI*2+z.at,r=12+t*60;ctx.fillStyle=z.col;ctx.globalAlpha=(1-t);ctx.fillRect(p[0]+Math.cos(a)*r,p[1]+Math.sin(a)*r*.6,3,3)}}
  ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over'}
+// Rule (owner decision 4 Dec 2026): a charged street — the owner holds two streets of a colour but not the
+// whole colour — takes +25% rent. A whole colour pays the classic double rent and can be built on.
+const CHARGE_BONUS=.25;
+function chargedPartial(i){if(!on())return false;const s=SQ[i],o=G.own[i];if(!s||s.t!=='prop'||!o||o.o<0||o.m)return false;const n=GROUPS[s.g].filter(j=>G.own[j].o===o.o&&!G.own[j].m).length;return n>=2&&n<GROUPS[s.g].length}
+if(typeof rentFor==='function'){const _r=rentFor;rentFor=function(i){const r=_r.apply(this,arguments);return r&&chargedPartial(i)?Math.round(r*(1+CHARGE_BONUS)):r}}
 if(typeof pay==='function'){const _pay=pay;pay=async function(p,amt,to,kind){
  try{if(on()&&kind==='rent'&&p&&to&&amt>0){const i=p.pos,c=charged().find(x=>x.i===i&&x.o===to.id);if(c){zaps.push({pid:p.id,col:GC[c.g]||'#9fe0ff',at:performance.now()});
   try{if(typeof isLocalHuman==='function'&&isLocalHuman(p))SkylineFeel.haptic('heavy')}catch(e){}try{sfx('rent')}catch(e){}
-  try{if(typeof figG==='function')figG(p.id,'sulk',1.6)}catch(e){}setTimeout(()=>{try{const q=tokenScreen(p.id);if(!q)return;const d=document.createElement('div');d.className='vsZap';d.textContent='⚡ Zapped!';Object.assign(d.style,{position:'fixed',left:q[0]+'px',top:(q[1]-30)+'px',transform:'translate(-50%,-50%)',font:'800 15px system-ui',color:'#fff',padding:'4px 10px',borderRadius:'12px',background:'#141c33e6',border:'1.5px solid '+(GC[c.g]||'#9fe0ff'),boxShadow:'0 0 14px '+(GC[c.g]||'#9fe0ff'),zIndex:30,pointerEvents:'none',transition:'transform .9s ease-out, opacity .9s ease-in'});document.body.append(d);requestAnimationFrame(()=>{d.style.transform='translate(-50%,-160%)';d.style.opacity='0'});setTimeout(()=>d.remove(),1000)}catch(e){}},60);}}}catch(e){}
+  try{if(typeof figG==='function')figG(p.id,'sulk',1.6)}catch(e){}setTimeout(()=>{try{const q=tokenScreen(p.id);if(!q)return;const d=document.createElement('div');d.className='vsZap';d.textContent=c.full?'⚡ Zapped!':'⚡ Zapped! +25% rent';Object.assign(d.style,{position:'fixed',left:q[0]+'px',top:(q[1]-30)+'px',transform:'translate(-50%,-50%)',font:'800 15px system-ui',color:'#fff',padding:'4px 10px',borderRadius:'12px',background:'#141c33e6',border:'1.5px solid '+(GC[c.g]||'#9fe0ff'),boxShadow:'0 0 14px '+(GC[c.g]||'#9fe0ff'),zIndex:30,pointerEvents:'none',transition:'transform .9s ease-out, opacity .9s ease-in'});document.body.append(d);requestAnimationFrame(()=>{d.style.transform='translate(-50%,-160%)';d.style.opacity='0'});setTimeout(()=>d.remove(),1000)}catch(e){}},60);}}}catch(e){}
  return _pay.apply(this,arguments)}}
 raf=requestAnimationFrame(draw);
-window.SkylineVenturesScatter=Object.freeze({apply,active:()=>active,charged,zaps:()=>zaps.length,map:()=>Object.fromEntries(Object.entries(MAP).map(([i,o])=>[i,{g:o.g,from:o.i}])),links,sides:SIDES});
+window.SkylineVenturesScatter=Object.freeze({apply,chargedPartial,CHARGE_BONUS,active:()=>active,charged,zaps:()=>zaps.length,map:()=>Object.fromEntries(Object.entries(MAP).map(([i,o])=>[i,{g:o.g,from:o.i}])),links,sides:SIDES});
 })();

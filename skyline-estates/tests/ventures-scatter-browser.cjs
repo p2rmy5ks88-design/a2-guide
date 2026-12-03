@@ -23,6 +23,8 @@ check('owning two of a colour makes one chain link; three close the chain',chain
 await page.waitForTimeout(400);
 const zap=await page.evaluate(async()=>{const g=Object.keys(GROUPS).find(k=>GROUPS[k].every(i=>G.own[i].o===0));const i=GROUPS[g][0];const p=G.players[1];p.pos=i;await pay(p,50,G.players[0],'rent');return{charged:SkylineVenturesScatter.charged().length,zaps:SkylineVenturesScatter.zaps()}});
 check('a whole colour charges all three streets, and a rival paying rent there is struck',zap.charged===3&&zap.zaps===1,zap);
+const rent=await page.evaluate(()=>{const g=Object.keys(GROUPS).find(k=>GROUPS[k].length===3&&GROUPS[k].every(i=>G.own[i].o<0));const [a,b]=GROUPS[g];G.own[a].o=1;const one=rentFor(a,7),base=SQ[a].r[0];G.own[b].o=1;const two=rentFor(a,7);G.own[GROUPS[g][2]].o=1;const all=rentFor(a,7);return{base,one,two,all}});
+check('a charged street (2 of 3) takes +25% rent; a whole colour pays classic double',rent.one===rent.base&&rent.two===Math.round(rent.base*1.25)&&rent.all===rent.base*2,rent);
 check('the chain overlay is drawn',await page.evaluate(()=>{const c=document.querySelector('#vsChain');return!!c&&!c.hidden&&c.width>0}));
 const back=await start(undefined);
 check('a classic match restores the classic layout exactly',JSON.stringify(back.groups)===before);
