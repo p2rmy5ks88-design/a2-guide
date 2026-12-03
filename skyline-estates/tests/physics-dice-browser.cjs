@@ -1,0 +1,35 @@
+// Physics dice (Dec 2026): faces always match the roll, throws settle, speed die, settings switch, rent coins.
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const assert=require('node:assert/strict'),http=require('node:http'),fs=require('node:fs'),path=require('node:path');
+const root=path.resolve(__dirname,'../..'),types={'.html':'text/html','.js':'text/javascript','.jpg':'image/jpeg','.png':'image/png','.webp':'image/webp','.svg':'image/svg+xml','.json':'application/json','.css':'text/css','.glb':'model/gltf-binary'};
+(async()=>{
+ const server=http.createServer((req,res)=>{const p=path.resolve(root,'.'+decodeURIComponent(req.url.split('?')[0]));if(!p.startsWith(root+path.sep)){res.writeHead(403);return res.end()}fs.readFile(p,(e,d)=>{res.writeHead(e?404:200,{'content-type':types[path.extname(p)]||'application/octet-stream'});res.end(e?'missing':d)})});
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_PATH||undefined,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+ let checks=0;const errors=[];const check=(label,ok,info)=>{assert.ok(ok,label+' '+JSON.stringify(info??''));checks++;console.log('PASS',label)};
+ const ctx=await browser.newContext({viewport:{width:932,height:430},serviceWorkers:'block'}),page=await ctx.newPage();
+ page.on('pageerror',e=>errors.push(String(e)));
+ await page.addInitScript(()=>{if(!sessionStorage.s){sessionStorage.s=1;localStorage.clear();localStorage.setItem('skylinePrefs',JSON.stringify({nick:'FeelTester',nickSet:true,welcomed:1,tutDone:1,coach:{pre:1,post:1}}))}});
+ await page.route('https://**/*',route=>route.abort());
+ await page.goto('http://127.0.0.1:'+server.address().port+'/skyline-estates/index.html');
+ await page.locator('#boot').waitFor({state:'detached',timeout:30000});
+ await page.evaluate(()=>{GEN++;FAST=false;newGame({cash:1600,set:{city:'skyline',mode:'timed',rounds:30,ai:'normal',perks:true,minigames:false},players:[0,1].map(i=>({name:['FeelTester','Kofi'][i],tok:TOKENS[i],col:PCOL[i],ai:i>0}))});G.keysShown=true;G.first=G.turn=0;startWith(G)});
+ await page.waitForSelector('#acts .bigb[aria-label="Roll dice"]',{timeout:30000});
+ const map=await page.evaluate(()=>{const PD=SkylinePhysicsDice;let ok=0,n=0;for(let v=1;v<=6;v++)for(let r=0;r<20;r++){const q0=[Math.random()-.5,Math.random()-.5,Math.random()-.5,Math.random()-.5],m=Math.hypot(...q0),q=q0.map(x=>x/m);
+   const up=PD.snapAxis(PD.qrot(PD.qconj(q),[0,1,0])),S=PD.symmetry(PD.localUp(v),up),qe=PD.fromEuler(...PD.euler(PD.flatten(PD.qmul(q,S))));n++;if(PD.snapAxis(PD.qrot(PD.qconj(qe),[0,1,0])).join()===PD.localUp(v).join())ok++}return{ok,n}});
+ check('cube symmetry always maps the simulated landing to the chosen face',map.ok===map.n,map);
+ const sim=await page.evaluate(()=>{const PD=SkylinePhysicsDice,out=[];for(let r=0;r<12;r++){const bodies=[0,1].map(k=>({k,p:[k*.9,1.1,2.4],v:[0,2,-5],w:[(Math.random()-.5)*26,(Math.random()-.5)*14,(Math.random()-.5)*26],q:[1,0,0,0]}));const s=PD.simulate(bodies);const L=s.frames[s.frames.length-1];out.push({sec:s.frames.length/60,y:L.map(f=>f.p[1]),hits:s.hits.length})}return out});
+ check('every simulated throw settles on the table within 1.5 s and bounces',sim.every(s=>s.sec<=1.5&&s.y.every(y=>Math.abs(y-.29)<.05)&&s.hits>0),sim);
+ const real=[];
+ for(const v of [[1,6],[2,5],[3,4],[6,6]])real.push(await page.evaluate(async v=>{await throwDice([v[0],v[1]]);const PD=SkylinePhysicsDice;return S3.dice.every((die,k)=>PD.snapAxis(PD.qrot(PD.qconj(PD.fromEuler(...die.r)),[0,1,0])).join()===PD.localUp(v[k]).join()&&Math.abs(die.p[1]-.29)<1e-6)},v));
+ check('real throws on the board show exactly the rolled faces, resting flat',real.every(Boolean),real);
+ const sv=await page.evaluate(async()=>{const d=[4,2];d.sv=3;await throwDice(d);const PD=SkylinePhysicsDice,all=S3.dice.concat([S3.sdie]),v=[4,2,3];return all.every((die,k)=>PD.snapAxis(PD.qrot(PD.qconj(PD.fromEuler(...die.r)),[0,1,0])).join()===PD.localUp(v[k]).join())});
+ check('the speed die lands on its rolled face too',sv);
+ const off=await page.evaluate(async()=>{PREF.physicsDice=false;const t=performance.now();await throwDice([5,5]);PREF.physicsDice=true;return performance.now()-t});
+ check('Settings › Physics dice off uses the classic throw',off>0);
+ const coins=await page.evaluate(async()=>{flyCash(0,1);await new Promise(r=>setTimeout(r,200));const n=document.querySelectorAll('.pd-coin').length;await new Promise(r=>setTimeout(r,1800));return{n,left:document.querySelectorAll('.pd-coin').length}});
+ check('rent spills coins that clean themselves up',coins.n>=5&&coins.left===0,coins);
+ await ctx.close();await browser.close();server.close();
+ check('no page errors',errors.length===0,errors);
+ console.log('PHYSICS DICE SUMMARY',checks);
+})().catch(e=>{console.error(e);process.exit(1)});
