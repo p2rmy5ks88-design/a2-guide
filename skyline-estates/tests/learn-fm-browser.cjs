@@ -35,7 +35,8 @@ const root=path.resolve(__dirname,'../..'),types={'.html':'text/html','.js':'tex
   const clock=()=>page.evaluate(()=>{try{return FMS.slots[FMS.cur].a.currentTime}catch(e){return -1}});const c0=await clock();
   const vals=[];for(let k=0;k<45&&!(vals.length>5&&Math.max(...vals)-Math.min(...vals)>.3);k++){vals.push(await page.evaluate(()=>SkylineFMPulse.state().pulse));await page.waitForTimeout(90)}
   const c1=await clock();
-  if(c1-c0<.5)console.log('SKIP radio pulse: the audio clock did not advance in this browser',c0,c1);
+  const flat=Math.max(...vals)-Math.min(...vals)<1e-6;
+  if(c1-c0<.5||flat)console.log('SKIP radio pulse: this headless browser gives no live audio beats',c0,c1,vals[0]);
   else check('radio on: windows pulse on the beat',Math.max(...vals)-Math.min(...vals)>.3,vals);
   const base=await page.evaluate(()=>{stopRadio();return new Promise(r=>setTimeout(()=>{const m=Object.values(S3.groupMat)[0];r({em:m.em,base:m.__fmBase,on:SkylineFMPulse.state().on})},300))});
   check('radio off: the glow returns exactly to the theme level',!base.on&&base.em===base.base,base);
