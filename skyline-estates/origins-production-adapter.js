@@ -19,11 +19,15 @@
  const roster=document.querySelector('#roster'),moved=['bTrade','bAssets','acts'].map(id=>{const el=document.getElementById(id);return{el,parent:el.parentNode,next:el.nextSibling};});
  let on=false;
  const wanted=()=>typeof G!=='undefined'&&!!G&&document.querySelector('#title').hidden&&(SCOPE==='all'||!!(G.set&&G.set.career==='origins'));
- function attach(){if(on)return;on=true;document.documentElement.classList.add('origins-production');hud.hidden=false;roster.classList.add('orgLivePlayers');
+ // Standard layout (3 Dec 2026): Career boards use the classic board's own panels and menus (players on the
+ // left, tools on the right, ROLL bottom-right). Only the 3D board is swapped.
+ // window.SkylineOriginsLegacyHud=true brings back the old Origins overlay for the review lab.
+ const CLASSIC=SCOPE==='career'&&!window.SkylineOriginsLegacyHud;
+ function attach(){if(on)return;on=true;if(CLASSIC){document.documentElement.classList.add('origins-classic-hud');viewport=null;renderer?.resize();return;}document.documentElement.classList.add('origins-production');hud.hidden=false;roster.classList.add('orgLivePlayers');
   document.querySelector('#orgTrade').append(document.querySelector('#bTrade'));document.querySelector('#orgManage').append(document.querySelector('#bAssets'));document.querySelector('#orgActs').append(document.querySelector('#acts'));
   for(const [id,label]of[['bTrade','Trade'],['bAssets','Manage']]){const b=document.getElementById(id);if(!b.querySelector('[data-org-label]')){const text=document.createElement('span');text.dataset.orgLabel='1';text.textContent=label;b.append(text);}}
   viewport=null;renderer?.resize();}
- function detach(){if(!on)return;on=false;document.documentElement.classList.remove('origins-production','origins-production-active');hud.hidden=true;canvas.hidden=true;roster.classList.remove('orgLivePlayers');
+ function detach(){if(!on)return;on=false;document.documentElement.classList.remove('origins-production','origins-production-active','origins-classic-hud');if(CLASSIC){canvas.hidden=true;return;}hud.hidden=true;canvas.hidden=true;roster.classList.remove('orgLivePlayers');
   for(const m of moved){m.el.querySelectorAll('[data-org-label]').forEach(x=>x.remove());if(m.next&&m.next.parentNode===m.parent)m.parent.insertBefore(m.el,m.next);else m.parent.append(m.el);}
   const rb=document.querySelector('#acts [aria-label="Roll dice"]');if(rb?.lastChild?.nodeType===3&&rb.lastChild.textContent==='ROLL DICE')rb.lastChild.textContent='ROLL';}
  hud.hidden=true;canvas.hidden=true;
@@ -35,6 +39,10 @@
  let lastHud='',lastGroups='',renderer,lastLayout=0,viewport=null;
  function viewportInsets(){
   if(viewport&&performance.now()-lastLayout<400)return viewport;
+  if(CLASSIC){   // Like the classic board, the board fills the screen and the panels float over its outer edge;
+   // only the tool column and the top bar keep a margin.
+   const tools=document.querySelector('#tools')?.getBoundingClientRect();
+   viewport={left:Math.round(innerWidth*.1),right:tools&&tools.width?Math.round(innerWidth-tools.left+4):60,top:4,bottom:4};lastLayout=performance.now();return viewport;}
   const career=document.querySelector('#orgCareer').getBoundingClientRect(),portfolio=document.querySelector('#orgPortfolio').getBoundingClientRect(),heading=document.querySelector('#orgHeading').getBoundingClientRect(),dock=document.querySelector('#orgDock').getBoundingClientRect();
   viewport={left:career.right+8,right:innerWidth-portfolio.left+8,top:heading.bottom+8,bottom:innerHeight-dock.top+8};lastLayout=performance.now();return viewport;
  }

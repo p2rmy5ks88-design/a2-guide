@@ -165,12 +165,42 @@ const key=JSON.stringify([v.ownership,v.players.map(p=>[p.id,p.out,p.color])]);i
   const bounds=d=>{camera.position.set(0,Math.sin(elevation)*d,Math.cos(elevation)*d);camera.lookAt(target);camera.updateMatrixWorld();const points=[-5.8,5.8].flatMap(x=>[-5.8,5.8].map(z=>new THREE.Vector3(x,0,z).project(camera)));return{l:Math.min(...points.map(q=>(q.x+1)*w/2)),r:Math.max(...points.map(q=>(q.x+1)*w/2)),t:Math.min(...points.map(q=>(1-q.y)*h/2)),b:Math.max(...points.map(q=>(1-q.y)*h/2))};};
   const fits=d=>{const b=bounds(d);return b.r-b.l<=w-usable.left-usable.right-10&&b.b-b.t<=h-usable.top-usable.bottom-10;};
   let lo=8,hi=Math.max(distance,12);while(!fits(hi)&&hi<100)hi*=1.25;for(let i=0;i<24;i++){const mid=(lo+hi)/2;if(fits(mid))hi=mid;else lo=mid;}
-  const box=bounds(hi),dx=(usable.left+w-usable.right-box.l-box.r)/2,dy=(usable.top+h-usable.bottom-box.t-box.b)/2;camera.setViewOffset(w,h,-dx,-dy,w,h);
+  const box=bounds(hi),dx=(usable.left+w-usable.right-box.l-box.r)/2,dy=(usable.top+h-usable.bottom-box.t-box.b)/2;
+  camera.position.set(0,Math.sin(elevation)*hi,Math.cos(elevation)*hi);camera.lookAt(target);camera.updateMatrixWorld();camera.setViewOffset(w,h,-dx,-dy,w,h);
   base={w,h,elev:elevation,dist:hi,dx,dy};if(followT>0)applyCamera();
   dirty=true;shadowDirty=true;
  }
  const ray=new THREE.Raycaster(),mouse=new THREE.Vector2();let down=null;
  canvas.addEventListener('pointerdown',e=>{down=[e.clientX,e.clientY]});canvas.addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>8)return;down=null;const r=canvas.getBoundingClientRect();mouse.set((e.clientX-r.left)/r.width*2-1,1-(e.clientY-r.top)/r.height*2);ray.setFromCamera(mouse,camera);const hits=ray.intersectObjects(pick,false);if(hits[0])onSquare(hits[0].object.userData.square);});
+ // Dice court (3 Dec 2026): the old roundabout pit becomes a designed centrepiece — a gold-rimmed,
+ // felt-lined arena with a compass rose and one gold tick per board space. Its inlay lights glow while
+ // the dice are in the air. Pure presentation; the dice still show the game's real roll.
+ let centre=null,courtGlow=0,diceRest=.455;
+ const courtHome=[[-.34,0],[.34,0]],courtSlide=(d,src,i)=>{const k=.32,x=courtHome[i][0]+src.p[0]*k*.25,z=courtHome[i][1]+src.p[2]*k*.25,r=Math.hypot(x,z),lim=.95,f=r>lim?lim/r:1;d.position.x=x*f;d.position.z=z*f;};
+ function buildDiceCourt(pack){
+  const g=new THREE.Group();g.name='originsDiceCourt';const R=1.36,top=.2;
+  const tex=A.texture((c,s)=>{const m=s/2;
+   const bg=c.createRadialGradient(m,m,s*.05,m,m,m);bg.addColorStop(0,'#2f8a8c');bg.addColorStop(.6,'#1c6170');bg.addColorStop(1,'#103a4c');c.fillStyle=bg;c.fillRect(0,0,s,s);
+   for(let i=0;i<5000;i++){const a=i*2.399963,r=Math.sqrt((i*7919%5000)/5000)*m;c.fillStyle=i%2?'rgba(255,255,255,.025)':'rgba(0,0,0,.05)';c.fillRect(m+Math.cos(a)*r,m+Math.sin(a)*r,2,2);}
+   c.strokeStyle='rgba(232,196,120,.55)';c.lineWidth=s*.006;for(const r of[.93,.79,.36]){c.beginPath();c.arc(m,m,m*r,0,Math.PI*2);c.stroke();}
+   for(let i=0;i<40;i++){const a=i/40*Math.PI*2-Math.PI/2,big=i%10===0;c.lineWidth=s*(big?.008:.004);c.beginPath();c.moveTo(m+Math.cos(a)*m*.79,m+Math.sin(a)*m*.79);c.lineTo(m+Math.cos(a)*m*(big?.7:.74),m+Math.sin(a)*m*(big?.7:.74));c.stroke();}
+   c.save();c.translate(m,m);for(let k=0;k<8;k++){const L=k%2?m*.42:m*.66,W=k%2?m*.05:m*.08;c.rotate(Math.PI/4);c.beginPath();c.moveTo(0,-L);c.lineTo(W,0);c.lineTo(0,W*.6);c.lineTo(-W,0);c.closePath();c.fillStyle=k%2?'rgba(240,206,140,.16)':'rgba(240,206,140,.26)';c.fill();c.lineWidth=s*.0025;c.strokeStyle='rgba(240,206,140,.45)';c.stroke();}c.restore();
+   c.fillStyle='rgba(244,214,150,.85)';c.font='700 '+Math.round(s*.042)+'px Georgia, serif';c.textAlign='center';c.textBaseline='middle';
+   const text='SKYLINE ESTATES  ✦  CAREER  ✦  ORIGINS  ✦  ';const step=Math.PI*2/text.length;
+   for(let i=0;i<text.length;i++){const a=i*step-Math.PI/2;c.save();c.translate(m+Math.cos(a)*m*.865,m+Math.sin(a)*m*.865);c.rotate(a+Math.PI/2);c.fillText(text[i],0,0);c.restore();}
+  },1024);
+  tex.anisotropy=8;
+  const felt=new THREE.Mesh(new THREE.CircleGeometry(R,96),new THREE.MeshStandardMaterial({map:tex,roughness:.92,metalness:0}));felt.rotation.x=-Math.PI/2;felt.position.y=top;felt.receiveShadow=true;g.add(felt);
+  const goldMat=pack.materials.get('gold')||new THREE.MeshStandardMaterial({color:'#d6a647',metalness:1,roughness:.28});
+  const rim=new THREE.Mesh(new THREE.TorusGeometry(R+.03,.055,18,128),goldMat);rim.rotation.x=Math.PI/2;rim.position.y=top+.035;rim.castShadow=true;g.add(rim);
+  const wall=new THREE.Mesh(new THREE.CylinderGeometry(R+.09,R+.12,.24,128,1,true),new THREE.MeshStandardMaterial({color:'#10233b',roughness:.45,metalness:.3}));wall.position.y=top-.08;g.add(wall);
+  const lip=new THREE.Mesh(new THREE.RingGeometry(R+.08,R+.36,128),new THREE.MeshStandardMaterial({color:'#e9dcc0',roughness:.6,metalness:.05}));lip.rotation.x=-Math.PI/2;lip.position.y=top+.005;lip.receiveShadow=true;g.add(lip);
+  const outer=new THREE.Mesh(new THREE.TorusGeometry(R+.37,.03,12,128),goldMat);outer.rotation.x=Math.PI/2;outer.position.y=top+.02;g.add(outer);
+  const glowMat=new THREE.MeshBasicMaterial({color:'#ffd27a',transparent:true,opacity:.35});
+  const inlay=new THREE.Mesh(new THREE.TorusGeometry(R*.79,.012,8,160),glowMat);inlay.rotation.x=Math.PI/2;inlay.position.y=top+.006;g.add(inlay);g.userData.glow=glowMat;
+  for(let i=0;i<4;i++){const a=i*Math.PI/2+Math.PI/4,lamp=new THREE.Mesh(new THREE.SphereGeometry(.045,16,12),new THREE.MeshBasicMaterial({color:'#fff1c4'}));lamp.position.set(Math.cos(a)*(R+.22),top+.05,Math.sin(a)*(R+.22));g.add(lamp);}
+  g.userData.top=top;return g;
+ }
  const times=[];let downgrades=0,lastPose='',lastCosmetics='',lastWater=0,renderCount=0;
  function render(now){if(!running)return;requestAnimationFrame(render);if(document.hidden||renderer.getContext().isContextLost()||now-last<(tier==='low'?32:16))return;const v=read();if(!v?.active||(wantsPack&&!assetPack)){canvas.hidden=true;return;}canvas.hidden=false;updateState(v);const pose=JSON.stringify([v.players.map(p=>[p.world,p.node.r,p.node.s,p.node.m?.r,p.node.bq?.visible]),v.dice,v.diceSkin,v.nativeDice.map(d=>d.r),tokens.map(t=>t.userData.token.poseKey())]);if(v.cosmeticKey!==lastCosmetics){lastCosmetics=v.cosmeticKey;tokenAdapter.invalidateNativeTextures();dirty=true;}if(pose!==lastPose){lastPose=pose;dirty=true;}if(!assetPack&&now-lastWater>80){lastWater=now;dirty=true;}followCamera(v,now);if(!dirty&&!shadowDirty)return;last=now;const renderStart=performance.now();
   v.players.forEach((p,i)=>{const g=tokens[i];g.visible=!p.out;g.userData.token.sync();if(assetPack)g.position.set(-p.world[2]*.99,p.world[1]+.21,p.world[0]*.99);else g.position.set(-p.world[0],p.world[1]+.16,p.world[2]);g.userData.shadow.position.y=.18-g.position.y;g.userData.shadow.scale.setScalar(Math.max(.35,1-Math.max(0,p.world[1])*.7));g.updateWorldMatrix(true,true);g.userData.token.faceCamera(camera);});
@@ -184,7 +214,8 @@ const key=JSON.stringify([v.ownership,v.players.map(p=>[p.id,p.out,p.color])]);i
     const holder=nativeDice[i],bridge=holder.userData.bridge;bridge.sync();bridge.root.visible=true;holder.visible=true;holder.position.set(i===2?0:i?.34:-.34,.5+(source.visible?Math.max(0,source.p[1]-.29)*.25:0),i===2?.55:0);
     if(!v.dice||!source.visible)bridge.root.rotation.fromArray([...(nativeUp[values[i]]||nativeUp[6]),'YXZ']);
    }
-   dice.forEach((d,i)=>{d.visible=!custom;const final=suppliedUp[values[i]]||suppliedUp[6],native=nativeUp[values[i]]||nativeUp[6],source=v.nativeDice[i];if(v.dice&&source.visible){d.rotation.set(source.r[0]-native[0]+final[0],source.r[1],source.r[2]-native[2]+final[2],'YXZ');d.position.y=.455+Math.max(0,source.p[1]-.29)*.25;}else{d.rotation.fromArray([...final,'YXZ']);d.position.y=.455;}});
+   dice.forEach((d,i)=>{d.visible=!custom;const final=suppliedUp[values[i]]||suppliedUp[6],native=nativeUp[values[i]]||nativeUp[6],source=v.nativeDice[i];if(v.dice&&source.visible){d.rotation.set(source.r[0]-native[0]+final[0],source.r[1],source.r[2]-native[2]+final[2],'YXZ');d.position.y=diceRest+Math.max(0,source.p[1]-.29)*.25;courtSlide(d,source,i);}else{d.rotation.fromArray([...final,'YXZ']);d.position.y=diceRest;}});
+   if(centre){const air=v.dice&&v.nativeDice.some(n=>n.visible&&n.p[1]>.3);courtGlow+=((air?1:0)-courtGlow)*.12;centre.userData.glow.opacity=.3+courtGlow*.6;}
   }
   normal.offset.x=now*.000003;normal.offset.y=now*.000002;
   if(shadowDirty){renderer.shadowMap.needsUpdate=true;shadowDirty=false;}
@@ -206,7 +237,9 @@ const key=JSON.stringify([v.ownership,v.players.map(p=>[p.id,p.out,p.color])]);i
   const generator=new THREE.PMREMGenerator(renderer),newEnv=generator.fromScene(envScene,.04);scene.environment=newEnv.texture;generator.dispose();envTarget.dispose();envTarget=newEnv;
   assetGroup=new THREE.Group();pack.board.scale.setScalar(pack.scale);assetGroup.add(pack.board);pack.environment.scale.setScalar(pack.scale);assetGroup.add(pack.environment);water.visible=false;scene.add(assetGroup);waterfront.register(assetGroup);pack.board.updateMatrixWorld(true);
   // Actual dice use the separate supplied mesh and the real match's lastDice.
+  centre=buildDiceCourt(pack);scene.add(centre);
   for(let i=0;i<2;i++){const pivot=new THREE.Group(),die=pack.die.clone(true);die.position.y=-.2625;die.scale.setScalar(1.5);pivot.add(die);pivot.position.set(i?.34:-.34,.455,.0);scene.add(pivot);dice.push(pivot);}
+  {const p0=dice[0];p0.updateMatrixWorld(true);const bb=new THREE.Box3().setFromObject(p0);diceRest=centre.userData.top-(bb.min.y-p0.position.y)+.003;dice.forEach(d=>d.position.y=diceRest);}
   tileMats.forEach(m=>m.dispose());tileMats.length=0;stateKey='';boardBuilt=false;for(const o of [...tileGroup.children]){tileGroup.remove(o);o.traverse(n=>{if(n.isMesh)n.geometry.dispose()});}pick.length=0;tilePositions.length=0;resize();shadowDirty=true;
  }).catch(e=>{assetError=String(e);onError(e);});
  function occludedFarStreetLabels(){
