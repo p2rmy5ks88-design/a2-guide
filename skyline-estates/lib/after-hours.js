@@ -80,7 +80,7 @@ if(typeof drawBoard==='function'){const _d=drawBoard;drawBoard=function(ctx){con
   ctx.fillStyle='#ffd77a';ctx.beginPath();ctx.arc(m[0]-1.5,m[1],7.5,0,7);ctx.fill();ctx.fillStyle='#14234a';ctx.beginPath();ctx.arc(m[0]+2.5,m[1]-2,6.5,0,7);ctx.fill();ctx.restore()})}}catch(e){}return r}}
 // The Career boards on the classic board (City Ventures, After Hours, Tramline) always use the Sapphire Marina
 // skin (owner decision 4 Dec 2026); the player's own equipped skin is untouched for other matches.
-const CAREER_SKIN=()=>typeof G!=='undefined'&&!!G&&G.set&&['circuit','crossroads','dominion'].includes(G.set.career)&&!G.over;
+const CAREER_SKIN=()=>typeof G!=='undefined'&&!!G&&G.set&&['circuit','crossroads','dominion','empire'].includes(G.set.career)&&!G.over;
 if(typeof boardSkin==='function'){const _b=boardSkin;boardSkin=function(){if(CAREER_SKIN()){const P=SURROUND_PREMIUM.find(x=>x.id==='sapphire');if(P&&P.board&&SKIN_ART.sapphire)return P}return _b.apply(this,arguments)}}
 window.SkylineAfterHours=Object.freeze({PAIRS,RATE,markets,ownerOf,sync,nodes:()=>nodes.filter(n=>n.visible).length});
 })();

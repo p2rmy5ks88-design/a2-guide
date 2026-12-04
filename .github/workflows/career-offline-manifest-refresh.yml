@@ -4,8 +4,6 @@ name: Refresh Career review offline manifest
 on:
   pull_request:
     paths:
-      - 'skyline-estates/city-ventures-renderer.js'
-      - 'skyline-estates/city-ventures.html'
       - '.github/workflows/career-offline-manifest-refresh.yml'
 permissions:
   contents: write
