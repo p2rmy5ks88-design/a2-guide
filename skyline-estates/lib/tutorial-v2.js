@@ -147,6 +147,7 @@ const CAREER_RULES=[
   ['Civic Works','The two tax squares are Civic Works. Landing there opens a sealed auction for the next stage of the Grand Apex: Podium, Tower, Crown.'],
   ['Who can bid','You need streets on at least two sides of the board, and you can hold only one stage.'],
   ['Payout','Pay your bid now. At the end, if you are still solvent, you get your bid back plus a bonus: Podium +SC 150M, Tower +SC 250M, Crown +SC 400M.'],
+  ['Crown bonuses','When the Crown seats, every stage holder gets SC 25M. Then the Apex shadow moves round the board each round: rent paid on a shaded street gives the Crown holder an extra 10%.'],
   ['Rewards','A qualifying Standard win pays 10× the usual match coins and SC.']]]];
 function careerRows(id){const r=CAREER_RULES.find(x=>x[0]===id)||CAREER_RULES[0];let rows=r[3];
   try{const st=window.SkylineCareer&&SkylineCareer.state();const i=CAREER_RULES.indexOf(r),next=st&&CAREER_RULES[i+1]&&st.find(b=>b.id===CAREER_RULES[i+1][0]);

@@ -26,6 +26,14 @@ const r=await page.evaluate(async()=>{GEN++;FAST=true;newGame({cash:1600,set:{ci
  // Payout counts in net worth now and is paid at the end; a bankrupt holder loses it.
  const nw=netWorth(w0);w0.apexPaid=true;out.payoutInWorth=nw-netWorth(w0);w0.apexPaid=false;out.payout=A.payout(w0);out.expected=w0.apexBid+A.STAGES[0].bonus;
  w2.apexPaid=true;const base=netWorth(w2);w2.apexPaid=false;w2.bankrupt=true;out.bankruptPayoutIgnored=netWorth(w2)===base;w2.bankrupt=false;
+
+ // Topping out pays every holder SC 25M once; the shadow adds 10% for the Crown holder on the shaded side.
+ out.ceremonyLogged=G.log.filter(l=>/Topping-out ceremony/.test(l)).length;out.collected=G.log.filter(l=>/collected SC 25M/.test(l)).length;const c0=G.players.map(q=>q.cash).join();await A.toppingOut();out.again=c0===G.players.map(q=>q.cash).join();
+ G.round=5;const sd=A.shadeSide(),crown=A.holder(2),rival=G.players.find(q=>q!==crown&&q.apexStage==null)||G.players[3];
+ const street=PROP_IDX.find(i=>Math.floor(i/10)===sd&&G.own[i].o<0),other=PROP_IDX.find(i=>Math.floor(i/10)===(sd+1)%4&&G.own[i].o<0);const ownr=G.players.find(q=>q!==rival&&q!==crown)||crown;
+ G.own[street].o=ownr.id;G.own[other].o=ownr.id;
+ let h0=crown.cash,r0=rival.cash;rival.pos=street;await pay(rival,100,ownr,'rent');out.shaded={crownGain:crown.cash-h0-(ownr===crown?100:0),rivalPaid:r0-rival.cash};
+ h0=crown.cash;r0=rival.cash;rival.pos=other;await pay(rival,100,ownr,'rent');out.unshaded={crownGain:crown.cash-h0-(ownr===crown?100:0),rivalPaid:r0-rival.cash};out.sd=sd;
  return out});
 await page.evaluate(()=>{FAST=false});await page.waitForTimeout(1500);r.state=await page.evaluate(()=>SkylineApex.state());
 check('Skyline Apex: the two tax squares are Civic Works',r.civic.length===2&&r.tax,r);
@@ -36,5 +44,7 @@ check('Once complete, Civic Works is a free square',r.afterComplete,r);
 check('The disclosed payout (bid + stage bonus) counts in net worth',r.payout===r.expected&&r.payoutInWorth===r.payout,r);
 check('A bankrupt holder loses the payout',r.bankruptPayoutIgnored,r);
 check('The Grand Apex replaces the lighthouse on the marina',r.state.built.every(x=>x>=0)&&r.state.visible,r.state);
+check('The Crown triggers the topping-out ceremony: SC 25M to each of the three holders, once',r.ceremonyLogged===1&&r.collected>=3&&r.again,r);
+check('Apex shadow: a rival paying rent on the shaded side pays the Crown holder +10%; other sides pay normal rent',r.sd===1&&Math.abs(r.shaded.crownGain-10)<=2&&Math.abs(r.shaded.rivalPaid-110)<=2&&Math.abs(r.unshaded.crownGain)<=2&&Math.abs(r.unshaded.rivalPaid-100)<=2,r);
 check('No page errors',errors.length===0,errors);
 await browser.close();server.close();console.log('APEX SUMMARY',n)})().catch(e=>{console.error(e);process.exit(1)});
