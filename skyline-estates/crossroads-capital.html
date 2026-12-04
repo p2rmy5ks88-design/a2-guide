@@ -123,7 +123,17 @@ table.res{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}table.
 #decision{padding:6px 9px 8px}#decision h2{font-size:13.5px}#decision .tag{font-size:10.5px;margin:0 0 5px}
 .opts{gap:5px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.opt{min-height:44px;padding:5px 8px}.opt b{font-size:12px}.opt small{font-size:10px;line-height:1.25}
 body.sideoff #decision{right:calc(var(--sr) + 16px)}
-#chainCard{display:none!important}body.deciding #side{opacity:0;pointer-events:none;transform:translateX(calc(100% + 20px))}
+#chainCard{display:none!important}
+/* Classic player cards (owner request 4 Dec 2026). */
+#players{gap:7px}#players .pl{grid-template-columns:42px auto;column-gap:9px;padding:5px 12px 5px 5px;min-width:150px;border-radius:16px;background:#0b1424e8;border:1px solid #ffffff1f;box-shadow:0 4px 14px #0006;position:relative;transition:transform .3s}
+#players .pl .av{width:42px;height:42px;border-radius:50%;box-shadow:0 0 0 3px var(--c);font-size:22px}
+#players .pl.on{transform:translateX(6px);border-color:#f2c457;box-shadow:0 0 0 2px #f2c457,0 6px 16px #0008}
+#players .pl.on::before{content:'YOUR TURN';position:absolute;top:-9px;left:50%;transform:translateX(-50%);padding:3px 10px;border-radius:999px;background:#f2c457;color:#2a1c00;font:900 9.5px/1 system-ui;letter-spacing:.1em;white-space:nowrap}
+#players{gap:5px}#players .pl{padding:3px 10px 3px 4px;grid-template-columns:34px auto}#players .pl .av{width:34px;height:34px;font-size:18px}#players .pl.on{margin:6px 0 2px}#players .pl.on.ai::before{content:'AI PLAYING';background:#ff5d73;color:#fff}
+@media(max-height:420px){#players{gap:3px}#players .pl{padding:2px 8px 2px 3px;grid-template-columns:28px auto}#players .pl .av{width:28px;height:28px;font-size:15px;box-shadow:0 0 0 2px var(--c)}#players .pl.on{margin:5px 0 0}}
+/* Calmer screen (owner feedback 4 Dec 2026): while a choice is open only the choice, the players and the top bar stay. */
+body.deciding #headline,body.deciding #help{opacity:0;pointer-events:none}body.deciding #log{display:none}
+#decision{width:min(500px,calc(100vw - 320px - var(--sl) - var(--sr)))}#decision .opt small{opacity:.85}body.deciding #side{opacity:0;pointer-events:none;transform:translateX(calc(100% + 20px))}
 </style>
 <script src="lib/board-ui.js"></script><script src="lib/board-daylight.js"></script><script src="lib/board-loading.js"></script><script src="lib/board-guide.js"></script><script src="lib/skyline-feel.js"></script>
 </head>
@@ -163,7 +173,7 @@ body.sideoff #decision{right:calc(var(--sr) + 16px)}
  <div class="row"><button class="btn primary" id="startBtn" style="flex:1;min-height:52px">▶ Start match</button><button class="btn" id="startRules">📖 Rules</button></div></div></div>
 <div id="results" class="screen" hidden><div class="card panel"><h1 id="resTitle">Match over</h1><p id="resSub"></p><table class="res" id="resTable"></table>
  <div class="row"><button class="btn primary" id="resAgain">↻ Play again</button><button class="btn" id="resHome">🏠 Back to Skyline Estates</button></div></div></div>
-<script src="lib/crossroads-rules.js"></script>
+<script src="lib/crossroads-rules.js"></script><script src="lib/crossroads-fx.js"></script>
 <script type="module">
 import {createCrossroadsRenderer,PLAYER_COLORS} from './crossroads-renderer.js';
 const CC=window.CrossroadsCapital,$=id=>document.getElementById(id),Q=new URLSearchParams(location.search);
@@ -181,8 +191,8 @@ const boardUI=SkylineBoardUI.init({key:'cc',sideWidth:'min(210px,28vw)',onTile:i
   items:ids.map(id=>{const t=CC.BY[id],o=s.own[id],P=o&&s.players[o.owner];return{id,name:t.name,price:t.price,stage:o?CC.STAGES[o.stage||0]:null,rent:o?CC.rent(s,id,s.turn.dice):null,mortgaged:!!(o&&o.mortgaged),owner:o?{you:o.owner===0,name:P.name,color:P.color}:null}})}})});
 window.__cc={state:()=>s,rules:CC,renderer:r3,act:(pid,a)=>doAct(pid,a),busy:()=>busy};
 SkylineBoardGuide.start({key:'cc',facts:()=>{const X=window.__cc;const s=X&&X.state();if(!s||!document.getElementById('start')?.hidden&&document.getElementById('start'))return null;const P=X.rules.pending(s);if(P.kind==='over')return null;const me=s.players.findIndex(p=>!p.ai);const pl=s.players[P.pid];return {mine:!!pl&&!pl.ai,kind:P.kind,owns:X.rules.owned(s,me<0?0:me).length}},
- steps:[{id:'goal',when:()=>true,title:'Your goal',text:'Score the most Legacy Points by the last turn. Landmark Chains are the biggest source.'},
-  {id:'chain',when:f=>f.mine&&f.kind==='chain',until:f=>f.kind!=='chain',title:'Pick a Landmark brief',text:'Choose a three-stage brief. Finish its stages in order, then hold a Ribbon Cutting for +5 Legacy Points.'},
+ // Less crowded first turn (owner feedback 4 Dec 2026): no tip while the Landmark Chain chooser is open; the goal tip waits for the first roll.
+ steps:[{id:'goal',when:f=>f.mine&&f.kind==='roll',until:f=>f.kind!=='roll',title:'Your goal',text:'Score the most Legacy Points by the last turn. Landmark Chains are the biggest source.'},
   {id:'roll',when:f=>f.mine&&f.kind==='roll',until:f=>f.kind!=='roll',title:'Roll the dice',text:'Roll to move. From Start you choose the Riverside or Highland half of the city.'},
   {id:'buy',when:f=>f.mine&&f.kind==='buy',until:f=>f.kind!=='buy',title:'Every landing matters',text:'On a free property: acquire it, reserve it with a 25% deposit, or send it to auction.'},
   {id:'build',when:f=>f.mine&&f.owns>0,title:'Upgrade your streets',text:'Land on your own property to Upgrade it or hold an Open House for cash.'},
@@ -209,9 +219,9 @@ const chainOf=p=>p.chain?CC.CHAINS[p.chain.card]:null;
 function rankedPlayers(state){
  return state.players.map(p=>({...p,...CC.score(state,p.id)})).sort((a,b)=>(a.out-b.out)||(b.total-a.total)||(b.chains-a.chains)||(b.netWorth-a.netWorth)||(b.cash-a.cash)||(a.id-b.id));
 }
-function render(){if(!s)return;const v=CC.view(s),me=s.players[0],pd=CC.pending(s);
+function render(){if(!s)return;try{window.SkylineCrossroadsFX&&SkylineCrossroadsFX.update(s,r3)}catch(e){}const v=CC.view(s),me=s.players[0],pd=CC.pending(s);
  $('turnpill').textContent=`Chapter ${s.chapter} · Turn ${Math.min(s.cfg.turns,me.turns+1)} / ${s.cfg.turns}`;
- $('players').innerHTML=rankedPlayers(s).map(p=>`<div class="pl${p.id===s.turn.pid?' on':''}${p.out?' out':''}" style="--c:${p.color}"><span class="av" style="background:${p.color}33">${TOKEN_EMOJI[p.token]||'●'}</span><b>${esc(p.name)}</b><span>${fmt(p.cash)}<span class="val"> · <span class="lp">${p.lp} LP</span></span></span></div>`).join('');
+ $('players').innerHTML=rankedPlayers(s).map(p=>`<div class="pl${p.id===s.turn.pid?' on':''}${p.ai?' ai':''}${p.out?' out':''}" style="--c:${p.color}"><span class="av" style="background:${p.color}33">${TOKEN_EMOJI[p.token]||'●'}</span><b>${esc(p.name)}</b><span>${fmt(p.cash)}<span class="val"> · <span class="lp">${p.lp} LP</span></span></span></div>`).join('');
  const fx=[];if(me.voucher)fx.push(`<span class="chip">🧾 ${me.voucher.amount} CC voucher</span>`);if(me.reservation)fx.push(`<span class="chip">📌 ${esc(CC.BY[me.reservation.tile].name)} reserved</span>`);if(me.route)fx.push(`<span class="chip">➜ ${CC.LOOP_NAMES[me.route]} route next</span>`);
 
  const c=chainOf(me);
@@ -342,7 +352,8 @@ $('mEnd').onclick=()=>closeFromMenu(false);
 $('menuBtn').onclick=()=>{const disabled=!s||s.over||busy||pumping;$('mBankrupt').disabled=disabled;$('mEnd').disabled=disabled;$('menu').hidden=false};$('mResume').onclick=()=>$('menu').hidden=true;$('mRules').onclick=()=>{$('menu').hidden=true;$('rules').hidden=false};
 $('mNew').onclick=()=>{$('menu').hidden=true;try{localStorage.removeItem(CC.SAVE_KEY)}catch(e){}s=null;startScreen()};$('mHome').onclick=()=>location.href='./index.html?return=1';
 let overview=false;$('viewBtn').onclick=()=>{overview=!overview;r3.overview(overview);$('viewBtn').textContent=overview?'🎯':'🗺';$('viewBtn').setAttribute('aria-label',overview?'Return to your token':'Show the whole board')};
-const saved=load();if(saved){s=saved;r3.sync(CC.view(s));r3.follow(s.turn.pid);render();toast('Match resumed');pump()}else startScreen();
+// From the Career card the length is already chosen, so the match starts straight away (owner request 3 Dec 2026).
+const saved=load();if(saved){s=saved;r3.sync(CC.view(s));r3.follow(s.turn.pid);render();toast('Match resumed');pump()}else if(CAREER&&Q.get('autostart')==='1')newMatch();else startScreen();
 </script>
 <script src="lib/board-assist.js"></script><script src="lib/board-radio.js"></script><script>try{SkylineBoardRadio.mount(document.getElementById('top'),document.getElementById('viewBtn'))}catch(e){}</script>
 </body>

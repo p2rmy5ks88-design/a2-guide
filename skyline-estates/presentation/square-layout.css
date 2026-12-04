@@ -37,3 +37,16 @@ html.light #roster .seat{background:#ffffffe8!important}html.light #roster .seat
 #roster .seat .who{font-size:12px}#roster .seat .money{font-size:11.5px}
 #actionbox .message{display:none}#actionbox button{min-height:46px!important}
 body.peek #property{font-size:13px}#property #propertyImage{display:none!important}
+/* Classic player cards (owner request 4 Dec 2026): same look as the classic board — round token with a colour
+   ring, name over a large balance, a gold "YOUR TURN" tab on the active card. */
+#roster{width:clamp(168px,21vw,222px)!important;gap:7px!important}
+#roster .seat{display:grid!important;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:9px;align-items:center;height:auto!important;min-height:52px;padding:5px 12px 5px 5px!important;border:1px solid #ffffff1f!important;border-radius:16px!important;background:#0b1424e8!important;box-shadow:0 4px 14px #0006!important;transition:transform .3s}
+#roster .seat .emblem{grid-row:1/3;width:42px!important;height:42px!important;flex:none!important;font-size:23px!important;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--seat) 22%,#fff);box-shadow:0 0 0 3px var(--seat)}
+#roster .seat .who{font-size:13px!important;font-weight:700;color:#fff;line-height:1.1}
+#roster .seat .money{font-size:17px!important;font-weight:900;color:#fff;line-height:1.1}
+#roster .seat.active{transform:translateX(6px);border-color:#f2c457!important;box-shadow:0 0 0 2px #f2c457,0 6px 16px #0008!important}
+#roster .seat.active::before{content:'YOUR TURN'!important;top:-9px!important;left:50%!important;transform:translateX(-50%);padding:3px 10px!important;border-radius:999px!important;background:#f2c457!important;color:#2a1c00!important;font:900 9.5px/1 system-ui!important;letter-spacing:.1em}
+html.light #roster .seat{background:#fffffff0!important}html.light #roster .seat .who,html.light #roster .seat .money{color:#13284a}
+@media(max-height:470px){#roster .seat{min-height:44px}#roster .seat .emblem{width:34px!important;height:34px!important;font-size:19px!important}#roster .seat .money{font-size:15px!important}}
+#roster .seat.active{margin-top:8px;padding-top:9px!important}#roster .seat.active::before{white-space:nowrap}
+#roster .seat.active.ai::before{content:'AI PLAYING'!important;background:#ff5d73!important;color:#fff!important}
