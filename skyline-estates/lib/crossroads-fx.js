@@ -19,10 +19,25 @@ function loop(){ensure();if(raf)return;const step=now=>{raf=0;const dpr=Math.min
   else if(it.kind==='rocket'){const up=.32;if(t<up){const k=t/up;ctx.globalAlpha=1;ctx.fillStyle=it.c;ctx.beginPath();ctx.arc(it.tx,H+20+(it.ty-H-20)*k,3,0,7);ctx.fill()}else{const k=(t-up)/(1-up),e=1-Math.pow(1-k,3);for(const p of it.parts){ctx.globalAlpha=(1-k);ctx.fillStyle=it.c;ctx.fillRect(it.tx+p.vx*e,it.ty+p.vy*e+60*k*k,3,3)}}}
   else{it.y+=it.vy/60;it.x+=Math.sin(now*.004+it.sw)*1.2;ctx.save();ctx.translate(it.x,it.y);ctx.rotate(now*.006+it.sw);ctx.globalAlpha=1-t;ctx.fillStyle=it.c;ctx.fillRect(-2,-7,4,14);ctx.restore()}}
  ctx.globalAlpha=1;if(items.length)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)}
-function update(s,r3){if(!s||!s.players)return;const now=s.players.map(p=>({stage:p.chain?.stage||0,done:(p.completed||[]).length,pos:p.pos,color:p.color}));
+/* Rush hour (4 Dec 2026): every street of a whole owned district shows blinking amber traffic lights and cones,
+   so it reads as a square to avoid. A rival who pays rent there gets a red "Rush hour!" hit and misses the next roll. */
+let gridlock=[],lastS=null,lastR=null,hazRaf=0;
+let hcv,hctx;
+function hazardLoop(){if(hazRaf)return;const step=now=>{hazRaf=0;if(!hcv){hcv=document.createElement('canvas');hcv.id='cxHazards';hcv.setAttribute('aria-hidden','true');Object.assign(hcv.style,{position:'fixed',inset:'0',width:'100%',height:'100%',pointerEvents:'none',zIndex:'2'});document.body.appendChild(hcv);hctx=hcv.getContext('2d')}
+  const ctx=hctx,cv=hcv,dpr=Math.min(devicePixelRatio||1,2);if(cv.width!==Math.round(innerWidth*dpr)){cv.width=Math.round(innerWidth*dpr);cv.height=Math.round(innerHeight*dpr)}
+  ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,innerWidth,innerHeight);if(!gridlock.length||!lastR)return;const blink=Math.floor(now/450)%2;
+  for(const g of gridlock){const q=lastR.screenOf&&lastR.screenOf(g.id);if(!q)continue;const [x,y]=q;
+   ctx.globalAlpha=.85;ctx.fillStyle=blink?'#ffb020':'#ff3b30';ctx.shadowColor=ctx.fillStyle;ctx.shadowBlur=14;ctx.beginPath();ctx.arc(x,y-18,5,0,7);ctx.fill();ctx.shadowBlur=0;
+   for(const dx of[-12,12]){ctx.fillStyle='#ff7a1a';ctx.beginPath();ctx.moveTo(x+dx,y-12);ctx.lineTo(x+dx-5,y);ctx.lineTo(x+dx+5,y);ctx.closePath();ctx.fill();ctx.fillStyle='#fff';ctx.fillRect(x+dx-3,y-6,6,2)}}
+  ctx.globalAlpha=1;hazRaf=requestAnimationFrame(step)};hazRaf=requestAnimationFrame(step)}
+function jamHit(x,y){items.push({kind:'stamp',x,y,color:'#ff3b30',label:'JAM',at:performance.now(),life:1500});try{SkylineFeel.haptic('heavy')}catch(e){}try{navigator.vibrate&&navigator.vibrate([40,30,40])}catch(e){}loop()}
+function update(s,r3){if(!s||!s.players)return;lastS=s;lastR=r3;
+ try{const CCg=window.CrossroadsCapital;if(CCg&&CCg.fullGroup){const groups={};for(const t of CCg.TILES)if(t.group)(groups[t.group]=groups[t.group]||[]).push(t.id);gridlock=[];for(const [g,ids] of Object.entries(groups)){const o=s.own[ids[0]]?.owner;if(o!=null&&CCg.fullGroup(s,g,o))ids.forEach(id=>gridlock.push({id,g,o}))}if(gridlock.length&&!reduce())hazardLoop()}}catch(e){}
+ const now=s.players.map(p=>({stage:p.chain?.stage||0,done:(p.completed||[]).length,pos:p.pos,color:p.color,jam:p.jam||0}));
+ if(prev&&prev.length===now.length&&!reduce())now.forEach((n,i)=>{if(n.jam>prev[i].jam){const q=r3&&r3.screenOf&&r3.screenOf(n.pos)||[innerWidth/2,innerHeight/2];jamHit(q[0],q[1])}});
  if(prev&&prev.length===now.length&&!reduce())now.forEach((n,i)=>{const o=prev[i];
   if(n.done>o.done)fireworks(n.color||'#ffd36b');
   else if(n.stage>o.stage){const q=r3&&r3.screenOf&&r3.screenOf(n.pos)||[innerWidth/2,innerHeight/2];stamp(q[0],q[1],'#ffd36b','STAGE '+n.stage)}});
  prev=now}
-window.SkylineCrossroadsFX=Object.freeze({update,stamp,fireworks,active:()=>items.length});
+window.SkylineCrossroadsFX=Object.freeze({update,stamp,fireworks,jamHit,gridlock:()=>gridlock.length,active:()=>items.length});
 })();

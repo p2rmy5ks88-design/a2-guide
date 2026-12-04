@@ -29,5 +29,8 @@ check('the chain overlay is drawn',await page.evaluate(()=>{const c=document.que
 const back=await start(undefined);
 check('a classic match restores the classic layout exactly',JSON.stringify(back.groups)===before);
 check('the chain overlay hides on the classic board',await page.evaluate(()=>new Promise(r=>setTimeout(()=>{const c=document.querySelector('#vsChain');r(!c||c.hidden)},200))));
+const spot=await page.evaluate(()=>{GEN++;FAST=true;newGame({cash:1600,set:{city:'skyline',mode:'timed',rounds:24,ai:'normal',perks:true,career:'origins'},players:[0,1,2,3].map(i=>({name:'P'+i,tok:TOKENS[i],col:PCOL[i],ai:i>0}))});G.keysShown=true;G.first=G.turn=0;startWith(G);
+ const a=GROUPS.brown[0],b=GROUPS.navy[1];G.own[a].o=1;G.own[b].o=1;const lit=SkylineOriginsSpotlight.litOf(1),other=lit===b?a:b;return{lit,b,litRent:rentFor(lit,7),base:SQ[lit].r[0],otherRent:rentFor(other,7),otherBase:SQ[other].r[0]}});
+check('Origins: the owner\'s most valuable street is lit and takes +20% rent; others pay classic rent',spot.lit===spot.b&&spot.litRent===Math.round(spot.base*1.2)&&spot.otherRent===spot.otherBase,spot);
 check('no page errors',errors.length===0,errors);
 await browser.close();server.close();console.log('VENTURES SCATTER SUMMARY',n)})().catch(e=>{console.error(e);process.exit(1)});

@@ -160,6 +160,9 @@ function land(s,pid,ev,{express=false}={}){const p=P(s,pid),id=p.pos,t=BY[id];ev
   if(!o){const res=reservedBy(s,id);if(res!=null&&res!==pid){log(s,t.name+' is reserved by '+who(P(s,res))+'.',ev);return}s.pending={kind:'buy',pid,tile:id};return}
   if(o.owner===pid){if(t.type==='utility'){s.pending={kind:'ownUtil',pid,tile:id};return}s.pending={kind:'own',pid,tile:id};return}
   const due=rent(s,id,s.turn.dice);if(due>0){P(s,pid).st.rentPaid+=due;P(s,o.owner).st.rentIn+=due;ev.push({type:'rent',pid,to:o.owner,amount:due,tile:id});
+   // Rush hour (owner decision 4 Dec 2026): a whole owned district is gridlocked. A rival who pays rent there is
+   // stuck in traffic and misses their next roll.
+   if(t.group&&fullGroup(s,t.group,o.owner)&&!P(s,pid).jam){P(s,pid).jam=1;ev.push({type:'jam',pid,tile:id,owner:o.owner});log(s,who(P(s,pid))+' hit rush hour on '+t.name+' and will miss the next roll.',ev)}
    s.pending={kind:'rival',pid,tile:id,owner:o.owner};if(!pay(s,pid,due,o.owner,'rent on '+t.name,ev))return;return}
   s.pending={kind:'rival',pid,tile:id,owner:o.owner};return}}
 function reservedBy(s,id){for(const p of s.players)if(p.reservation&&p.reservation.tile===id&&!p.out)return p.id;return null}
@@ -234,7 +237,9 @@ function act(s,pid,a){const ev=[];if(s.over)return{ok:false,error:'Match over',e
  switch(pd.kind){
   case'roll':
    if(a.type==='route'){if(p.pos!=='START')return fail('Choose a loop at Start');p.route=a.route;log(s,who(p)+' will take the '+LOOP_NAMES[a.route]+' loop.',ev);return done()}
-   if(a.type!=='roll')return fail('Roll the dice');{const d=[1+Math.floor(rng(s)*6),1+Math.floor(rng(s)*6)];s.turn.dice=d;s.turn.phase='action';s.turn.salaryPaid=false;ev.push({type:'dice',pid,dice:d});log(s,who(p)+' rolled '+d[0]+' + '+d[1]+'.',ev);
+   if(a.type!=='roll')return fail('Roll the dice');
+   if(p.jam){p.jam=0;s.turn.dice=[0,0];s.turn.phase='action';ev.push({type:'jammed',pid});log(s,who(p)+' is stuck in traffic and cannot move this turn.',ev);return done()}
+   {const d=[1+Math.floor(rng(s)*6),1+Math.floor(rng(s)*6)];s.turn.dice=d;s.turn.phase='action';s.turn.salaryPaid=false;ev.push({type:'dice',pid,dice:d});log(s,who(p)+' rolled '+d[0]+' + '+d[1]+'.',ev);
     if(walk(s,pid,d[0]+d[1],ev))land(s,pid,ev);return done()}
   case'route':{if(a.type!=='route'||!a.route)return fail('Choose West or East');p.route=a.route;s.pending=null;log(s,who(p)+' turned onto the '+LOOP_NAMES[a.route]+' loop.',ev);if(walk(s,pid,pd.steps,ev,{salary:pd.salary}))land(s,pid,ev);return done()}
   case'chain':{if(a.type==='keepChain'&&pd.keep){s.pending=null;for(const c of pd.offer)s.chainDeck.push(c);log(s,who(p)+' kept '+CHAINS[p.chain.card].name+'.',ev);return done()}
