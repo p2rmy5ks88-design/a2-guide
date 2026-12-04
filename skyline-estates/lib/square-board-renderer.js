@@ -158,15 +158,23 @@ export async function createBoard({canvas,board,source,base,quality='high',onSel
  const fxGroup=new THREE.Group();scene.add(fxGroup);const bursts=[];
  const sparkTex=(()=>{const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d'),gr=x.createRadialGradient(32,32,0,32,32,32);gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(.3,'rgba(255,220,120,.9)');gr.addColorStop(1,'rgba(255,200,80,0)');x.fillStyle=gr;x.fillRect(0,0,64,64);return new THREE.CanvasTexture(c)})();
  const sparkMat=new THREE.SpriteMaterial({map:sparkTex,color:T.royal||'#ffd36b',transparent:true,depthWrite:false,blending:THREE.AdditiveBlending});
+ // Each board has its own celebration: Dominion bursts in gold and crowns its districts; Empire showers rose
+ // petals and sets off royal fireworks.
+ const EMPIRE=board==='empire',PETALS=['#e63946','#ff8fab','#ffd36b','#c77dff','#ffffff'];
+ const petalTex=(()=>{const c=document.createElement('canvas');c.width=c.height=32;const x=c.getContext('2d');x.fillStyle='#fff';x.beginPath();x.ellipse(16,16,7,13,.5,0,Math.PI*2);x.fill();return new THREE.CanvasTexture(c)})();
  function fx(kind,idx,owner){if(reduceMotionFx.matches)return;const t=tiles[idx];if(!t)return;const n=kind==='upgrade'?26:kind==='district'?40:18,parts=[];
-  for(let k=0;k<n;k++){const sp=new THREE.Sprite(sparkMat.clone());sp.scale.setScalar(.22+Math.random()*.18);const a=Math.random()*Math.PI*2,v=.8+Math.random()*1.6;sp.position.set(t.x,.3,t.z);sp.userData.v=new THREE.Vector3(Math.cos(a)*v*.5,1.6+Math.random()*2.2,Math.sin(a)*v*.5);fxGroup.add(sp);parts.push(sp)}
+  for(let k=0;k<n;k++){let sp;
+   if(EMPIRE&&kind!=='district'){sp=new THREE.Sprite(new THREE.SpriteMaterial({map:petalTex,color:PETALS[k%PETALS.length],transparent:true,depthWrite:false}));sp.scale.setScalar(.16+Math.random()*.1);sp.position.set(t.x+(Math.random()-.5)*1.4,2.2+Math.random()*1.2,t.z+(Math.random()-.5)*1.4);sp.userData.v=new THREE.Vector3((Math.random()-.5)*.4,-.9-Math.random()*.6,(Math.random()-.5)*.4);sp.userData.petal=Math.random()*6}
+   else if(EMPIRE){sp=new THREE.Sprite(sparkMat.clone());sp.material.color.set(PETALS[k%4]);sp.scale.setScalar(.2+Math.random()*.12);const a=Math.random()*Math.PI*2,e=Math.random()*Math.PI-Math.PI/2,v=2.2+Math.random();sp.position.set(t.x,3,t.z);sp.userData.v=new THREE.Vector3(Math.cos(a)*Math.cos(e)*v,Math.sin(e)*v,Math.sin(a)*Math.cos(e)*v);sp.userData.fw=1}
+   else{sp=new THREE.Sprite(sparkMat.clone());sp.scale.setScalar(.22+Math.random()*.18);const a=Math.random()*Math.PI*2,v=.8+Math.random()*1.6;sp.position.set(t.x,.3,t.z);sp.userData.v=new THREE.Vector3(Math.cos(a)*v*.5,1.6+Math.random()*2.2,Math.sin(a)*v*.5)}
+   fxGroup.add(sp);parts.push(sp)}
   const ring=new THREE.Mesh(new THREE.RingGeometry(.3,.42,48),new THREE.MeshBasicMaterial({color:kind==='buy'&&owner!=null?OWNER_COL[owner]:T.royal||'#ffd36b',transparent:true,side:THREE.DoubleSide,depthWrite:false,blending:THREE.AdditiveBlending}));ring.rotation.x=-Math.PI/2;ring.position.set(t.x,.18,t.z);fxGroup.add(ring);
   bursts.push({parts,ring,at:performance.now(),life:kind==='district'?1700:1200});dirtyFx=true}
  let dirtyFx=false;const reduceMotionFx=matchMedia('(prefers-reduced-motion: reduce)');
  function stepFx(now,dt){for(let b=bursts.length-1;b>=0;b--){const B=bursts[b],u=(now-B.at)/B.life;if(u>=1){B.parts.forEach(p=>{fxGroup.remove(p);p.material.dispose()});fxGroup.remove(B.ring);B.ring.geometry.dispose();B.ring.material.dispose();bursts.splice(b,1);continue}
-   B.parts.forEach(p=>{p.userData.v.y-=4.2*dt;p.position.addScaledVector(p.userData.v,dt);p.material.opacity=1-u});B.ring.scale.setScalar(1+u*4);B.ring.material.opacity=(1-u)*.9}
+   B.parts.forEach(p=>{const d=p.userData;if(d.petal!=null){d.petal+=dt*5;p.position.x+=Math.sin(d.petal)*dt*.6;p.material.rotation=d.petal;p.position.addScaledVector(d.v,dt)}else{d.v.y-=(d.fw?1.4:4.2)*dt;if(d.fw)d.v.multiplyScalar(1-dt*1.2);p.position.addScaledVector(d.v,dt)}p.material.opacity=1-u*u});B.ring.scale.setScalar(1+u*4);B.ring.material.opacity=(1-u)*.9}
   // Whole districts glow with a slow gold shimmer around their tiles.
-  shimmer.forEach(m=>{m.material.opacity=.35+.3*Math.sin(now*.003+m.userData.ph)});return bursts.length>0||shimmer.length>0}
+  shimmer.forEach(m=>{if(m.userData.flag){m.rotation.y=Math.sin(now*.004+m.userData.ph)*.35}else if(m.userData.crown){m.rotation.y+=dt*1.2;m.position.y=m.userData.y+Math.sin(now*.003+m.userData.ph)*.08}else m.material.opacity=.35+.3*Math.sin(now*.003+m.userData.ph)});return bursts.length>0||shimmer.length>0}
  const shimmer=[];let districtKey='';
  function districts(properties){const by={};source.spaces.forEach((sp,i)=>{if(sp.kind==='property')(by[sp.palette]=by[sp.palette]||[]).push(i)});const full=[];
   for(const [pal,ids] of Object.entries(by)){const o=properties[ids[0]]?.owner;if(o!=null&&o>=0&&ids.every(i=>properties[i]&&properties[i].owner===o))full.push({pal,ids,o})}
@@ -174,7 +182,16 @@ export async function createBoard({canvas,board,source,base,quality='high',onSel
   shimmer.splice(0).forEach(m=>{fxGroup.remove(m);m.geometry.dispose();m.material.dispose()});
   for(const f of full){if(!prev.split('|').includes(f.pal+f.o))f.ids.forEach(i=>fx('district',i));
    f.ids.forEach((i,k)=>{const t=tiles[i],along=t.side%2&&!t.corner,w=along?C:t.w,d=along?t.w:C,shape=new THREE.EdgesGeometry(new THREE.BoxGeometry(w-.02,.01,d-.02));
-    const m=new THREE.LineSegments(shape,new THREE.LineBasicMaterial({color:T.royal||'#ffd36b',transparent:true,blending:THREE.AdditiveBlending,depthWrite:false}));m.position.set(t.x,.17,t.z);m.userData.ph=k*1.3+i;fxGroup.add(m);shimmer.push(m)})}}
+    const m=new THREE.LineSegments(shape,new THREE.LineBasicMaterial({color:T.royal||'#ffd36b',transparent:true,blending:THREE.AdditiveBlending,depthWrite:false}));m.position.set(t.x,.17,t.z);m.userData.ph=k*1.3+i;fxGroup.add(m);shimmer.push(m);
+    if(!EMPIRE){// a small gold crown floats over every street of a whole Dominion district
+     const crown=new THREE.Group(),gold=new THREE.MeshStandardMaterial({color:'#f2c14a',metalness:.9,roughness:.25,emissive:'#6a4a00',emissiveIntensity:.4});
+     const band=new THREE.Mesh(new THREE.CylinderGeometry(.16,.16,.08,20,1,true),gold);band.material.side=THREE.DoubleSide;crown.add(band);
+     for(let q=0;q<5;q++){const a=q/5*Math.PI*2,pt=new THREE.Mesh(new THREE.ConeGeometry(.04,.12,6),gold);pt.position.set(Math.cos(a)*.16,.09,Math.sin(a)*.16);crown.add(pt)}
+     crown.userData={crown:true,y:.75,ph:k*1.7+i};crown.position.set(t.x,.75,t.z);crown.geometry={dispose(){}};crown.material={dispose(){}};fxGroup.add(crown);shimmer.push(crown)}
+    else{// Empire: a royal banner rises on each street of a whole district
+     const flag=new THREE.Group(),pole=new THREE.Mesh(new THREE.CylinderGeometry(.015,.015,.7,6),new THREE.MeshStandardMaterial({color:'#d4ab3c',metalness:.8,roughness:.3}));pole.position.y=.35;flag.add(pole);
+     const cloth=new THREE.Mesh(new THREE.PlaneGeometry(.3,.2),new THREE.MeshStandardMaterial({color:OWNER_COL[f.o]||'#6b1d2a',side:THREE.DoubleSide,roughness:.6}));cloth.position.set(.15,.58,0);flag.add(cloth);
+     flag.userData={crown:true,flag:true,y:.17,ph:k+i};flag.position.set(t.x+.25,.17,t.z+.25);flag.geometry={dispose(){}};flag.material={dispose(){}};fxGroup.add(flag);shimmer.push(flag)}})}}
  const structures=new Map();
  const renderTokens=players=>players.forEach(p=>{const mesh=tokenRoots[p.id];if(!mesh)return;mesh.visible=!p.bankrupt;if(!mesh.userData.inMotion)mesh.position.copy(pawnAt(p.pos,p.id))});
  const resetBuildings=properties=>{for(const [i,p] of Object.entries(properties)){const idx=+i,old=structures.get(idx);if(p.owner<0){if(old){scene.remove(old);structures.delete(idx)}continue}

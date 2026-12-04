@@ -30,7 +30,7 @@ function sendCareerResult(){if(!career||!s||s.phase!=='over'||s.endReason!=='hig
  try{localStorage.setItem('skylineCareerInbox:'+facts.matchId,JSON.stringify(facts));localStorage.removeItem(saveKey)}catch(e){console.warn('Career inbox save failed',e)}}
 function seatHtml(p,compact=false){return compact?
  `<div class="player-chip ${p.id===s.turn&&s.phase!=='over'?'active':''}" style="--seat:${seatColors[p.id]}"><span class="icon">${emblems[p.id]}</span><div class="details">${p.id===0?'You':p.name.replace(' (CPU)','')}<small>${money(p.cash)}</small></div></div>`:
- `<div class="seat ${p.id===s.turn&&s.phase!=='over'?'active':''}" style="--seat:${seatColors[p.id]}"><span class="emblem">${emblems[p.id]}</span><span class="who">${p.id===0?'You':p.name.replace(' (CPU)','')}</span><span class="money">${money(p.cash)}</span></div>`}
+ `<div class="seat ${p.id===s.turn&&s.phase!=='over'?'active':''} ${p.id===0?'me':'ai'}" style="--seat:${seatColors[p.id]}"><span class="emblem">${emblems[p.id]}</span><span class="who">${p.id===0?'You':p.name.replace(' (CPU)','')}</span><span class="money">${money(p.cash)}</span></div>`}
 function rankedSeats(){return R.score(s,spaces).map(p=>s.players[p.id])}
 function updateCards(){const players=rankedSeats();$('roster').innerHTML=players.map(x=>seatHtml(x)).join('');$('seatSummary').innerHTML=players.map(x=>seatHtml(x,true)).join('');
  $('round').textContent=`🎲 Round ${s.round} / ${s.maxRounds}`;
@@ -164,5 +164,5 @@ boardUI=SkylineBoardUI.init({key:board,sideWidth:'clamp(189px,22vw,253px)',money
   const p=s.properties[t.id],o=p?s.players[p.owner]:null;g.get(k).items.push({id:t.id,name:t.name,price:t.price_sc,stage:p?p.stage+'/'+R.MAX_STAGE[board]:null,rent:p?R.rent(t,p):null,owner:o?{you:o.id===0,name:o.name.replace(' (CPU)',''),color:seatColors[o.id]}:null})}return [...g.values()]},
  onTile:id=>tileSelected(+id)});
 try{await fetchAssets();const saved=getSaved();$('resume').hidden=!saved;if(saved)$('resume').textContent=`Resume round ${saved.round}`;
- if(Q.get('autostart')==='1')start(saved||R.createMatch(board,source,{length:$('length').value,seed:Number(Q.get('seed'))||20261121,career}));
+ if(Q.get('autostart')==='1')start(saved||R.createMatch(board,source,{length:$('length').value,seed:Number(Q.get('seed'))||(crypto.getRandomValues(new Uint32Array(1))[0]>>>1)||20261121,career}));
 }catch(error){console.error(error);notice('Board data unavailable: '+error.message,14000);$('setupDesc').textContent=error.message;$('start').disabled=true}

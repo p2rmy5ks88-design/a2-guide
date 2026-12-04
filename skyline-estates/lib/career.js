@@ -300,7 +300,7 @@ async function open(){
  if(len==='rules'){await modal({cls:'wide career-rules',html:`<div class="mh">${BOARD_ICON[bid]||''} ${esc(b.name)} — How to play</div><div class="mtxt" style="text-align:left;font-size:14px;line-height:1.45">${BOARD_RULES[bid]}</div>`,btns:[{k:'x',label:'Got it',primary:true}]});return open()}
  if(!len)return;
  const page={crossroads:'./crossroads-capital.html',dominion:'./approved-career-board.html?board=dominion',empire:'./approved-career-board.html?board=empire'};
- if(page[bid]){const u=new URL(page[bid],location.href);u.searchParams.set('career','1');u.searchParams.set('length',len);location.href=u.href;}
+ if(page[bid]){const u=new URL(page[bid],location.href);u.searchParams.set('career','1');u.searchParams.set('length',len);u.searchParams.set('autostart','1');location.href=u.href;}
  else if(bid==='circuit')startVentures(len);
  else startOrigins(len);
 }
