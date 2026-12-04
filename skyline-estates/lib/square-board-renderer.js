@@ -212,7 +212,7 @@ export async function createBoard({canvas,board,source,base,quality='high',onSel
  const overview=()=>{mode='whole';target.copy(OV_T)};
  const close=idx=>{choose(idx);mode='close';const t=tiles[idx];target.set(t.x,.3,t.z)};
  const calcEye=()=>{if(mode==='whole')return OV_POS;const t=tiles[selected],d=11,a=54*Math.PI/180;return new THREE.Vector3(target.x+t.nx*d*Math.cos(a),target.y+d*Math.sin(a),target.z+t.nz*d*Math.cos(a))};
- function tick(now){raf=requestAnimationFrame(tick);if(document.hidden)return;if(now-lastRender<(moving||bursts.length?16:50))return;lastRender=now;const dt=Math.min(.1,(now-last)/1000||.016);last=now;const al=1-Math.exp(-dt*7);stepFx(now,dt);
+ function tick(now){raf=requestAnimationFrame(tick);if(document.hidden)return;if(now-lastRender<(moving||bursts.length||hits.length?16:50))return;lastRender=now;const dt=Math.min(.1,(now-last)/1000||.016);last=now;const al=1-Math.exp(-dt*7);stepFx(now,dt);stepHazards(now,dt);
   desired.copy(calcEye());camera.position.lerp(desired,al);const v=camera.userData.look||OV_T.clone();v.lerp(target,al);camera.userData.look=v;
   camera.zoom=THREE.MathUtils.lerp(camera.zoom,mode==='whole'?overviewZoom:1,al);camera.updateProjectionMatrix();camera.up.set(0,1,0);camera.lookAt(v);camera.updateMatrixWorld();
   selectedMark.material.opacity=.78+.18*Math.sin(now*.004);renderer.render(scene,camera)}
@@ -229,13 +229,41 @@ export async function createBoard({canvas,board,source,base,quality='high',onSel
  // Keep reflections subtle: the sky map should add sheen to glass and gold, not wash the board out.
  const tame=root=>root.traverse(o=>{if(o.isMesh)(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>{if(m&&m.isMeshStandardMaterial)m.envMapIntensity=m.metalness>.4?.9:.25})});tame(scene);prefabs.forEach(p=>p&&tame(p));
  addEventListener('resize',resize);resize();choose(0);raf=requestAnimationFrame(tick);
- const sync=state=>{renderTokens(state.players);resetBuildings(state.properties);districts(state.properties);choose(state.selected)};
+ // ---------- landing hazards (4 Dec 2026) ----------
+ // Dominion: a gold Royal Guard gate stands on every owned street of a district where one owner holds 3+;
+ // landing there flashes red and the gate bars slam down. Empire: owned harbour streets carry a slow whirlpool;
+ // landing there spins it up and the token is pulled back. Mirrors approved-board-rules.js.
+ const WATER=/Harbor|Harbour|Quay|River/i,hazards=new Map();let hazardKey='',lastFx=0;const hits=[];
+ const gateProto=(()=>{const g=new THREE.Group(),gm=new THREE.MeshStandardMaterial({color:'#e8b938',metalness:.85,roughness:.3,emissive:'#5a3c00',emissiveIntensity:.35});
+  for(const x of[-.26,.26]){const pil=new THREE.Mesh(new THREE.BoxGeometry(.07,.5,.07),gm);pil.position.set(x,.25,0);g.add(pil);const cap=new THREE.Mesh(new THREE.ConeGeometry(.06,.1,4),gm);cap.position.set(x,.55,0);g.add(cap)}
+  const bar=new THREE.Mesh(new THREE.BoxGeometry(.6,.05,.05),gm);bar.position.y=.44;bar.name='bar';g.add(bar);for(let k=-2;k<=2;k++){const sp=new THREE.Mesh(new THREE.BoxGeometry(.02,.3,.02),gm);sp.position.set(k*.1,.29,0);sp.name='spike';g.add(sp)}return g})();
+ const swirlTex=(()=>{const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');x.translate(64,64);for(let a=0;a<3;a++){x.rotate(Math.PI*2/3);x.beginPath();for(let t=0;t<1;t+=.02){const r=6+t*56,an=t*5;x.lineTo(Math.cos(an)*r,Math.sin(an)*r)}x.strokeStyle='rgba(255,255,255,1)';x.lineWidth=9;x.lineCap='round';x.stroke()}return new THREE.CanvasTexture(c)})();
+ function hazardList(properties){const out=[];source.spaces.forEach((sp,i)=>{const o=properties[i];if(sp.kind!=='property'||!o||o.owner==null||o.owner<0)return;
+  if(board==='dominion'){const n=source.spaces.filter(x=>x.kind==='property'&&x.palette===sp.palette&&properties[x.id]?.owner===o.owner).length;if(n>=3)out.push({i,kind:'gate'})}
+  else if(board==='empire'&&WATER.test(sp.name))out.push({i,kind:'whirlpool'})});return out}
+ function hazardsSync(properties){const list=hazardList(properties),key=list.map(h=>h.kind+h.i).join('|');if(key===hazardKey)return;hazardKey=key;
+  hazards.forEach(o=>fxGroup.remove(o));hazards.clear();
+  for(const h of list){const t=tiles[h.i];let o;
+   if(h.kind==='gate'){o=gateProto.clone(true);o.scale.setScalar(1.45);const along=t.side%2&&!t.corner;o.rotation.y=along?Math.PI/2:0;o.position.set(t.x+t.nx*C*.28,.16,t.z+t.nz*C*.28)}
+   else{o=new THREE.Mesh(new THREE.CircleGeometry(Math.min(t.w,C)*.42,40),new THREE.MeshBasicMaterial({map:swirlTex,color:'#1f8fd6',transparent:true,opacity:.95,depthWrite:false}));o.rotation.x=-Math.PI/2;o.position.set(t.x,.17,t.z)}
+   o.userData={kind:h.kind,i:h.i,spin:1};fxGroup.add(o);hazards.set(h.i,o)}}
+ function landing(state){const f=state.landingFx;if(!f||f.seq===lastFx)return;const first=lastFx===0&&f.seq>1;lastFx=f.seq;if(first)return;
+  const t=tiles[f.space];if(!t)return;const ring=new THREE.Mesh(new THREE.RingGeometry(.25,.38,48),new THREE.MeshBasicMaterial({color:f.kind==='gate'?'#ff3b4d':'#5fd0ff',transparent:true,side:THREE.DoubleSide,depthWrite:false,blending:THREE.AdditiveBlending}));ring.rotation.x=-Math.PI/2;ring.position.set(t.x,.2,t.z);fxGroup.add(ring);
+  hits.push({ring,at:performance.now(),kind:f.kind,i:f.space,player:f.player});try{navigator.vibrate&&navigator.vibrate(f.kind==='gate'?[30,40,60]:[20,30,20,30,20])}catch(e){}
+  if(!reduceMotionFx.matches)fx(f.kind==='gate'?'upgrade':'buy',f.space)}
+ function stepHazards(now,dt){hazards.forEach(o=>{if(o.userData.kind==='whirlpool'){o.userData.spin+=(1-o.userData.spin)*dt*1.5;o.rotation.z-=dt*o.userData.spin*1.6}else{const bar=o.getObjectByName('bar');if(bar)bar.position.y+=(.44-bar.position.y)*dt*4}});
+  for(let k=hits.length-1;k>=0;k--){const h=hits[k],u=(now-h.at)/1100;if(u>=1){fxGroup.remove(h.ring);h.ring.geometry.dispose();h.ring.material.dispose();hits.splice(k,1);continue}
+   h.ring.scale.setScalar(1+u*5);h.ring.material.opacity=1-u;const o=hazards.get(h.i);
+   if(o&&h.kind==='whirlpool')o.userData.spin=9;if(o&&h.kind==='gate'&&u<.15){const bar=o.getObjectByName('bar');if(bar)bar.position.y=.12}
+   const tok=tokenRoots[h.player];if(tok&&h.kind==='whirlpool')tok.rotation.y+=dt*14*(1-u)}
+  return hazards.size>0||hits.length>0}
+ const sync=state=>{renderTokens(state.players);resetBuildings(state.properties);districts(state.properties);hazardsSync(state.properties);landing(state);choose(state.selected)};
  const move=async(seat,route,duration=135)=>{const mesh=tokenRoots[seat];if(!mesh||!route?.length)return;moving=true;mesh.userData.inMotion=true;const track=seat===0&&!reduceMotion.matches;
   try{let prev=mesh.position.clone();for(const tileId of route){const next=pawnAt(tileId,seat),start=performance.now();if(track){choose(tileId);mode='close'}
     await new Promise(done=>{const step=now=>{const t=Math.min(1,(now-start)/Math.max(20,duration)),k=t*t*(3-2*t);mesh.position.lerpVectors(prev,next,k);mesh.position.y+=reduceMotion.matches?0:.24*Math.sin(Math.PI*k);if(track)target.set(mesh.position.x,.3,mesh.position.z);if(t<1)requestAnimationFrame(step);else done()};requestAnimationFrame(step)});
     prev=next.clone();if(track)close(tileId)}}finally{mesh.userData.inMotion=false;moving=false}};
  const projectTile=id=>{const t=tiles[id],p=new THREE.Vector3(t.x,0,t.z).project(camera),r=canvas.getBoundingClientRect();return{x:r.left+(p.x+1)*r.width/2,y:r.top+(1-p.y)*r.height/2,visible:p.z>-1&&p.z<1}};
- const stats=()=>({spaces:spaceMeshes.size,buffer:[canvas.width,canvas.height],css:[worldW,worldH],dpr:renderer.getPixelRatio(),selected,mode,playingAssets:true,squareBoard:true,meshyCentre,detailAssets:true,tokens:tokenRoots.length,stagePrefabs:prefabs.filter(Boolean).length,structuresShown:structures.size,suppliedStages,effects:()=>({bursts:bursts.length,shimmer:shimmer.length}),cameraUp:camera.up.toArray(),physicalDevice:false});
+ const stats=()=>({spaces:spaceMeshes.size,buffer:[canvas.width,canvas.height],css:[worldW,worldH],dpr:renderer.getPixelRatio(),selected,mode,playingAssets:true,squareBoard:true,meshyCentre,detailAssets:true,tokens:tokenRoots.length,stagePrefabs:prefabs.filter(Boolean).length,structuresShown:structures.size,suppliedStages,effects:()=>({bursts:bursts.length,shimmer:shimmer.length,hazards:hazards.size,hits:hits.length}),cameraUp:camera.up.toArray(),physicalDevice:false});
  const destroy=()=>{cancelAnimationFrame(raf);canvas.removeEventListener('pointerup',onPointer);removeEventListener('resize',resize);renderer.dispose()};
  return {source,boardRoot,scene,camera,renderer,spaceMeshes,sync,choose,overview,close,move,resize,projectTile,stats,destroy};
 }

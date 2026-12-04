@@ -35,4 +35,9 @@ const fresh=()=>{const s=CC.newMatch({seed:42,players:[{name:'You'},{name:'Bot',
 {const s=fresh();const p=s.players[0];s.own.W01={owner:0,stage:4};assert.equal(CC.canUpgrade(s,'W01',0).ok,false);s.own.W02={owner:0,stage:0};s.own.W03={owner:0,stage:0};assert.ok(CC.canUpgrade(s,'W01',0).ok);ok('Landmark Residence needs the whole colour group')}
 {const s=fresh();s.turn.pid=0;s.pending={kind:'metro',pid:0,tile:'W10',express:false};s.players[0].pos='W10';const c=s.players[0].cash;const r=CC.act(s,0,{type:'express'});assert.ok(r.ok);assert.equal(s.players[0].pos,'E10');assert.equal(s.players[0].cash,c-75);assert.ok(!CC.legal(s,0).some(x=>x.type==='express'));ok('Express Visit: 75 CC to the other Metro, no second Express')}
 {const s=fresh();const f=CC.careerFacts(s,{ownerSeat:0});assert.equal(f.board,'crossroads');assert.equal(f.ruleset,'crossroads-lc-v1');ok('Career facts report Crossroads Capital as its own board')}
+{// Rush hour (4 Dec 2026): paying rent on a whole owned district costs the rival their next roll.
+ let jams=0,missed=0;for(let i=0;i<60;i++){const s=CC.newMatch({seed:i*131+5,length:'standard',players:Array.from({length:3},(_,k)=>({name:'P'+k,ai:true}))});const waiting=new Set();
+  while(!s.over){const pd=CC.pending(s),pid=pd.kind==='trade'?pd.to:pd.pid;const r=CC.act(s,pid,CC.ai(s,pid));assert.ok(r.ok,r.error);
+   for(const e of r.events){if(e.type==='jam'){jams++;waiting.add(e.pid)}if(e.type==='jammed'){assert.ok(waiting.has(e.pid),'only a jammed player misses a roll');waiting.delete(e.pid);missed++}if(e.type==='dice'&&waiting.has(e.pid)&&!(e.dice[0]===0))assert.fail('a jammed player rolled')}}}
+ assert.ok(jams>0&&missed>0&&missed<=jams,JSON.stringify({jams,missed}));ok(`rush hour: ${jams} jams, ${missed} missed rolls, never a jammed roll`)}
 console.log('CROSSROADS RULES '+n+' checks')

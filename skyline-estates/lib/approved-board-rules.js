@@ -61,8 +61,18 @@ function rollSeat(s,spaces){
  addLog(s,`${p.name} rolled ${a}+${b} and landed on ${spaces[p.pos].name}${passes?' · GO +'+cashFormat(salary):''}`);
  resolveLanding(s,spaces,p);if(p.id===0&&p.bankrupt)finish(s,spaces);else s.phase='decide';return s.lastMove;
 }
+const WATER=/Harbor|Harbour|Quay|River/i;
+export function landOn(s,spaces,pid,pos){const p=s.players[pid];p.pos=pos;resolveLanding(s,spaces,p);return p}
 function resolveLanding(s,spaces,p){const t=spaces[p.pos],own=s.properties[p.pos];
- if(own&&own.owner!==p.id){const amount=rent(t,own),paid=transfer(s,p.id,own.owner,amount);addLog(s,`${p.name} paid ${cashFormat(paid)} rent to ${s.players[own.owner].name}`)}
+ if(own&&own.owner!==p.id){let amount=rent(t,own);const ownerName=s.players[own.owner].name;
+  // Board twists (owner decision 4 Dec 2026). Dominion: a Royal Guard gate stands on every street of a district
+  // where the owner holds 3 or more, and adds a 30% royal toll. Empire: owned harbour streets have a whirlpool
+  // that pulls a rival who lands there 3 spaces back after paying.
+  let fx=null;
+  if(s.board==='dominion'){const same=spaces.filter(x=>x.kind==='property'&&x.palette===t.palette&&s.properties[x.id]?.owner===own.owner).length;if(same>=3){amount=roundTo(amount*1.3,100);fx='gate'}}
+  const paid=transfer(s,p.id,own.owner,amount);addLog(s,`${p.name} paid ${cashFormat(paid)} rent to ${ownerName}${fx==='gate'?' (Royal Guard toll +30%)':''}`);
+  if(s.board==='empire'&&WATER.test(t.name)&&!p.bankrupt){const back=(p.pos-3+spaces.length)%spaces.length;p.pos=back;s.selected=back;fx='whirlpool';addLog(s,`${p.name} was pulled 3 spaces back by the ${t.name} whirlpool`)}
+  if(fx){s.fxSeq=(s.fxSeq||0)+1;s.landingFx={seq:s.fxSeq,kind:fx,space:t.id,player:p.id,to:p.pos}}}
  else if(t.kind==='tax'){const amount=Math.min(p.cash,t.price_sc);p.cash-=amount;addLog(s,`${p.name} paid ${cashFormat(amount)} in tax`)}
  else if(t.kind==='chance'||t.kind==='event'||(s.board==='dominion'&&t.kind==='market')){
   const v=roundTo(Math.floor(rand(s)*9-4)*(s.board==='empire'?25000:15000),1000);p.cash=Math.max(0,p.cash+v);s.event=`${t.name}: ${v>=0?'+':''}${cashFormat(v)}`;addLog(s,`${p.name}: ${s.event}`)}

@@ -53,7 +53,13 @@ function askAmount(title,min,max,defaultValue){return new Promise(resolve=>{
  const row=document.createElement('div');row.style='display:flex;gap:8px';for(const [txt,val] of [['Cancel','cancel'],['Confirm','confirm']]){const btn=document.createElement('button');btn.textContent=txt;btn.value=val;btn.style='min-width:100px';row.appendChild(btn)}form.appendChild(row);dialog.appendChild(form);document.body.appendChild(dialog);
  dialog.addEventListener('close',()=>{const val=dialog.returnValue==='confirm'?Number(num.value):null;dialog.remove();resolve(val)},{once:true});dialog.showModal();
  })}
-function redraw(){if(!s||!three)return;three.sync(s);updateCards();detailsTile();
+let hazardSeen=null;
+// A short banner when a board twist hits (Royal Guard toll / whirlpool).
+function hazardBanner(){const f=s.landingFx;if(!f){hazardSeen=0;return}if(hazardSeen===null){hazardSeen=f.seq;return}if(f.seq===hazardSeen)return;hazardSeen=f.seq;
+ const who=f.player===0?'You':s.players[f.player].name.replace(' (CPU)',''),txt=f.kind==='gate'?`🛡️ Royal Guard! ${who} paid a +30% toll`:`🌀 Whirlpool! ${who} pulled back 3 spaces`;
+ let b=document.getElementById('hazardBanner');if(!b){b=document.createElement('div');b.id='hazardBanner';b.setAttribute('role','status');Object.assign(b.style,{position:'fixed',left:'50%',top:'calc(env(safe-area-inset-top,0px) + 56px)',transform:'translateX(-50%)',zIndex:60,padding:'8px 16px',borderRadius:'999px',font:'800 14px system-ui',color:'#fff',pointerEvents:'none',transition:'opacity .4s',boxShadow:'0 6px 20px #0008'});document.body.append(b)}
+ b.textContent=txt;b.style.background=f.kind==='gate'?'linear-gradient(90deg,#8a1020,#c8962a)':'linear-gradient(90deg,#0a4a7a,#1aa3c8)';b.style.opacity='1';clearTimeout(b._t);b._t=setTimeout(()=>b.style.opacity='0',2200)}
+function redraw(){if(!s||!three)return;three.sync(s);try{hazardBanner()}catch(e){}updateCards();detailsTile();
  const box=$('actionbox');box.replaceChildren();const isTurn=s.turn===0&&s.phase!=='over',phase=s.phase,landing=spaces[s.players[0].pos],chosen=spaces[s.selected],owner=s.properties[chosen.id],isLanding=s.selected===landing.id;
  if(s.phase==='over'){box.append(action('again','🏆 View final results','roll',finish,true));return}
  if(phase==='roll')box.append(action('roll','🎲 ROLL DICE','roll',takeRoll,isTurn));
