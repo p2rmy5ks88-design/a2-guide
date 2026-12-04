@@ -34,17 +34,20 @@ const BOARDS=Object.freeze([
    building:'Own a whole colour to build, as on the classic board.',victory:'Richest player after 24 rounds (Quick: 16).',status:'released',design:'index.html'}},
  // Board 3: Crossroads Capital — Landmark Chase (owner decision 21 Nov 2026), between City Ventures and Dominion.
  // It takes over Dominion's old requirements; Dominion now needs Crossroads wins and claimed Landmarks.
- {id:'crossroads',tier:3,name:'Crossroads Capital',difficulty:'Intermediate',strategy:'Landmark Chains',playable:false,ruleset:null,
-  alpha:{ruleset:'crossroads-lc-v1',lengths:['standard','quick'],experimental:['quick'],defaultLength:'standard'},
+ // Board 3: Skyline After Hours (owner decision 4 Dec 2026, replaces Crossroads Capital). The classic board where
+ // each side has one marked pair of neighbouring streets in two colours; own both and a Night Market opens.
+ {id:'crossroads',tier:3,name:'Skyline After Hours',difficulty:'Intermediate',strategy:'Night Markets',playable:false,ruleset:null,
+  alpha:{ruleset:'after-hours-v1',rulesets:['crossroads-lc-v1','after-hours-v1'],lengths:['standard','quick'],experimental:['quick'],defaultLength:'standard'},
   requires:[{kind:'qualifiedWins',board:'circuit',count:2},{kind:'challenges',board:'circuit',tag:'district',count:3}],lengths:[],
-  preview:{headline:'Complete Landmark Chains and build a city legacy.',geometry:'33-space double loop with three shared hubs',movement:'Choose the Riverside or Highland loop at Start',
-   building:'Plot to House 4, then a Landmark Residence with the full colour group.',victory:'Most Legacy Points after 15 turns.',status:'released',design:'crossroads-capital.html'}},
- {id:'dominion',tier:4,name:'Skyline Dominion',difficulty:'Advanced',strategy:'Capital City property trading',playable:false,ruleset:null,
+  preview:{headline:'Own the street next door and open a Night Market.',geometry:'Classic 40-space board with one mixed-colour market pair on each side',movement:'Roll two dice and move clockwise',
+   building:'Own a whole colour to build, as on the classic board.',victory:'Richest player after 24 rounds (Quick: 16).',status:'released',design:'index.html'}},
+ // Board 4: Skyline Tramline (owner decision 4 Dec 2026, replaces Skyline Dominion). The classic board with a working
+ // tram loop and a stop on each side; pay a fare at a stop to ride to the next one.
+ {id:'dominion',tier:4,name:'Skyline Tramline',difficulty:'Advanced',strategy:'Tram rides',playable:false,ruleset:null,
   requires:[{kind:'qualifiedWins',board:'crossroads',count:2},{kind:'challenges',board:'crossroads',tag:'landmark',count:3}],lengths:[],
-  // Approved 48-space Hex Ring replacement; Quick remains experimental.
-  alpha:{ruleset:'skyline-approved-board-v1',lengths:['standard','extended','quick'],experimental:['quick'],defaultLength:'standard'},
-  preview:{headline:'Buy and upgrade royal properties around the Capital City board.',geometry:'48-space classic square board around the Dominion Tower',movement:'Roll two dice and move clockwise with visible 3D tokens',
-   building:'Build Plot, Low-rise, Mid-rise, High-rise and Skyscraper on properties you own.',victory:'Highest cash plus property and upgrade value after 12 / 18 / 24 rounds.',status:'replacement-review',design:'approved-career-board.html?board=dominion'}},
+  alpha:{ruleset:'tramline-v1',rulesets:['skyline-approved-board-v1','tramline-v1'],lengths:['standard','quick'],experimental:['quick'],defaultLength:'standard'},
+  preview:{headline:'Ride the tram to reach the street you want.',geometry:'Classic 40-space board with a tram loop and four stops',movement:'Roll two dice; at a stop, pay a fare to ride to the next one',
+   building:'Own a whole colour to build, as on the classic board.',victory:'Richest player after 24 rounds (Quick: 16).',status:'released',design:'index.html'}},
  {id:'empire',tier:5,name:'Crown Empire',difficulty:'Expert',strategy:'Crown Plaza property trading',playable:false,ruleset:null,
   requires:[{kind:'qualifiedWins',board:'dominion',count:2},{kind:'challenges',board:'dominion',tag:'negotiation',count:1}],lengths:[],
   // Approved 32-space Crown Plaza replacement; Quick remains experimental.
@@ -189,18 +192,26 @@ function gather(w){
  let score=0;try{score=typeof skylineChampionshipScore==='function'&&owner?skylineChampionshipScore(owner).total:(owner?netWorth(owner):0)}catch(e){}
  return{board:G.set.career,matchId:G.masteryId,sim:!!G.sim,fast:!!FAST,online:!!G.online,assisted:!!G.scAssisted,over:!!G.over,ownerHuman:!!owner&&!owner.ai,
   startedAt,endedAt:Date.now(),rounds:G.round,activity,won:!!owner&&owner===w,score,aiOpponents:G.players.filter(p=>p.ai).length,aiLevel:G.set.ai,
-  ...(G.set.career==='circuit'?{ruleset:'city-ventures-v2',length:G.set.careerLength,
-   // District challenge: every colour you own in full at the end of the match.
-   challenges:owner?Object.keys(GROUPS).filter(g=>GROUPS[g].every(i=>G.own[i].o===owner.id)).map(g=>({id:'cv-district-'+g,tag:'district'})):[]}:{})}}
+  ...(CLASSIC_BOARDS[G.set.career]?{ruleset:CLASSIC_BOARDS[G.set.career].ruleset,length:G.set.careerLength,challenges:owner?CLASSIC_BOARDS[G.set.career].challenges(owner):[]}:{})}}
+// Career boards played on the classic board, with their rules version and end-of-match challenges.
+const CLASSIC_BOARDS={
+ // City Ventures — district challenge: every colour you own in full at the end of the match.
+ circuit:{ruleset:'city-ventures-v2',challenges:o=>Object.keys(GROUPS).filter(g=>GROUPS[g].every(i=>G.own[i].o===o.id)).map(g=>({id:'cv-district-'+g,tag:'district'}))},
+ // After Hours — every Night Market you hold open at the end counts as a landmark.
+ crossroads:{ruleset:'after-hours-v1',challenges:o=>{try{return SkylineAfterHours.markets().map((m,k)=>m.owner===o.id?{id:'ah-market-'+k,tag:'landmark'}:null).filter(Boolean)}catch(e){return[]}}},
+ // Tramline — a completed trade is a negotiation; a tram ride is its own challenge.
+ dominion:{ruleset:'tramline-v1',challenges:o=>[...((o.st&&o.st.trades)?[{id:'tl-trade',tag:'negotiation'}]:[]),...((o.tramRides||0)>0?[{id:'tl-ride',tag:'tram'}]:[])]}};
 let last=null,inbox=[];
 // Established board rewards apply to counted matches. Dominion and Empire pay for qualifying wins.
 const BOARD_REWARDS={
  'city-ventures-v1':{x:5,name:'City Ventures',icon:'💹'},
  'city-ventures-v2':{x:5,name:'City Ventures',icon:'💹'},
- 'crossroads-lc-v1':{x:6,name:'Crossroads Capital',icon:'🏛'}
+ 'crossroads-lc-v1':{x:6,name:'Crossroads Capital',icon:'🏛'},
+ 'after-hours-v1':{x:6,name:'Skyline After Hours',icon:'🌙'},
+ 'tramline-v1':{x:7,name:'Skyline Tramline',icon:'🚋'}
 };
 const APPROVED_WIN_REWARDS={
- dominion:{x:7,name:'Skyline Dominion',icon:'🏛️'},
+ dominion:{x:7,name:'Skyline Tramline',icon:'🚋'},
  empire:{x:10,name:'Crown Empire',icon:'👑'}
 };
 let rewardNotes=[];
@@ -229,7 +240,7 @@ if(enabled){
  // The end-of-match code saves the whole profile, so a stale in-memory career record would overwrite a newer saved one.
  // Adopt the saved record first (unless it is from a newer version, which stays exactly as stored), then record.
  const oldEnd=progressGameEnd;progressGameEnd=function(w){let s=null;
-  try{if(G&&G.set&&(G.set.career==='origins'||G.set.career==='circuit')){s=loadStored();if(!s.readOnly)PREF.career=s}}catch(e){s=null}
+  try{if(G&&G.set&&(G.set.career==='origins'||!!CLASSIC_BOARDS[G.set.career])){s=loadStored();if(!s.readOnly)PREF.career=s}}catch(e){s=null}
   const r=oldEnd.apply(this,arguments);
   try{if(s){const f=gather(w);last=C.record(s,f,ctx());if(last.ok)store(s);setTimeout(()=>careerNote(last),2600)}}catch(e){last={ok:false,reason:'error',message:String(e)}}return r};
 }
@@ -253,6 +264,11 @@ function startOrigins(length='standard'){
  startFromSetup($('#pane')||document.body,setup.slots.map((x,i)=>({...x,type:i===0?'human':i<4?'ai':'off',tok:i===0?me.tok:x.tok})),over);return true}
 // City Ventures (Career Board 2, owner decision 3 Dec 2026): the classic board and rules, with every colour's
 // streets scattered over different sides and an electric chain between the ones you own (lib/ventures-scatter.js).
+function startClassicBoard(board,layout,length='standard'){
+ const s=load();if(s.unlocked[board]==null)return false;
+ const rounds=length==='quick'?16:24,me=setup.slots[0];
+ const over={career:board,careerLength:length,layout,ai:setup.ai==='easy'?'normal':setup.ai,mode:'timed',rounds,championship:1};
+ startFromSetup($('#pane')||document.body,setup.slots.map((x,i)=>({...x,type:i===0?'human':i<4?'ai':'off',tok:i===0?me.tok:x.tok})),over);return true}
 function startVentures(length='standard'){
  const s=load();if(s.unlocked.circuit==null)return false;
  const rounds=length==='quick'?16:24,me=setup.slots[0];
@@ -262,23 +278,26 @@ function startVentures(length='standard'){
 // Career screen (owner request 20 Nov 2026): one card per board with its own Play button, then a short length step.
 const LENGTH_CHOICES={
  circuit:[['standard','Standard','24 rounds · counts for unlocks'],['quick','Quick','16 rounds · mastery XP only']],
- crossroads:[['standard','Standard','15 turns · counts for unlocks'],['quick','Quick','9 turns · mastery XP only']],
+ crossroads:[['standard','Standard','24 rounds · counts for unlocks'],['quick','Quick','16 rounds · mastery XP only']],
+ dominion:[['standard','Standard','24 rounds · counts for unlocks'],['quick','Quick','16 rounds · mastery XP only']],
  origins:[['quick','Quick','20 rounds · about 15 min'],['standard','Standard','30 rounds · about 25 min'],['extended','Extended','40 rounds · about 35 min'],['unlimited','Unlimited','Play until one player is left']],
  alpha:[['standard','Standard','Full match · counts for unlocks'],['extended','Extended','Longer match · counts for unlocks'],['quick','Quick','Short practice · mastery XP only']]};
 const winRewardRule=board=>`<br><br><b>Win rewards:</b> A qualifying Standard or Extended Career win pays <b>${APPROVED_WIN_REWARDS[board].x}× the usual win rewards</b> in Skyline Coins and Skyline Cash (SC). Return to Skyline Estates after the match to collect. Quick matches earn Career mastery XP only.`;
-const BOARD_RULES={dominion:`<b>Goal:</b> Finish with the highest combined value of match cash, properties and upgrades. Quick lasts 12 rounds, Standard 18 and Extended 24.<br><br><b>Your turn:</b> Roll two dice and move clockwise around 48 spaces. Passing GO pays 220,000 in match cash. Buy or auction unowned properties, pay rent on rival properties and make trade offers. An owned property starts as a Plot and can be upgraded through Skyscraper. District gateways pay 50,000 in match cash. Tap a tile to inspect it and use Whole Board or Close View to change the camera.<br><br><b>Unlock Crown Empire:</b> Earn two qualifying Dominion wins and complete one negotiation challenge by trading during a counted match.`+winRewardRule('dominion'),
+const BOARD_RULES={dominion:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
+<b>The twist:</b> a tram runs round the inner loop with a stop on each side (the four transit squares). When you land on a stop you may pay a <b>SC 50M fare</b> to ride to the next stop. Before you choose, you see the street you will step off onto, whether it is for sale and any rent due there.<br><br>
+<b>Rules:</b> one ride per turn and no payday for the ride, even past Start. Everything else is the classic board: buy, rent, build and trade.<br><br>
+<b>Rewards:</b> Tramline pays <b>7× the usual match coins and SC</b>. Standard wins count toward unlocking Crown Empire; completing a trade counts as a negotiation.`,
 empire:`<b>Goal:</b> Finish with the highest combined value of match cash, properties and upgrades. Quick lasts 12 rounds, Standard 20 and Extended 28.<br><br><b>Your turn:</b> Roll two dice and move clockwise around 32 spaces. Passing START pays 350,000 in match cash. Buy, auction or trade property, and upgrade owned plots up to a Hotel to increase rent. Taxes and events can change your balance. Civic Review skips your next turn. Tap a tile to inspect it and use Whole Board or Close View to change the camera.`+winRewardRule('empire'),
-crossroads:`<b>Goal:</b> the most Legacy Points after 15 turns (Quick: 9).<br><br>
-<b>Landmark Chains:</b> pursue a three-stage brief; stamps come in order, one per action. A Ribbon Cutting pays +5 Legacy Points and 200 CC (+1 more on the Skybridge) and unveils a landmark in the city.<br><br>
-<b>The double loop:</b> at Start choose the Riverside or Highland loop. Both meet at the Skybridge Bonus, the Grand Exchange and Start / Payday (200 CC).<br><br>
-<b>Every landing matters:</b> acquire, reserve or auction; Open House or upgrade your own; Scout or deal after paying rent; Metro Express; City Moments; tax and fees can buy Legacy Points. Each chapter has a public City Headline worth bonus points.<br><br>
-<b>Score:</b> Legacy Points + 2 per colour group + 1 per House 3+ building + 1 per 500 CC net worth.<br><br>
-<b>Rewards:</b> Crossroads Capital pays <b>6× the usual match coins and SC</b>. Standard wins and claimed Landmarks unlock Skyline Dominion.`,circuit:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
+crossroads:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
+<b>The twist:</b> each side of the board has one marked pair of neighbouring streets in two different colours. Own both and a <b>🌙 Night Market</b> opens behind them: awnings unfold and string lights switch on.<br><br>
+<b>Night Market bonus:</b> the first time each round a rival pays rent at one of your markets, the city pays you a bonus of <b>15% of that rent</b>. The rival pays normal rent. One bonus per owner per round.<br><br>
+<b>Rules:</b> roll, move, buy, rent, build and trade as on the classic board.<br><br>
+<b>Rewards:</b> After Hours pays <b>6× the usual match coins and SC</b>. Standard wins count toward unlocking Skyline Tramline; every market you hold at the end counts as a landmark.`,circuit:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
 <b>The twist:</b> this is the classic board, but the three streets of each colour are split over different sides of the board, always with other streets between them. You have to travel the whole board to finish a colour.<br><br>
 <b>⚡ Chain:</b> own two streets of one colour and both become charged: lightning crackles on them and they take <b>+25% rent</b>, and a rival who lands there gets zapped. Own the whole colour and it works as on the classic board: double rent, you can build, and the lightning strikes harder.<br><br>
 <b>Rules:</b> roll, move, buy or auction, pay rent, build and trade as on the classic board.<br><br>
 <b>Rewards:</b> City Ventures pays <b>5× the usual match coins and SC</b>. Standard wins count toward unlocking Crossroads Capital; owning a whole colour at the end completes a district challenge.`};
-const BOARD_ICON={origins:'🏙️',circuit:'💹',crossroads:'🌉',dominion:'🏛️',empire:'👑'};
+const BOARD_ICON={origins:'🏙️',circuit:'💹',crossroads:'🌙',dominion:'🚋',empire:'👑'};
 function boardCard(b){
  const play=b.status==='playable',done=b.mastery||{};
  const body=play?`<div class="crc-stats"><b>${done.qualifiedWins||0}</b> wins · <b>${done.matches||0}</b> played · Lv <b>${done.level||0}</b></div>`
@@ -299,9 +318,11 @@ async function open(){
  if(len==='back')return open();
  if(len==='rules'){await modal({cls:'wide career-rules',html:`<div class="mh">${BOARD_ICON[bid]||''} ${esc(b.name)} — How to play</div><div class="mtxt" style="text-align:left;font-size:14px;line-height:1.45">${BOARD_RULES[bid]}</div>`,btns:[{k:'x',label:'Got it',primary:true}]});return open()}
  if(!len)return;
- const page={crossroads:'./crossroads-capital.html',dominion:'./approved-career-board.html?board=dominion',empire:'./approved-career-board.html?board=empire'};
+ const page={empire:'./approved-career-board.html?board=empire'};
  if(page[bid]){const u=new URL(page[bid],location.href);u.searchParams.set('career','1');u.searchParams.set('length',len);u.searchParams.set('autostart','1');location.href=u.href;}
  else if(bid==='circuit')startVentures(len);
+ else if(bid==='crossroads')startClassicBoard('crossroads','afterhours',len);
+ else if(bid==='dominion')startClassicBoard('dominion','tramline',len);
  else startOrigins(len);
 }
 // Career Board 1 (owner decisions 19–20 Nov 2026): Career Origins matches are shown on the approved Origins 3D board.

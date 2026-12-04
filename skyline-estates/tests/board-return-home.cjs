@@ -16,7 +16,7 @@ async function home(page,label){
  await new Promise(r=>server.listen(0,'127.0.0.1',r));base=`http://127.0.0.1:${server.address().port}/skyline-estates/`;
  const br=await (engine==='webkit'?webkit:chromium).launch({executablePath:engine==='chromium'?process.env.CHROME_PATH||undefined:undefined,args:engine==='chromium'?['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']:[]});
  try{
-  for(const [label,file] of [['city-ventures','city-ventures.html'],['crossroads','crossroads-capital.html']]){
+  for(const [label,file] of [['city-ventures','city-ventures.html']]){
    const ctx=await br.newContext({viewport:{width:956,height:440}});const page=await ctx.newPage();const errs=[];page.on('pageerror',e=>errs.push(String(e)));page.on('dialog',d=>d.accept());
    // Seed a welcomed profile so the main page lands on home (welcome-back would only show after 4h anyway).
    await page.goto(base+'index.html');await page.waitForTimeout(3500);
@@ -30,7 +30,7 @@ async function home(page,label){
    await page.waitForSelector('#results',{state:'visible',timeout:20000});ok(true,label+': match ended, results shown');
    await page.click('#resHome');const ms=await home(page,label);console.log('  home in '+ms+' ms');
    ok(!errs.length,label+': no page errors '+errs.join('|'));await ctx.close()}
-  for(const board of ['dominion','empire']){
+  for(const board of ['empire']){
    const ctx=await br.newContext({viewport:{width:956,height:440}});const page=await ctx.newPage();const errs=[];page.on('pageerror',e=>errs.push(String(e)));page.on('dialog',d=>d.accept());
    await page.goto(base+'approved-career-board.html?board='+board+'&career=1&length=quick');await page.waitForSelector('#start',{state:'visible',timeout:20000});await page.click('#start');
    await page.waitForTimeout(1500);

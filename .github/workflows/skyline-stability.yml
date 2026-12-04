@@ -72,6 +72,7 @@ jobs:
           t 'node skyline-estates/tests/physics-dice-browser.cjs'
           t 'node skyline-estates/tests/learn-fm-browser.cjs'
           t 'node skyline-estates/tests/ventures-scatter-browser.cjs'
+          t 'node skyline-estates/tests/afterhours-tramline-browser.cjs'
           t 'node skyline-estates/tests/testflight-hotfix-browser.cjs'
           t 'node skyline-estates/tests/portfolio-integrated-browser.cjs'
           t 'node skyline-estates/tests/gameplay-ux-browser.cjs'
@@ -101,7 +102,6 @@ jobs:
           t 'node skyline-estates/tests/harbour-ring-browser.cjs'
           t 'node skyline-estates/tests/city-ventures-career.cjs'
           t 'node skyline-estates/tests/city-ventures-rules.cjs'
-          t 'node skyline-estates/tests/crossroads-rules.cjs'
           t 'node skyline-estates/tests/tutorial-v2-browser.cjs'
           t 'node skyline-estates/tests/living-board-render-scale.cjs'
           t 'node skyline-estates/tests/living-board-look-browser.cjs'
@@ -332,10 +332,6 @@ jobs:
         if: (matrix.engine != 'webkit' || steps.wk.outcome == 'success')
         timeout-minutes: 15
         run: node skyline-estates/tests/city-ventures-browser.cjs
-      - name: "Visual: crossroads-browser"
-        if: (matrix.engine != 'webkit' || steps.wk.outcome == 'success')
-        timeout-minutes: 15
-        run: node skyline-estates/tests/crossroads-browser.cjs
       - name: "Visual: board-return-home"
         if: (matrix.engine != 'webkit' || steps.wk.outcome == 'success')
         timeout-minutes: 10

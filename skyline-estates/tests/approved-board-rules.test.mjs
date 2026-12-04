@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import * as R from '../lib/approved-board-rules.js';
-for(const [board,spaces] of [['dominion',48],['empire',32]]){
+for(const [board,spaces] of [['empire',32]]){
  const raw=JSON.parse(fs.readFileSync(new URL(`../assets/approved-replacements/${board}/board_data.json`,import.meta.url),'utf8'));
  const tiles=R.preserveRules(raw,board);
  assert.equal(tiles.length,spaces);assert.equal(tiles[0].kind,'start');
@@ -32,7 +32,7 @@ console.log('All approved board rules tests passed.');
 
 // Approval gate: real property rent, salary, auctions, trades, Career receipts
 // and strict rejection of incompatible old 61-node/44-space saved games.
-for (const board of ['dominion','empire']) {
+for (const board of ['empire']) {
  const raw=JSON.parse(fs.readFileSync(new URL('../assets/approved-replacements/'+board+'/board_data.json',import.meta.url),'utf8'));
  const spaces=R.preserveRules(raw,board),N=spaces.length,seed=board==='dominion'?1:11,propertyId=board==='dominion'?2:3;
  const rentState=R.createMatch(board,raw,{seed,length:'standard'}),property=spaces[propertyId];
@@ -87,15 +87,10 @@ for (const board of ['dominion','empire']) {
 }
 
 // Board twists (4 Dec 2026): Dominion Royal Guard toll, Empire whirlpool.
-for(const board of ['dominion','empire']){
+for(const board of ['empire']){
  const raw=JSON.parse(fs.readFileSync(new URL(`../assets/approved-replacements/${board}/board_data.json`,import.meta.url),'utf8'));
  const tiles=R.preserveRules(raw,board),s=R.createMatch(board,raw,{seed:7,length:'quick'});
- if(board==='dominion'){const gold=tiles.filter(t=>t.kind==='property'&&t.palette==='gold');
-  gold.slice(0,2).forEach(t=>s.properties[t.id]={owner:1,stage:0});let c0=s.players[0].cash;R.landOn(s,tiles,0,gold[0].id);const plain=c0-s.players[0].cash;
-  assert.equal(plain,R.rent(gold[0],s.properties[gold[0].id]));
-  s.properties[gold[2].id]={owner:1,stage:0};c0=s.players[0].cash;R.landOn(s,tiles,0,gold[0].id);assert.equal(c0-s.players[0].cash,Math.round(plain*1.3/100)*100);assert.equal(s.landingFx.kind,'gate');
-  console.log('dominion PASS Royal Guard toll +30% with 3 of a district')}
- else{const water=tiles.find(t=>t.kind==='property'&&/Harbor/.test(t.name));s.properties[water.id]={owner:2,stage:0};const c0=s.players[0].cash;R.landOn(s,tiles,0,water.id);
+ {const water=tiles.find(t=>t.kind==='property'&&/Harbor/.test(t.name));s.properties[water.id]={owner:2,stage:0};const c0=s.players[0].cash;R.landOn(s,tiles,0,water.id);
   assert.equal(c0-s.players[0].cash,R.rent(water,s.properties[water.id]));assert.equal(s.players[0].pos,(water.id-3+tiles.length)%tiles.length);assert.equal(s.landingFx.kind,'whirlpool');
   const dry=tiles.find(t=>t.kind==='property'&&!/Harbor|Harbour|Quay|River/i.test(t.name));s.properties[dry.id]={owner:2,stage:0};R.landOn(s,tiles,0,dry.id);assert.equal(s.players[0].pos,dry.id);
   console.log('empire PASS whirlpool pulls a rival back 3 spaces on owned harbour streets only')}

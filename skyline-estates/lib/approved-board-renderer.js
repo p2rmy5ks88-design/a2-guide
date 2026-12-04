@@ -143,7 +143,6 @@ export async function createBoard({canvas,source,board,base,onSelect=()=>{},qual
  rim.position.set(13,10,-16);scene.add(rim);
  const loader=new GLTFLoader();const url=x=>base.replace(/\/$/,'')+'/'+x;
  const load=x=>new Promise((resolve,reject)=>loader.load(url(x),g=>resolve(g.scene),undefined,reject));
- if(board==='dominion'&&quality!=='low')scene.add(createWaterfrontDistrict());
  const boardRoot=await load('board_core.glb');scene.add(boardRoot);
  boardRoot.traverse(mesh=>{if(mesh.isMesh)mesh.receiveShadow=true});
  // Keep tile textures readable and bright while environment retains real lighting.

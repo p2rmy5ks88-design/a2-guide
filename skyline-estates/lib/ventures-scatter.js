@@ -16,23 +16,28 @@ if(typeof SQ==='undefined'||typeof PROP_IDX==='undefined'||window.SkylineVenture
 // sides, so no two streets of one colour are ever next to each other.
 const SIDES=[[1,2,4,7,8,9],[11,13,15,17,18],[21,22,24,27,28,29],[31,33,34,38,39]];
 const PLAN=[['brown','sky','red','yellow','green','navy'],['brown','pink','orange','red','yellow'],['brown','sky','pink','yellow','green','navy'],['sky','pink','orange','red','green']];
+// Skyline After Hours (Career Board 3, owner decision 4 Dec 2026): each side keeps its colours together except
+// for one marked pair of neighbouring streets in two different colours — the Night Market pair
+// (8–9, 17–18, 28–29, 38–39). See lib/after-hours.js.
+const PLAN_AH=[['brown','brown','sky','sky','brown','sky'],['pink','pink','orange','pink','orange'],['red','red','yellow','yellow','red','yellow'],['green','green','navy','green','navy']];
 const ORIG=PROP_IDX.map((i,j)=>({i,j,g:SQ[i].g,p:SQ[i].p,h:SQ[i].h,r:SQ[i].r.slice()}));
-const MAP={};{const left={};ORIG.forEach(o=>{(left[o.g]=left[o.g]||[]).push(o)});SIDES.forEach((slots,s)=>slots.forEach((i,k)=>{MAP[i]=left[PLAN[s][k]].shift()}));
- if(Object.keys(MAP).length!==PROP_IDX.length||Object.values(left).some(a=>a.length))throw Error('ventures scatter plan does not cover every street');}
-let active=false;
+function buildMap(plan){const M={},left={};ORIG.forEach(o=>{(left[o.g]=left[o.g]||[]).push(o)});SIDES.forEach((slots,s)=>slots.forEach((i,k)=>{M[i]=left[plan[s][k]].shift()}));
+ if(Object.keys(M).length!==PROP_IDX.length||Object.values(left).some(a=>a.length))throw Error('layout plan does not cover every street');return M}
+const MAPS={scatter:buildMap(PLAN),afterhours:buildMap(PLAN_AH)},MAP=MAPS.scatter;
+let active=false,current='';
 function rebuildGroups(){for(const k of Object.keys(GROUPS))delete GROUPS[k];SQ.forEach((s,i)=>{if(s.g)(GROUPS[s.g]=GROUPS[s.g]||[]).push(i)})}
-function names(){if(typeof CITY==='undefined'||!CITY||!CITY.props)return;PROP_IDX.forEach((i,j)=>{const src=active?MAP[i].j:j;SQ[i].n=CITY.props[src][0];SQ[i].lm=CITY.props[src][1]})}
-function apply(layout){const want=layout==='scatter';if(want===active)return false;active=want;
- PROP_IDX.forEach(i=>{const o=active?MAP[i]:ORIG.find(x=>x.i===i);SQ[i].g=o.g;SQ[i].p=o.p;SQ[i].h=o.h;SQ[i].r=o.r.slice()});
+function names(){if(typeof CITY==='undefined'||!CITY||!CITY.props)return;PROP_IDX.forEach((i,j)=>{const src=current?MAPS[current][i].j:j;SQ[i].n=CITY.props[src][0];SQ[i].lm=CITY.props[src][1]})}
+function apply(layout){const want=MAPS[layout]?layout:'';if(want===current)return false;current=want;active=want==='scatter';
+ PROP_IDX.forEach(i=>{const o=want?MAPS[want][i]:ORIG.find(x=>x.i===i);SQ[i].g=o.g;SQ[i].p=o.p;SQ[i].h=o.h;SQ[i].r=o.r.slice()});
  rebuildGroups();names();try{if(typeof S3!=='undefined'&&S3)S3.boardDrawnFor=null}catch(e){}try{if(!active&&cv)cv.hidden=true}catch(e){}return true}
 const on=()=>active&&typeof G!=='undefined'&&!!G&&G.set&&G.set.layout==='scatter';
-if(typeof applyCity==='function'){const _a=applyCity;applyCity=function(){const r=_a.apply(this,arguments);if(active)names();return r}}
+if(typeof applyCity==='function'){const _a=applyCity;applyCity=function(){const r=_a.apply(this,arguments);if(current)names();return r}}
 // New matches: lay out the board first, and strip the per-square estate extras the classic seat carries.
 if(typeof newGame==='function'){const _n=newGame;newGame=function(cfg){const lay=cfg&&cfg.set&&cfg.set.layout;apply(lay);
- if(lay==='scatter'&&cfg&&Array.isArray(cfg.players))cfg.players.forEach(p=>{p.estate={};p.ep={}});return _n.apply(this,arguments)}}
+ if(MAPS[lay]&&cfg&&Array.isArray(cfg.players))cfg.players.forEach(p=>{p.estate={};p.ep={}});return _n.apply(this,arguments)}}
 // Resumed matches carry the layout in G.set.
 if(typeof startWith==='function'){const _s=startWith;startWith=function(g){apply(g&&g.set&&g.set.layout);return _s.apply(this,arguments)}}
-if(typeof collectEstate==='function'){const _c=collectEstate;collectEstate=function(){if(on())return;return _c.apply(this,arguments)}}
+if(typeof collectEstate==='function'){const _c=collectEstate;collectEstate=function(){if(current&&G&&G.set&&MAPS[G.set.layout])return;return _c.apply(this,arguments)}}
 
 /* ---------- the electric charge ---------- */
 // Streets in a chain (the owner holds 2 or 3 of the colour) are charged: lightning crawls over the tile and
@@ -89,5 +94,5 @@ if(typeof pay==='function'){const _pay=pay;pay=async function(p,amt,to,kind){
   try{if(typeof figG==='function')figG(p.id,'sulk',1.6)}catch(e){}setTimeout(()=>{try{const q=tokenScreen(p.id);if(!q)return;const d=document.createElement('div');d.className='vsZap';d.textContent=c.full?'⚡ Zapped!':'⚡ Zapped! +25% rent';Object.assign(d.style,{position:'fixed',left:q[0]+'px',top:(q[1]-30)+'px',transform:'translate(-50%,-50%)',font:'800 15px system-ui',color:'#fff',padding:'4px 10px',borderRadius:'12px',background:'#141c33e6',border:'1.5px solid '+(GC[c.g]||'#9fe0ff'),boxShadow:'0 0 14px '+(GC[c.g]||'#9fe0ff'),zIndex:30,pointerEvents:'none',transition:'transform .9s ease-out, opacity .9s ease-in'});document.body.append(d);requestAnimationFrame(()=>{d.style.transform='translate(-50%,-160%)';d.style.opacity='0'});setTimeout(()=>d.remove(),1000)}catch(e){}},60);}}}catch(e){}
  return _pay.apply(this,arguments)}}
 raf=requestAnimationFrame(draw);
-window.SkylineVenturesScatter=Object.freeze({apply,chargedPartial,CHARGE_BONUS,active:()=>active,charged,zaps:()=>zaps.length,map:()=>Object.fromEntries(Object.entries(MAP).map(([i,o])=>[i,{g:o.g,from:o.i}])),links,sides:SIDES});
+window.SkylineVenturesScatter=Object.freeze({apply,layout:()=>current,mapFor:k=>MAPS[k]&&Object.fromEntries(Object.entries(MAPS[k]).map(([i,o])=>[i,o.g])),chargedPartial,CHARGE_BONUS,active:()=>active,charged,zaps:()=>zaps.length,map:()=>Object.fromEntries(Object.entries(MAP).map(([i,o])=>[i,{g:o.g,from:o.i}])),links,sides:SIDES});
 })();

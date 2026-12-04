@@ -163,7 +163,7 @@ const _homeTab=homeTab;homeTab=function(k){if(k!=='portfolio'||setup.tab!=='port
 /* ---------- match hooks (client only; rules live in game.html) ---------- */
 // Mastery: every finished, tracked match where you end owning a street counts once (same receipt as token mastery).
 if(typeof grantTokenMastery==='function'){const _g=grantTokenMastery;grantTokenMastery=function(g){const out=_g.apply(this,arguments);
- try{if(out&&g&&g.over&&!g.sim&&g.set?.layout!=='scatter'){const me=g.players.find(p=>!p.ai&&(!g.online||p.uid===NET.me)),c=CITY_DATA[g.set?.city]?g.set.city:'skyline';if(me){PREF.estateMastery=PREF.estateMastery||{};const m=PREF.estateMastery[c]=PREF.estateMastery[c]||{};g.own.forEach((o,i)=>{if(o.o===me.id&&SQ[i].t==='prop')m[i]=Math.min(9999,(m[i]|0)+1)});savePref()}}}catch(e){}
+ try{if(out&&g&&g.over&&!g.sim&&!['scatter','afterhours'].includes(g.set?.layout)){const me=g.players.find(p=>!p.ai&&(!g.online||p.uid===NET.me)),c=CITY_DATA[g.set?.city]?g.set.city:'skyline';if(me){PREF.estateMastery=PREF.estateMastery||{};const m=PREF.estateMastery[c]=PREF.estateMastery[c]||{};g.own.forEach((o,i)=>{if(o.o===me.id&&SQ[i].t==='prop')m[i]=Math.min(9999,(m[i]|0)+1)});savePref()}}}catch(e){}
  return out}}
 // Rent receipt, earnings ledger and weekly challenge: offline/local matches where you collect rent.
 {const _pay=pay;pay=async function(p,amt,to,kind){
