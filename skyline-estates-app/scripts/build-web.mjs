@@ -22,10 +22,10 @@ fs.copyFileSync(path.join(src,'home-redesign.js'),path.join(www,'home-redesign.j
 // realistic riders: three.js modules, character models, animations and portraits
 for(const d of ['lib','photos','art','items','avatars','living','coach'].filter(d=>fs.existsSync(path.join(src,d))))fs.cpSync(path.join(src,d),path.join(www,d),{recursive:true});
 // Include the approved new 3D replacements. Old prototype board renderers and their 100MB+ GLBs are retired.
-for(const f of ['approved-career-board.html','empire-production-lab.html',
+for(const f of [
  'origins-career.html','origins-production-adapter.js','origins-production.css','origins-production-renderer.js',
- 'city-forge.html','city-ventures.html','city-ventures-renderer.js'])fs.copyFileSync(path.join(src,f),path.join(www,f));
-for(const d of ['presentation','assets/approved-v5','assets/approved-replacements','assets/city-ventures','assets/meshy'])fs.cpSync(path.join(src,d),path.join(www,d),{recursive:true});
+ 'city-forge.html'])fs.copyFileSync(path.join(src,f),path.join(www,f));
+for(const d of ['presentation','assets/approved-v5','assets/meshy'])fs.cpSync(path.join(src,d),path.join(www,d),{recursive:true});
 // Feature UI only: retain the native board/camera and account/purchase bridges.
 fs.mkdirSync(path.join(www,'web'),{recursive:true});
 for(const f of ['skyline-showcase.js','skyline-showcase.css','challenges.js','challenges.css','social.js','social.css','verified.js','verified-config.js'])fs.copyFileSync(path.join(src,'web',f),path.join(www,'web',f));

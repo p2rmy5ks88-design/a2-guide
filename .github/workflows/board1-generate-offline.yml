@@ -4,8 +4,6 @@ on:
     paths:
       - 'skyline-estates/lib/career.js'
       - 'skyline-estates/build.py'
-      - 'skyline-estates/city-ventures.html'
-      - 'skyline-estates/city-ventures-renderer.js'
       - '.github/workflows/board1-generate-offline.yml'
   workflow_dispatch:
 permissions:
@@ -24,7 +22,7 @@ jobs:
           import json,pathlib,re
           p=pathlib.Path('skyline-estates/offline-assets.js').read_text()
           payload=json.loads(p.split('=',1)[1].strip().rstrip(';'))
-          required=['./city-ventures.html','./city-ventures-renderer.js','./lib/city-ventures-rules.js','./lib/career.js']
+          required=['./lib/career.js','./lib/ventures-scatter.js','./lib/after-hours.js','./lib/tramline.js','./lib/apex.js']
           assert all(k in payload['files'] for k in required)
           print('BOARD1_EXPECTED_OFFLINE_VERSION='+payload['version'])
           PY

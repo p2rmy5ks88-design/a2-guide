@@ -141,12 +141,14 @@ const CAREER_RULES=[
   ['Before you ride','The game shows the street you will step off onto, whether it is for sale and any rent due there. One ride per turn, no payday for the ride.'],
   ['Rules','Buy, rent, build and trade as on the classic board.'],
   ['Rewards','A qualifying Standard win pays 7× the usual match coins and SC.'],
-  ['Unlock next','2 qualifying Tramline wins and one completed trade in a counted match open Crown Empire.']]],
- ['empire','Crown Empire','Board 5 · Expert · 32-space Crown Plaza',[
-  ['Goal','The highest combined value of match cash, properties and upgrades. Quick 12 rounds, Standard 20, Extended 28.'],
-  ['Your turn','Roll two dice and move clockwise. Passing START pays 350,000 in match cash. Buy, auction or trade property.'],
-  ['Building','Upgrade owned plots up to a Hotel for higher rent. Taxes and events can change your balance; Civic Review skips your next turn.'],
-  ['Rewards','A qualifying Standard or Extended win pays 10× the usual win rewards in coins and SC.']]]];
+  ['Unlock next','2 qualifying Tramline wins and one completed trade in a counted match open Skyline Apex.']]],
+ ['empire','Skyline Apex','Board 5 · Expert · build the Grand Apex',[
+  ['Goal','Be the richest player after 24 rounds (Quick: 16), or the last one standing. Apex payouts count.'],
+  ['Civic Works','The two tax squares are Civic Works. Landing there opens a sealed auction for the next stage of the Grand Apex: Podium, Tower, Crown.'],
+  ['Who can bid','You need streets on at least two sides of the board, and you can hold only one stage.'],
+  ['Payout','Pay your bid now. At the end, if you are still solvent, you get your bid back plus a bonus: Podium +SC 150M, Tower +SC 250M, Crown +SC 400M.'],
+  ['Crown bonuses','When the Crown seats, every stage holder gets SC 25M. Then the Apex shadow moves round the board each round: rent paid on a shaded street gives the Crown holder an extra 10%.'],
+  ['Rewards','A qualifying Standard win pays 10× the usual match coins and SC.']]]];
 function careerRows(id){const r=CAREER_RULES.find(x=>x[0]===id)||CAREER_RULES[0];let rows=r[3];
   try{const st=window.SkylineCareer&&SkylineCareer.state();const i=CAREER_RULES.indexOf(r),next=st&&CAREER_RULES[i+1]&&st.find(b=>b.id===CAREER_RULES[i+1][0]);
     if(next){const prog=next.unlocked?'Unlocked.':'Your progress: '+next.requirements.map(q=>`${q.label} ${Math.min(q.have,q.need)}/${q.need}`).join(' · ');rows=rows.map(x=>x[0]==='Unlock next'?[x[0],x[1]+' '+prog]:x)}}catch(e){}
