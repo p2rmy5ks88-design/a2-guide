@@ -6,8 +6,6 @@ on:
     paths:
       - 'skyline-estates/city-ventures-renderer.js'
       - 'skyline-estates/city-ventures.html'
-      - 'skyline-estates/crossroads-renderer.js'
-      - 'skyline-estates/crossroads-capital.html'
       - '.github/workflows/career-offline-manifest-refresh.yml'
 permissions:
   contents: write

@@ -2,7 +2,7 @@
 'use strict';
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {chromium,webkit}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
-const browserName=process.env.VISUAL_ENGINE||'chromium',board=process.env.BOARD||'dominion';
+const browserName=process.env.VISUAL_ENGINE||'chromium',board=process.env.BOARD||'empire';
 const expected=board==='dominion'?48:32,seed=board==='dominion'?1:11;
 const origin=process.env.VISUAL_ORIGIN||'http://127.0.0.1:8790/';
 const output=process.env.OUTPUT_DIR||path.resolve(__dirname,'../test-results/approved-'+board+'-'+browserName);

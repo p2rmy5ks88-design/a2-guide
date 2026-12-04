@@ -4,21 +4,22 @@
 import {createBoard} from './square-board-renderer.js';
 import * as R from './approved-board-rules.js';
 const $=id=>document.getElementById(id),Q=new URLSearchParams(location.search);
-const board=Q.get('board')==='empire'?'empire':'dominion';
+// Only Crown Empire uses this page now; the old Skyline Dominion board was removed (owner decision 4 Dec 2026).
+const board='empire';
 const base='./assets/approved-replacements/'+board,saveKey='skylineApprovedReplacement:'+board+':v1';
-const career=Q.get('career')==='1',name=board==='dominion'?'SKYLINE DOMINION':'CROWN EMPIRE';
-const tag=board==='dominion'?'THE CAPITAL CITY BOARD':'THE ROYAL CITY BOARD';
-const about=board==='dominion'?'Six royal districts around the central Dominion Tower. Roll, own, upgrade and trade.':'Gold-framed royal estates around Crown Plaza. Buy, build, collect rent and rule the empire.';
+const career=Q.get('career')==='1',name='CROWN EMPIRE';
+const tag='THE ROYAL CITY BOARD';
+const about='Gold-framed royal estates around Crown Plaza. Buy, build, collect rent and rule the empire.';
 const seatColors=['#f2c457','#43a4ff','#53d884','#c16ef5'],emblems=['🦁','🦅','🐎','⛵'];
 let source=null,spaces=null,s=null,three=null,busy=false,noticeTimer=null,boardUI=null;
 let fast=(()=>{try{return localStorage.getItem('skylineBoardFast')==='1'}catch{return false}})();
 window.__boardSetSpeed=f=>{fast=!!f};
 const stepMs=you=>Q.get('speed')==='instant'?30:(you?(fast?55:115):(fast?20:45));
 $('gameName').firstChild.textContent=name;$('setupTitle').textContent=name;$('subtitle').textContent=tag;$('description').textContent=about;
-$('setupDesc').textContent='Buy streets, build towers and out-earn your rivals on this '+(board==='dominion'?'hexagonal 48-space':'crown-shaped 32-space')+' board.';
-$('menuSub').textContent=(board==='dominion'?'Skyline Dominion':'Crown Empire')+' — '+tag.toLowerCase().replace(/^./,c=>c.toUpperCase());
-$('rulesLead').textContent=`Have the highest total value when the last round ends (Quick ${board==='dominion'?12:12}, Standard ${board==='dominion'?18:20}, Extended ${board==='dominion'?24:28} rounds).`;
-$('rulesRewards').textContent=board==='dominion'?'A Career win on Standard or Extended pays 7× the usual win coins and Skyline Cash when you return to Skyline Estates, and counts toward unlocking Crown Empire. Quick matches earn Career mastery XP only.':'A Career win on Standard or Extended pays 10× the usual win coins and Skyline Cash when you return to Skyline Estates. Quick matches earn Career mastery XP only. Crown Empire is the last Career board.';
+$('setupDesc').textContent='Buy streets, build towers and out-earn your rivals on this '+('crown-shaped 32-space')+' board.';
+$('menuSub').textContent=('Crown Empire')+' — '+tag.toLowerCase().replace(/^./,c=>c.toUpperCase());
+$('rulesLead').textContent=`Have the highest total value when the last round ends (Quick ${12}, Standard ${20}, Extended ${28} rounds).`;
+$('rulesRewards').textContent='A Career win on Standard or Extended pays 10× the usual win coins and Skyline Cash when you return to Skyline Estates. Quick matches earn Career mastery XP only. Crown Empire is the last Career board.';
 if(['quick','standard','extended'].includes(Q.get('length')))$('length').value=Q.get('length');
 const tokenCount=x=>x?.length||0;
 const money=R.cashFormat;
@@ -96,7 +97,7 @@ async function takeEnd(){if(busy||s.phase!=='decide')return;busy=true;
  }finally{busy=false;if(s.phase!=='over')redraw()}}
 function finish(){if(!s)return;const results=R.score(s,spaces),champ=s.players[s.winner],me=s.players[0],place=results.findIndex(p=>p.id===0)+1,won=s.winner===0,full=s.endReason==='highest-value';
  const st=me.stats||{},owned=Object.values(s.properties).filter(p=>p.owner===0),levels=owned.reduce((n,p)=>n+(p.stage||0),0);
- const mult=board==='dominion'?7:10,next=board==='dominion'?'Crown Empire':null;
+ const mult=10,next=null;
  const careerLine=s.length==='quick'&&career&&full?'Quick matches earn Career mastery XP only; win a Standard or Extended match for progress.':!career?'Play this board from Career to count wins toward your Career progress.':!full?'Early finishes do not count for Career.':won?(next?`This win counts toward unlocking ${next}. Your Career updates when you return to Skyline Estates.`:'This win counts toward Crown Empire mastery. Your Career updates when you return to Skyline Estates.'):`Only wins count for Career. Win a Standard match here${next?' to work toward '+next:''}.`;
  SkylineFeel.play(won?'win':'tap');
  const box=$('finish');box.innerHTML=`<div class="box"><h2>${won?'🏆 You win!':`🏆 ${champ.name.replace(' (CPU)','')} wins`}</h2><p>${full?`You finished ${['','1st','2nd','3rd','4th'][place]} of ${results.length} with ${money(R.worth(s,spaces,0))} total value.`:'Match ended early. Final standings:'}</p>

@@ -12,12 +12,11 @@ const STRUCTURES=['stage_0_plot.glb','stage_1_lowrise.glb','stage_2_midrise.glb'
 const PALETTE={gold:'#f2c14a',purple:'#9b5de5',blue:'#3a86ff',red:'#e63946',green:'#2a9d58',cream:'#e9dcb8',pink:'#f15bb5',orange:'#f4a259',rose:'#e0607e',teal:'#1aa0a0',brown:'#8a5a32',navy:'#1d3557'};
 // Classic board colours, plus each board's own centre theme.
 const THEME={
- dominion:{lawn:'#5f9e4a',quay:'#d6c7a3',walk:'#e8dcbf',royal:'#f2c14a',title:'SKYLINE',sub:'DOMINION',tag:'THE CAPITAL CITY BOARD',cell:'#f3e7c6',line:'#8a7a55',ink:'#1b150c',frame:'#1d3557',trim:'#c9a24a',park:'#86cc5c',park2:'#6dbb4a',plaza:'#e9e2cf',water:'#3db2df',accent:'#1d3557',sea:'#2aa3d6',island:'#ecd49b'},
  empire:{lawn:'#6aa452',quay:'#e2cfa0',walk:'#efe1c2',royal:'#ffd36b',title:'CROWN',sub:'EMPIRE',tag:'THE ROYAL CITY BOARD',cell:'#f3e7c6',line:'#8a7a55',ink:'#1b150c',frame:'#6b1d2a',trim:'#d4ab3c',park:'#7cc46a',park2:'#5fae55',plaza:'#efe4cc',water:'#4fb3e6',accent:'#6b1d2a',sea:'#2a8fc0',island:'#e8d29a'}};
 const ICON={start:'➜',gate:'🏛',market:'📈',tax:'💰',chance:'❔',palace:'👑',transit:'🚆',utility:'💧',garden:'🌳',event:'⭐',jail:'🔒',parking:'🅿',civic:'🏛'};
 const money=n=>!n?'':n>=1e6?'SC '+(Math.round(n/1e5)/10)+'M':'SC '+Math.round(n/1000)+'K';
 export async function createBoard({canvas,board,source,base,quality='high',onSelect=()=>{}}){
- const T=THEME[board]||THEME.dominion,N=source.spaces.length,n=N/4;
+ const T=THEME[board]||THEME.empire,N=source.spaces.length,n=N/4;
  if(!Number.isInteger(n))throw Error('Square board needs a space count divisible by 4');
  const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false,powerPreference:'high-performance'});
  renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.92;renderer.shadowMap.enabled=quality!=='low';renderer.shadowMap.type=THREE.PCFSoftShadowMap;
@@ -239,8 +238,7 @@ export async function createBoard({canvas,board,source,base,quality='high',onSel
   const bar=new THREE.Mesh(new THREE.BoxGeometry(.6,.05,.05),gm);bar.position.y=.44;bar.name='bar';g.add(bar);for(let k=-2;k<=2;k++){const sp=new THREE.Mesh(new THREE.BoxGeometry(.02,.3,.02),gm);sp.position.set(k*.1,.29,0);sp.name='spike';g.add(sp)}return g})();
  const swirlTex=(()=>{const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');x.translate(64,64);for(let a=0;a<3;a++){x.rotate(Math.PI*2/3);x.beginPath();for(let t=0;t<1;t+=.02){const r=6+t*56,an=t*5;x.lineTo(Math.cos(an)*r,Math.sin(an)*r)}x.strokeStyle='rgba(255,255,255,1)';x.lineWidth=9;x.lineCap='round';x.stroke()}return new THREE.CanvasTexture(c)})();
  function hazardList(properties){const out=[];source.spaces.forEach((sp,i)=>{const o=properties[i];if(sp.kind!=='property'||!o||o.owner==null||o.owner<0)return;
-  if(board==='dominion'){const n=source.spaces.filter(x=>x.kind==='property'&&x.palette===sp.palette&&properties[x.id]?.owner===o.owner).length;if(n>=3)out.push({i,kind:'gate'})}
-  else if(board==='empire'&&WATER.test(sp.name))out.push({i,kind:'whirlpool'})});return out}
+  if(board==='empire'&&WATER.test(sp.name))out.push({i,kind:'whirlpool'})});return out}
  function hazardsSync(properties){const list=hazardList(properties),key=list.map(h=>h.kind+h.i).join('|');if(key===hazardKey)return;hazardKey=key;
   hazards.forEach(o=>fxGroup.remove(o));hazards.clear();
   for(const h of list){const t=tiles[h.i];let o;

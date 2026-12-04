@@ -3,7 +3,7 @@
    Property prices/types and next-space order are taken from the approved asset board_data.json.
    Game balance here is review-only until the owner approves play-testing. */
 export const ID='skyline-approved-board-v1';
-const lengths={dominion:{quick:12,standard:18,extended:24},empire:{quick:12,standard:20,extended:28}};
+const lengths={empire:{quick:12,standard:20,extended:28}};
 // Same money style as the classic game: SC with K/M/B (owner request 24 Nov 2026).
 export const cashFormat=n=>{const v=Math.abs(Math.round(n)),t=(x,d)=>String(+(v/x).toFixed(d));return (n<0?'-':'')+'SC '+(v>=1e9?t(1e9,2)+'B':v>=1e6?t(1e6,2)+'M':v>=1e4?t(1e3,0)+'K':v.toLocaleString('en-US'))};
 export const propertyKinds=new Set(['property','palace','tower','market','garden','transit','utility']);
@@ -12,21 +12,21 @@ const rand=s=>{let v=s.rng|0;v^=v<<13;v^=v>>>17;v^=v<<5;s.rng=v>>>0;return s.rng
 const dice=s=>1+Math.floor(rand(s)*6);
 const clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
 const roundTo=(v,n=1000)=>Math.round(v/n)*n;
-export const MAX_STAGE={dominion:4,empire:5};
+export const MAX_STAGE={empire:5};
 export function createMatch(board,source,{seed=20261121,length='standard',seatCount=4,career=false,matchId}={}){
- if(!['dominion','empire'].includes(board)||!Array.isArray(source.spaces))throw Error('Unsupported board');
- const expected=board==='dominion'?48:32;
+ if(board!=='empire'||!Array.isArray(source.spaces))throw Error('Unsupported board');
+ const expected=32;
  if(source.spaces.length!==expected||source.spaces.some((t,i)=>t.id!==i||t.neighbors?.[1]!==((i+1)%expected)))throw Error('Approved board route is not sequential and complete');
  const rng=Number.isInteger(seed)?seed>>>0:20261121;
  const playerNames=['You','Olivia (CPU)','Marcus (CPU)','Ethan (CPU)'];
- const initial=board==='dominion'?1500000:2500000;
+ const initial=2500000;
  const players=playerNames.slice(0,seatCount).map((name,id)=>({id,name,token:['lion','eagle','horse','ship'][id],pos:0,cash:initial,skip:0,bankrupt:false,ai:id!==0,stats:{buys:0,builds:0,trades:0,auctions:0},lap:0}));
  return {ruleset:ID,version:1,board,seed:rng,rng:rng||1,matchId:matchId||`${board}-${rng.toString(36)}-${Date.now().toString(36)}`,
  startedAt:Date.now(),career,length,round:1,turn:0,phase:'roll',players,properties:{},selected:0,lastDice:null,lastMove:null,
- event:null,log:[{turn:0,message:'Welcome to the '+(board==='dominion'?'Hex Ring':'Crown Plaza')+'!'}],
+ event:null,log:[{turn:0,message:'Welcome to the '+'Crown Plaza'+'!'}],
  maxRounds:lengths[board][length]||lengths[board].standard,winner:null,endReason:null};
 }
-export function preserveRules(source,board){if(!source||source.playable_spaces!==(board==='dominion'?48:32))throw Error('Wrong approved board package');return source.spaces.map(t=>({...t,board}));}
+export function preserveRules(source,board){if(!source||source.playable_spaces!==(32))throw Error('Wrong approved board package');return source.spaces.map(t=>({...t,board}));}
 export const isOwnable=t=>propertyKinds.has(t?.kind)&&t.price_sc>0;
 export const rent=(t,p)=>roundTo(t.price_sc*(p?.stage>=5?.32:p?.stage===4?.24:p?.stage===3?.18:p?.stage===2?.135:p?.stage===1?.09:.052),100);
 export const buildCost=(t,p)=>roundTo(t.price_sc*(.28+.06*(p?.stage||0)),1000);
@@ -55,7 +55,7 @@ function rollSeat(s,spaces){
  if(s.phase!=='roll')throw Error('Dice not ready');
  const p=s.players[s.turn];if(p.skip){p.skip--;s.lastDice=null;s.phase='decide';addLog(s,`${p.name} misses a turn`);return {from:p.pos,to:p.pos,dice:[0,0],steps:[]}}
  const a=dice(s),b=dice(s),prev=p.pos,N=spaces.length,path=Array.from({length:a+b},(_,i)=>(prev+i+1)%N);
- const passes=path.filter(i=>i===0).length;const salary=s.board==='dominion'?220000:350000;
+ const passes=path.filter(i=>i===0).length;const salary=350000;
  p.cash+=passes*salary;p.lap+=passes;
  p.pos=path.at(-1);s.lastDice=[a,b];s.lastMove={player:p.id,from:prev,to:p.pos,steps:path.slice(),dice:[a,b]};s.selected=p.pos;
  addLog(s,`${p.name} rolled ${a}+${b} and landed on ${spaces[p.pos].name}${passes?' · GO +'+cashFormat(salary):''}`);
@@ -65,20 +65,18 @@ const WATER=/Harbor|Harbour|Quay|River/i;
 export function landOn(s,spaces,pid,pos){const p=s.players[pid];p.pos=pos;resolveLanding(s,spaces,p);return p}
 function resolveLanding(s,spaces,p){const t=spaces[p.pos],own=s.properties[p.pos];
  if(own&&own.owner!==p.id){let amount=rent(t,own);const ownerName=s.players[own.owner].name;
-  // Board twists (owner decision 4 Dec 2026). Dominion: a Royal Guard gate stands on every street of a district
-  // where the owner holds 3 or more, and adds a 30% royal toll. Empire: owned harbour streets have a whirlpool
-  // that pulls a rival who lands there 3 spaces back after paying.
+  // Board twist (owner decision 4 Dec 2026): owned harbour streets have a whirlpool that pulls a rival who lands
+  // there 3 spaces back after paying.
   let fx=null;
-  if(s.board==='dominion'){const same=spaces.filter(x=>x.kind==='property'&&x.palette===t.palette&&s.properties[x.id]?.owner===own.owner).length;if(same>=3){amount=roundTo(amount*1.3,100);fx='gate'}}
-  const paid=transfer(s,p.id,own.owner,amount);addLog(s,`${p.name} paid ${cashFormat(paid)} rent to ${ownerName}${fx==='gate'?' (Royal Guard toll +30%)':''}`);
+  const paid=transfer(s,p.id,own.owner,amount);addLog(s,`${p.name} paid ${cashFormat(paid)} rent to ${ownerName}`);
   if(s.board==='empire'&&WATER.test(t.name)&&!p.bankrupt){const back=(p.pos-3+spaces.length)%spaces.length;p.pos=back;s.selected=back;fx='whirlpool';addLog(s,`${p.name} was pulled 3 spaces back by the ${t.name} whirlpool`)}
   if(fx){s.fxSeq=(s.fxSeq||0)+1;s.landingFx={seq:s.fxSeq,kind:fx,space:t.id,player:p.id,to:p.pos}}}
  else if(t.kind==='tax'){const amount=Math.min(p.cash,t.price_sc);p.cash-=amount;addLog(s,`${p.name} paid ${cashFormat(amount)} in tax`)}
- else if(t.kind==='chance'||t.kind==='event'||(s.board==='dominion'&&t.kind==='market')){
+ else if(t.kind==='chance'||t.kind==='event'){
   const v=roundTo(Math.floor(rand(s)*9-4)*(s.board==='empire'?25000:15000),1000);p.cash=Math.max(0,p.cash+v);s.event=`${t.name}: ${v>=0?'+':''}${cashFormat(v)}`;addLog(s,`${p.name}: ${s.event}`)}
  else if(t.kind==='review'){p.skip=1;addLog(s,`${p.name} is under Civic Review — next turn skipped`)}
  else if(t.kind==='rest'){p.cash+=35000;addLog(s,`${p.name} rested and collected ${cashFormat(35000)}`)}
- else if(t.kind==='gate'&&s.board==='dominion'){p.cash+=50000;addLog(s,`${p.name} crossed a district gateway (+${cashFormat(50000)})`)}
+
  if(p.cash===0&&!p.bankrupt){p.bankrupt=true;for(const [id,v] of Object.entries(s.properties))if(v.owner===p.id)delete s.properties[id];addLog(s,`${p.name} is insolvent`)}
 }
 export function buy(s,spaces){
@@ -139,7 +137,7 @@ export function careerFacts(s,spaces){
   rounds:s.round,activity:me.stats.buys+me.stats.builds+me.stats.auctions+me.stats.trades,
   won:s.winner===0,score:worth(s,spaces,0),aiOpponents:ai,aiLevel:'normal',players:s.players.length,experimental:s.length==='quick',
   challenges: (me.stats.trades>0?[{id:s.matchId+':trade',tag:'negotiation'}]:[]).concat(s.board==='empire'&&me.stats.builds>0?[{id:s.matchId+':build',tag:'investment'}]:[]),
-  tags:[s.board==='dominion'?'negotiation':'investment'],source:'approved-3d-board',saveKey:s.board
+  tags:['investment'],source:'approved-3d-board',saveKey:s.board
  }};
 export function restore(raw,spaces,board){try{const s=typeof raw==='string'?JSON.parse(raw):raw;
  if(s?.ruleset!==ID||s?.board!==board||s?.version!==1||s.phase==='over'||!Array.isArray(s.players)||s.players.length<2||s.players.length>4)return null;

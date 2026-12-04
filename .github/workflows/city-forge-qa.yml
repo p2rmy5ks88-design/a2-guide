@@ -30,7 +30,6 @@ jobs:
           node skyline-estates/tests/city-forge-profile.cjs
           node skyline-estates/tests/all-mode-leader-panels.cjs
           node skyline-estates/tests/city-ventures-rules.cjs
-          node skyline-estates/tests/crossroads-rules.cjs
       - name: Actual gameplay, menu, radio integration and funded entry
         run: |
           node skyline-estates/tests/city-forge-home-layout.cjs
