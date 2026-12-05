@@ -121,6 +121,10 @@ function turnFlash(g){flash=1;try{toast(`🌌 The aurora moves to ${(typeof GNAM
  try{if(GROUPS[g])GROUPS[g].forEach((i,k)=>setTimeout(()=>strike(i,AGC[g]),120+k*160))}catch(e){}}
 function stepFlash(dt){const c=S3.centers&&S3.centers['skin:aurora'],A=c&&c.aurora;if(!A)return;flash=Math.max(0,flash-dt*1.4);A.crystal.em=.55+flash*1.6;const s=1+flash*.25;A.prism.s=[s,s,s]}
 
+/* ---------- camera ---------- */
+// The board is framed a little closer than the default overview (owner request 5 Dec 2026); the city stays around it.
+if(typeof camOverview==='function'){const _co=camOverview;camOverview=function(){const r=_co.apply(this,arguments);try{if(on())camT.L*=.94}catch(e){}return r}}
+
 /* ---------- rules ---------- */
 if(typeof rentFor==='function'){const _r=rentFor;rentFor=function(i){const r=_r.apply(this,arguments);return !r?r:isLit(i)?Math.round(r*RENT_X):isFrozen(i)?Math.max(1,Math.round(r*FROST_X)):r}}
 if(typeof pay==='function'){const _pay=pay;pay=async function(p,amt,to,kind){
