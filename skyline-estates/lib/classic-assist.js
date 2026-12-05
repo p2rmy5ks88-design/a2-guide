@@ -6,7 +6,7 @@
 if(typeof playTurn!=='function'||!window.SkylineAssist)return;
 const MARK='skylineAssistSeat';
 // Career Skyline Origins only (owner decision 27 Nov 2026): ordinary classic games have no assist.
-const allowed=p=>!!(G&&p&&G.set&&(G.set.career==='origins'||['circuit','crossroads','dominion','empire'].includes(G.set.career))&&!G.online&&!G.lcNet&&typeof isLocalHuman==='function'&&isLocalHuman(p)&&G.players.filter(q=>!q.ai).length===1);
+const allowed=p=>!!(G&&p&&G.set&&(G.set.career==='origins'||['circuit','crossroads','dominion','empire','aurora'].includes(G.set.career))&&!G.online&&!G.lcNet&&typeof isLocalHuman==='function'&&isLocalHuman(p)&&G.players.filter(q=>!q.ai).length===1);
 let held=null;
 function take(p){held=p;try{localStorage.setItem(MARK,JSON.stringify({seat:G.players.indexOf(p),name:p.name}))}catch(e){}p.ai=true}
 function release(){if(held){held.ai=false;held=null}try{localStorage.removeItem(MARK)}catch(e){}}
@@ -17,7 +17,7 @@ if(typeof startWith==='function'){const _sw=startWith;startWith=function(){repai
 const me=()=>G&&!G.over&&P(G.turn);
 SkylineAssist.connect({seat:0,position:'top',
  myTurn:()=>{const p=me();return !!p&&!held&&allowed(p)&&(G.phase==='pre'||G.phase==='post')&&!document.querySelector('#modals .ov')},
- turnKey:()=>G?G.round+':'+G.turn:'',over:()=>!G||G.over||!(G.set&&(G.set.career==='origins'||['circuit','crossroads','dominion','empire'].includes(G.set.career)))||!document.getElementById('title')||!document.getElementById('title').hidden,
+ turnKey:()=>G?G.round+':'+G.turn:'',over:()=>!G||G.over||!(G.set&&(G.set.career==='origins'||['circuit','crossroads','dominion','empire','aurora'].includes(G.set.career)))||!document.getElementById('title')||!document.getElementById('title').hidden,
  run:async()=>{const p=me();if(!p||held||!allowed(p))return;const post=G.phase==='post';take(p);
   if(post){try{await aiPostTurn(p)}catch(e){}}
   const b=document.querySelector('#acts button.pri,#acts .btn.pri,#acts button');if(b)b.click()},

@@ -10,8 +10,8 @@ const match=(id,o={})=>Object.assign({board:'origins',matchId:id,sim:false,fast:
 
 // Fresh state
 let s=C.fresh();let v=C.view(s);
-assert.deepEqual(v.map(b=>b.id),['origins','circuit','crossroads','dominion','empire']);
-assert.deepEqual(v.map(b=>b.status),['playable','locked','locked-hidden','locked-hidden','locked-hidden']);
+assert.deepEqual(v.map(b=>b.id),['origins','circuit','crossroads','dominion','empire','aurora']);
+assert.deepEqual(v.map(b=>b.status),['playable','locked','locked-hidden','locked-hidden','locked-hidden','locked-hidden']);
 assert.ok(v[0].playable&&!v[1].playable&&v[1].requirements.length===2);ok('fresh career: Origins playable, later boards locked in order');
 assert.deepEqual(C.BOARDS[0].lengths,['quick','standard','extended','unlimited']);assert.equal(C.BOARDS[0].defaultLength,'standard');
 assert.deepEqual(C.LENGTHS.standard,{mode:'timed',rounds:30});assert.deepEqual(C.LENGTHS.unlimited,{mode:'classic'});ok('Origins lengths 20/30/40/Unlimited, Standard default');
