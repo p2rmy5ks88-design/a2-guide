@@ -148,7 +148,16 @@ const CAREER_RULES=[
   ['Who can bid','You need streets on at least two sides of the board, and you can hold only one stage.'],
   ['Payout','Pay your bid now. At the end, if you are still solvent, you get your bid back plus a bonus: Podium +SC 150M, Tower +SC 250M, Crown +SC 400M.'],
   ['Crown bonuses','When the Crown seats, every stage holder gets SC 25M. Then the Apex shadow moves round the board each round: rent paid on a shaded street gives the Crown holder an extra 10%.'],
-  ['Rewards','A qualifying Standard win pays 10× the usual match coins and SC.']]]];
+  ['Rewards','A qualifying Standard win pays 10× the usual match coins and SC.'],
+  ['Unlock next','2 qualifying Apex wins and one Apex stage held at the end of a counted match open Skyline Aurora.']]],
+ ['aurora','Skyline Aurora','Board 6 · Master · follow the aurora',[
+  ['Goal','Be the richest player after 24 rounds (Quick: 16), or the last one standing.'],
+  ['Aurora Prism','Each round the prism over the frozen lake lights one colour group. Rent on a lit street is ×1.5, and aurora lightning strikes when it is paid.'],
+  ['Forecast','The chip at the top shows the lit colour and the next one, so you can plan your buys and builds.'],
+  ['Frost','The side of the board opposite the aurora freezes. Its streets pay half rent that round.'],
+  ['Shards','Land on a lit street you own to collect a ❄️ shard. 3 shards make a Northern Wish: a free house on a colour you own in full, or SC 150M.'],
+  ['Rules','Buy, rent, build and trade as on the classic board.'],
+  ['Rewards','A qualifying Standard win pays 12× the usual match coins and SC.']]]];
 function careerRows(id){const r=CAREER_RULES.find(x=>x[0]===id)||CAREER_RULES[0];let rows=r[3];
   try{const st=window.SkylineCareer&&SkylineCareer.state();const i=CAREER_RULES.indexOf(r),next=st&&CAREER_RULES[i+1]&&st.find(b=>b.id===CAREER_RULES[i+1][0]);
     if(next){const prog=next.unlocked?'Unlocked.':'Your progress: '+next.requirements.map(q=>`${q.label} ${Math.min(q.have,q.need)}/${q.need}`).join(' · ');rows=rows.map(x=>x[0]==='Unlock next'?[x[0],x[1]+' '+prog]:x)}}catch(e){}

@@ -52,7 +52,7 @@ const PREFS={nick:'Career QA',nickSet:true,welcomed:1,tutDone:1,coach:{pre:1,pos
  const onModes=await modes();assert.deepEqual(onModes,offModes);assert.deepEqual(await passPlay(),offPass);
  ok('every existing Game Modes entry is still there, in the same order, and Pass & Play behaves the same');
  const view=await p.evaluate(()=>SkylineCareer.state().map(b=>[b.id,b.status]));
- assert.deepEqual(view,[['origins','playable'],['circuit','locked'],['crossroads','locked-hidden'],['dominion','locked-hidden'],['empire','locked-hidden']]);ok('new player: Origins playable, Circuit locked with requirements, later boards hidden');
+ assert.deepEqual(view,[['origins','playable'],['circuit','locked'],['crossroads','locked-hidden'],['dominion','locked-hidden'],['empire','locked-hidden'],['aurora','locked-hidden']]);ok('new player: Origins playable, Circuit locked with requirements, later boards hidden');
  // Origins = today's game: the set matches a Quick Play start except the two career tags.
  await p.evaluate(()=>{document.querySelector('#hdCareer').click()});await p.waitForSelector('.career-cards');
  assert.equal(await p.locator('.career-cards .crc').count(),5);

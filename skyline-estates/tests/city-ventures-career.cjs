@@ -7,7 +7,7 @@
 // game's Career facts would be.
 const assert=require('node:assert/strict'),C=require('../lib/career.js');
 let n=0;const check=(m,f)=>{f();n++;console.log('ok',m)};
-const ON={alphaBoards:['circuit','crossroads','dominion','empire']};
+const ON={alphaBoards:['circuit','crossroads','dominion','empire','aurora']};
 function match({seed=1,length='standard',won=false,id}={}){
  return{board:'circuit',ruleset:'city-ventures-v2',rank:won?0:1,length,matchId:id||'city-ventures-'+seed+'-'+length,startedAt:1e6+seed,endedAt:1e6+seed+900000,over:true,ownerHuman:true,
   rounds:length==='quick'?16:24,activity:20,won,score:4000+seed,aiOpponents:2,aiLevel:'normal',experimental:length==='quick',challenges:[]}}

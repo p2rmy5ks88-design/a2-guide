@@ -54,7 +54,14 @@ const BOARDS=Object.freeze([
   requires:[{kind:'qualifiedWins',board:'dominion',count:2},{kind:'challenges',board:'dominion',tag:'negotiation',count:1}],lengths:[],
   alpha:{ruleset:'apex-v1',rulesets:['skyline-approved-board-v1','apex-v1'],lengths:['standard','quick'],experimental:['quick'],defaultLength:'standard'},
   preview:{headline:'Win a stage of the Grand Apex at Civic Works.',geometry:'Classic 40-space board; the Grand Apex rises on the marina island',movement:'Roll two dice and move clockwise',
-   building:'Own a whole colour to build; bid for Podium, Tower or Crown at Civic Works.',victory:'Richest player after 24 rounds (Quick: 16), including Apex payouts.',status:'released',design:'index.html'}}
+   building:'Own a whole colour to build; bid for Podium, Tower or Crown at Civic Works.',victory:'Richest player after 24 rounds (Quick: 16), including Apex payouts.',status:'released',design:'index.html'}},
+ // Board 6: Skyline Aurora (owner decision 5 Dec 2026). The classic board in the Polar Night skin; the Aurora Prism
+ // lights one colour each round for ×1.5 rent, and shards from your own lit streets earn a Northern Wish.
+ {id:'aurora',tier:6,name:'Skyline Aurora',difficulty:'Master',strategy:'Follow the aurora',playable:false,ruleset:null,
+  requires:[{kind:'qualifiedWins',board:'empire',count:2},{kind:'challenges',board:'empire',tag:'apex',count:1}],lengths:[],
+  alpha:{ruleset:'aurora-v1',rulesets:['aurora-v1'],lengths:['standard','quick'],experimental:['quick'],defaultLength:'standard'},
+  preview:{headline:'Follow the aurora: lit streets pay ×1.5 rent.',geometry:'Classic 40-space board in the Polar Night skin with the Aurora Prism on a frozen lake',movement:'Roll two dice and move clockwise',
+   building:'Own a whole colour to build; the side opposite the aurora freezes at half rent; 3 shards grant a Northern Wish (a free house or SC 150M).',victory:'Richest player after 24 rounds (Quick: 16).',status:'released',design:'index.html'}}
 ].map(b=>Object.freeze({...b,requires:Object.freeze(b.requires.map(r=>Object.freeze({...r}))),preview:Object.freeze({...b.preview})})));
 const BY_ID=Object.fromEntries(BOARDS.map(b=>[b.id,b]));
 const int=(v,lo=0)=>Number.isSafeInteger(v)&&v>=lo?v:0;
@@ -180,7 +187,7 @@ const enabled=flagOn();
 const ALPHA='skylineFeature.circuitAlpha';
 function alphaOn(){try{const q=new URLSearchParams(location.search).get('circuitAlpha');if(q==='on')localStorage.removeItem(ALPHA);else if(q==='off')localStorage.setItem(ALPHA,'off');return localStorage.getItem(ALPHA)!=='off'}catch(e){return true}}
 const circuitAlpha=enabled&&alphaOn();
-const ctx=()=>({originsTutorialDone:!!PREF.tutDone,alphaBoards:circuitAlpha?['circuit','crossroads','dominion','empire']:[]});
+const ctx=()=>({originsTutorialDone:!!PREF.tutDone,alphaBoards:circuitAlpha?['circuit','crossroads','dominion','empire','aurora']:[]});
 function load(){return C.normalize(PREF.career)}
 // Before recording, read the saved profile again: another tab or a restored backup may already hold this match.
 function loadStored(){try{const raw=JSON.parse(localStorage.getItem(PKEY)||'null');if(raw&&raw.career)return C.normalize(raw.career)}catch(e){}return load()}
@@ -203,6 +210,8 @@ const CLASSIC_BOARDS={
  // Tramline — a completed trade is a negotiation; a tram ride is its own challenge.
  // Apex — winning a stage of the Grand Apex.
  empire:{ruleset:'apex-v1',challenges:o=>o.apexStage!=null?[{id:'apex-stage-'+o.apexStage,tag:'apex'}]:[]},
+ // Aurora — each Northern Wish granted is a wish challenge.
+ aurora:{ruleset:'aurora-v1',challenges:o=>Array.from({length:Math.min(5,o.auroraWishes||0)},(_,k)=>({id:'au-wish-'+k,tag:'wish'}))},
  dominion:{ruleset:'tramline-v1',challenges:o=>[...((o.st&&o.st.trades)?[{id:'tl-trade',tag:'negotiation'}]:[]),...((o.tramRides||0)>0?[{id:'tl-ride',tag:'tram'}]:[])]}};
 let last=null,inbox=[];
 // Established board rewards apply to counted matches. Dominion and Empire pay for qualifying wins.
@@ -212,7 +221,8 @@ const BOARD_REWARDS={
  'crossroads-lc-v1':{x:6,name:'Crossroads Capital',icon:'🏛'},
  'after-hours-v1':{x:6,name:'Skyline After Hours',icon:'🌙'},
  'tramline-v1':{x:7,name:'Skyline Tramline',icon:'🚋'},
- 'apex-v1':{x:10,name:'Skyline Apex',icon:'🏗️'}
+ 'apex-v1':{x:10,name:'Skyline Apex',icon:'🏗️'},
+ 'aurora-v1':{x:12,name:'Skyline Aurora',icon:'🌌'}
 };
 const APPROVED_WIN_REWARDS={
  dominion:{x:7,name:'Skyline Tramline',icon:'🚋'},
@@ -285,10 +295,16 @@ const LENGTH_CHOICES={
  crossroads:[['standard','Standard','24 rounds · counts for unlocks'],['quick','Quick','16 rounds · mastery XP only']],
  dominion:[['standard','Standard','24 rounds · counts for unlocks'],['quick','Quick','16 rounds · mastery XP only']],
  empire:[['standard','Standard','24 rounds · counts for unlocks'],['quick','Quick','16 rounds · mastery XP only']],
+ aurora:[['standard','Standard','24 rounds · counts for unlocks'],['quick','Quick','16 rounds · mastery XP only']],
  origins:[['quick','Quick','20 rounds · about 15 min'],['standard','Standard','30 rounds · about 25 min'],['extended','Extended','40 rounds · about 35 min'],['unlimited','Unlimited','Play until one player is left']],
  alpha:[['standard','Standard','Full match · counts for unlocks'],['extended','Extended','Longer match · counts for unlocks'],['quick','Quick','Short practice · mastery XP only']]};
 const winRewardRule=board=>`<br><br><b>Win rewards:</b> A qualifying Standard or Extended Career win pays <b>${APPROVED_WIN_REWARDS[board].x}× the usual win rewards</b> in Skyline Coins and Skyline Cash (SC). Return to Skyline Estates after the match to collect. Quick matches earn Career mastery XP only.`;
-const BOARD_RULES={dominion:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
+const BOARD_RULES={aurora:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
+<b>The Aurora Prism:</b> a crystal floats over the frozen lake in the middle. Each round it turns and lights <b>one colour group</b>. Rent on a lit street is <b>×1.5</b>, and aurora lightning strikes when it is paid. The chip at the top shows the lit colour and the next one, so you can plan ahead.<br><br>
+<b>🧊 Frost:</b> the side of the board opposite the aurora freezes. Rent on its streets is <b>halved</b> that round, so it is a cheap side to pass through.<br><br>
+<b>❄️ Shards:</b> land on a lit street you own and you collect a shard. With <b>3 shards</b> you make a <b>Northern Wish</b>: a free house on a colour you own in full, or <b>SC 150M</b>.<br><br>
+<b>Rules:</b> roll, move, buy, rent, build and trade as on the classic board.<br><br>
+<b>Rewards:</b> Skyline Aurora pays <b>12× the usual match coins and SC</b>. Every Northern Wish counts as a wish challenge.`,dominion:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
 <b>The twist:</b> a tram runs round the inner loop with a stop on each side (the four transit squares). When you land on a stop you may pay a <b>SC 50M fare</b> to ride to the next stop. Before you choose, you see the street you will step off onto, whether it is for sale and any rent due there.<br><br>
 <b>Rules:</b> one ride per turn and no payday for the ride, even past Start. Everything else is the classic board: buy, rent, build and trade.<br><br>
 <b>Rewards:</b> Tramline pays <b>7× the usual match coins and SC</b>. Standard wins count toward unlocking Skyline Apex; completing a trade counts as a negotiation.`,
@@ -306,7 +322,7 @@ crossroads:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or t
 <b>⚡ Chain:</b> own two streets of one colour and both become charged: lightning crackles on them and they take <b>+25% rent</b>, and a rival who lands there gets zapped. Own the whole colour and it works as on the classic board: double rent, you can build, and the lightning strikes harder.<br><br>
 <b>Rules:</b> roll, move, buy or auction, pay rent, build and trade as on the classic board.<br><br>
 <b>Rewards:</b> City Ventures pays <b>5× the usual match coins and SC</b>. Standard wins count toward unlocking Crossroads Capital; owning a whole colour at the end completes a district challenge.`};
-const BOARD_ICON={origins:'🏙️',circuit:'💹',crossroads:'🌙',dominion:'🚋',empire:'🏗️'};
+const BOARD_ICON={origins:'🏙️',circuit:'💹',crossroads:'🌙',dominion:'🚋',empire:'🏗️',aurora:'🌌'};
 function boardCard(b){
  const play=b.status==='playable',done=b.mastery||{};
  const body=play?`<div class="crc-stats"><b>${done.qualifiedWins||0}</b> wins · <b>${done.matches||0}</b> played · Lv <b>${done.level||0}</b></div>`
@@ -331,6 +347,7 @@ async function open(){
  else if(bid==='crossroads')startClassicBoard('crossroads','afterhours',len);
  else if(bid==='dominion')startClassicBoard('dominion','tramline',len);
  else if(bid==='empire')startClassicBoard('empire','apex',len);
+ else if(bid==='aurora')startClassicBoard('aurora','aurora',len);
  else startOrigins(len);
 }
 // Career Board 1 (owner decisions 19–20 Nov 2026): Career Origins matches are shown on the approved Origins 3D board.
