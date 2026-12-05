@@ -121,13 +121,13 @@ const CAREER_RULES=[
   ['Match length','Quick 20 rounds, Standard 30, Extended 40, or Unlimited until one player is left. The highest Championship Score wins.'],
   ['Counting wins','A win counts for the Career when the match lasts at least 5 rounds and 2 minutes, you make at least 3 buys, builds or trades, and the computer is on Normal or Hard.'],
   ['Unlock next','Finish the Origins tutorial and earn 2 qualifying Origins wins to open City Ventures.']]],
- ['circuit','City Ventures','Board 2 · Normal · 37-space hexagon with six power corners',[
-  ['Goal','The highest City Value after 18 turns (Quick: 10). City Value = cash + property values + 80% of upgrades + 200 CC per full district + 150 CC per Landmark.'],
-  ['Money','City Ventures uses its own match money, City Credits (CC). It starts fresh every match.'],
-  ['Your turn','Roll, move round the hexagon, then buy the space or send it to auction. Own 2 of a district’s 3 properties to build Low-rise and Mid-rise; all 3 for a Landmark (+25% district rent).'],
-  ['Power corners','Start (200 CC, land exactly for a Charter), Free Lounge, Civic Review, Market Boom, Skyline Exchange and Transit Hub. Each one changes the market for a round or gives you a choice.'],
+ ['circuit','City Ventures','Board 2 · Normal · classic board with scattered colours and ⚡ chains',[
+  ['Goal','Be the richest player after 24 rounds (Quick: 16), or the last one standing.'],
+  ['Scattered colours','This is the classic board, but the streets of each colour are split over different sides, with other streets between them. You travel the whole board to finish a colour.'],
+  ['⚡ Chain','Own two streets of one colour and both become charged: lightning crackles on them, they take +25% rent, and a rival who lands there gets zapped. Own the whole colour for double rent and building, as on the classic board.'],
+  ['Rules','Roll, move, buy or auction, pay rent, build and trade as on the classic board.'],
   ['Rewards','A qualifying Standard win pays 5× the usual match coins and SC.'],
-  ['Unlock next','2 qualifying City Ventures wins and 3 district challenges (own a whole district at the end) open Skyline After Hours.']]],
+  ['Unlock next','2 qualifying City Ventures wins and 3 district challenges (own a whole colour at the end) open Skyline After Hours.']]],
  ['crossroads','Skyline After Hours','Board 3 · Intermediate · classic board with Night Markets',[
   ['Goal','Be the richest player after 24 rounds (Quick: 16), or the last one standing.'],
   ['Market pairs','Each side has one marked pair of neighbouring streets in two different colours (gold bracket and 🌙 badge).'],

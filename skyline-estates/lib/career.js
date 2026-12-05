@@ -321,7 +321,7 @@ crossroads:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or t
 <b>The twist:</b> this is the classic board, but the three streets of each colour are split over different sides of the board, always with other streets between them. You have to travel the whole board to finish a colour.<br><br>
 <b>⚡ Chain:</b> own two streets of one colour and both become charged: lightning crackles on them and they take <b>+25% rent</b>, and a rival who lands there gets zapped. Own the whole colour and it works as on the classic board: double rent, you can build, and the lightning strikes harder.<br><br>
 <b>Rules:</b> roll, move, buy or auction, pay rent, build and trade as on the classic board.<br><br>
-<b>Rewards:</b> City Ventures pays <b>5× the usual match coins and SC</b>. Standard wins count toward unlocking Crossroads Capital; owning a whole colour at the end completes a district challenge.`};
+<b>Rewards:</b> City Ventures pays <b>5× the usual match coins and SC</b>. Standard wins count toward unlocking Skyline After Hours; owning a whole colour at the end completes a district challenge.`};
 const BOARD_ICON={origins:'🏙️',circuit:'💹',crossroads:'🌙',dominion:'🚋',empire:'🏗️',aurora:'🌌'};
 function boardCard(b){
  const play=b.status==='playable',done=b.mastery||{};

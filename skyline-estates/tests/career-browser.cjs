@@ -55,7 +55,7 @@ const PREFS={nick:'Career QA',nickSet:true,welcomed:1,tutDone:1,coach:{pre:1,pos
  assert.deepEqual(view,[['origins','playable'],['circuit','locked'],['crossroads','locked-hidden'],['dominion','locked-hidden'],['empire','locked-hidden'],['aurora','locked-hidden']]);ok('new player: Origins playable, Circuit locked with requirements, later boards hidden');
  // Origins = today's game: the set matches a Quick Play start except the two career tags.
  await p.evaluate(()=>{document.querySelector('#hdCareer').click()});await p.waitForSelector('.career-cards');
- assert.equal(await p.locator('.career-cards .crc').count(),5);
+ assert.equal(await p.locator('.career-cards .crc').count(),6);
  await p.locator('.career-cards .crc-btn[data-board="origins"]').click();await p.locator('.career-lengths .crl[data-len="standard"]').click();await p.waitForFunction(()=>G&&G.set&&G.set.career==='origins');
  const career=await p.evaluate(()=>{const s={...G.set};delete s.career;delete s.careerLength;return {set:s,ai:G.players.map(q=>q.ai),cash:G.players.map(q=>q.cash).sort((x,y)=>x-y)}});
  // Let the opening Skyline Keys reveal finish (it reads the live match when it closes) before ending the match.

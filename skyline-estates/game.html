@@ -5102,7 +5102,7 @@ const IAP={ready:false,store:null,
 const COIN_SALES=()=>!!window.SkylineCloud?.purchasesReady?.();
 const EARN_ROWS=()=>[
  ['🏆','Finish board games',`Win +${nfmt(gameCoinReward(true,0))}, second place +${nfmt(gameCoinReward(false,1))}, other finishes +${nfmt(gameCoinReward(false,2))}. Token mastery can add up to 50% more.`],
- ['🏙️','Career boards',`Career boards multiply those match coins and SC: City Ventures ×5, Crossroads Capital ×6, Dominion ×7 and Crown Empire ×10. A City Ventures win pays +${nfmt(gameCoinReward(true,0)*5)} coins; a Crown Empire win pays +${nfmt(gameCoinReward(true,0)*10)}.`],
+ ['🏙️','Career boards',`Career boards multiply those match coins and SC: City Ventures ×5, After Hours ×6, Tramline ×7, Apex ×10 and Aurora ×12. A City Ventures win pays +${nfmt(gameCoinReward(true,0)*5)} coins; a Skyline Aurora win pays +${nfmt(gameCoinReward(true,0)*12)}.`],
  ['📅','Daily goals',`+${MISSION_COINS} coins for each of today’s three goals, +${DAILY_BONUS_COINS} bonus for all three, and a streak bonus of up to +100.`],
  ['🎯','Weekly challenges',`+${WEEK_COINS} coins and ${WEEK_SXP} season XP for each weekly challenge.`],
  ['🎁','Season track',`Every XP you earn moves you up the season. Free tiers pay ${nfmt(tierReward(1,false).coins)}–${nfmt(Math.max(...Array.from({length:TIERS},(_,k)=>tierReward(k+1,false).coins||0)))} coins, plus ${SkylineSCWallet.RULES.season} SC every fifth tier.`],
