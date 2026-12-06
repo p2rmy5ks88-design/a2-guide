@@ -20,9 +20,9 @@ if(typeof pay==='function'){const _pay=pay;pay=async function(p,amt,to,kind){try
  return _pay.apply(this,arguments)}}
 function draw(now){raf=requestAnimationFrame(draw);const r=R();if(!on()||!r||!r.screenOf||document.hidden||!window.SkylineOriginsProduction.active()){if(cv)cv.hidden=true;return}
  ensure();cv.hidden=false;const dpr=Math.min(devicePixelRatio||1,2),W=innerWidth,H=innerHeight;if(cv.width!==Math.round(W*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
- ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);const tower=r.toScreen?r.toScreen(0,3.4,0):null;if(!tower)return;
+ ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);const tower=r.toScreen?r.toScreen(0,3.4,0):null;if(!tower||!isFinite(tower[0])||!isFinite(tower[1]))return;
  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
- const beam=(x,y,rad,alpha,col)=>{const sway=reduce?0:Math.sin(now*.0016+x*.01)*5;const tx=x+sway,ty=y;const g=ctx.createLinearGradient(tower[0],tower[1],tx,ty);g.addColorStop(0,`rgba(255,246,200,${alpha*.05})`);g.addColorStop(1,`rgba(255,236,150,${alpha*.42})`);
+ const beam=(x,y,rad,alpha,col)=>{if(!isFinite(x)||!isFinite(y)||!isFinite(rad)||!isFinite(alpha))return;const sway=reduce?0:Math.sin(now*.0016+x*.01)*5;const tx=x+sway,ty=y;const g=ctx.createLinearGradient(tower[0],tower[1],tx,ty);g.addColorStop(0,`rgba(255,246,200,${alpha*.05})`);g.addColorStop(1,`rgba(255,236,150,${alpha*.42})`);
   const dx=tx-tower[0],dy=ty-tower[1],l=Math.hypot(dx,dy)||1,nx=-dy/l,ny=dx/l;ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(tower[0]+nx*3,tower[1]+ny*3);ctx.lineTo(tx+nx*rad,ty+ny*rad*.45);ctx.lineTo(tx-nx*rad,ty-ny*rad*.45);ctx.lineTo(tower[0]-nx*3,tower[1]-ny*3);ctx.closePath();ctx.fill();
   const pool=ctx.createRadialGradient(tx,ty,0,tx,ty,rad);pool.addColorStop(0,col||`rgba(255,240,170,${alpha*.75})`);pool.addColorStop(1,'rgba(255,240,170,0)');ctx.fillStyle=pool;ctx.beginPath();ctx.ellipse(tx,ty,rad,rad*.45,0,0,Math.PI*2);ctx.fill()};
  ctx.globalCompositeOperation='lighter';
