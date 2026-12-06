@@ -61,7 +61,27 @@ const BOARDS=Object.freeze([
   requires:[{kind:'qualifiedWins',board:'empire',count:2},{kind:'challenges',board:'empire',tag:'apex',count:1}],lengths:[],
   alpha:{ruleset:'aurora-v1',rulesets:['aurora-v1'],lengths:['standard','quick'],experimental:['quick'],defaultLength:'standard'},
   preview:{headline:'Follow the aurora: lit streets pay ×1.5 rent.',geometry:'Classic 40-space board in the Polar Night skin with the Aurora Prism on a frozen lake',movement:'Roll two dice and move clockwise',
-   building:'Own a whole colour to build; the side opposite the aurora freezes at half rent; 3 shards grant a Northern Wish (a free house or SC 150M).',victory:'Richest player after 24 rounds (Quick: 16).',status:'released',design:'index.html'}}
+   building:'Own a whole colour to build; the side opposite the aurora freezes at half rent; 3 shards grant a Northern Wish (a free house or SC 150M).',victory:'Richest player after 24 rounds (Quick: 16).',status:'released',design:'index.html'}},
+ {id:'monsoon',tier:7,name:'Skyline Monsoon',difficulty:'Master',strategy:'Ride the current',playable:false,ruleset:null,
+  requires:[{kind:'qualifiedWins',board:'aurora',count:2},{kind:'challenges',board:'aurora',tag:'wish',count:1}],lengths:[],
+  alpha:{ruleset:'monsoon-v1',rulesets:['monsoon-v1'],lengths:['standard','quick'],experimental:['quick'],defaultLength:'standard'},
+  preview:{headline:'Ride the current: storms sweep you forward.',geometry:'Classic 40-space board in the Monsoon Jade skin with the Lotus Whirlpool',movement:'Roll two dice and move clockwise',
+   building:'Own a whole colour to build; the side the storm just left is fertile (+25% rent).',victory:'Richest player after 24 rounds (Quick: 16).',status:'released',design:'index.html'}},
+ {id:'ember',tier:8,name:'Skyline Ember Isle',difficulty:'Master',strategy:'Brave the eruptions',playable:false,ruleset:null,
+  requires:[{kind:'qualifiedWins',board:'monsoon',count:2},{kind:'challenges',board:'monsoon',tag:'current',count:1}],lengths:[],
+  alpha:{ruleset:'ember-v1',rulesets:['ember-v1'],lengths:['standard','quick'],experimental:['quick'],defaultLength:'standard'},
+  preview:{headline:'Every 4 rounds the volcano erupts onto one side.',geometry:'Classic 40-space board in the Obsidian Ember skin with Ember Peak in the middle',movement:'Roll two dice and move clockwise',
+   building:'Own a whole colour to build; eruptions knock houses off unless you hold that side’s station.',victory:'Richest player after 24 rounds (Quick: 16).',status:'released',design:'index.html'}},
+ {id:'orbit',tier:9,name:'Skyline Orbit',difficulty:'Master',strategy:'Use the moon’s pull',playable:false,ruleset:null,
+  requires:[{kind:'qualifiedWins',board:'ember',count:2},{kind:'challenges',board:'ember',tag:'gem',count:1}],lengths:[],
+  alpha:{ruleset:'orbit-v1',rulesets:['orbit-v1'],lengths:['standard','quick'],experimental:['quick'],defaultLength:'standard'},
+  preview:{headline:'Land under the moon and its gravity pulls you.',geometry:'Classic 40-space board in the Deep Space skin with a ringed planet in the middle',movement:'Roll two dice and move clockwise',
+   building:'Own a whole colour to build; streets under a full moon pay double rent.',victory:'Richest player after 24 rounds (Quick: 16).',status:'released',design:'index.html'}},
+ {id:'crown',tier:10,name:'Skyline Crown',difficulty:'Legend',strategy:'Claim the Crown Vault',playable:false,ruleset:null,
+  requires:[{kind:'qualifiedWins',board:'orbit',count:2},{kind:'challenges',board:'orbit',tag:'orbit',count:1}],lengths:[],
+  alpha:{ruleset:'crown-v1',rulesets:['crown-v1'],lengths:['standard','quick'],experimental:['quick'],defaultLength:'standard'},
+  preview:{headline:'The finale: fill the vault, claim the crown.',geometry:'Classic 40-space board in the Royal Crown skin with the Crown Vault in the middle',movement:'Roll two dice and move clockwise',
+   building:'Own a whole colour to build; whole colours on 2 sides claim the Crown Vault.',victory:'Richest player after 24 rounds (Quick: 16).',status:'released',design:'index.html'}}
 ].map(b=>Object.freeze({...b,requires:Object.freeze(b.requires.map(r=>Object.freeze({...r}))),preview:Object.freeze({...b.preview})})));
 const BY_ID=Object.fromEntries(BOARDS.map(b=>[b.id,b]));
 const int=(v,lo=0)=>Number.isSafeInteger(v)&&v>=lo?v:0;
@@ -187,7 +207,7 @@ const enabled=flagOn();
 const ALPHA='skylineFeature.circuitAlpha';
 function alphaOn(){try{const q=new URLSearchParams(location.search).get('circuitAlpha');if(q==='on')localStorage.removeItem(ALPHA);else if(q==='off')localStorage.setItem(ALPHA,'off');return localStorage.getItem(ALPHA)!=='off'}catch(e){return true}}
 const circuitAlpha=enabled&&alphaOn();
-const ctx=()=>({originsTutorialDone:!!PREF.tutDone,alphaBoards:circuitAlpha?['circuit','crossroads','dominion','empire','aurora']:[]});
+const ctx=()=>({originsTutorialDone:!!PREF.tutDone,alphaBoards:circuitAlpha?['circuit','crossroads','dominion','empire','aurora','monsoon','ember','orbit','crown']:[]});
 function load(){return C.normalize(PREF.career)}
 // Before recording, read the saved profile again: another tab or a restored backup may already hold this match.
 function loadStored(){try{const raw=JSON.parse(localStorage.getItem(PKEY)||'null');if(raw&&raw.career)return C.normalize(raw.career)}catch(e){}return load()}
@@ -211,6 +231,10 @@ const CLASSIC_BOARDS={
  // Apex — winning a stage of the Grand Apex.
  empire:{ruleset:'apex-v1',challenges:o=>o.apexStage!=null?[{id:'apex-stage-'+o.apexStage,tag:'apex'}]:[]},
  // Aurora — each Northern Wish granted is a wish challenge.
+ monsoon:{ruleset:'monsoon-v1',challenges:o=>Array.from({length:Math.min(5,o.monsoonSweeps||0)},(_,k)=>({id:'current-'+k,tag:'current'}))},
+ ember:{ruleset:'ember-v1',challenges:o=>Array.from({length:Math.min(5,o.emberGems||0)},(_,k)=>({id:'gem-'+k,tag:'gem'}))},
+ orbit:{ruleset:'orbit-v1',challenges:o=>Array.from({length:Math.min(5,o.orbitPulls||0)},(_,k)=>({id:'orbit-'+k,tag:'orbit'}))},
+ crown:{ruleset:'crown-v1',challenges:o=>Array.from({length:Math.min(5,o.crownClaims||0)},(_,k)=>({id:'crown-'+k,tag:'crown'}))},
  aurora:{ruleset:'aurora-v1',challenges:o=>Array.from({length:Math.min(5,o.auroraWishes||0)},(_,k)=>({id:'au-wish-'+k,tag:'wish'}))},
  dominion:{ruleset:'tramline-v1',challenges:o=>[...((o.st&&o.st.trades)?[{id:'tl-trade',tag:'negotiation'}]:[]),...((o.tramRides||0)>0?[{id:'tl-ride',tag:'tram'}]:[])]}};
 let last=null,inbox=[];
@@ -222,7 +246,11 @@ const BOARD_REWARDS={
  'after-hours-v1':{x:6,name:'Skyline After Hours',icon:'🌙'},
  'tramline-v1':{x:7,name:'Skyline Tramline',icon:'🚋'},
  'apex-v1':{x:10,name:'Skyline Apex',icon:'🏗️'},
- 'aurora-v1':{x:12,name:'Skyline Aurora',icon:'🌌'}
+ 'aurora-v1':{x:12,name:'Skyline Aurora',icon:'🌌'},
+ 'monsoon-v1':{x:14,name:'Skyline Monsoon',icon:'🌧️'},
+ 'ember-v1':{x:16,name:'Skyline Ember Isle',icon:'🌋'},
+ 'orbit-v1':{x:18,name:'Skyline Orbit',icon:'🪐'},
+ 'crown-v1':{x:20,name:'Skyline Crown',icon:'👑'}
 };
 const APPROVED_WIN_REWARDS={
  dominion:{x:7,name:'Skyline Tramline',icon:'🚋'},
@@ -296,10 +324,38 @@ const LENGTH_CHOICES={
  dominion:[['standard','Standard','24 rounds · counts for unlocks'],['quick','Quick','16 rounds · mastery XP only']],
  empire:[['standard','Standard','24 rounds · counts for unlocks'],['quick','Quick','16 rounds · mastery XP only']],
  aurora:[['standard','Standard','24 rounds · counts for unlocks'],['quick','Quick','16 rounds · mastery XP only']],
+ monsoon:[['standard','Standard','24 rounds · counts for unlocks'],['quick','Quick','16 rounds · mastery XP only']],
+ ember:[['standard','Standard','24 rounds · counts for unlocks'],['quick','Quick','16 rounds · mastery XP only']],
+ orbit:[['standard','Standard','24 rounds · counts for unlocks'],['quick','Quick','16 rounds · mastery XP only']],
+ crown:[['standard','Standard','24 rounds · counts for unlocks'],['quick','Quick','16 rounds · mastery XP only']],
  origins:[['quick','Quick','20 rounds · about 15 min'],['standard','Standard','30 rounds · about 25 min'],['extended','Extended','40 rounds · about 35 min'],['unlimited','Unlimited','Play until one player is left']],
  alpha:[['standard','Standard','Full match · counts for unlocks'],['extended','Extended','Longer match · counts for unlocks'],['quick','Quick','Short practice · mastery XP only']]};
 const winRewardRule=board=>`<br><br><b>Win rewards:</b> A qualifying Standard or Extended Career win pays <b>${APPROVED_WIN_REWARDS[board].x}× the usual win rewards</b> in Skyline Coins and Skyline Cash (SC). Return to Skyline Estates after the match to collect. Quick matches earn Career mastery XP only.`;
-const BOARD_RULES={aurora:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
+const BOARD_RULES={monsoon:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
+Each round a storm cloud sits over one side of the board. Land on that side (corners excepted) and the current sweeps you <b>2 spaces forward</b> before you land.<br><br>
+The side the storm just left is <b>fertile</b>: its streets take <b>+25% rent</b>.<br><br>
+The chip at the top shows the storm side, the fertile side and where the storm goes next.<br><br>
+<b>Rules:</b> roll, move, buy, rent, build and trade as on the classic board.<br><br>
+<b>Rewards:</b> Skyline Monsoon pays <b>14× the usual match coins and SC</b>. Every sweep by the current counts as a current challenge.`,
+ember:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
+Every <b>4 rounds</b> Ember Peak erupts onto one side of the board (the chip shows which, ahead of time).<br><br>
+Lava knocks <b>one house</b> off each built street there (a hotel drops to 4 houses), unless its owner holds that side’s <b>station</b>: the station is your lava shield.<br><br>
+Each eruption leaves <b>3 ember gems</b> on that side. Land on one to collect <b>SC 60M</b>.<br><br>
+<b>Rules:</b> roll, move, buy, rent, build and trade as on the classic board.<br><br>
+<b>Rewards:</b> Skyline Ember Isle pays <b>16× the usual match coins and SC</b>. Every ember gem collected counts as a gem challenge.`,
+orbit:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
+A big moon drifts over <b>5 spaces</b> of the board and moves on each round.<br><br>
+Land under it and its gravity pulls you <b>one space forward or back</b>: you choose (computer players pick the better square).<br><br>
+Every third round is a <b>full moon</b>: streets under it pay <b>double rent</b>.<br><br>
+<b>Rules:</b> roll, move, buy, rent, build and trade as on the classic board.<br><br>
+<b>Rewards:</b> Skyline Orbit pays <b>18× the usual match coins and SC</b>. Every moon pull counts as an orbit challenge.`,
+crown:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
+Every tax and fee paid to the bank goes into the <b>Crown Vault</b>, which opens at SC 200M.<br><br>
+At the start of your turn, if you own <b>whole colours on two different sides</b> and the vault holds at least SC 100M, you <b>claim it all</b>.<br><br>
+Each round a <b>Royal Decree</b> brings back an earlier board: <b>Aurora</b> (one colour ×1.5 rent), <b>Monsoon</b> (one side +25%) or <b>Ventures</b> (streets of a colour where the owner holds 2 or more, +25%).<br><br>
+<b>Rules:</b> roll, move, buy, rent, build and trade as on the classic board.<br><br>
+<b>Rewards:</b> Skyline Crown pays <b>20× the usual match coins and SC</b>. Every Crown Vault claim counts as a crown challenge.`,
+aurora:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
 <b>The Aurora Prism:</b> a crystal floats over the frozen lake in the middle. Each round it turns and lights <b>one colour group</b>. Rent on a lit street is <b>×1.5</b>, and aurora lightning strikes when it is paid. The chip at the top shows the lit colour and the next one, so you can plan ahead.<br><br>
 <b>🧊 Frost:</b> the side of the board opposite the aurora freezes. Rent on its streets is <b>halved</b> that round, so it is a cheap side to pass through.<br><br>
 <b>❄️ Shards:</b> land on a lit street you own and you collect a shard. With <b>3 shards</b> you make a <b>Northern Wish</b>: a free house on a colour you own in full, or <b>SC 150M</b>.<br><br>
@@ -322,7 +378,7 @@ crossroads:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or t
 <b>⚡ Chain:</b> own two streets of one colour and both become charged: lightning crackles on them and they take <b>+25% rent</b>, and a rival who lands there gets zapped. Own the whole colour and it works as on the classic board: double rent, you can build, and the lightning strikes harder.<br><br>
 <b>Rules:</b> roll, move, buy or auction, pay rent, build and trade as on the classic board.<br><br>
 <b>Rewards:</b> City Ventures pays <b>5× the usual match coins and SC</b>. Standard wins count toward unlocking Skyline After Hours; owning a whole colour at the end completes a district challenge.`};
-const BOARD_ICON={origins:'🏙️',circuit:'💹',crossroads:'🌙',dominion:'🚋',empire:'🏗️',aurora:'🌌'};
+const BOARD_ICON={origins:'🏙️',circuit:'💹',crossroads:'🌙',dominion:'🚋',empire:'🏗️',aurora:'🌌',monsoon:'🌧️',ember:'🌋',orbit:'🪐',crown:'👑'};
 function boardCard(b){
  const play=b.status==='playable',done=b.mastery||{};
  const body=play?`<div class="crc-stats"><b>${done.qualifiedWins||0}</b> wins · <b>${done.matches||0}</b> played · Lv <b>${done.level||0}</b></div>`
@@ -348,6 +404,7 @@ async function open(){
  else if(bid==='dominion')startClassicBoard('dominion','tramline',len);
  else if(bid==='empire')startClassicBoard('empire','apex',len);
  else if(bid==='aurora')startClassicBoard('aurora','aurora',len);
+ else if(['monsoon','ember','orbit','crown'].includes(bid))startClassicBoard(bid,bid,len);
  else startOrigins(len);
 }
 // Career Board 1 (owner decisions 19–20 Nov 2026): Career Origins matches are shown on the approved Origins 3D board.
