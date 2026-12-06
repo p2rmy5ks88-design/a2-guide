@@ -23,7 +23,18 @@ const PLAN_AH=[['brown','brown','sky','sky','brown','sky'],['pink','pink','orang
 const ORIG=PROP_IDX.map((i,j)=>({i,j,g:SQ[i].g,p:SQ[i].p,h:SQ[i].h,r:SQ[i].r.slice()}));
 function buildMap(plan){const M={},left={};ORIG.forEach(o=>{(left[o.g]=left[o.g]||[]).push(o)});SIDES.forEach((slots,s)=>slots.forEach((i,k)=>{M[i]=left[plan[s][k]].shift()}));
  if(Object.keys(M).length!==PROP_IDX.length||Object.values(left).some(a=>a.length))throw Error('layout plan does not cover every street');return M}
+// Career Boards 6–10 (owner request 6 Dec 2026: "change the position of streets in some boards"): each board has its
+// own street arrangement. Every colour stays together on one side, so side-based rules (Frost, storms, eruptions,
+// the Crown claim) still read naturally, but the colours sit on different sides and in a different order.
+const R3=g=>[g,g,g],R2=g=>[g,g];
+const PLANS_CAREER={
+ aurora:[[...R3('green'),...R3('red')],[...R2('navy'),...R3('yellow')],[...R3('pink'),...R3('sky')],[...R3('brown'),...R2('orange')]],
+ monsoon:[[...R3('brown'),...R3('yellow')],[...R3('sky'),...R2('orange')],[...R3('red'),...R3('green')],[...R2('navy'),...R3('pink')]],
+ ember:[[...R3('pink'),...R3('green')],[...R3('red'),...R2('navy')],[...R3('yellow'),...R3('brown')],[...R2('orange'),...R3('sky')]],
+ orbit:[[...R3('red'),...R3('sky')],[...R2('orange'),...R3('green')],[...R3('brown'),...R3('pink')],[...R3('yellow'),...R2('navy')]],
+ crown:[[...R3('yellow'),...R3('pink')],[...R3('brown'),...R2('navy')],[...R3('sky'),...R3('green')],[...R2('orange'),...R3('red')]]};
 const MAPS={scatter:buildMap(PLAN),afterhours:buildMap(PLAN_AH)},MAP=MAPS.scatter;
+for(const [k,plan] of Object.entries(PLANS_CAREER))MAPS[k]=buildMap(plan);
 let active=false,current='';
 function rebuildGroups(){for(const k of Object.keys(GROUPS))delete GROUPS[k];SQ.forEach((s,i)=>{if(s.g)(GROUPS[s.g]=GROUPS[s.g]||[]).push(i)})}
 function names(){if(typeof CITY==='undefined'||!CITY||!CITY.props)return;PROP_IDX.forEach((i,j)=>{const src=current?MAPS[current][i].j:j;SQ[i].n=CITY.props[src][0];SQ[i].lm=CITY.props[src][1]})}
