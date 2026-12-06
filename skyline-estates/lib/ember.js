@@ -51,8 +51,10 @@ function erupt(r){const side=sideFor(r);let lost=0,saved=0;
 const c=K.register({layout:'ember',theme:'harmattan',SKIN,AGC,paint,center,step,chipBg:'linear-gradient(90deg,#1a0c08ee,#3a160cee)',chipEdge:'#ff8a3d88',chipGlow:'#ff5a1a55',
  onRound:r=>{if(r>0&&r%EVERY===0)erupt(r)},
  chip:()=>{const n=nextRound()-(G.round||0),m=K.me();return `<span>🌋 Eruption in ${n} round${n===1?'':'s'} · <span style="color:#ffb347">${K.SIDES[sideFor(nextRound())]} side</span></span><span style="opacity:.85">🚉 Own that side's station to shield it</span><span style="opacity:.85">💎 Gems on board ${(G.emberGems||[]).length}${m?` · yours ${m.emberGems||0}`:''}</span>`}});
-if(typeof land==='function'){const _land=land;land=async function(p){const r=await _land.apply(this,arguments);
+// Gems are picked up on arrival, before the square's own action (a Lucky Break card may move you on).
+if(typeof land==='function'){const _land=land;land=async function(p){
  try{if(c.on()&&p&&!p.bankrupt&&(G.emberGems||[]).includes(p.pos)){G.emberGems=G.emberGems.filter(i=>i!==p.pos);p.cash+=GEM_CASH;p.emberGems=(p.emberGems||0)+1;try{float(p.id,GEM_CASH)}catch(e){}
-  log(`💎 ${p.name} collects an ember gem: +${fmt(GEM_CASH)}`);K.say(`💎 Ember gem! +${fmt(GEM_CASH)}`);sparkle(p.pos);try{sfx('coin');renderRoster()}catch(e){}}}catch(e){console.warn('ember',e)}return r}}
+  log(`💎 ${p.name} collects an ember gem: +${fmt(GEM_CASH)}`);K.say(`💎 Ember gem! +${fmt(GEM_CASH)}`);sparkle(p.pos);try{sfx('coin');renderRoster()}catch(e){}}}catch(e){console.warn('ember',e)}
+ return _land.apply(this,arguments)}}
 window.SkylineEmber=Object.freeze({EVERY,GEMS,GEM_CASH,nextRound,sideFor,shielded,erupt,AGC});
 })();

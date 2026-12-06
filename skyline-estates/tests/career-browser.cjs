@@ -57,27 +57,31 @@ const PREFS={nick:'Career QA',nickSet:true,welcomed:1,tutDone:1,coach:{pre:1,pos
  await p.evaluate(()=>{document.querySelector('#hdCareer').click()});await p.waitForSelector('.career-cards');
  assert.equal(await p.locator('.career-cards .crc').count(),10);
  // Career has its own setup: the Classic setup's house rules, cash and AI level do not carry over.
- await p.evaluate(()=>{localStorage.removeItem('skylineCareerSetup');setup.rules.ffa=true;setup.rules.events=true;setup.rules.speedDie=true;setup.rules.pot=true;setup.cash=2000;setup.ai='easy'});
+ await p.evaluate(()=>{localStorage.removeItem('skylineCareerSetup');setup.rules.ffa=true;setup.rules.events=true;setup.rules.speedDie=true;setup.rules.pot=true;setup.cash=2000;setup.ai='easy';setup.timer=90});
  await p.locator('.career-cards .crc-btn[data-board="origins"]').click();await p.waitForSelector('.career-setup');
- assert.equal(await p.locator('.career-setup .crl.sel').count(),3);
- await p.locator('.career-setup .crl[data-key="len"][data-val="standard"]').click();await p.locator('.career-setup .btn.pri').click();await p.waitForFunction(()=>G&&G.set&&G.set.career==='origins');
- const career=await p.evaluate(()=>({set:{...G.set},owned:G.own.filter(o=>o.o>=0).length,seats:G.players.length,ai:G.players.map(q=>q.ai)}));
- assert.equal(career.set.ffa,false);assert.equal(career.set.events,false);assert.equal(career.set.speedDie,false);assert.equal(career.set.pot,false);assert.equal(career.set.ai,'normal');
- assert.equal(career.set.cash,1600);assert.equal(career.set.mode,'timed');assert.equal(career.set.rounds,30);assert.equal(career.owned,0);assert.deepEqual(career.ai,[false,true,true,true]);
- ok('a Career match uses its own setup: Classic house rules, cash and AI level do not carry over');
+ assert.equal(await p.locator('.career-setup .crl.sel').count(),6);
+ await p.locator('.career-setup .btn.pri').click();await p.waitForFunction(()=>G&&G.set&&G.set.career==='origins');
+ const career=await p.evaluate(()=>({set:{...G.set},owned:G.own.filter(o=>o.o>=0).length,ai:G.players.map(q=>q.ai)}));
+ assert.equal(career.set.ffa,false);assert.equal(career.set.events,false);assert.equal(career.set.speedDie,false);assert.equal(career.set.pot,false);assert.equal(career.set.ai,'normal');assert.equal(career.set.timer,0);
+ assert.equal(career.set.cash,1700);assert.equal(career.set.mode,'timed');assert.equal(career.set.rounds,30);assert.equal(career.owned,0);assert.deepEqual(career.ai,[false,true,true,true]);
+ ok('a Career match uses its own setup: Classic house rules, cash, timer and AI level do not carry over');
  // Let the opening Skyline Keys reveal finish before ending the match.
  for(let i=0;i<40;i++){const open=await p.evaluate(()=>{const m=[...document.querySelectorAll('#modals .mp')].find(x=>/Skyline Keys/.test(x.textContent));if(m){const b=m.querySelector('.btn.pri');if(b)b.click()}return !!m||!G.keysShown});if(!open)break;await p.waitForTimeout(250)}await p.waitForTimeout(400);
  await p.evaluate(()=>{G.over=true;showTitle()});await p.waitForTimeout(200);
  // The headless browser cannot load the Origins 3D board; its error banner would cover the buttons.
  await p.evaluate(()=>document.querySelectorAll('div[role=alert]').forEach(d=>{if(/local reconstruction/.test(d.textContent))d.remove()}));
- // Career Free-for-all: everyone starts with 2 random streets and builds on any street they own; the choice is remembered.
+ // Career setup choices: 2 opponents, hard, Free-for-all, 90-second timer, auto assist; all remembered.
  await p.evaluate(()=>{document.querySelector('#hdCareer').click()});await p.waitForSelector('.career-cards');
  await p.locator('.career-cards .crc-btn[data-board="origins"]').click();await p.waitForSelector('.career-setup');
- await p.locator('.career-setup .crl[data-key="style"][data-val="ffa"]').click();await p.locator('.career-setup .crl[data-key="ai"][data-val="hard"]').click();await p.locator('.career-setup .btn.pri').click();
- await p.waitForFunction(()=>G&&G.set&&G.set.career==='origins'&&G.careerFfaDealt);
- const ffa=await p.evaluate(()=>({ffa:G.set.ai==='hard'&&G.set.ffa,per:G.players.map(q=>G.own.filter((o,i)=>o.o===q.id&&SQ[i].t==='prop').length),saved:JSON.parse(localStorage.getItem('skylineCareerSetup'))}));
- assert.ok(ffa.ffa);assert.deepEqual(ffa.per,[2,2,2,2]);assert.equal(ffa.saved.style,'ffa');assert.equal(ffa.saved.ai,'hard');
- ok('Career Free-for-all deals every player 2 random streets, and the Career setup is remembered');
+ for(const [k,v] of [['opp','2'],['ai','hard'],['style','ffa'],['timer','90'],['assist','on']])await p.locator(`.career-setup .crl[data-key="${k}"][data-val="${v}"]`).click();
+ await p.locator('.career-setup .btn.pri').click();await p.waitForFunction(()=>G&&G.set&&G.set.career==='origins'&&G.players.length===3);
+ const ch=await p.evaluate(()=>({n:G.players.length,ai:G.set.ai,ffa:G.set.ffa,timer:G.set.timer,assist:SkylineAssist.mode(),owned:G.own.filter(o=>o.o>=0).length,saved:JSON.parse(localStorage.getItem('skylineCareerSetup'))}));
+ assert.deepEqual([ch.n,ch.ai,ch.ffa,ch.timer,ch.assist,ch.owned],[3,'hard',true,90,'auto',0]);assert.deepEqual([ch.saved.opp,ch.saved.style,ch.saved.timer,ch.saved.assist],['2','ffa','90','on']);
+ ok('Career setup: opponents, difficulty, Free-for-all, turn timer and auto assist all apply and are remembered');
+ // Career Free-for-all: no building with one street; any 2 streets (any colours) unlock building on every street you own.
+ const ffa=await p.evaluate(()=>{const me=G.players[0],ps=PROP_IDX.filter(i=>SQ[i].g!==SQ[PROP_IDX[0]].g);me.cash=5000;const a=PROP_IDX[0],b=ps.find(i=>SQ[i].g!==SQ[a].g);G.own[a].o=me.id;const one=canBuild(me.id,a);G.own[b].o=me.id;const two=[canBuild(me.id,a),canBuild(me.id,b)];return{one,two}});
+ assert.deepEqual(ffa,{one:false,two:[true,true]});ok('Career Free-for-all: building starts once you own any 2 streets, of any colours');
+ await p.evaluate(()=>{try{SkylineAssist.setMode('hints')}catch(e){}G.over=true;showTitle()});await p.waitForTimeout(200);
  await p.evaluate(()=>{localStorage.removeItem('skylineCareerSetup')});
  await p.evaluate(()=>{G.over=true;showTitle()});
  // Save compatibility: a career match saves and loads through the existing save path.

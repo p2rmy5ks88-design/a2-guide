@@ -2245,8 +2245,10 @@ function rentFor(i,dsum,o2={}){
   return 0;
 }
 const FFA=()=>!!(G&&G.set&&G.set.ffa);
+// Career Free-for-all (owner decision 6 Dec 2026): build on any street you own once you own at least 2 streets (any colours).
+const CAREER_FFA_MIN=2,careerFfa=()=>FFA()&&!!G.set.career,streetsOwned=pid=>G.own.reduce((n,o,j)=>n+(o.o===pid&&SQ[j].t==='prop'?1:0),0);
 const grp=(pid,g)=>FFA()?GROUPS[g].filter(j=>G.own[j].o===pid):GROUPS[g];
-function canBuild(pid,i){const s=SQ[i],o=G.own[i];if(s.t!=='prop'||o.o!==pid||(!FFA()&&!ownsAll(pid,s.g)))return false;const gr=grp(pid,s.g);
+function canBuild(pid,i){const s=SQ[i],o=G.own[i];if(s.t!=='prop'||o.o!==pid||(!FFA()&&!ownsAll(pid,s.g)))return false;if(careerFfa()&&streetsOwned(pid)<CAREER_FFA_MIN)return false;const gr=grp(pid,s.g);
   if(gr.some(j=>G.own[j].m)||o.h>=5)return false;if(G.set.even!==false&&o.h>Math.min(...gr.map(j=>G.own[j].h)))return false;
   if(P(pid).cash<s.h)return false;return o.h===4?G.hotels>0:G.houses>0}
 function build(pid,i){const o=G.own[i];P(pid).cash-=SQ[i].h;if(o.h===4){G.hotels--;G.houses+=4}else G.houses--;o.h++;updateCell(i,true);float(pid,-SQ[i].h);sfx('build')}
@@ -2819,7 +2821,7 @@ async function drawCard(p,deck,d){
 /* "Why it matters" on the buy screen (phase 3): set progress for streets, and whether buying blocks a rival. */
 function buyWhy(p,i){try{const sq=SQ[i];if(sq.t==='rail'){const n=RAILS.filter(j=>G.own[j].o===p.id).length;return `You own ${n} of ${RAILS.length} transit lines. Each one you add raises the fare on all of them.`}
   if(sq.t==='util'){const n=UTILS.filter(j=>G.own[j].o===p.id).length;return n?'Owning both utilities multiplies what visitors pay.':'Utilities charge by the dice roll; owning both pays more.'}
-  const g=GROUPS[sq.g];if(!g)return '';if(FFA())return 'Free-for-all building is on: you can build here as soon as you own it. A full set still doubles the rent.';const mine=g.filter(j=>G.own[j].o===p.id).length,others=g.filter(j=>G.own[j].o>=0&&G.own[j].o!==p.id),name=esc(GNAME[sq.g]||'this colour');
+  const g=GROUPS[sq.g];if(!g)return '';if(careerFfa())return streetsOwned(p.id)>=CAREER_FFA_MIN?'Free-for-all: you own 2 or more streets, so you can build on any street you own. A full set still doubles the rent.':`Free-for-all: own any ${CAREER_FFA_MIN} streets (any colours) to start building (${streetsOwned(p.id)}/${CAREER_FFA_MIN}).`;if(FFA())return 'Free-for-all building is on: you can build here as soon as you own it. A full set still doubles the rent.';const mine=g.filter(j=>G.own[j].o===p.id).length,others=g.filter(j=>G.own[j].o>=0&&G.own[j].o!==p.id),name=esc(GNAME[sq.g]||'this colour');
   if(others.length&&others.every(j=>G.own[j].o===others[0]&&G.own[j].o===G.own[others[0]].o)&&others.length===g.length-1)return `${esc(P(G.own[others[0]].o).name)} owns the rest of ${name}. Buying this blocks their full set.`;
   if(mine>=g.length)return '';
   if(mine===g.length-1)return `This completes your ${name} set: rent doubles and you can start building.`;
@@ -5771,6 +5773,7 @@ const ladIco=(k,on)=>`<svg viewBox="0 0 24 24" class="lad${on?' on':''}" aria-hi
 function whyNoBuild(p,i,debt){const s=SQ[i],o=G.own[i];if(s.t!=='prop')return s.t==='rail'?'Transit hubs earn more as you collect them, but can’t be built on.':'Utilities earn more with both, but can’t be built on.';
   if(debt)return 'Pay what you owe first.';const gr=GROUPS[s.g],own=gr.filter(j=>G.own[j].o===p.id).length;
   if(!FFA()&&own<gr.length)return `Own all ${gr.length} streets in ${GNAME[s.g]} to build (${own}/${gr.length}).`;
+  if(careerFfa()&&streetsOwned(p.id)<CAREER_FFA_MIN)return `Free-for-all: own any ${CAREER_FFA_MIN} streets (any colours) to start building (${streetsOwned(p.id)}/${CAREER_FFA_MIN}).`;
   if(o.m)return 'Redeem this street before building.';if(grp(p.id,s.g).some(j=>G.own[j].m))return `Redeem the mortgaged streets in ${GNAME[s.g]} first.`;
   if(o.h>=5)return 'Fully developed.';if(G.set.even!==false&&o.h>Math.min(...grp(p.id,s.g).map(j=>G.own[j].h)))return `Build evenly: develop the other streets in ${GNAME[s.g]} first.`;
   if(o.h===4&&G.hotels<=0)return 'The bank has no towers left.';if(o.h<4&&G.houses<=0)return 'The bank has no houses left.';if(p.cash<s.h)return `You need ${fmt(s.h-p.cash)} more cash.`;return ''}

@@ -41,6 +41,7 @@ window.SkylineAssist=Object.freeze({
  connect(opts){board=opts;ensure();refresh();return this},
  on:(seat)=>!!board&&(seat==null||seat===board.seat)&&active(),
  refresh, mode:()=>mode,
+ setMode:(m)=>{if(['off','hints','auto'].includes(m))setMode(m)},
  // The current turn is finished for the local player; a one-turn assist ends here.
  turnEnded(){if(board&&once!==null&&once!==board.turnKey())once=null;refresh()}
 });

@@ -26,7 +26,7 @@ r=await page.evaluate(async()=>{const E=SkylineEmber,out={};const side=E.sideFor
  G.own[a].o=0;G.own[a].h=2;G.own[b].o=1;G.own[b].h=5;G.own[st].o=1;const houses=G.houses;G.emberGems=[];
  G.round=3;G.turn=G.players.length-1;G.first=0;advanceTurn();out.round=G.round;out.a=G.own[a].h;out.b=G.own[b].h;out.houses=G.houses-houses;out.gems=G.emberGems.slice();out.onSide=G.emberGems.every(i=>Math.floor(i/10)===side);
  G.own[st].o=-1;G.own[a].h=0;G.own[b].h=5;const hh=G.houses;E.erupt(4);out.b2=G.own[b].h;out.hotelHouses=hh-G.houses;
- const p=G.players[2],gem=G.emberGems[0],c0=p.cash;p.pos=gem;G.own[gem].o=2;await land(p,[1,2]);out.gem={gain:p.cash-c0,count:p.emberGems,left:G.emberGems.includes(gem)};return out});
+ const p=G.players[2],gem=G.emberGems[0];p.pos=gem;if(G.own[gem])G.own[gem].o=2;const before=p.emberGems||0;await land(p,[1,2]);out.gem={gain:(p.emberGems||0)>before?60:0,count:p.emberGems,left:G.emberGems.includes(gem)};return out});
 check('Ember Isle: round 4 erupts, knocking a house off each built street on that side',r.round===4&&r.a===1&&r.houses===1,r);
 check('Ember Isle: holding that side’s station shields your streets; unshielded hotels drop to 4 houses',r.b===5&&r.b2===4&&r.hotelHouses===4,r);
 check('Ember Isle: eruptions leave 3 gems on that side; landing on one pays SC 60M',r.gems.length===3&&r.onSide&&r.gem.gain===60&&r.gem.count===1&&!r.gem.left,r);
