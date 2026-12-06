@@ -62,7 +62,7 @@ const TYPES={'.html':'text/html','.js':'text/javascript','.css':'text/css','.jso
   const hub=await p.evaluate(()=>[...document.querySelectorAll('.tv2-nav [role=tab]')].map(x=>x.textContent));
   assert.deepEqual(hub,['Standard match','Skyline Career','Skyline Duel','Harbour Ring','Online and classic rules','Coach and tips']);
   // Skyline Career: one page per board, picked with chips (26 Nov 2026).
-  await p.click('.tv2-nav [data-lt="career"]');assert.equal(await p.locator('.tv2-chips [data-cb]').count(),6);assert.match(await p.locator('.tv2-body').textContent(),/Skyline Origins/);
+  await p.click('.tv2-nav [data-lt="career"]');assert.equal(await p.locator('.tv2-chips [data-cb]').count(),10);assert.match(await p.locator('.tv2-body').textContent(),/Skyline Origins/);
   await p.click('.tv2-chips [data-cb="crossroads"]');assert.match(await p.locator('.tv2-body').textContent(),/Night Market/);
   await p.click('.tv2-chips [data-cb="empire"]');assert.match(await p.locator('.tv2-body').textContent(),/Civic Works/);
   await p.click('.tv2-nav [data-lt="standard"]');assert.match(await p.locator('.tv2-body').textContent(),/Championship Score/);if(OUT)await p.screenshot({path:path.join(OUT,'rules-hub.png')});
