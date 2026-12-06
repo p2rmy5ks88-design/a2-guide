@@ -157,7 +157,39 @@ const CAREER_RULES=[
   ['Frost','The side of the board opposite the aurora freezes. Its streets pay half rent that round.'],
   ['Shards','Land on a lit street you own to collect a ❄️ shard. 3 shards make a Northern Wish: a free house on a colour you own in full, or SC 150M.'],
   ['Rules','Buy, rent, build and trade as on the classic board.'],
-  ['Rewards','A qualifying Standard win pays 12× the usual match coins and SC.']]]];
+  ['Rewards','A qualifying Standard win pays 12× the usual match coins and SC.'],
+  ['Unlock next','2 qualifying Aurora wins and one Northern Wish in a counted match open Skyline Monsoon.']]],
+ ['monsoon','Skyline Monsoon','Board 7 · Master · Ride the current',[
+  ['Goal','Be the richest player after 24 rounds (Quick: 16), or the last one standing.'],
+  ['Storm','Each round a storm sits over one side. Land there (corners excepted) and the current sweeps you 2 spaces forward before you land.'],
+  ['Fertile side','The side the storm just left is fertile: its streets take +25% rent that round.'],
+  ['Plan ahead','The chip shows the storm side, the fertile side and where the storm moves next.'],
+  ['Rules','Buy, rent, build and trade as on the classic board.'],
+  ['Rewards','A qualifying Standard win pays 14× the usual match coins and SC.'],
+  ['Unlock next','2 qualifying Monsoon wins and one current challenge in a counted match open Skyline Ember Isle.']]],
+ ['ember','Skyline Ember Isle','Board 8 · Master · Brave the eruptions',[
+  ['Goal','Be the richest player after 24 rounds (Quick: 16), or the last one standing.'],
+  ['Eruptions','Every 4 rounds the volcano erupts onto one side, shown ahead of time in the chip. Each built street there loses one house (a hotel drops to 4 houses).'],
+  ['Lava shield','Own the station on that side and your streets there are shielded.'],
+  ['Ember gems','Each eruption leaves 3 gems on that side. Land on one to collect SC 60M.'],
+  ['Rules','Buy, rent, build and trade as on the classic board.'],
+  ['Rewards','A qualifying Standard win pays 16× the usual match coins and SC.'],
+  ['Unlock next','2 qualifying Ember Isle wins and one gem challenge in a counted match open Skyline Orbit.']]],
+ ['orbit','Skyline Orbit','Board 9 · Master · Use the moon’s pull',[
+  ['Goal','Be the richest player after 24 rounds (Quick: 16), or the last one standing.'],
+  ['The moon','A moon drifts over 5 spaces and moves on each round. The chip shows where it is.'],
+  ['Gravity','Land under it and you are pulled one space forward or back. You choose which.'],
+  ['Full moon','Every third round, streets under the full moon pay double rent.'],
+  ['Rules','Buy, rent, build and trade as on the classic board.'],
+  ['Rewards','A qualifying Standard win pays 18× the usual match coins and SC.'],
+  ['Unlock next','2 qualifying Orbit wins and one orbit challenge in a counted match open Skyline Crown.']]],
+ ['crown','Skyline Crown','Board 10 · Legend · Claim the Crown Vault',[
+  ['Goal','Be the richest player after 24 rounds (Quick: 16), or the last one standing.'],
+  ['Crown Vault','Every tax and fee paid to the bank goes into the vault, which starts at SC 200M.'],
+  ['Claim it','At the start of your turn, owning whole colours on two different sides claims the vault (when it holds SC 100M or more).'],
+  ['Royal Decree','Each round brings back an earlier board: Aurora (one colour ×1.5), Monsoon (one side +25%) or Ventures (a colour pair +25%).'],
+  ['Rules','Buy, rent, build and trade as on the classic board.'],
+  ['Rewards','A qualifying Standard win pays 20× the usual match coins and SC.']]]];
 function careerRows(id){const r=CAREER_RULES.find(x=>x[0]===id)||CAREER_RULES[0];let rows=r[3];
   try{const st=window.SkylineCareer&&SkylineCareer.state();const i=CAREER_RULES.indexOf(r),next=st&&CAREER_RULES[i+1]&&st.find(b=>b.id===CAREER_RULES[i+1][0]);
     if(next){const prog=next.unlocked?'Unlocked.':'Your progress: '+next.requirements.map(q=>`${q.label} ${Math.min(q.have,q.need)}/${q.need}`).join(' · ');rows=rows.map(x=>x[0]==='Unlock next'?[x[0],x[1]+' '+prog]:x)}}catch(e){}
