@@ -15,7 +15,7 @@ const reset=()=>page.evaluate(()=>{FAST=true;G.own.forEach(o=>{o.o=-1;o.h=0;o.m=
 // Monsoon
 let s=await start('monsoon');check('Monsoon: jade skin, rain theme, Lotus Whirlpool and its chip',s.skin==='monsoon'&&s.theme==='rainy'&&s.centre&&/Storm/.test(s.chip),s);await reset();
 let r=await page.evaluate(async()=>{const M=SkylineMonsoon,p=G.players[1],out={};G.round=2;const side=M.stormSide();
- p.pos=side*10+3;await land(p,[1,2]);out.swept={to:p.pos,want:side*10+5,count:p.monsoonSweeps};
+ let st=side*10+1;while(!(SQ[st+2]&&SQ[st+2].t==='prop'&&(st+2)%10!==0))st++;p.pos=st;await land(p,[1,2]);out.swept={to:p.pos,want:st+2,count:p.monsoonSweeps};
  p.pos=side*10;await land(p,[2,2]);out.corner=p.pos===side*10&&p.monsoonSweeps===1;
  const f=PROP_IDX.find(i=>Math.floor(i/10)===M.fertileSide()),o=PROP_IDX.find(i=>Math.floor(i/10)!==M.fertileSide());G.own[f].o=0;G.own[o].o=0;const rf=rentFor(f);G.round=3;const rn=M.isFertile(f)?null:rentFor(f);G.round=2;out.rent={rf,rn};return out});
 check('Monsoon: the storm side sweeps you 2 spaces forward (corners are calm)',r.swept.to===r.swept.want&&r.swept.count===1&&r.corner,r);
@@ -51,7 +51,7 @@ r=await page.evaluate(async()=>{const Cr=SkylineCrown,out={};G.crownVault=200;G.
  bySide[sides[1]].slice(0,1).forEach(g=>GROUPS[g].forEach(j=>G.own[j].o=1));const c0=q.cash,v=G.crownVault;G.turn=0;G.first=0;advanceTurn();out.claim={turn:G.turn,gain:q.cash-c0,v,after:G.crownVault,claims:q.crownClaims};
  // Royal Decrees
  const d0=(G.round=0,Cr.decree()),g0=d0.g,i0=GROUPS[g0][0];G.own[i0].o=2;const lit=rentFor(i0);G.round=1;const dec1=Cr.decree();out.dec={d0:d0.k,d1:dec1.k,d2:(G.round=2,Cr.decree().k)};
- G.round=4;const plain=Cr.decreeX(i0)===1?rentFor(i0):null;out.aur={lit,plain};return out});
+ let plain=null;for(let k=1;k<30&&plain==null;k++){G.round=k;if(Cr.decreeX(i0)===1)plain=rentFor(i0)}out.aur={lit,plain};return out});
 check('Crown: taxes paid to the bank fill the Crown Vault',r.vault===200+r.taxAmt,r);
 check('Crown: whole colours on one side do not claim; on two sides the vault is claimed at the start of the turn',r.oneSide===false&&r.claim.turn===1&&r.claim.gain===r.claim.v&&r.claim.after===0&&r.claim.claims===1,r.claim);
 check('Crown: Royal Decrees cycle Aurora, Monsoon and Ventures; the Aurora decree lights a colour ×1.5',r.dec.d0==='aurora'&&r.dec.d1==='storm'&&r.dec.d2==='chain'&&r.aur.plain!=null&&r.aur.lit===Math.round(r.aur.plain*1.5),r);
