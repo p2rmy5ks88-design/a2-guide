@@ -56,14 +56,29 @@ const PREFS={nick:'Career QA',nickSet:true,welcomed:1,tutDone:1,coach:{pre:1,pos
  // Origins = today's game: the set matches a Quick Play start except the two career tags.
  await p.evaluate(()=>{document.querySelector('#hdCareer').click()});await p.waitForSelector('.career-cards');
  assert.equal(await p.locator('.career-cards .crc').count(),10);
- await p.locator('.career-cards .crc-btn[data-board="origins"]').click();await p.locator('.career-lengths .crl[data-len="standard"]').click();await p.waitForFunction(()=>G&&G.set&&G.set.career==='origins');
- const career=await p.evaluate(()=>{const s={...G.set};delete s.career;delete s.careerLength;return {set:s,ai:G.players.map(q=>q.ai),cash:G.players.map(q=>q.cash).sort((x,y)=>x-y)}});
- // Let the opening Skyline Keys reveal finish (it reads the live match when it closes) before ending the match.
+ // Career has its own setup: the Classic setup's house rules, cash and AI level do not carry over.
+ await p.evaluate(()=>{localStorage.removeItem('skylineCareerSetup');setup.rules.ffa=true;setup.rules.events=true;setup.rules.speedDie=true;setup.rules.pot=true;setup.cash=2000;setup.ai='easy'});
+ await p.locator('.career-cards .crc-btn[data-board="origins"]').click();await p.waitForSelector('.career-setup');
+ assert.equal(await p.locator('.career-setup .crl.sel').count(),3);
+ await p.locator('.career-setup .crl[data-key="len"][data-val="standard"]').click();await p.locator('.career-setup .btn.pri').click();await p.waitForFunction(()=>G&&G.set&&G.set.career==='origins');
+ const career=await p.evaluate(()=>({set:{...G.set},owned:G.own.filter(o=>o.o>=0).length,seats:G.players.length,ai:G.players.map(q=>q.ai)}));
+ assert.equal(career.set.ffa,false);assert.equal(career.set.events,false);assert.equal(career.set.speedDie,false);assert.equal(career.set.pot,false);assert.equal(career.set.ai,'normal');
+ assert.equal(career.set.cash,1600);assert.equal(career.set.mode,'timed');assert.equal(career.set.rounds,30);assert.equal(career.owned,0);assert.deepEqual(career.ai,[false,true,true,true]);
+ ok('a Career match uses its own setup: Classic house rules, cash and AI level do not carry over');
+ // Let the opening Skyline Keys reveal finish before ending the match.
  for(let i=0;i<40;i++){const open=await p.evaluate(()=>{const m=[...document.querySelectorAll('#modals .mp')].find(x=>/Skyline Keys/.test(x.textContent));if(m){const b=m.querySelector('.btn.pri');if(b)b.click()}return !!m||!G.keysShown});if(!open)break;await p.waitForTimeout(250)}await p.waitForTimeout(400);
  await p.evaluate(()=>{G.over=true;showTitle()});await p.waitForTimeout(200);
- await p.evaluate(()=>{const me=setup.slots[0];startFromSetup(document.body,setup.slots.map((s,i)=>({...s,type:i===0?'human':i<4?'ai':'off',tok:i===0?me.tok:s.tok})),{mode:'timed',rounds:30,championship:1})});
- const quick=await p.evaluate(()=>({set:{...G.set},ai:G.players.map(q=>q.ai),cash:G.players.map(q=>q.cash).sort((x,y)=>x-y)}));// Skyline Keys gives a random seat the late-start bonus, so cash is compared as a set
- assert.deepEqual(career,quick);assert.equal(career.set.rounds,30);assert.equal(career.set.mode,'timed');ok('an Origins career match uses exactly the Quick Play rules (30-round Championship, same players)');
+ // The headless browser cannot load the Origins 3D board; its error banner would cover the buttons.
+ await p.evaluate(()=>document.querySelectorAll('div[role=alert]').forEach(d=>{if(/local reconstruction/.test(d.textContent))d.remove()}));
+ // Career Free-for-all: everyone starts with 2 random streets and builds on any street they own; the choice is remembered.
+ await p.evaluate(()=>{document.querySelector('#hdCareer').click()});await p.waitForSelector('.career-cards');
+ await p.locator('.career-cards .crc-btn[data-board="origins"]').click();await p.waitForSelector('.career-setup');
+ await p.locator('.career-setup .crl[data-key="style"][data-val="ffa"]').click();await p.locator('.career-setup .crl[data-key="ai"][data-val="hard"]').click();await p.locator('.career-setup .btn.pri').click();
+ await p.waitForFunction(()=>G&&G.set&&G.set.career==='origins'&&G.careerFfaDealt);
+ const ffa=await p.evaluate(()=>({ffa:G.set.ai==='hard'&&G.set.ffa,per:G.players.map(q=>G.own.filter((o,i)=>o.o===q.id&&SQ[i].t==='prop').length),saved:JSON.parse(localStorage.getItem('skylineCareerSetup'))}));
+ assert.ok(ffa.ffa);assert.deepEqual(ffa.per,[2,2,2,2]);assert.equal(ffa.saved.style,'ffa');assert.equal(ffa.saved.ai,'hard');
+ ok('Career Free-for-all deals every player 2 random streets, and the Career setup is remembered');
+ await p.evaluate(()=>{localStorage.removeItem('skylineCareerSetup')});
  await p.evaluate(()=>{G.over=true;showTitle()});
  // Save compatibility: a career match saves and loads through the existing save path.
  const saved=await p.evaluate(()=>{SkylineCareer.startOrigins('quick');const okSave=save();const g=loadSave();const r={okSave,career:g&&g.set.career,rounds:g&&g.set.rounds,valid:!!g&&validateSave(g)};G.over=true;clearSave();showTitle();return r});
