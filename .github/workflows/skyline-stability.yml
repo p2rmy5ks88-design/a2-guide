@@ -75,6 +75,7 @@ jobs:
           t 'node skyline-estates/tests/afterhours-tramline-browser.cjs'
           t 'node skyline-estates/tests/apex-browser.cjs'
           t 'node skyline-estates/tests/aurora-browser.cjs'
+          t 'node skyline-estates/tests/turn-guard-browser.cjs'
           t 'node skyline-estates/tests/testflight-hotfix-browser.cjs'
           t 'node skyline-estates/tests/portfolio-integrated-browser.cjs'
           t 'node skyline-estates/tests/gameplay-ux-browser.cjs'
