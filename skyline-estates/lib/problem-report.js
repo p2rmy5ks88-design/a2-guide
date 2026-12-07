@@ -17,7 +17,10 @@ function note(kind,msg,src,line){try{if(!msg)return;const d=load(),m=scrub(msg),
   d.items.sort((a,b)=>b.t-a.t);d.items=d.items.slice(0,MAX);save(d);if(window.__problemsUI)window.__problemsUI()}catch(e){}}
 addEventListener('error',e=>{if(e&&e.target&&e.target!==window&&e.target.tagName){const t=e.target.tagName.toLowerCase();if(t==='script'||t==='link')note('load','Could not load '+t,e.target.src||e.target.href,0);return}
   note('error',String(e.message||(e.error&&e.error.message)||'Script error').replace(/^Uncaught /,''),e.filename,e.lineno)},true);
-addEventListener('unhandledrejection',e=>{const r=e&&e.reason;const m=r&&(r.message||r.code)||String(r||'');if(/AbortError|aborted/i.test(m))return;note('promise',m,r&&r.stack&&(/([\w.-]+\.(?:js|html|mjs))(?:\?[^:\s)]*)?:\d+:\d+/.exec(r.stack)||[])[1],0)});
+addEventListener('unhandledrejection',e=>{const r=e&&e.reason;
+ // The game's own Abort (a match ended or a new one started, cancelling its pending timers) is expected, not a problem.
+ if(typeof Abort!=='undefined'&&r instanceof Abort)return;
+ const m=r&&(r.message||r.code)||String(r||'');if(/AbortError|aborted/i.test(m))return;note('promise',m,r&&r.stack&&(/([\w.-]+\.(?:js|html|mjs))(?:\?[^:\s)]*)?:\d+:\d+/.exec(r.stack)||[])[1],0)});
 addEventListener('webglcontextlost',()=>note('graphics','3D graphics were reset by the device','',0),true);
 
 function platform(){try{const C=window.Capacitor;if(C&&C.isNativePlatform&&C.isNativePlatform())return(C.getPlatform&&C.getPlatform()==='android'?'Android app':'iPhone app');}catch(e){}return /Electron/.test(navigator.userAgent)?'Desktop app':'Web'}
