@@ -61,7 +61,7 @@ const BOARDS=Object.freeze([
   requires:[{kind:'qualifiedWins',board:'empire',count:2},{kind:'challenges',board:'empire',tag:'apex',count:1}],lengths:[],
   alpha:{ruleset:'aurora-v1',rulesets:['aurora-v1'],lengths:['standard','quick'],experimental:['quick'],defaultLength:'standard'},
   preview:{headline:'Follow the aurora: lit streets pay ×1.5 rent.',geometry:'Classic 40-space board in the Polar Night skin with the Aurora Prism on a frozen lake',movement:'Roll two dice and move clockwise',
-   building:'Own a whole colour to build; the side opposite the aurora freezes at half rent; 3 shards grant a Northern Wish (a free house or SC 150M).',victory:'Richest player after 24 rounds (Quick: 16).',status:'released',design:'index.html'}},
+   building:'Own a whole colour to build; the side opposite the aurora freezes at half rent; 2 shards grant a Northern Wish (a free house or SC 150M).',victory:'Richest player after 24 rounds (Quick: 16).',status:'released',design:'index.html'}},
  {id:'monsoon',tier:7,name:'Skyline Monsoon',difficulty:'Master',strategy:'Ride the current',playable:false,ruleset:null,
   requires:[{kind:'qualifiedWins',board:'aurora',count:2},{kind:'challenges',board:'aurora',tag:'wish',count:1}],lengths:[],
   alpha:{ruleset:'monsoon-v1',rulesets:['monsoon-v1'],lengths:['standard','quick'],experimental:['quick'],defaultLength:'standard'},
@@ -364,7 +364,7 @@ Each round a <b>Royal Decree</b> brings back an earlier board: <b>Aurora</b> (on
 aurora:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
 <b>The Aurora Prism:</b> a crystal floats over the frozen lake in the middle. Each round it turns and lights <b>one colour group</b>. Rent on a lit street is <b>×1.5</b>, and aurora lightning strikes when it is paid. The chip at the top shows the lit colour and the next one, so you can plan ahead.<br><br>
 <b>🧊 Frost:</b> the side of the board opposite the aurora freezes. Rent on its streets is <b>halved</b> that round, so it is a cheap side to pass through.<br><br>
-<b>❄️ Shards:</b> land on a lit street you own and you collect a shard. With <b>3 shards</b> you make a <b>Northern Wish</b>: a free house on a colour you own in full, or <b>SC 150M</b>.<br><br>
+<b>❄️ Shards:</b> you collect a shard when you land on a lit street you own, when you buy a lit street, and when a rival pays you rent on your lit street. With <b>2 shards</b> you make a <b>Northern Wish</b>: a free house on a colour you own in full, or <b>SC 150M</b>.<br><br>
 <b>Rules:</b> roll, move, buy, rent, build and trade as on the classic board.<br><br>
 <b>Rewards:</b> Skyline Aurora pays <b>12× the usual match coins and SC</b>. Every Northern Wish counts as a wish challenge.`,dominion:`<b>Goal:</b> be the richest player after 24 rounds (Quick: 16), or the last one standing.<br><br>
 <b>The twist:</b> a tram runs round the inner loop with a stop on each side (the four transit squares). When you land on a stop you may pay a <b>SC 50M fare</b> to ride to the next stop. Before you choose, you see the street you will step off onto, whether it is for sale and any rent due there.<br><br>

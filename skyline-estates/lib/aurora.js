@@ -12,7 +12,7 @@ const CX=550,CY=625,LAKE=145;
 const ORDER=['pink','sky','green','orange','navy','red','brown','yellow'];
 const litGroup=()=>on()?ORDER[(G.round||0)%ORDER.length]:null;
 const nextGroup=()=>on()?ORDER[((G.round||0)+1)%ORDER.length]:null;
-const RENT_X=1.5,WISH_AT=3,WISH_CASH=150,FROST_X=.5;
+const RENT_X=1.5,WISH_AT=2,WISH_CASH=150,FROST_X=.5;
 // Frost (owner request 5 Dec 2026): the side of the board opposite the aurora freezes, and its streets pay half rent.
 const litSide=()=>{const g=litGroup();return g&&GROUPS[g]?Math.floor(GROUPS[g][0]/10):-1};
 const frozenSide=()=>{const s=litSide();return s<0?-1:(s+2)%4};
@@ -131,7 +131,10 @@ if(typeof pay==='function'){const _pay=pay;pay=async function(p,amt,to,kind){
  try{if(on()&&kind==='rent'&&p&&to&&amt>0&&isLit(p.pos)){const g=SQ[p.pos].g;strike(p.pos,AGC[g]);try{sfx('rent')}catch(e){}
   try{if(typeof isLocalHuman==='function'&&isLocalHuman(p))SkylineFeel.haptic('heavy')}catch(e){}if(!FAST)try{toast(`🌌 Aurora rent ×${RENT_X}: ${p.name} pays ${to.name}`)}catch(e){}}}catch(e){}
  try{if(on()&&kind==='rent'&&p&&to&&amt>0&&isFrozen(p.pos)&&!FAST)toast(`🧊 Frozen street: half rent`)}catch(e){}
- return _pay.apply(this,arguments)}}
+ const r=await _pay.apply(this,arguments);
+ // Shard for the owner when a rival pays rent on their lit street.
+ try{if(on()&&kind==='rent'&&r!==false&&p&&to&&to!==p&&!to.bankrupt&&amt>0&&isLit(p.pos)&&G.own[p.pos].o===to.id)await addShard(to,`${p.name} paid rent on a lit street`)}catch(e){console.warn('aurora',e)}
+ return r}}
 function freeHouseSpots(p){return propsOf(p.id).filter(i=>{const s=SQ[i],o=G.own[i];if(s.t!=='prop'||o.h>=4||G.houses<=0)return false;const gr=GROUPS[s.g];
  if(!gr.every(j=>G.own[j].o===p.id)||gr.some(j=>G.own[j].m))return false;return G.set.even===false||o.h<=Math.min(...gr.map(j=>G.own[j].h))}).sort((a,b)=>SQ[b].p-SQ[a].p)}
 async function wish(p){p.auroraShards-=WISH_AT;p.auroraWishes=(p.auroraWishes||0)+1;const spots=freeHouseSpots(p);let pick='cash';
@@ -142,9 +145,12 @@ async function wish(p){p.auroraShards-=WISH_AT;p.auroraWishes=(p.auroraWishes||0
  if(pick==='house'&&spots.length){const i=spots[0],o=G.own[i];G.houses--;o.h++;try{updateCell(i,true)}catch(e){}try{sfx('build')}catch(e){}log(`🌌 Northern Wish: ${p.name} gets a free house on ${SQ[i].n}`);if(!FAST)try{toast(`🌌 Northern Wish! Free house on ${SQ[i].n}`)}catch(e){}strike(i,AGC[SQ[i].g])}
  else{p.cash+=WISH_CASH;try{float(p.id,WISH_CASH)}catch(e){}log(`🌌 Northern Wish: ${p.name} receives ${fmt(WISH_CASH)}`);if(!FAST)try{toast(`🌌 Northern Wish! +${fmt(WISH_CASH)}`)}catch(e){}try{sfx('coin')}catch(e){}}
  flash=1;try{renderRoster()}catch(e){}}
-if(typeof land==='function'){const _land=land;land=async function(p,d,o2){const r=await _land.apply(this,arguments);
- try{if(on()&&p&&!p.bankrupt&&!p.inJail&&isLit(p.pos)&&G.own[p.pos].o===p.id){p.auroraShards=(p.auroraShards||0)+1;log(`❄️ ${p.name} collects an aurora shard (${p.auroraShards}/${WISH_AT})`);
-  if(!FAST)try{toast(`❄️ Aurora shard! ${p.auroraShards}/${WISH_AT}`)}catch(e){}try{sfx('card')}catch(e){}flash=Math.max(flash,.7);
-  if(p.auroraShards>=WISH_AT)await wish(p);chip()}}catch(e){console.warn('aurora',e)}return r}}
-window.SkylineAurora=Object.freeze({ORDER,litGroup,nextGroup,SKIN,AGC,RENT_X,WISH_AT,WISH_CASH,isLit,isFrozen,frozenSide,FROST_X,strike,bolts:()=>bolts.length,wish,freeHouseSpots});
+// Shards (rebalanced 7 Dec 2026: 4% of players ever made a wish). You collect one when you land on a lit street you own,
+// when you buy a lit street, and when a rival pays you rent on your lit street. 3 shards make a Northern Wish.
+async function addShard(p,why){p.auroraShards=(p.auroraShards||0)+1;log(`❄️ ${p.name} collects an aurora shard: ${why} (${p.auroraShards}/${WISH_AT})`);
+ if(!FAST)try{toast(`❄️ Aurora shard for ${p.name}! ${p.auroraShards}/${WISH_AT}`)}catch(e){}try{sfx('card')}catch(e){}flash=Math.max(flash,.7);
+ if(p.auroraShards>=WISH_AT)await wish(p);chip()}
+if(typeof land==='function'){const _land=land;land=async function(p,d,o2){const pos=p&&p.pos,before=G.own[pos]?G.own[pos].o:-1;const r=await _land.apply(this,arguments);
+ try{if(on()&&p&&!p.bankrupt&&!p.inJail&&p.pos===pos&&isLit(pos)&&G.own[pos].o===p.id)await addShard(p,before===p.id?'landed on a lit street':'bought a lit street')}catch(e){console.warn('aurora',e)}return r}}
+window.SkylineAurora=Object.freeze({ORDER,litGroup,nextGroup,SKIN,AGC,RENT_X,WISH_AT,WISH_CASH,isLit,isFrozen,frozenSide,FROST_X,strike,bolts:()=>bolts.length,wish,freeHouseSpots,addShard});
 })();
