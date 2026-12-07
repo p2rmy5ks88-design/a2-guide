@@ -61,5 +61,9 @@ check('Career Boards 7–10 unlock in order: Monsoon, Ember Isle, Orbit, Crown',
 // Fast full matches on each board finish cleanly.
 const sims=await page.evaluate(async()=>{const out={};for(const L of ['monsoon','ember','orbit','crown']){const res=await __sim(4,4,{seed:5,set:{layout:L,career:L,city:'skyline',mode:'timed',rounds:24,perks:true}});out[L]=res.map(x=>x.err?'ERR '+x.err.slice(0,200):x.outcome+(x.houseBank&&x.hotelBank&&x.cashOk?'':' BANK'))}return out});
 check('Fast full matches on all four boards finish with the bank and cash consistent',Object.values(sims).every(a=>a.every(x=>!/ERR|BANK/.test(x))),sims);
+const cityR=await page.evaluate(async()=>{const out={};for(const L of ['aurora','monsoon','ember','orbit','crown']){GEN++;FAST=false;newGame({cash:1600,set:{city:'skyline',mode:'timed',rounds:24,ai:'normal',perks:true,layout:L,career:L},players:[0,1,2,3].map(i=>({name:'P'+i,tok:TOKENS[i],col:PCOL[i],ai:true}))});G.keysShown=true;startWith(G);await new Promise(r=>setTimeout(r,300));out[L]=G.set.city}
+ GEN++;newGame({cash:1600,set:{city:'night',mode:'timed',rounds:24,ai:'normal',perks:true,layout:'aurora',career:'aurora'},players:[0,1,2,3].map(i=>({name:'P'+i,tok:TOKENS[i],col:PCOL[i],ai:true}))});G.keysShown=true;startWith(G);out.repaired=G.set.city;out.cityNow=cityNow();
+ let threw=null;try{const p=G.players[1],q=G.players[0];await pay(p,10,q,'rent');FAST=true;await finish()}catch(e){threw=String(e)}out.threw=threw;FAST=false;return out});
+check('Special boards keep the real match city (sky themes no longer overwrite it), and a damaged save is repaired',['aurora','monsoon','ember','orbit','crown'].every(k=>cityR[k]==='skyline')&&cityR.repaired==='skyline'&&cityR.cityNow==='skyline'&&!cityR.threw,cityR);
 check('No page errors',errors.length===0,errors);
 await browser.close();server.close();console.log('BOARDS 7-10 SUMMARY',n)})().catch(e=>{console.error(e);process.exit(1)});

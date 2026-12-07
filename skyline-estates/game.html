@@ -4636,7 +4636,7 @@ async function lbFetch(){if(!FIRE||!FIRE.raw)return null;const S=season();const 
 /* ---- per-game stats (on each player, synced online) ---- */
 const st=p=>(p.st=p.st||{rent:0,maxRent:0,buys:0,houses:0,hotels:0,go:0,jail:0,free:0,trades:0,aucWins:0,aucCheap:0,bankrupted:0});
 const mine=p=>p&&trackable()&&isLocalHuman(p)&&(G.online||G.owner==null||p.id===G.owner);
-function cityNow(){return (G&&G.set.city)||'skyline'}
+function cityNow(){const c=G&&G.set&&G.set.city;return c&&CITY_DATA[c]?c:'skyline'}
 function bumpCity(k,n=1){const c=cityNow();cstat(c)[k]+=n;savePref()}
 
 /* ---- city achievement checks ---- */
