@@ -2223,7 +2223,7 @@ const lvl=()=>LV[G.set.ai]||LV.normal;
 function newGame(cfg){
   G={v:1,tokenPowerVersion:3,players:cfg.players.map((c,i)=>({id:i,uid:c.uid||null,name:c.name,tok:c.tok,col:c.col,ai:c.ai,cash:cfg.cash,pos:0,inJail:false,jailTurns:0,goojf:[],tl:c.tl||1,estate:{...(c.estate||{})},ep:{...(c.ep||{})},fin:c.fin||null,ch:c.ch||null,bankrupt:false,lastOffer:-9,declined:{}})),
     own:SQ.map(()=>({o:-1,h:0,m:false})),turn:0,round:1,chance:shuffle([...Array(16).keys()]),esusu:shuffle([...Array(16).keys()]),
-    pot:0,houses:36,hotels:12,set:cfg.set,log:[],logN:0,over:false,phase:'busy'};
+    pot:0,houses:36,hotels:12,set:cfg.set,cash0:cfg.cash,log:[],logN:0,over:false,phase:'busy'};
   if(cfg.set.mode==='quick'){const pool=shuffle(SQ.map((_,i)=>i).filter(buyable));G.players.forEach(p=>{for(let k=0;k<2;k++){const i=pool.pop();G.own[i].o=p.id}})}
 }
 
@@ -4832,8 +4832,18 @@ async function finish(){
       <div class="xprow"><span>Level ${lv} · ${rankOf(lv)}</span><span>${L.icon} ${L.name} · ${PREF.trophies} 🏆</span></div><div class="xpbar"><i style="width:${Math.min(100,(PREF.xp-a)/(b-a)*100)}%"></i></div>
       <small>${res.mastery?`${esc(TOKEN_INFO[res.mastery.token][0])}: +${res.mastery.xp} token XP${res.mastery.stage>res.mastery.before?` · Evolved to ${TOKEN_LV[res.mastery.stage].name}!`:""}<br>`:""}${PREF.xp-a} / ${b-a} XP to level ${lv+1} · Season tier ${tier}/${TIERS}${seasonClaimable()?' · rewards to claim!':''}</small></div>`:''}</div></div>`,
     onMount:panel=>window.SkylineShowcase?.attachResults(panel),btns:[{k:'home',label:'Home'},{k:'season',label:'Season'},{k:'new',label:G.online?'New game':'Play again',primary:true}]});
-  if(k==='season'){setup.tab='season';showTitle()}else if(k==='home'){setup.tab='play';showTitle()}else if(k==='new'){const again=!G.online;setup.tab='play';showTitle();if(again)setTimeout(()=>{const q=document.querySelector('#qAI');if(q)q.click()},250)}
+  if(k==='season'){setup.tab='season';showTitle()}else if(k==='home'){setup.tab='play';showTitle()}else if(k==='new'){const again=!G.online,re=again?replaySpec(G):null;setup.tab='play';showTitle();if(again)setTimeout(()=>{if(re&&replayMatch(re))return;const q=document.querySelector('#qAI');if(q)q.click()},250)}
 }
+// Play again replays the match that just finished (owner report 7 Dec 2026: it always started a Classic Quick Play).
+// Career: the same board and length with the remembered Career setup. Other local matches: the same rules, cash,
+// players and tokens. Online rooms keep their own New game flow.
+function replaySpec(g){try{if(!g||g.online||g.lcNet||g.sim||!g.set||g.set.tutorial)return null;
+  if(g.set.career)return{career:g.set.career,len:g.set.careerLength||'standard'};
+  return{set:JSON.parse(JSON.stringify(g.set)),cash:g.cash0||g.set.cash||setup.cash,players:g.players.map(p=>({name:p.name,tok:p.tok,ai:!!p.ai}))}}catch(e){return null}}
+function replayMatch(re){try{
+  if(re.career){if(!window.SkylineCareer||!SkylineCareer.replay)return false;return SkylineCareer.replay(re.career,re.len)!==false}
+  const slots=setup.slots.map((x,i)=>{const p=re.players[i];return p?{...x,type:p.ai?'ai':'human',tok:p.tok,name:p.name}:{...x,type:'off'}});
+  const cash=setup.cash;setup.cash=re.cash;try{startFromSetup($('#pane')||document.body,slots,re.set)}finally{setup.cash=cash}return true}catch(e){console.warn('replay',e);return false}}
 function fireworks(){if(FAST)return;const c=$('#confetti'),x=c.getContext('2d');c.width=LW();c.height=LH();const ps=[];
   for(let b=0;b<3;b++){const cx=LW()*(.25+b*.25),cy=LH()*(.25+Math.random()*.2),col=['#ffc61a','#ff5d73','#41c8ff','#6be38b'][b%4];for(let k=0;k<40;k++){const a=Math.random()*7,s=2+Math.random()*4;ps.push({x:cx,y:cy,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:60+Math.random()*30,c:col,d:b*12})}}
   let f=0;(function tick(){x.clearRect(0,0,c.width,c.height);ps.forEach(p=>{if(f<p.d)return;p.x+=p.vx;p.y+=p.vy;p.vy+=.06;p.l--;if(p.l>0){x.globalAlpha=Math.min(1,p.l/30);x.fillStyle=p.c;x.fillRect(p.x,p.y,3,3)}});x.globalAlpha=1;if(++f<140)requestAnimationFrame(tick);else x.clearRect(0,0,c.width,c.height)})()}
