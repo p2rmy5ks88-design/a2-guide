@@ -25,16 +25,17 @@ const r=await page.evaluate(async()=>{const A=SkylineAurora,out={};
  const fs=A.frozenSide(),fi=PROP_IDX.find(x=>Math.floor(x/10)===fs);G.own[fi].o=0;const fFrozen=rentFor(fi);let fNormal=null;for(let k=0;k<8&&fNormal==null;k++){G.round=k;if(!A.isLit(fi)&&!A.isFrozen(fi))fNormal=rentFor(fi)}G.round=k3;
  out.frost={fs,litSide:Math.floor(i/10),frozen:fFrozen,normal:fNormal,isFrozen:A.isFrozen(fi),litNotFrozen:!A.isFrozen(i),tiles:document&&1};
  // Paying rent on a lit street strikes it with aurora lightning.
- const rival=G.players[3],owner=G.players[0];rival.pos=i;const b0=A.bolts(),c0=rival.cash;await pay(rival,lit,owner,'rent');out.bolt={before:b0,after:A.bolts(),paid:c0-rival.cash};
+ const rival=G.players[3],owner=G.players[0];owner.auroraShards=0;rival.pos=i;const b0=A.bolts(),c0=rival.cash;await pay(rival,lit,owner,'rent');out.bolt={before:b0,after:A.bolts(),paid:c0-rival.cash,ownerShard:owner.auroraShards};owner.auroraShards=0;
  FAST=true;
- // Shards: landing on your own lit street; not on a rival's lit street; not on an unlit street.
- const p1=G.players[1];GROUPS[g].forEach(j=>{G.own[j].o=1;G.own[j].h=0});p1.auroraShards=0;p1.pos=GROUPS[g][1];await land(p1,[2,2]);out.shard1=p1.auroraShards||0;
- const p2=G.players[2];p2.auroraShards=0;p2.pos=GROUPS[g][2];const p2c=p2.cash;await land(p2,[2,2]);out.rivalShard=p2.auroraShards||0;p2.cash=p2c;
+ // Shards: landing on your own lit street; buying a lit street; a rival's rent on your lit street. Not for the rival, not on an unlit street.
+ const p1=G.players[1];GROUPS[g].forEach(j=>{G.own[j].o=1;G.own[j].h=0});p1.auroraShards=0;p1.pos=GROUPS[g][1];await land(p1,[2,2]);out.shard1=p1.auroraShards||0;p1.auroraShards=0;
+ const p2=G.players[2];p2.auroraShards=0;p2.pos=GROUPS[g][2];const p2c=p2.cash;await land(p2,[2,2]);out.rivalShard=p2.auroraShards||0;out.rentShard=p1.auroraShards||0;p2.cash=p2c;p1.auroraShards=0;
  const g2=A.ORDER[(k3+2)%8];G.own[GROUPS[g2][0]].o=1;p1.pos=GROUPS[g2][0];await land(p1,[2,2]);out.unlitShard=p1.auroraShards;
+ const buyAt=GROUPS[g][2];G.own[buyAt].o=-1;p2.auroraShards=0;p2.cash=3000;p2.pos=buyAt;await land(p2,[2,2]);out.buyShard={owner:G.own[buyAt].o,shards:p2.auroraShards};G.own[buyAt].o=1;p2.auroraShards=0;
  // Northern Wish with a whole colour: a free house. Without one: SC 150M.
- p1.auroraShards=2;p1.pos=GROUPS[g][0];const houses=G.houses,cash1=p1.cash,h=GROUPS[g].map(j=>G.own[j].h).reduce((a,b)=>a+b,0);await land(p1,[2,2]);
+ p1.auroraShards=A.WISH_AT-1;p1.pos=GROUPS[g][0];const houses=G.houses,cash1=p1.cash,h=GROUPS[g].map(j=>G.own[j].h).reduce((a,b)=>a+b,0);await land(p1,[2,2]);
  out.wishHouse={shards:p1.auroraShards,wishes:p1.auroraWishes,houses:houses-G.houses,built:GROUPS[g].map(j=>G.own[j].h).reduce((a,b)=>a+b,0)-h,cash:p1.cash-cash1};
- const gx=A.ORDER[(k3+3)%8];G.round=k3+3;const j=GROUPS[gx][0];G.own[j].o=2;p2.auroraShards=2;p2.pos=j;const cash2=p2.cash;await land(p2,[2,2]);
+ const gx=A.ORDER[(k3+3)%8];G.round=k3+3;const j=GROUPS[gx][0];G.own[j].o=2;p2.auroraShards=A.WISH_AT-1;p2.pos=j;const cash2=p2.cash;await land(p2,[2,2]);
  out.wishCash={shards:p2.auroraShards,wishes:p2.auroraWishes,gain:p2.cash-cash2};
  FAST=false;
  // Career registry: Board 6 unlocks after Apex.
@@ -47,8 +48,8 @@ check('The aurora lights one colour per round and forecasts the next',JSON.strin
 check('Rent on a lit street is ×1.5; other streets pay normal rent',r.rent.isLit&&!r.rent.otherLit&&r.rent.lit===Math.round(r.rent.unlit*1.5),r.rent);
 check('Frost: the side opposite the aurora pays half rent',r.frost.fs===(r.frost.litSide+2)%4&&r.frost.isFrozen&&r.frost.litNotFrozen&&r.frost.normal!=null&&r.frost.frozen===Math.max(1,Math.round(r.frost.normal*.5)),r.frost);
 check('Paying rent on a lit street strikes it with aurora lightning',r.bolt.after>r.bolt.before&&r.bolt.paid===r.rent.lit,r.bolt);
-check('Landing on your own lit street earns a shard; a rival\'s lit street or an unlit street does not',r.shard1===1&&r.rivalShard===0&&r.unlitShard===1,r);
-check('Three shards make a Northern Wish: a free house on a whole colour',r.wishHouse.shards===0&&r.wishHouse.wishes===1&&r.wishHouse.houses===1&&r.wishHouse.built===1&&r.wishHouse.cash===0,r.wishHouse);
+check('Shards: landing on your own lit street, buying a lit street and a rival\'s rent on your lit street each earn one; a rival\'s street or an unlit street does not',r.shard1===1&&r.rivalShard===0&&r.rentShard===1&&r.unlitShard===0&&r.buyShard.owner===2&&r.buyShard.shards===1&&r.bolt.ownerShard===1,r);
+check('Two shards make a Northern Wish: a free house on a whole colour',r.wishHouse.shards===0&&r.wishHouse.wishes===1&&r.wishHouse.houses===1&&r.wishHouse.built===1&&r.wishHouse.cash===0,r.wishHouse);
 check('Without a whole colour the Northern Wish pays SC 150M',r.wishCash.shards===0&&r.wishCash.wishes===1&&r.wishCash.gain===150,r.wishCash);
 check('Career Board 6 is Skyline Aurora and unlocks after Skyline Apex',r.career&&r.career.tier===6&&r.career.ruleset==='aurora-v1'&&r.career.req.join()==='empire:qualifiedWins,empire:challenges',r.career);
 check('No page errors',errors.length===0,errors);

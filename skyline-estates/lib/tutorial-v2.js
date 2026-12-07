@@ -155,7 +155,7 @@ const CAREER_RULES=[
   ['Aurora Prism','Each round the prism over the frozen lake lights one colour group. Rent on a lit street is ×1.5, and aurora lightning strikes when it is paid.'],
   ['Forecast','The chip at the top shows the lit colour and the next one, so you can plan your buys and builds.'],
   ['Frost','The side of the board opposite the aurora freezes. Its streets pay half rent that round.'],
-  ['Shards','Land on a lit street you own to collect a ❄️ shard. 3 shards make a Northern Wish: a free house on a colour you own in full, or SC 150M.'],
+  ['Shards','Collect a ❄️ shard when you land on a lit street you own, buy a lit street, or a rival pays you rent on your lit street. 2 shards make a Northern Wish: a free house on a colour you own in full, or SC 150M.'],
   ['Rules','Buy, rent, build and trade as on the classic board.'],
   ['Rewards','A qualifying Standard win pays 12× the usual match coins and SC.'],
   ['Unlock next','2 qualifying Aurora wins and one Northern Wish in a counted match open Skyline Monsoon.']]],
