@@ -449,7 +449,7 @@ if(enabled&&typeof homeTab==='function'){
 }
 // With the flag off every entry point is inert: nothing is read into the UI and nothing is written to the profile.
 const off=()=>({ok:false,reason:'career-disabled'});
-window.SkylineCareer=Object.freeze({enabled,circuitAlpha,ingest:enabled?ingest:()=>[],inbox:()=>inbox,state:()=>C.view(load(),ctx()),raw:()=>load(),last:()=>last,
+window.SkylineCareer=Object.freeze({enabled,replay:(bid,len)=>{const B=C.BOARDS.find(b=>b.id===bid);if(!B||(bid!=='origins'&&load().unlocked[bid]==null))return false;launch(bid,len||'standard');return true},circuitAlpha,ingest:enabled?ingest:()=>[],inbox:()=>inbox,state:()=>C.view(load(),ctx()),raw:()=>load(),last:()=>last,
  startOrigins:enabled?startOrigins:()=>false,open:enabled?open:()=>false,
  completeTutorial:enabled?board=>{const s=load();const u=C.completeTutorial(s,board,ctx());store(s);return u}:off,
  completeChallenge:enabled?(board,id,tag)=>{const s=load();const r=C.completeChallenge(s,board,id,tag,ctx());if(r.ok)store(s);return r}:off});
