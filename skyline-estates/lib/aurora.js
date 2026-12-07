@@ -62,7 +62,7 @@ SKIN_ART.aurora={paint:paintAurora,center:centerAurora};CITY_CENTERS['skin:auror
 if(typeof boardSkin==='function'){const _b=boardSkin;boardSkin=function(){return on()?SKIN:_b.apply(this,arguments)}}
 if(typeof surroundFor==='function'){const _s=surroundFor;surroundFor=function(k){return on()?Object.assign({key:'p:aurora'},SKIN.s):_s.apply(this,arguments)}}
 // Polar Night lighting: the night sky regardless of the match theme.
-if(typeof applyTheme==='function'){const _t=applyTheme;applyTheme=function(k){if(on()&&G.set.city!=='night'){G.set.city='night'}return _t.call(this,on()?'night':k)}}
+if(typeof applyTheme==='function'){const _t=applyTheme;applyTheme=function(k){return _t.call(this,on()?'night':k)}}
 
 /* ---------- the sky: aurora curtains, snow, the beam and the lit streets ---------- */
 let built=false,curtains=[],flakes=[],beams=[],glows=[],lastLit='';

@@ -10,7 +10,10 @@ const sideIdx=i=>Math.floor(i/10);
 // Skin, theme, surround, camera, colour bands and the per-frame step, all keyed by the layout.
 if(typeof boardSkin==='function'){const _b=boardSkin;boardSkin=function(){const c=cur();return c?c.SKIN:_b.apply(this,arguments)}}
 if(typeof surroundFor==='function'){const _s=surroundFor;surroundFor=function(k){const c=cur();return c?Object.assign({key:'p:'+c.layout},c.SKIN.s):_s.apply(this,arguments)}}
-if(typeof applyTheme==='function'){const _t=applyTheme;applyTheme=function(k){const c=cur();if(c&&G.set.city!==c.theme)G.set.city=c.theme;return _t.call(this,c?c.theme:k)}}
+if(typeof applyTheme==='function'){const _t=applyTheme;applyTheme=function(k){const c=cur();return _t.call(this,c?c.theme:k)}}
+// Repair (7 Dec 2026): earlier builds of Aurora and Boards 7–10 wrote a sky theme ('night', 'rainy'…) into G.set.city,
+// which is a city key; city awards and the end of the match then crashed. Saved matches are put back on a real city.
+if(typeof startWith==='function'){const _sw=startWith;startWith=function(g){try{const x=g||G;if(x&&x.set&&typeof CITY_DATA!=='undefined'&&!CITY_DATA[x.set.city])x.set.city=CITY_DATA.skyline?'skyline':Object.keys(CITY_DATA)[0]}catch(e){}return _sw.apply(this,arguments)}}
 if(typeof camOverview==='function'){const _co=camOverview;camOverview=function(){const r=_co.apply(this,arguments);try{if(cur())camT.L*=.94}catch(e){}return r}}
 if(typeof drawCell==='function'){const _dc=drawCell;drawCell=function(ctx,i){_dc.apply(this,arguments);try{const c=cur();if(!c)return;const s=SQ[i];if(!s||s.t!=='prop')return;const r=rect(i),w=CW,h=C,col=c.AGC[s.g]||GC[s.g];
  ctx.save();ctx.translate(r.x+r.w/2,r.y+r.h/2);ctx.rotate(sideOf(i)*Math.PI/2);ctx.globalAlpha=.12;ctx.fillStyle=col;ctx.fillRect(-w/2,-h/2,w,h);ctx.globalAlpha=1;

@@ -54,7 +54,7 @@
   const oldCity=cityScan;
   cityScan=function(){
     const city=cityNow(),before=cityDone(city),eligible=localEligible(),result=oldCity.apply(this,arguments);
-    if(eligible&&before<CT.length&&cityDone(city)===CT.length)credit('city:'+city,R.cityCollection,'city','All '+CITY_DATA[city].name+' City Awards',{season:season().n});
+    if(eligible&&CITY_DATA[city]&&before<CT.length&&cityDone(city)===CT.length)credit('city:'+city,R.cityCollection,'city','All '+CITY_DATA[city].name+' City Awards',{season:season().n});
     return result;
   };
   const fresh=new WeakSet(),oldNew=newGame;
