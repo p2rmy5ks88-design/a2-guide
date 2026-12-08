@@ -291,6 +291,15 @@ a{color:var(--accent)}
         </dl>
       </div>
       <div id="presetList" style="display:grid;gap:12px"></div>
+      <div class="card buff">
+        <div class="row between"><h3>Sword Strike build buffed (v1.2.0)</h3><span class="tag t-src">Official</span></div>
+        <p style="margin:0">Every Sword Strike rune got stronger: Etched, Enhancement and Ability. The Strike package is now a real option, especially with Oracle or Dragoon in chapters.</p>
+        <div class="tablewrap"><table class="stackt" style="min-width:0">
+          <thead><tr><th>Rune</th><th>Grade</th><th>Before</th><th>After v1.2.0</th></tr></thead>
+          <tbody id="buffRows"></tbody>
+        </table></div>
+        <p class="src" style="margin:0">From the official patch notes. The Mythic Sword Strike Aerie numbers were blank in the notes, so they are left out.</p>
+      </div>
       <div class="card">
         <h3>Twinborn runes — free up slots</h3>
         <p style="margin:0">Fuse two runes of the same series into one slot, then fill the freed slot. Sharp Arrow, Arrow Rain and Revive have no partner, so they are the usual fill.</p>
@@ -376,6 +385,19 @@ a{color:var(--accent)}
         <h3>Spotted something outdated?</h3>
         <p style="margin:0">The game changes often. If a build, event or name is wrong after a patch, report it and the fix goes out to everyone's app.</p>
         <div class="row"><a class="btn" id="reportGeneral" target="_blank" rel="noopener">Report outdated info</a></div>
+      </div>
+      <div class="card">
+        <div class="row between"><h3>Game update v1.2.0 at a glance</h3><span class="tag t-src">Official</span></div>
+        <dl class="kv">
+          <dt>New heroes</dt><dd>Gilgamesh (Legendary), Enkidu (Epic). Skins: Gilgamesh Royal Soiree, Enkidu Emerald Socialite, Rolla Sugarspell, Nyanja Galepaw Wanderer.</dd>
+          <dt>Mystling</dt><dd>Starhorn Calf (Legendary), in Contract Mystling from 2 Jan.</dd>
+          <dt>Artifacts</dt><dd>Anniversary series: Tablet of Destiny (Mythic), Shattered Lapis Horn (Legendary), Rejuvenation Herb (Epic), Cedar Bough (Rare).</dd>
+          <dt>Balance</dt><dd>Demon King Atreus buffed at every skill level. Sword Strike build buffed (see More → Runes). Arena and Peak Arena damage reduction rebalanced.</dd>
+          <dt>Content</dt><dd>Campaign ch. 221–230, Hard 206–215 (some stages after ch. 55 and hard 40 made easier). Sky Tower to 4,500 floors. Rumble Squad from 21 Dec. Guild Expedition Season 6 from 28 Dec (you keep the season's rewards from your original guild even if you leave).</dd>
+          <dt>Rewards</dt><dd>Seal Battle gives Choice Rare Shards instead of random ones. More Quick Raid Tickets in weekly activity chests. Shackled Jungle achievement rewards. Gem spending on shop and chest draws now asks to confirm.</dd>
+          <dt>Quality of life</dt><dd>Difficulty filter for team modes like Magic Plant Defense; stricter Cred Score; Training Ground bosses; Bleed DMG listed separately; gear sorting and filter; guild notice mail.</dd>
+        </dl>
+        <span class="src">Source: official Discord #game-updates, 8 Dec 2026</span>
       </div>
       <div class="card"><h3>Changelog</h3><div id="newsList" class="news"></div></div>
     </div>
@@ -627,6 +649,15 @@ button.code b{font-size:.9rem;overflow-wrap:anywhere}
 #srcList li a,#srcList li{display:block;padding:11px 0;border-bottom:1px solid var(--hair)}
 #srcList li:last-child,#srcList li:last-child a{border-bottom:0}
 #srcList li:has(a){padding:0;border:0}
+
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.tl>li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:10px;padding-left:12px;border-left:2px solid var(--hair)}
+.tl>li.now{border-left-color:var(--accent)}
+.tl>li.past{opacity:.6}
+.tl-d{display:grid;gap:2px}.tl-d b{font:700 .9rem var(--f-mono);color:var(--accent)}.tl-d span{font-size:.72rem;color:var(--muted)}
+.tl ul{margin:0;padding-left:16px;display:grid;gap:4px;font-size:.88rem}
+.card.buff{border-color:color-mix(in srgb,var(--good) 35%,var(--hair))}
+@media (max-width:600px){.stackt thead{display:none}.stackt tr{display:grid;grid-template-columns:1fr auto;padding:10px 12px;border-bottom:1px solid var(--hair)}.stackt td{border:0;padding:2px 0}.stackt td:nth-child(2){text-align:right;color:var(--muted);font-size:.78rem}.stackt td:nth-child(3),.stackt td:nth-child(4){grid-column:1/-1}.stackt td:nth-child(3)::before{content:"Before: "}.stackt td:nth-child(4)::before{content:"After: ";color:var(--good);font-weight:600}.stackt table,.stackt{min-width:0}}
 </style>
 <script>
 /* =================== DATA (edit here when the meta shifts) =================== */
@@ -680,6 +711,8 @@ const SOURCES = {
   asxmas2:["App Store event — Christmas Gift Brawl! (Dec 2025)","https://apps.apple.com/us/app/archero-2/id6502820653?eventid=6754311822"],
   ytxmas:["YouTube — New Anniversary and Christmas Event News (Grinnn, Dec 2025)","https://www.youtube.com/watch?v=XDldCNBCLhM"],
   appvh:["App Store — Version history (v1.1.9, 17 Sep 2026)","https://apps.apple.com/ky/app/archero-2/id6502820653"],
+  dc120:["Official Discord #game-updates — v1.2.0 patch notes (8 Dec 2026)",""],
+  dcit:["Official Discord #game-updates — Island Treasure Hunt optimization (from 2 Jan 2027)",""],
   ingame:["In-game rules (Airship Trade ⓘ pages and trade log, 20 Oct 2026)",""]
 };
 
@@ -691,7 +724,7 @@ const HEROES = [
   ["Demeter","S+","","A",""],
   ["Rick","S","","S+",""],
   ["Cleo","S","","B","Burst damage; core resonance for every set; Jungle and Plant pick."],
-  ["Demon King Atreus","S","S","S","Solid defensive base stats."],
+  ["Demon King Atreus","S","S","S","Solid defensive base stats. Buffed in v1.2.0: every skill level stronger for survival and damage."],
   ["Otta","A+","A","A","Best in Close builds per AllClash. Likely the 'Tata' in Hub's resonance lists (2★+)."],
   ["Nezha","A","SS","SS",""],
   ["Phynx","A","A","A",""],
@@ -703,6 +736,8 @@ const HEROES = [
   ["Hela","B","A","A","Raises party attack power; premium PvP."],
   ["Helix","C+","","B","Absolute Counter: more ATK and ATK SPD as HP drops. Top F2P PvP pick."],
   ["Seraph","C","","S","At 8★ boosts Valkyrie and skill proc rates; helps roll Tracking Eye."],
+  ["Gilgamesh","","","","NEW in v1.2.0 (Legendary): blades circle him and drive off enemies that get close. Not ranked yet."],
+  ["Enkidu","","","","NEW in v1.2.0 (Epic): fights harder the more dangerous the enemy. Not ranked yet."],
   ["Nyanja","D+","A","A","Extra Movement Speed, starts with Swift Wind. AllClash: Blast/Close B, Combo C."],
   ["Alex","D+","","B","At 8★ guaranteed crits after taking damage; budget PvP."]
 ];
@@ -723,8 +758,8 @@ const SETS = {
 };
 
 /* ---- Hero stars, skins, gear grades ---- */
-const RARITY = {Legendary:["Rick","Morty","Artemis","Demeter","Wukong","Cleo","Thor","Demon King Atreus","Otta"],
-  Epic:["Nezha","Phynx","Loki","Rolla","Dracoola","Seraph"], Rare:["Hou Yi","Mymu","Hela","Helix","Nyanja","Alex"]};
+const RARITY = {Legendary:["Rick","Morty","Artemis","Demeter","Wukong","Cleo","Thor","Demon King Atreus","Otta","Gilgamesh"],
+  Epic:["Nezha","Phynx","Loki","Rolla","Dracoola","Seraph","Enkidu"], Rare:["Hou Yi","Mymu","Hela","Helix","Nyanja","Alex"]};
 const rarityOf = n => Object.keys(RARITY).find(r=>RARITY[r].includes(n)) || "";
 /* Every hero: 1★/4★/7★ = account-wide "All" stat, 2★/5★/8★ = skill level up, 3★ = resonance unlock, 6★ = resonance slot +1 */
 const HERO_STARS = {
@@ -737,11 +772,12 @@ const HERO_STARS = {
 };
 const STAR_ROLE = {1:"All-stat bonus",2:"Skill Lv.2",3:"Resonance unlocked",4:"All-stat bonus",5:"Skill Lv.3",6:"Resonance slot +1",7:"All-stat bonus",8:"Skill Lv.4"};
 const SKINS = {
-  Nyanja:[["Shinobill","Below 20% HP, summons a clone with 35% of your max HP to draw aggro"]],
+  Gilgamesh:[["Royal Soiree",""]], Enkidu:[["Emerald Socialite",""]],
+  Nyanja:[["Shinobill","Below 20% HP, summons a clone with 35% of your max HP to draw aggro"],["Galepaw Wanderer","New in v1.2.0"]],
   Helix:[["Harelix","Each 20% HP lost summons a rabbit: 2s invincibility and +30% ATK SPD for allies"]],
   Wukong:[["Awakened Stone Monkey","At 5★ its clones gain HP recovery and debuff removal"]],
   Seraph:[["Golden Velvet Carol","With Seraph 5★, raises odds of Tracking Eye and Energy Beam"],["Seraduckus","With Seraph 5★, raises odds of Tracking Eye and Energy Beam"]],
-  Cleo:[["Eternal Nightglow",""]], Rolla:[["Gingerbread Tale",""]], Hela:[["Reindeer Plush",""]],
+  Cleo:[["Eternal Nightglow",""]], Rolla:[["Gingerbread Tale",""],["Sugarspell","New in v1.2.0"]], Hela:[["Reindeer Plush",""]],
   Artemis:[["Moonwake Shimmer",""]], Demeter:[["Silkveil Harvest",""]],
   Otta:[["Signature skin","Archero 2 Hub: Otta needs its skin to complete its core build"]],
   Mymu:[["Signature skin","Archero 2 Hub: Mymu needs its skin to complete its core build"]]
@@ -871,7 +907,7 @@ const TWIN = [
 const TWIN_NOPAIR = ["Sharp Arrow","Arrow Rain","Revive"];
 const TWIN_COST = [["Legendary+2 + Legendary+2","5,000","10,000"],["Legendary+2 + Legendary+3","7,500","15,000"],["Legendary+3 + Legendary+3","10,000","20,000"],["Legendary+2 + Mythic","12,500","25,000"],["Legendary+3 + Mythic","15,000","30,000"],["Mythic + Mythic","20,000","40,000"]];
 /* [other name you may see, name used in this app (Game Vault wiki), what it is, confidence] */
-const GAME = {ver:"v1.1.9", checked:"2026-12-08"};
+const GAME = {ver:"v1.2.0", checked:"2026-12-08"};
 /* Redeem codes: [code, rewards, expires YYYY-MM-DD or ""]. Expired ones hide automatically. */
 const CODES_UPDATED = "2026-12-05";
 const CODES = [
@@ -892,10 +928,11 @@ const CHECKED = {
   "mode:normal":"2026-10-17","mode:hard":"2026-10-17","mode:invasion":"2026-10-17","mode:tower":"2026-10-17","mode:seal":"2026-10-17",
   "mode:plant":"2026-10-17","mode:arena":"2026-10-17","mode:peak":"2026-10-17","mode:jungle":"2026-10-17","mode:tide":"2026-10-17",
   "event:Angler's Bounty (Fishing)":"2026-10-18","event:All-Star Cup":"2026-10-18","event:Island Treasure (Dice)":"2026-10-17",
-  "runes":"2026-12-08","event:Christmas Gift Brawl & Anniversary":"2026-12-08","heroes":"2026-11-09","event:Halloween: Ghostly Path":"2026-11-09","event:Airship Trade":"2026-10-20","chapters":"2026-10-17"
+  "runes":"2026-12-08","event:2nd Anniversary: Two Years Together":"2026-12-08","event:Island Treasure (Dice)":"2026-12-08","event:Rumble Ladder":"2026-12-08","event:All-Star Cup":"2026-12-08","heroes":"2026-11-09","event:Halloween: Ghostly Path":"2026-11-09","event:Airship Trade":"2026-10-20","chapters":"2026-10-17"
 };
 const CHANGELOG = [
-  ["2026-12-08","Full check & redesign",["Events: Christmas Gift Brawl & Anniversary card (what last year's ran like)","Runes: Engraved Twin Runes (Etched Twinborn) note, about 160 cores per fusion","Gear sets: PocketGamer gear piece tiers","Codes: Arsenal2, SlySly3 and SONY (until 8 Dec); expired codes removed","Halloween marked as ended; Airship Trade no longer marked new","Design pass: clearer cards, larger touch targets, better contrast"]],
+  ["2026-12-08","v1.2.0 & 2nd Anniversary",["2nd Anniversary card with the week-by-week schedule (12 Dec – 8 Jan)","Gilgamesh and Enkidu added to heroes; new skins","Sword Strike buff table in More → Runes; Strike package flagged as buffed","Island Treasure: new reward tiers from 2 Jan","Chapters to 230 and Hard to 215; Sky Tower 4,500 floors; Rumble Squad and All-Star Cup changes","Game update v1.2.0 summary on this page"]],
+  ["2026-12-08","Full check & redesign",["Runes: Engraved Twin Runes (Etched Twinborn) note, about 160 cores per fusion","Gear sets: PocketGamer gear piece tiers","Codes: Arsenal2, SlySly3 and SONY (until 8 Dec); expired codes removed","Halloween marked as ended; Airship Trade no longer marked new","Design pass: 44pt touch targets, Fine-tune panel in the build checker, collapsed event cards, wrapping sub-tabs"]],
   ["2026-11-09","Full check",["Heroes: PocketGamer tier list updated to 1 Nov 2026 (Nezha and Wukong SS, Rick and Morty S+, Cleo, Helix and Loki down to B)","Codes: Halloween2026 expired and removed; 7 codes still active","Events: Halloween \"Ghostly Path\" card added (early info)","Game still on v1.1.9; builds, runes and modes unchanged"]],
   ["2026-11-03","Events",["Free redeem codes card at the top of Events, with tap-to-copy (Halloween2026 runs until 6 Nov)","Checked for game updates: still v1.1.9, builds unchanged"]],
   ["2026-10-21","Build checker",["Resonance slots: pick up to 3 resonance heroes with stars, scored against the S/A/B lineups for your set","\"Fill best for my set\" button","Saved loadouts now keep resonance"]],
@@ -953,7 +990,7 @@ const MAP = [
 ];
 
 const MODES = [
-  {key:"normal",name:"Normal chapters",sub:"Campaign · up to ch. 210",applies:{gear:1,runes:1,res:1},
+  {key:"normal",name:"Normal chapters",sub:"Campaign · up to ch. 230 (v1.2.0)",applies:{gear:1,runes:1,res:1},
    set:{oracle:3,dragoon:2,griffin:1,mix:2},rune:{echoes:3,orb:3,strike:2,meteor:1,sprite:1,elemental:3},
    heroes:["Thor","Wukong","Cleo","Nezha"],bestSet:"Oracle (full); Dragoon also clears well",bestRune:"echoes",preset:"chapter",setPick:true,
    skills:["Tracking Eye","Rapid Fire","Front Arrow","Diagonal Arrows","Power Trio","Warrior's Soul","Soul of Swiftness","Revive","Long-Range Power"],
@@ -961,7 +998,7 @@ const MODES = [
    tips:[["s","Oracle is the recommended set for PvE content like chapters and Sky Tower.","hubg"],
          ["s","Rabbit's Foot raises high-quality skill odds and Valkyrie roulette odds.","pgg"],
          ["s","Hit a wall? Check gear rarity and enhancement, fix skill picks, farm earlier chapters at 2–3× speed.","hubb"]]},
-  {key:"hard",name:"Hard chapters",sub:"v1.1.9 adds hard ch. 186–195",applies:{gear:1,runes:1,res:1},
+  {key:"hard",name:"Hard chapters",sub:"Up to hard ch. 215 (v1.2.0) · easier after hard 40",applies:{gear:1,runes:1,res:1},
    set:{oracle:3,dragoon:2,griffin:1,mix:2},rune:{echoes:3,orb:3,strike:2,meteor:1,sprite:1,elemental:3},
    heroes:["Thor","Wukong","Demon King Atreus","Dracoola"],bestSet:"Oracle (full); Dragoon also works",bestRune:"echoes",preset:"hard",setPick:true,
    skills:["Revive","Tracking Eye","Rapid Fire","Sacred Protection","Invincibility Potion","Bane of Bosses","Power Trio"],
@@ -969,7 +1006,7 @@ const MODES = [
    tips:[["s","Revive (skill and rune) is rated broken in both PvE and PvP.","pgg"],
          ["i","Hard stages punish mistakes more than damage checks, so take one defensive pick early.",null],
          ["s","Bane of Bosses fully heals before boss fights and raises boss damage.","pgg"]]},
-  {key:"tower",name:"Sky Tower",sub:"Floor climb · gates chapters and altars",applies:{gear:1,runes:1,res:1},
+  {key:"tower",name:"Sky Tower",sub:"Now 4,500 floors · gates chapters and altars",applies:{gear:1,runes:1,res:1},
    set:{oracle:3,dragoon:2,griffin:1,mix:2},rune:{echoes:3,orb:3,strike:2,meteor:1,sprite:1,elemental:3},
    heroes:["Thor","Wukong","Nezha"],bestSet:"Oracle (full); Dragoon for wave floors",bestRune:"echoes",preset:"chapter",setPick:true,
    skills:["Tracking Eye","Rapid Fire","Diagonal Arrows","Front Arrow","Soul of Swiftness","Demon Slayer"],
@@ -1033,18 +1070,23 @@ const MODES = [
          ["s","Abyssal Stonework permanently raises hero HP and ATK.","tht"],
          ["i","Movement-speed heroes like Nyanja suit a long, dodge-heavy run.",null]]}
 ];
-const RUNEPKG = {echoes:"Main weapon (Arrow of Echoes)",orb:"Orb / Circle",strike:"Strike (swords)",meteor:"Meteor + Elemental",sprite:"Sprite",elemental:"Elemental seals"};
+const RUNEPKG = {echoes:"Main weapon (Arrow of Echoes)",orb:"Orb / Circle",strike:"Strike (swords) · buffed v1.2.0",meteor:"Meteor + Elemental",sprite:"Sprite",elemental:"Elemental seals"};
 
 /* =================== EVENTS =================== */
 const EVENTS = [
-  {name:"Christmas Gift Brawl & Anniversary",cyc:"limited",label:"Seasonal · last ran Dec 2025 (1st anniversary)",src:["asxmas","asxmas2","ytxmas"],
-   what:"Archero 2's anniversary falls in December, so Christmas and the anniversary arrive together. Last year's Christmas Gift Brawl gave out Christmas gifts from a new game mode and a top-up event; you hand them out in guild chat and receive gifts from other members, and quests on a 4×5 grid unlock treasure chests. The 1st-anniversary events let every player claim a selectable Epic character and skin.",
-   tips:[["Last year: gifts came from the new mode and a top-up event, were passed around in guild chat, and the 4×5 quest grid unlocked extra chests.",1],
-         ["Last year's anniversary gave a free selectable Epic character and skin.",1],
-         ["Be in an active guild before it starts: gifts are shared through guild chat, so a quiet guild means fewer gifts.",0],
-         ["The 2nd anniversary falls this December. Save gems and keep summon items until you've seen its rewards, since anniversary events usually offer the best value of the year.",0]],
-   setup:[["Still to confirm","This year's dates and rewards. Send screenshots of the ⓘ page when it appears, or tap Report outdated."]],
-   buy:[],spend:"Hold gems until this year's anniversary rewards are shown.",f2p:"The free Epic character and skin last year needed no purchase."},
+  {name:"2nd Anniversary: Two Years Together",cyc:"limited",label:"12 Dec 2026 – 8 Jan 2027 (UTC) · v1.2.0",src:["dc120","asxmas"],visual:"anniv",
+   what:"The Christmas and 2nd Anniversary celebration arrives with v1.2.0. It runs in four stages from 12 December to 8 January, with a new Legendary hero (Gilgamesh), a new Legendary Mystling (Starhorn Calf), Anniversary Artifacts and three phases of Carnival tasks. All times are UTC.",
+   tips:[["Week 1 (19 Dec) brings the Celestial Dominion Summon with Gilgamesh, the new Legendary hero whose blades circle him and push enemies back. Save summon currency for it if you want him.",1],
+         ["Week 2 (26 Dec): Treasure Rush returns with the new Anniversary Artifacts (Tablet of Destiny is the Mythic one).",1],
+         ["Week 3 (2 Jan): Starhorn Calf, the new Legendary Mystling, joins Contract Mystling. Plan your contract pick around it.",1],
+         ["Phase III Carnival (from 2 Jan) gives a Choice 7-Day Privilege Trial Card: claim it.",1],
+         ["The Gems Shop first-purchase double bonus resets for the event. If you ever buy gems, this is the time.",1],
+         ["Free extras: view your Anniversary Rewind, claim the Thank-You Letter and fill in the Anniversary Survey for more rewards.",1],
+         ["Calamity Rift (week 2) can appear while you play Campaign, Hard chapters or Quick Hunt, so keep pushing chapters that week.",1],
+         ["Gifts are no longer posted to guild chat in v1.2.0; use Gift List and My Gifts (Normal gifts now have Claim All and Send All).",1]],
+   setup:[["Duration","12 Dec 2026 – 8 Jan 2027 (UTC)"],["All event long","Anniversary Login, Celebration Pass, Wish Chest, Aurocite Rebate, Celebration Shop, Gems Shop first-purchase double reset"],["Also new","Improved Alliance Treasure maps; 2nd-Anniversary Camp, Arena and Peak Arena scenes; limited avatars, frames, emotes and the [Thank You] title"]],
+   buy:[["Worth it","Gems Shop double first-purchase (reset for the event)"],["Decide first","Celestial Dominion Summon: only if Gilgamesh fits your plans"]],
+   spend:"Save summon currency for week 1 and Treasure Rush tokens for week 2.",f2p:"Login rewards, the Celebration Shop, the survey, the Thank-You Letter and the 7-day Privilege Trial Card are all free."},
   {name:"Airship Trade",cyc:"weekly",label:"Weekly · Personal Trade, Guild & Express Airships · map rotates every Monday",src:["ingame","appst","ytair"],visual:"airship",
    what:"Send airships across a weekly trade map for gems, gold, scrolls and rare items. There are four parts: your own Personal Airships, the guild's shared Guild Airship, a paid Express Airship, and Others' Trades, where you plunder other players' ships (and they can plunder yours).",
    tips:[["Refresh before you send. The first refresh of every run is free, so always use it: it alone lifts Legendary odds from 1% to 3% and removes half the Common results.",1],
@@ -1078,13 +1120,15 @@ const EVENTS = [
         ["Slots open, missing etchings","Symphony Legendary Etching first, then Epic Etched Runes"],
         ["Etchings complete","Mythic artifacts Tidal Conch and Pan Flute; level them evenly"]],
    spend:"Rod Packages 1 and 2 first; Bait Package 5 if you need more casts.",f2p:"Final zone and about 2 Epic Etched runes are reachable free."},
-  {name:"Island Treasure (Dice)",cyc:"monthly",label:"Permanent · resets every 28 days",src:["hubd","hubev"],visual:"dice",
+  {name:"Island Treasure (Dice)",cyc:"monthly",label:"Permanent · resets every 28 days",src:["hubd","hubev","dcit"],visual:"dice",
    what:"Roll around a 24-tile board to build score. Where you place multipliers matters more than how many dice you roll.",
    tips:[["Put 5× on tiles 7, 8, 19, 20 and 3× on 6, 9, 18, 21 (balanced). Leave the other 16 tiles at 1×.",1],
          ["Tiles 1 and 24 miss about 47% of the time; keep multipliers off them.",1],
          ["Low on dice? Go defensive (3× on all eight). Use 10×/5× only with spare dice.",1],
          ["Claim the free daily dice pack (1 die a day for 28 days).",1],
-         ["Aim for 100,000 points. At 400,000 the shop sells universal Legendary hero shards — the best star-up source once you own your legendaries.",1]],
+         ["Aim for 100,000 points. At 400,000 the shop sells universal Legendary hero shards — the best star-up source once you own your legendaries.",1],
+         ["From 2 Jan 2027 the reward tiers get cheaper: Otta at 0; Demon King Atreus + 5 Legendary universal shards (buy once) at 100k; 5 shards (buy twice) + a self-select Mythic Artifact Shard Chest at 200k; Thor, Cleo and Wukong + 5 shards (twice) + the chest at 300k; Demeter and Artemis + 25 shards (no limit) at 400k.",1],
+         ["After 2 Jan, 300,000 points becomes a strong target: it unlocks Thor, Cleo and Wukong, three core resonance heroes. Final tiers follow the in-game display.",0]],
    buy:[["Best value","Pack 3 (5 dice, 750 gems, ×7) and Pack 4 (5 dice, 99 Aurora, ×10)"],["Skip","Pack 9 (200 dice) unless you are a heavy spender"]],
    spend:"Above 100,000 points costs climb steeply; set a stopping point.",f2p:"Free dice plus a balanced layout gets close to 100,000."},
   {name:"Contract Mystling",cyc:"monthly",label:"Rotates monthly",src:["hubm"],
@@ -1135,7 +1179,7 @@ const EVENTS = [
    tips:[["The bottleneck is Chromatic Chest Keys: 70 for Season 1, 140 for Season 2. Point gems at keys first.",1],
          ["Season 2 also rewards the Magic Harp (Legendary artifact).",1]],
    buy:[],spend:"",f2p:"Fully clearable free with planned gem use."},
-  {name:"All-Star Cup",cyc:"limited",label:"Seasonal PvE cup · Mega All-Star Cup for top players",src:["clash","ytasc","ytvote","pgg"],
+  {name:"All-Star Cup",cyc:"limited",label:"Seasonal PvE cup · Mega All-Star Cup for top players",src:["clash","ytasc","ytvote","pgg","dc120"],
    what:"A seasonal competition run on a build the game assigns for that season. You pick an elimination-round time slot, play a timed run against bosses with unlimited revives, and score by how far you get before the clock runs out. Your own heroes, gear, runes, skins and resonance still count, so stronger accounts go further.",
    setup:[["Season build","Changes every season and is given to you. The Feb 2026 season used Circle + Sword Strike; v1.1.9 brought a Plant Build season for the All-Star Cup and Mega All-Star Cup."],
           ["Heroes","Thor (reliable raw damage), Nyanja (solid survival and damage), Otta with its Epic skin (best free option: Invincibility Potion windows plus revives). Avoid heroes whose value is control, positioning or long survival."],
@@ -1143,7 +1187,7 @@ const EVENTS = [
           ["Runes (Circle season)","All Circle runes plus Pulsing Orb are core. Optional: a second Circle rune, Potion Spring (only with Otta + Epic skin). Elemental runes only on the left side; right-side effects are wasted."],
           ["Runes (Plant season)","Lean into the Plant line: Life Surge etched and the Thornbind / Bloomgrave plant runes, plus your strongest damage runes. Plant runes also give occasional shields."],
           ["Boss pick (floor 5+)","Alex: best, walks into you so you hit him every respawn. Helix: OK but slower, he moves a lot. Sarif: never, he goes invincible and ruins the revive plan."]],
-   tips:[["Bosses can't be stunned or frozen, so control runes and heroes (freeze, Frostshock, Rolla) do nothing.",1],
+   tips:[["v1.2.0: guessing now shows support rates, with a reminder on guessing days, and the Spectator Room shows who cleared the stage.",1],["From 28 Dec, time rankings count to a hundredth of a second, so every split second matters.",1],["Each season now buffs 2 builds; other builds still get the stage's resistance reduction, so the buffed builds are the ones to bring.",1],["Bosses can't be stunned or frozen, so control runes and heroes (freeze, Frostshock, Rolla) do nothing.",1],
          ["Revives are unlimited, so damage matters more than survival.",1],
          ["Respawn loop: let the boss kill you, respawn with a spawn shield, dump damage while invincible, repeat until time runs out.",1],
          ["The qualifier is a 10-minute, 10-floor run with fixed base health.",1],
@@ -1177,9 +1221,9 @@ const EVENTS = [
    what:"Ran 19 Sep–2 Oct 2026 with Legendary skins for Artemis and Demeter, the Fullmoon Pool fishing ground and the Dragon Gate Koi Mystling.",
    tips:[["Seasonal events tend to return yearly; save gems ahead of them.",0]],
    buy:[],spend:"",f2p:""},
-  {name:"Rumble Ladder",cyc:"limited",label:"In game now · video guides only",src:["ytrl"],
-   what:"Ladder event shown on the campaign banner. No written guide found yet; the video guide covers rules and rewards.",
-   tips:[],buy:[],spend:"",f2p:""},
+  {name:"Rumble Ladder",cyc:"limited",label:"New season 21 Dec · adds Rumble Squad",src:["ytrl","dc120"],
+   what:"Ladder mode on the campaign banner. v1.2.0 adds a new mode, Rumble Squad, with the new season on 21 December, plus a new Rumble Dome map and skill balance changes.",
+   tips:[["Rumble Squad launches with the season starting 21 Dec; some character skills are rebalanced, so re-check your pick.",1]],buy:[],spend:"",f2p:""},
   {name:"Eternal Lode",cyc:"limited",label:"Recurring · video guides only",src:["ytel"],
    what:"Mining event on the campaign side bar. No written guide found yet; the video guide covers rewards and strategy.",
    tips:[],buy:[],spend:"",f2p:""}
@@ -1198,9 +1242,9 @@ const BANDS = [
   {from:21,to:60,name:"Early",stars:2,kind:"chapter",note:"Carnival Season 2 at ch. 21 gives the Dragoon Crossbow. Commit to one S-tier set now.",runes:"Get every rune to Epic to open Etched slot 1 for Arrow of Echoes."},
   {from:61,to:100,name:"Mid",stars:3,kind:"chapter",note:"Gear walls start. Chapter farming caps gear at Legendary+3; Mythic needs S-tier pulls.",runes:"Push runes to Legendary for Etched slot 2. Ch. 100 gives a random Enhancement rune."},
   {from:101,to:150,name:"Late",stars:4,kind:"chapter",note:"Ch. 127 plus Sky Tower 1550 opens the Azure Serpent Altar. Switch to the Hard preset on chapters that keep killing you.",runes:"Legendary+2 opens Etched slot 3. Start Twinborn fusions to free slots. Ch. 120 gives a Blessing rune."},
-  {from:151,to:210,name:"Endgame",stars:5,kind:"hard",note:"Chaotic gear and Godforge territory. v1.1.9 added ch. 201–210.",runes:"Mythic runes with enchants; Twinborn pairs to fit Sharp Arrow and Arrow Rain."}
+  {from:151,to:230,name:"Endgame",stars:5,kind:"hard",note:"Chaotic gear and Godforge territory. v1.2.0 adds ch. 221–230 and lowers the difficulty of some stages after ch. 55.",runes:"Mythic runes with enchants; Twinborn pairs to fit Sharp Arrow and Arrow Rain."}
 ];
-const HARD_BANDS = [{from:1,to:60,name:"Hard I",stars:3,kind:"chapter"},{from:61,to:120,name:"Hard II",stars:4,kind:"hard"},{from:121,to:195,name:"Hard III",stars:5,kind:"hard"}];
+const HARD_BANDS = [{from:1,to:60,name:"Hard I",stars:3,kind:"chapter"},{from:61,to:120,name:"Hard II",stars:4,kind:"hard"},{from:121,to:215,name:"Hard III",stars:5,kind:"hard"}];
 const TOWER = [[25,"25 Diamonds"],[50,"Ruin Shovel"],[100,"Ruin Shovel (every 50 to 300)"],[350,"2 Ruin Shovels"],[400,"Wish Coins / Fantasy Chest Keys alternate every 50 floors to 1200"],[1250,"Random Ability or Enhancement Rune"],[1500,"Random Collectible Gold"],[1550,"Azure Serpent Altar gate (with ch. 127)"],[1750,"Random Collectible Gold"],[2000,"Random Collectible Gold"],[2250,"Random Collectible Gold"],[2500,"10 Legendary Artifact Shards"],[3000,"15 Legendary Artifact Shards"],[3500,"20 Legendary Artifact Shards"],[4000,"20 Legendary Artifact Shards (highest listed)"]];
 
 const DAILY = [
@@ -1370,6 +1414,7 @@ function evaluate(heroN, setK, runeK, modeK, o){
   if(o.skin && o.skin!=="other"){ const sk=(SKINS[heroN]||[]).find(s=>s[0]===o.skin); if(sk&&sk[1]) reasons.push(["good",`${o.skin}: ${sk[1]}.`]); }
   const pct = score/max;
   const grade = pct>=0.8 ? ["Strong","p-good"] : pct>=0.5 ? ["Workable","p-warn"] : ["Weak","p-bad"];
+  if(runeK==="strike") reasons.push(["info","Sword Strike runes were buffed across Etched, Enhancement and Ability in v1.2.0, so this package should do better than this score suggests (Inferred until guides re-rank it)."]);
   return {score,max,grade,reasons,m};
 }
 let currentPreset = "orChapter";
@@ -1726,6 +1771,20 @@ function airshipBlock(){
 }
 $("#eventList").addEventListener("click", e=>{ const b=e.target.closest("[data-air]"); if(!b) return; airTrack=b.dataset.air;
   $$("#airPick button").forEach(x=>x.setAttribute("aria-pressed",String(x===b))); $("#airRates").innerHTML=airRates(); });
+const ANNIV = [
+  ["12 Dec","Hype Week",["Timed Hunt: the whole server fights a special Anniversary boss together and shares hunt rewards"]],
+  ["19 Dec","Week 1",["Celestial Dominion Summon: new Legendary hero Gilgamesh","Hero Arena returns with its own points ranking (projected win/loss points shown before each fight)","Carnival Phase I: Jingle Wishes","Guild Raid opens"]],
+  ["26 Dec","Week 2",["Treasure Rush returns with the new Anniversary Artifacts","Calamity Rift: rifts can appear in Campaign, Hard or Quick Hunt; team up to beat the Rift Lord","Carnival Phase II: Spring Beasts + Server Support Pack","Guild Bounty"]],
+  ["2 Jan","Week 3",["Contract Mystling adds Starhorn Calf (new Legendary Mystling)","Ghost Trail: relaxed number-gate game","Carnival Phase III: Two Years of Joy, with a Choice 7-Day Privilege Trial Card"]]
+];
+function annivBlock(){
+  const now = new Date(), yr = d => { const [dd,mm]=d.split(" "); const m={Dec:11,Jan:0}[mm]; return new Date(Date.UTC(m===0?2027:2026,m,+dd)); };
+  let cur = -1; ANNIV.forEach((w,i)=>{ if(now>=yr(w[0])) cur=i; });
+  return `<div class="card" style="gap:10px;background:var(--raised)">
+    <span class="label">Schedule (UTC)</span>
+    <ol class="tl">${ANNIV.map(([d,t,items],i)=>`<li class="${i===cur?"now":i<cur?"past":""}"><div class="tl-d"><b>${d}</b><span>${t}${i===cur?" · now":""}</span></div><ul>${items.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></li>`).join("")}</ol>
+    <p class="src" style="margin:0">From the official v1.2.0 patch notes. Ends 8 Jan 2027.</p></div>`;
+}
 function diceBlock(){
   const have = ls.get("a2-dice",0);
   return `<div class="card" style="gap:12px;background:var(--raised)">
@@ -1766,7 +1825,7 @@ function renderEvents(){
     <summary><div><h3>${esc(e.name)}${e.early?` <span class="tag t-inf">Early info</span>`:""}</h3><div class="sub">${esc(e.label)}</div></div><span class="cyc">${esc(e.cyc)}</span></summary>
     <div class="body">
       <p style="margin:0">${esc(e.what)}</p>
-      ${e.visual==="fish"?fishVisual()+coreBlock():e.visual==="dice"?diceBlock():e.visual==="airship"?airshipBlock():""}
+      ${e.visual==="fish"?fishVisual()+coreBlock():e.visual==="dice"?diceBlock():e.visual==="airship"?airshipBlock():e.visual==="anniv"?annivBlock():""}
       ${e.tips.length?`<div style="display:grid;gap:6px"><span class="label">Tips</span><ul class="reasons">${e.tips.map(([t,s])=>`<li style="grid-template-columns:1fr"><span><span class="tag ${s?"t-src":"t-inf"}">${s?"Sourced":"Inferred"}</span> ${esc(t)}</span></li>`).join("")}</ul></div>`:""}
       ${e.setup?`<div style="display:grid;gap:6px"><span class="label">Recommended setup</span><dl class="kv">${e.setup.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl></div>`:""}
       ${e.buy.length?`<div style="display:grid;gap:6px"><span class="label">What to buy</span><dl class="kv">${e.buy.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl></div>`:""}
@@ -1796,7 +1855,27 @@ function renderChecks(){
 }
 $("#m-daily").addEventListener("change", e=>{ const c=e.target; if(!c.dataset.k) return;
   let s=ls.get(c.dataset.k,[]); const i=+c.dataset.i; s = c.checked ? [...new Set([...s,i])] : s.filter(x=>x!==i); ls.set(c.dataset.k,s); renderChecks(); });
+const BUFF = [
+  ["Ricocheting Strike","Legendary","70% ricochet chance","Always ricochets"],
+  ["Ricocheting Strike","Mythic","Always ricochets","With 1 enemy left, uses all bounces on it; +50% DMG per bounce"],
+  ["Sword of Time","Epic","1 strike every 3s","1 strike every 1s"],
+  ["Sword of Time","Legendary","Summon every 1.5s","50% chance of 2 extra strikes"],
+  ["Sword of Time","Mythic","50% chance of 2× strikes","100% chance of 4 extra strikes"],
+  ["Sword of Time","Enchant Leg.","Random elements, chance of Meteor","Random elemental effects; hit target −10% ATK for 3s"],
+  ["Sword of Time","Enchant Myth.","Random elements + Meteor","Random elemental effects; hit target −20% ATK for 3s"],
+  ["Strike Potion","Legendary","Strike on absorbing a potion","3 strikes when looting any potion"],
+  ["Strike Potion","Mythic","50% chance of 2× strikes","100% chance: strikes from that potion +300%"],
+  ["Sword Strike Split","Epic","Chance to split into 3","30% chance to split into 5 homing strikes"],
+  ["Sword Strike Split","Legendary","Split into 5 homing strikes","Every 5s, 2 waves of Sword Rain (500% ATK each; stronger with 10+ strikes)"],
+  ["Sword Strike Split","Legendary +2","Small chance to heal 2% on kill","+20% DMG to enemies ≤50% HP; 50% chance to heal 2% max HP on kill"],
+  ["Sword Strike Split","Mythic","+20% DMG below 50% HP","Sword Rain waves to 4; hit enemies take +30% strike DMG for 5s"],
+  ["Sword Strike Aerie","Epic","25% chance of a half-damage strike","50% chance of a minor strike"],
+  ["Sword Strike Aerie","Legendary","50% chance of a half-damage strike","With 10+ strikes: Giant Sword Slash, 500% ATK, up to once per 2s"],
+  ["Sword Strike Aerie","Legendary +2","Very small chance of 1 more strike","25% chance of 1 more strike"],
+  ["Sword Strike Aerie","Mythic","Small chance of 1 more strike","Giant Sword Slash can create a Swordwave that weakens enemies"]
+];
 function renderMore(){
+  $("#buffRows").innerHTML = BUFF.map(([r,g,a,b])=>`<tr><td><b>${esc(r)}</b></td><td>${esc(g)}</td><td class="src">${esc(a)}</td><td>${esc(b)}</td></tr>`).join("");
   $("#presetList").innerHTML = ["dragoon","oracle","griffin","any"].map(g=>{
     const items = Object.entries(PRESETS).filter(([,p])=>p.set===g);
     return `<h3 style="margin-top:4px">${g==="any"?"Mode-specific (any set)":SETS[g].short}</h3>` + items.map(([k,p])=>`<details class="fold">
