@@ -713,6 +713,7 @@ const SOURCES = {
   appvh:["App Store — Version history (v1.1.9, 17 Sep 2026)","https://apps.apple.com/ky/app/archero-2/id6502820653"],
   dc120:["Official Discord #game-updates — v1.2.0 patch notes (8 Dec 2026)",""],
   dcit:["Official Discord #game-updates — Island Treasure Hunt optimization (from 2 Jan 2027)",""],
+  plyr:["Player loadout from in-game screenshots (Dec 2026)",""],
   ingame:["In-game rules (Airship Trade ⓘ pages and trade log, 20 Oct 2026)",""]
 };
 
@@ -826,6 +827,18 @@ const PRESETS = {
     enh:[["Potion Magnet","enchant: meteor crit +30%"],["Giant Meteor","enchant: meteor cooldown −50%"],["Frost-Thunder Seal","enchant: elemental crit +30%"],["Flame-Poison Seal","enchant: elemental crit +30%"]],
     abil:[["Star of Fury","enchant: its meteors become Giant Meteors"],["Flame-Poison Touch","enchant: elemental DMG +30%"],["Frost-Thunder Touch","enchant: elemental DMG +30%"],["Ring of Agony","enchant: enemies inside deal −20% ATK"]],
     notes:["Resonance on Hub's build page: Cleo + Otta required, Wukong recommended.","Twinborn tip: fuse Giant Meteor + Potion Magnet to free an Enhancement slot for Sharp Arrow."]},
+  dkPotion:{name:"Dragoon · Potion engine (Meteor + Sword)",set:"dragoon",for:"Normal & Hard chapters · player-tested hybrid",sourced:false,src:"plyr",
+    etched:[["Arrow of Echoes",""],["Meteor Split",""],["Potion Spring","the engine: sprays potions that feed both halves"]],
+    bless:[["Revive","enchant for chapters, not PvP-only effects"],["Rabbit's Foot",""]],
+    enh:[["Sharp Arrow",""],["Twinborn · Meteor Magnet","Giant Meteor + Potion Magnet in one slot; enchants: Meteor CD −50%, Meteor DMG +30%"],["Dragonflight Sword","enchant: Strike DMG +30%"],["Ricocheting Strike","enchant: CRIT DMG +30%"]],
+    abil:[["Arrow Rain",""],["Star of Time","giant meteor every 1s"],["Star of Fury",""],["Strike Potion","any potion looted → 3 Sword Strikes (v1.2.0)"]],
+    notes:["How it works: Potion Spring sprays potions. Meteor potions summon extra Meteors through the Twinborn; any potion spawns 3 Sword Strikes through Strike Potion, which Dragonflight and Ricochet then power up.","The Twinborn puts the whole Meteor enhancement line in one slot, which frees room for the sword half.","Upgrade Potion Spring first: every other rune here depends on it.","Swap enchants that only help in PvP (reduced Circle or Sprite DMG taken) for damage ones on a chapter-only preset.","Based on a real Legendary+3 / Mythic loadout shared by a player, Dec 2026."]},
+  dkSword:{name:"Dragoon · Sword Strike (v1.2.0 buff)",set:"dragoon",for:"Normal & Hard chapters, bosses · test vs your current build",sourced:false,src:"dc120",
+    etched:[["Arrow of Echoes",""],["Sword Strike Split","Sword Rain: 2 waves every 5s, 500% ATK each"],["Sword Strike Aerie","Giant Sword Slash at 10+ strikes, 500% ATK"]],
+    bless:[["Revive",""],["Rabbit's Foot",""]],
+    enh:[["Dragonflight Sword","Dragon Strikes"],["Ricocheting Strike","always ricochets after v1.2.0"],["Sharp Arrow",""],["Twinborn · Meteor Magnet","keep: it still adds Meteors and costs only one slot"]],
+    abil:[["Sword of Time","a strike every 1s, 50% chance of 2 extra"],["Strike Potion","any potion → 3 strikes"],["Arrow Rain",""],["Star of Time","or Star of Fury"]],
+    notes:["Sword of Time keeps 10+ strikes up, which is what turns on Sword Rain bonuses and Giant Sword Slash.","Later: fuse Sword of Time + Strike Potion into the Edge of Time Twinborn (both Legendary+2 or higher) to free an Ability slot.","This trades Meteor Split and Potion Spring for the two Sword etched runes, so get them to Legendary+2 for the extra lines.","Untested after the buff: run both Dragoon presets in the Training Ground (bosses added in v1.2.0) and keep the faster one."]},
   /* ---- Oracle ---- */
   orChapter:{name:"Oracle · Chapters & Sky Tower",set:"oracle",for:"Normal chapters, Sky Tower, bosses",sourced:true,src:"wiko",
     etched:[["Arrow of Echoes",""],["Pulsing Orb",""],["Elemental Domain","or Orbital Orb / Elemental Crit"]],
@@ -931,6 +944,7 @@ const CHECKED = {
   "runes":"2026-12-08","event:2nd Anniversary: Two Years Together":"2026-12-08","event:Island Treasure (Dice)":"2026-12-08","event:Rumble Ladder":"2026-12-08","event:All-Star Cup":"2026-12-08","heroes":"2026-11-09","event:Halloween: Ghostly Path":"2026-11-09","event:Airship Trade":"2026-10-20","chapters":"2026-10-17"
 };
 const CHANGELOG = [
+  ["2026-12-08","Dragoon presets",["Two new Dragoon rune presets in More → Runes: Potion engine (Meteor + Sword hybrid) and Sword Strike (v1.2.0 buff)","Build checker: Dragoon + Strike package in chapter modes now shows the Sword Strike preset"]],
   ["2026-12-08","v1.2.0 & 2nd Anniversary",["2nd Anniversary card with the week-by-week schedule (12 Dec – 8 Jan)","Gilgamesh and Enkidu added to heroes; new skins","Sword Strike buff table in More → Runes; Strike package flagged as buffed","Island Treasure: new reward tiers from 2 Jan","Chapters to 230 and Hard to 215; Sky Tower 4,500 floors; Rumble Squad and All-Star Cup changes","Game update v1.2.0 summary on this page"]],
   ["2026-12-08","Full check & redesign",["Runes: Engraved Twin Runes (Etched Twinborn) note, about 160 cores per fusion","Gear sets: PocketGamer gear piece tiers","Codes: Arsenal2, SlySly3 and SONY (until 8 Dec); expired codes removed","Halloween marked as ended; Airship Trade no longer marked new","Design pass: 44pt touch targets, Fine-tune panel in the build checker, collapsed event cards, wrapping sub-tabs"]],
   ["2026-11-09","Full check",["Heroes: PocketGamer tier list updated to 1 Nov 2026 (Nezha and Wukong SS, Rick and Morty S+, Cleo, Helix and Loki down to B)","Codes: Halloween2026 expired and removed; 7 codes still active","Events: Halloween \"Ghostly Path\" card added (early info)","Game still on v1.1.9; builds, runes and modes unchanged"]],
@@ -1423,7 +1437,7 @@ function renderResult(){
   const o = opts();
   $("#ftSum").textContent = `${o.star}★ · ${o.skin||"no skin"} · ${o.grade} gear${o.forge?` · Godforge ${o.forge}★`:""} · resonance ${o.res.length}/3`;
   ls.set("a2-builder",{h:H,s:S,r:R,m:M,star:o.star,skin:o.skin,g:o.grade,f:o.forge,res:o.res});
-  const e = evaluate(H,S,R,M,o); const m=e.m; currentPreset = resolvePreset(m, m.set?S:null); const p=PRESETS[currentPreset];
+  const e = evaluate(H,S,R,M,o); const m=e.m; currentPreset = (R==="strike" && ["dragoon","mix"].includes(S) && ["chapter","hard","boss"].includes(m.preset)) ? "dkSword" : resolvePreset(m, m.set?S:null); const p=PRESETS[currentPreset];
   const icon = {good:"✓",warn:"!",bad:"✕",info:"i"};
   const mine = hasMyRunes()?myRunes:null; let match="";
   if(mine){ const have=Object.values(mine).flat(); const hit=presetNames(p).filter(n=>have.includes(n)).length;
