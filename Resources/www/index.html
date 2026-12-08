@@ -171,6 +171,9 @@ a{color:var(--accent)}
         <div class="field"><label class="label" for="b-set">Gear set / weapon</label><select id="b-set"></select></div>
         <div class="field"><label class="label" for="b-rune">Rune package</label><select id="b-rune"></select></div>
       </div>
+      <details class="tune" id="tune">
+        <summary><div><span class="label">Fine-tune</span><div class="tune-sum" id="ftSum"></div></div><span class="tune-cta">Edit</span></summary>
+        <div class="tune-body">
       <div class="grid2">
         <div class="field"><label class="label" for="b-star">Hero stars</label><select id="b-star"></select></div>
         <div class="field"><label class="label" for="b-skin">Skin / outfit</label><select id="b-skin"></select></div>
@@ -178,10 +181,12 @@ a{color:var(--accent)}
         <div class="field"><label class="label" for="b-forge">Godforge stars</label><select id="b-forge"></select></div>
       </div>
       <div class="field" style="gap:8px">
-        <div class="row between"><span class="label">Resonance heroes</span><button class="btn ghost" id="resFill" type="button" style="padding:6px 11px;font-size:.78rem">Fill best for my set</button></div>
+        <div class="row between"><span class="label">Resonance heroes</span><button class="btn ghost sm" id="resFill" type="button">Fill best for my set</button></div>
         <div id="resSlots" class="resgrid"></div>
         <p class="src" style="margin:0">Pick the heroes you resonate with and their stars. Some only count from a star level (Wukong 5★, Otta 2★, Phynx 8★).</p>
       </div>
+        </div>
+      </details>
     </div>
     <div class="card" id="result" aria-live="polite"></div>
 
@@ -233,11 +238,14 @@ a{color:var(--accent)}
       <span class="hero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span>
       <div class="hero-text"><span class="eyebrow">Live events</span><h2>Events</h2><p class="lede">How each recurring and limited event works, what to buy, and how far free play gets you. Most events run on a roughly monthly cycle; event points expire at the end, but King Fishing Tickets and Dice carry over.</p></div>
     </header>
-    <div class="card" id="codesCard">
-      <div class="row between"><h3>Free redeem codes</h3><span class="src" id="codesUpd"></span></div>
+    <details class="fold" id="codesCard">
+      <summary><div><h3>Free redeem codes</h3><div class="sub" id="codesSub"></div></div><span class="cyc" id="codesBadge"></span></summary>
+      <div class="body">
+      <span class="src" id="codesUpd"></span>
       <div id="codeList" class="codes"></div>
       <p class="src" style="margin:0">Redeem at <a href="https://gift.archero2.com" target="_blank" rel="noopener">gift.archero2.com</a>: enter your User ID (in-game Settings), the code and the 4-digit check, then collect the rewards in your Mailbox. Each code works once per account.</p>
-    </div>
+      </div>
+    </details>
     <div class="subnav" role="group" aria-label="Event filter" id="evFilter">
       <button aria-pressed="true" data-ev="all">All</button>
       <button aria-pressed="false" data-ev="daily">Daily</button>
@@ -292,6 +300,7 @@ a{color:var(--accent)}
           <dt>Undo</dt><dd>Twinborn Split refunds everything.</dd>
           <dt>Cores</dt><dd>From Fishing event kg milestones (see Events → Fishing) and the Fishing Exchange Shop.</dd>
         </dl>
+        <div class="note"><b>New: Engraved Twin Runes (Etched).</b> Version 1.1.9 extended Twinborn fusion to Etched runes. Early data points to about <b>160 Twinborn Cores</b> per Etched fusion, four times an Enhancement pair, so save cores if you plan one. No guide has published the Etched pairs yet; check the Twinborn Workshop in game. <span class="src">· <span data-src="pgg"></span>, <span data-src="appvh"></span></span></div>
         <h3 style="margin-top:4px">Which runes combine</h3>
         <p style="margin:0">Only these exact pairs can fuse. Each pair takes one slot instead of two.</p>
         <div id="twinList" style="display:grid;gap:14px"></div>
@@ -319,10 +328,10 @@ a{color:var(--accent)}
     </div>
 
     <div id="m-heroes" hidden style="display:grid;gap:12px">
-      <div><h2>Heroes</h2><p class="lede">Tier lists disagree, so three are shown side by side. PocketGamer (1 Nov 2026) is the most recent: it now puts Nezha and Wukong at SS and Rick and Morty at S+, and drops Cleo, Helix and Loki to B.</p></div>
+      <div><h2>Heroes</h2><p class="lede">Tier lists disagree, so three are shown side by side. PocketGamer (re-checked 1 Dec 2026, unchanged since 1 Nov) is the most recent: it puts Nezha and Wukong at SS and Rick and Morty at S+, and drops Cleo, Helix and Loki to B.</p></div>
       <input class="search" id="heroSearch" type="search" placeholder="Search heroes" aria-label="Search heroes">
       <div class="tablewrap"><table>
-        <thead><tr><th>Hero</th><th>AllClash<br>Sep 26</th><th>AllThings<br>v1.1.6</th><th>PocketGamer<br>1 Nov 26</th><th>Known for</th></tr></thead>
+        <thead><tr><th>Hero</th><th>AllClash<br>Sep 26</th><th>AllThings<br>v1.1.6</th><th>PocketGamer<br>1 Dec 26</th><th>Known for</th></tr></thead>
         <tbody id="heroRows"></tbody>
       </table></div>
       <p class="src">AllClash notes any hero can run any build; gear and runes matter more. Blank = not ranked by that source.</p>
@@ -331,6 +340,18 @@ a{color:var(--accent)}
     <div id="m-sets" hidden style="display:grid;gap:12px">
       <div><h2>Gear sets</h2><p class="lede">The three S-tier sets plus the PvP mix.</p></div>
       <div id="setCards" style="display:grid;gap:12px"></div>
+      <div class="card">
+        <h3>Gear piece tiers</h3>
+        <p style="margin:0">PocketGamer's gear ranking (1 Dec 2026). Useful when you're deciding which pieces to forge or keep.</p>
+        <dl class="kv">
+          <dt><span class="tierchip tS">S</span></dt><dd>Oracle, Griffin and Dragoon sets; every Griffin piece; every piece "of Decisiveness" (Armor, Boots, Helmet, Amulet, Ring)</dd>
+          <dt><span class="tierchip tA">A</span></dt><dd>Echo; Dragon Knight Amulet, Armor and Crossbow</dd>
+          <dt><span class="tierchip tB">B</span></dt><dd>Echo Ring and Amulet; Dragon Knight Ring and Boots; Armor of Destruction</dd>
+          <dt><span class="tierchip tC">C</span></dt><dd>Other Echo and Destruction pieces; Heroic Longbow</dd>
+          <dt><span class="tierchip tD">D</span></dt><dd>Agile Knuckles</dd>
+        </dl>
+        <span class="src">Source: <span data-src="pg"></span></span>
+      </div>
     </div>
 
     <div id="m-sources" hidden style="display:grid;gap:12px">
@@ -371,6 +392,7 @@ a{color:var(--accent)}
 
 <style id="premium">
 [hidden]{display:none!important}
+
 .codes{display:grid;gap:8px}
 button.code{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;text-align:left;width:100%;padding:10px 12px;border-radius:12px;border:1px dashed color-mix(in srgb,var(--accent) 45%,transparent);background:color-mix(in srgb,var(--accent) 6%,var(--raised));color:var(--fg);cursor:pointer;font:inherit}
 button.code b{font:700 .95rem var(--f-mono);color:var(--accent);letter-spacing:.02em;user-select:all;-webkit-user-select:all}
@@ -571,6 +593,40 @@ nav.tabs button[aria-selected="true"]::after{content:"";position:absolute;top:0;
 
 @media (prefers-reduced-motion:reduce){*{transition:none !important}}
 
+
+/* ---- Dec 2026 design pass: touch targets, density, hierarchy ---- */
+.btn,.subnav button,.setpick button,button.ver,a.report,button.code i{min-height:44px}
+.btn{display:inline-flex;align-items:center;justify-content:center}
+.btn.sm{font-size:.8rem;padding:0 14px}
+select,input.in,.search{min-height:46px}
+a.report{display:inline-flex;align-items:center;padding:0 14px}
+button.ver{display:grid;align-content:center;padding:0 2px}
+.subnav{flex-wrap:wrap;overflow:visible}
+.subnav button{padding:0 15px}
+.setpick button{padding:0 16px}
+details.tune{border-top:1px solid var(--hair);margin-top:4px}
+details.tune > summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0 2px;min-height:44px}
+details.tune > summary::-webkit-details-marker{display:none}
+.tune-sum{font-size:.9rem;color:color-mix(in srgb,var(--fg) 82%,transparent);margin-top:3px}
+.tune-cta{flex:none;font:600 .8rem var(--f-body);color:var(--accent);padding:10px 14px;border-radius:999px;background:color-mix(in srgb,var(--accent) 10%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 40%,transparent)}
+details.tune[open] .tune-cta{font-size:0}
+details.tune[open] .tune-cta::after{content:"Done";font-size:.8rem}
+.tune-body{display:grid;gap:14px;padding-top:12px}
+.setchip{display:inline-block;margin-top:8px;font:600 .7rem var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);padding:4px 9px;border-radius:999px;background:color-mix(in srgb,var(--accent) 10%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 30%,transparent)}
+.check label{grid-template-columns:24px minmax(0,1fr);row-gap:2px;min-height:48px;align-content:center}
+.check label .src{grid-column:2;font-size:.72rem}
+.check label .src a{color:color-mix(in srgb,var(--fg) 55%,transparent);text-decoration-color:color-mix(in srgb,var(--fg) 25%,transparent)}
+.codes{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+button.code{grid-template-columns:minmax(0,1fr);padding:10px 12px;gap:2px}
+button.code i{grid-column:1;grid-row:auto;justify-self:start;min-height:0;margin-top:6px;padding:4px 10px}
+button.code b{font-size:.9rem;overflow-wrap:anywhere}
+#codesCard .body{gap:10px}
+.tierchip{display:inline-grid;place-items:center;width:30px;height:26px;border-radius:7px;font:700 .8rem var(--f-mono);background:var(--raised);box-shadow:inset 0 0 0 1px var(--hair)}
+.tierchip.tS{color:var(--gold)} .tierchip.tA{color:var(--good)} .tierchip.tB{color:var(--info)} .tierchip.tC{color:var(--warn)} .tierchip.tD{color:var(--bad)}
+#srcList{gap:0!important;padding-left:0!important;list-style:none}
+#srcList li a,#srcList li{display:block;padding:11px 0;border-bottom:1px solid var(--hair)}
+#srcList li:last-child,#srcList li:last-child a{border-bottom:0}
+#srcList li:has(a){padding:0;border:0}
 </style>
 <script>
 /* =================== DATA (edit here when the meta shifts) =================== */
@@ -578,7 +634,7 @@ const SOURCES = {
   ac:  ["AllClash — Best Characters (13 Oct 2026)","https://www.allclash.com/best-characters-in-archero-2/"],
   pgg: ["Pro Game Guides — Tier List v1.1.9","https://progameguides.com/archero-2/archero-2-tier-list/"],
   at:  ["AllThings.How — Tier List v1.1.6","https://allthings.how/archero-2-tier-list-june-2026-best-characters-gear-and-skills/"],
-  pg:  ["PocketGamer — Tier List (1 Nov 2026, v1.1.9)","https://www.pocketgamer.com/archero-2/tier-list/"],
+  pg:  ["PocketGamer — Tier List (1 Dec 2026, v1.1.9)","https://www.pocketgamer.com/archero-2/tier-list/"],
   wiko:["Game Vault Wiki — Oracle Build","https://archero-2.game-vault.net/wiki/Guide:Archer_Build"],
   hubr:["Archero 2 Hub — Rune Builds","https://archero2hub.com/en/rune/combination"],
   hube:["Archero 2 Hub — Etched Rune Guide","https://archero2hub.com/en/guide/etched-rune"],
@@ -620,6 +676,10 @@ const SOURCES = {
   ytair:["YouTube — Airship Trade Fast Guide (Grinnn, 20 Oct 2026)","https://youtube.com/watch?v=IZxtDEqWfPs"],
   ythal1:["YouTube — Halloween Event Sneak Peek: Ghostly Path (Grinnn)","https://www.youtube.com/watch?v=awMJL9xq1L4"],
   ythal2:["YouTube — Full Halloween Event Week 2 Guide (Grinnn)","https://www.youtube.com/watch?v=2q6HsNVinu8"],
+  asxmas:["App Store — Holiday missions await (Dec 2025)","https://apps.apple.com/mv/iphone/story/id1852922304"],
+  asxmas2:["App Store event — Christmas Gift Brawl! (Dec 2025)","https://apps.apple.com/us/app/archero-2/id6502820653?eventid=6754311822"],
+  ytxmas:["YouTube — New Anniversary and Christmas Event News (Grinnn, Dec 2025)","https://www.youtube.com/watch?v=XDldCNBCLhM"],
+  appvh:["App Store — Version history (v1.1.9, 17 Sep 2026)","https://apps.apple.com/ky/app/archero-2/id6502820653"],
   ingame:["In-game rules (Airship Trade ⓘ pages and trade log, 20 Oct 2026)",""]
 };
 
@@ -811,10 +871,13 @@ const TWIN = [
 const TWIN_NOPAIR = ["Sharp Arrow","Arrow Rain","Revive"];
 const TWIN_COST = [["Legendary+2 + Legendary+2","5,000","10,000"],["Legendary+2 + Legendary+3","7,500","15,000"],["Legendary+3 + Legendary+3","10,000","20,000"],["Legendary+2 + Mythic","12,500","25,000"],["Legendary+3 + Mythic","15,000","30,000"],["Mythic + Mythic","20,000","40,000"]];
 /* [other name you may see, name used in this app (Game Vault wiki), what it is, confidence] */
-const GAME = {ver:"v1.1.9", checked:"2026-11-09"};
+const GAME = {ver:"v1.1.9", checked:"2026-12-08"};
 /* Redeem codes: [code, rewards, expires YYYY-MM-DD or ""]. Expired ones hide automatically. */
-const CODES_UPDATED = "2026-11-01";
+const CODES_UPDATED = "2026-12-05";
 const CODES = [
+  ["Arsenal2","200 Gems","2026-12-08"],
+  ["SlySly3","200 Gems","2026-12-08"],
+  ["SONY","200 Gems","2026-12-08"],
   ["koeeeWR7","200 Gems",""],
   ["AboveAllKlaus","200 Gems",""],
   ["OneTeamNo1","200 Gems",""],
@@ -829,9 +892,10 @@ const CHECKED = {
   "mode:normal":"2026-10-17","mode:hard":"2026-10-17","mode:invasion":"2026-10-17","mode:tower":"2026-10-17","mode:seal":"2026-10-17",
   "mode:plant":"2026-10-17","mode:arena":"2026-10-17","mode:peak":"2026-10-17","mode:jungle":"2026-10-17","mode:tide":"2026-10-17",
   "event:Angler's Bounty (Fishing)":"2026-10-18","event:All-Star Cup":"2026-10-18","event:Island Treasure (Dice)":"2026-10-17",
-  "runes":"2026-10-18","heroes":"2026-11-09","event:Halloween: Ghostly Path":"2026-11-09","event:Airship Trade":"2026-10-20","chapters":"2026-10-17"
+  "runes":"2026-12-08","event:Christmas Gift Brawl & Anniversary":"2026-12-08","heroes":"2026-11-09","event:Halloween: Ghostly Path":"2026-11-09","event:Airship Trade":"2026-10-20","chapters":"2026-10-17"
 };
 const CHANGELOG = [
+  ["2026-12-08","Full check & redesign",["Events: Christmas Gift Brawl & Anniversary card (what last year's ran like)","Runes: Engraved Twin Runes (Etched Twinborn) note, about 160 cores per fusion","Gear sets: PocketGamer gear piece tiers","Codes: Arsenal2, SlySly3 and SONY (until 8 Dec); expired codes removed","Halloween marked as ended; Airship Trade no longer marked new","Design pass: clearer cards, larger touch targets, better contrast"]],
   ["2026-11-09","Full check",["Heroes: PocketGamer tier list updated to 1 Nov 2026 (Nezha and Wukong SS, Rick and Morty S+, Cleo, Helix and Loki down to B)","Codes: Halloween2026 expired and removed; 7 codes still active","Events: Halloween \"Ghostly Path\" card added (early info)","Game still on v1.1.9; builds, runes and modes unchanged"]],
   ["2026-11-03","Events",["Free redeem codes card at the top of Events, with tap-to-copy (Halloween2026 runs until 6 Nov)","Checked for game updates: still v1.1.9, builds unchanged"]],
   ["2026-10-21","Build checker",["Resonance slots: pick up to 3 resonance heroes with stars, scored against the S/A/B lineups for your set","\"Fill best for my set\" button","Saved loadouts now keep resonance"]],
@@ -973,14 +1037,15 @@ const RUNEPKG = {echoes:"Main weapon (Arrow of Echoes)",orb:"Orb / Circle",strik
 
 /* =================== EVENTS =================== */
 const EVENTS = [
-  {name:"Halloween: Ghostly Path",cyc:"limited",label:"Seasonal · multi-week Halloween event",src:["ythal1","ythal2"],early:true,
-   what:"Habby's 2026 Halloween event. Video guides call its mode Ghostly Path and cover it week by week, so it runs in stages. No written guide covers the rules or rewards yet.",
-   tips:[["The event runs in weekly stages; Grinnn has a separate guide for week 2.",1],
-         ["Check the event's ⓘ page for each week's tasks before spending; limited skins and items usually sit at the top milestones.",0],
-         ["Seasonal events tend to return yearly, so anything you miss may come back next Halloween.",0]],
-   setup:[["Still to confirm","Dates, currency, milestones, shop and best build. Send screenshots of the ⓘ and rewards pages, or tap Report outdated."]],
-   buy:[],spend:"Hold gems until you've seen the milestone rewards.",f2p:""},
-  {name:"Airship Trade",cyc:"weekly",label:"NEW · Personal Trade, Guild & Express Airships · map rotates every Monday",src:["ingame","appst","ytair"],visual:"airship",
+  {name:"Christmas Gift Brawl & Anniversary",cyc:"limited",label:"Seasonal · last ran Dec 2025 (1st anniversary)",src:["asxmas","asxmas2","ytxmas"],
+   what:"Archero 2's anniversary falls in December, so Christmas and the anniversary arrive together. Last year's Christmas Gift Brawl gave out Christmas gifts from a new game mode and a top-up event; you hand them out in guild chat and receive gifts from other members, and quests on a 4×5 grid unlock treasure chests. The 1st-anniversary events let every player claim a selectable Epic character and skin.",
+   tips:[["Last year: gifts came from the new mode and a top-up event, were passed around in guild chat, and the 4×5 quest grid unlocked extra chests.",1],
+         ["Last year's anniversary gave a free selectable Epic character and skin.",1],
+         ["Be in an active guild before it starts: gifts are shared through guild chat, so a quiet guild means fewer gifts.",0],
+         ["The 2nd anniversary falls this December. Save gems and keep summon items until you've seen its rewards, since anniversary events usually offer the best value of the year.",0]],
+   setup:[["Still to confirm","This year's dates and rewards. Send screenshots of the ⓘ page when it appears, or tap Report outdated."]],
+   buy:[],spend:"Hold gems until this year's anniversary rewards are shown.",f2p:"The free Epic character and skin last year needed no purchase."},
+  {name:"Airship Trade",cyc:"weekly",label:"Weekly · Personal Trade, Guild & Express Airships · map rotates every Monday",src:["ingame","appst","ytair"],visual:"airship",
    what:"Send airships across a weekly trade map for gems, gold, scrolls and rare items. There are four parts: your own Personal Airships, the guild's shared Guild Airship, a paid Express Airship, and Others' Trades, where you plunder other players' ships (and they can plunder yours).",
    tips:[["Refresh before you send. The first refresh of every run is free, so always use it: it alone lifts Legendary odds from 1% to 3% and removes half the Common results.",1],
          ["5 refreshes = guaranteed Legendary, on Personal and Guild Airships alike. Extra refreshes cost Trade Vouchers.",1],
@@ -1101,6 +1166,13 @@ const EVENTS = [
          ["Spin milestones: 145 → Legendary artifact, 200 → Epic S gear, 300 → Legendary rune, 400 → Legendary Blessing rune.",1],
          ["The Luck Meter carries over to the next Demon King event.",1]],
    buy:[],spend:"",f2p:"Do every task and stage daily."},
+  {name:"Halloween: Ghostly Path",cyc:"limited",label:"Seasonal · ended Nov 2026",src:["ythal1","ythal2"],
+   what:"Habby's 2026 Halloween event, now over. Video guides call its mode Ghostly Path and covered it week by week. No written guide ever covered its rules or rewards.",
+   tips:[["The event runs in weekly stages; Grinnn has a separate guide for week 2.",1],
+         ["Check the event's ⓘ page for each week's tasks before spending; limited skins and items usually sit at the top milestones.",0],
+         ["Seasonal events tend to return yearly, so anything you miss may come back next Halloween.",0]],
+   setup:[["Still to confirm","Dates, currency, milestones, shop and best build. Send screenshots of the ⓘ and rewards pages, or tap Report outdated."]],
+   buy:[],spend:"Hold gems until you've seen the milestone rewards.",f2p:""},
   {name:"Starmoon Vow (Mid-Autumn)",cyc:"limited",label:"Seasonal · ended 2 Oct 2026",src:["pgg"],
    what:"Ran 19 Sep–2 Oct 2026 with Legendary skins for Artemis and Demeter, the Fullmoon Pool fishing ground and the Dragon Gate Koi Mystling.",
    tips:[["Seasonal events tend to return yearly; save gems ahead of them.",0]],
@@ -1304,6 +1376,7 @@ let currentPreset = "orChapter";
 function renderResult(){
   const H=$("#b-hero").value, S=$("#b-set").value, R=$("#b-rune").value, M=$("#b-mode").value;
   const o = opts();
+  $("#ftSum").textContent = `${o.star}★ · ${o.skin||"no skin"} · ${o.grade} gear${o.forge?` · Godforge ${o.forge}★`:""} · resonance ${o.res.length}/3`;
   ls.set("a2-builder",{h:H,s:S,r:R,m:M,star:o.star,skin:o.skin,g:o.grade,f:o.forge,res:o.res});
   const e = evaluate(H,S,R,M,o); const m=e.m; currentPreset = resolvePreset(m, m.set?S:null); const p=PRESETS[currentPreset];
   const icon = {good:"✓",warn:"!",bad:"✕",info:"i"};
@@ -1380,7 +1453,7 @@ function modeBody(m){
 }
 function renderModes(){
   $("#modeList").innerHTML = MODES.map(m=>`<details class="fold" id="mode-${m.key}">
-    <summary><div><h3>${esc(m.name)}</h3><div class="sub">${esc(m.sub)}</div></div><span class="label" style="text-align:right">${esc(m.set?m.bestSet.split(/[;,]/)[0]:"Runes only")}</span></summary>
+    <summary><div><h3>${esc(m.name)}</h3><div class="sub">${esc(m.sub)}</div><span class="setchip">${esc(m.set?m.bestSet.split(/[;,]/)[0]:"Runes only")}</span></div></summary>
     <div class="body" id="mb-${m.key}">${modeBody(m)}</div></details>`).join("");
 }
 $("#modeList").addEventListener("click", e=>{
@@ -1676,7 +1749,11 @@ let evFilter = "all";
 function renderCodes(){
   const now = new Date().toISOString().slice(0,10);
   const live = CODES.filter(c=>!c[2] || c[2]>=now);
-  $("#codesUpd").textContent = "List from " + fmtDate(CODES_UPDATED);
+  $("#codesUpd").textContent = "List from " + fmtDate(CODES_UPDATED) + ". Tap a code to copy it.";
+  const soon = live.filter(c=>c[2]).length;
+  $("#codesSub").textContent = `${live.length} active${soon?` · ${soon} expiring soon`:""}`;
+  $("#codesBadge").textContent = soon ? "Expiring" : "Codes";
+  if(soon) $("#codesCard").open = true;
   $("#codeList").innerHTML = live.map(([c,r,x])=>`<button class="code" data-code="${esc(c)}" type="button"><b>${esc(c)}</b><span>${esc(r)}${x?` · <em>until ${fmtDate(x)}</em>`:""}</span><i>Copy</i></button>`).join("") || `<p class="empty">No known active codes right now.</p>`;
 }
 $("#codeList").addEventListener("click", async e=>{ const b=e.target.closest("[data-code]"); if(!b) return; const t=b.querySelector("i");
@@ -1685,7 +1762,7 @@ $("#codeList").addEventListener("click", async e=>{ const b=e.target.closest("[d
   setTimeout(()=>t.textContent="Copy",1500); });
 function renderEvents(){
   const list = EVENTS.filter(e=>evFilter==="all"||e.cyc===evFilter);
-  $("#eventList").innerHTML = list.map(e=>`<details class="fold"${e.visual?" open":""}>
+  $("#eventList").innerHTML = list.map(e=>`<details class="fold">
     <summary><div><h3>${esc(e.name)}${e.early?` <span class="tag t-inf">Early info</span>`:""}</h3><div class="sub">${esc(e.label)}</div></div><span class="cyc">${esc(e.cyc)}</span></summary>
     <div class="body">
       <p style="margin:0">${esc(e.what)}</p>
