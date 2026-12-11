@@ -80,6 +80,7 @@ jobs:
           t 'node skyline-estates/tests/online-ventures-browser.cjs'
           t 'node skyline-estates/tests/a11y-browser.cjs'
           t 'node skyline-estates/tests/online-emotes-browser.cjs'
+          t 'node skyline-estates/tests/world-tour-browser.cjs'
           t 'node skyline-estates/tests/boards-7-10-browser.cjs'
           t 'node skyline-estates/tests/testflight-hotfix-browser.cjs'
           t 'node skyline-estates/tests/portfolio-integrated-browser.cjs'
