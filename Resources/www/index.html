@@ -674,7 +674,7 @@ button.code b{font-size:.9rem;overflow-wrap:anywhere}
 .mg-more ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:.88rem}
 
 .stg{display:grid;gap:10px;padding:12px;border-radius:14px;background:var(--raised);border:1px solid var(--hair)}
-.stg-pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.stg-pick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 .stg-pick button{min-height:44px;border-radius:10px;border:1px solid var(--hair);background:var(--surface);color:color-mix(in srgb,var(--fg) 75%,transparent);font:600 .85rem var(--f-mono);cursor:pointer}
 .stg-pick button[aria-pressed="true"]{background:linear-gradient(135deg,var(--accent-2),var(--accent));color:var(--accent-ink);border-color:transparent}
 .stg-card{display:grid;gap:8px}.stg-goal{margin:0;color:var(--accent);font-weight:600}
@@ -984,6 +984,7 @@ const CHECKED = {
   "runes":"2026-12-08","mode:plant":"2026-12-11","event:2nd Anniversary: Two Years Together":"2026-12-08","event:Island Treasure (Dice)":"2026-12-08","event:Rumble Ladder":"2026-12-08","event:All-Star Cup":"2026-12-08","heroes":"2026-11-09","event:Halloween: Ghostly Path":"2026-11-09","event:Airship Trade":"2026-10-20","chapters":"2026-10-17"
 };
 const CHANGELOG = [
+  ["2026-12-11","Plant Defense 201+",["New 201+ stage band for top-tier players; guides only publish data up to 200"]],
   ["2026-12-11","Plant Defense stages",["Stage bands (1–50 up to 191–200) with weapon, hero, runes and egg odds, plus a one-tap build for each"]],
   ["2026-12-11","Magic Plant Defense",["\"Best for this mode\" panel in the build checker for every mode, with one-tap builds and heroes","Plant Defense: 4 builds (Sword Strike Split, Elemental Domain & Meteor, Oracle Tracking, Plant Spirit), weapons, 6 heroes, skills and farming tips","Three new Plant Defense rune presets and a Plant rune package"]],
   ["2026-12-08","Dragoon presets",["Two new Dragoon rune presets in More → Runes: Potion engine (Meteor + Sword hybrid) and Sword Strike (v1.2.0 buff)","Build checker: Dragoon + Strike package in chapter modes now shows the Sword Strike preset"]],
@@ -1494,7 +1495,8 @@ const MODE_GUIDE = {
       {rng:"101–140",goal:"Push through to 141 for better eggs",weapon:"Full S-tier set at Mythic",hero:"Thor or Cleo",runes:"Elemental Domain & Meteor, or Sword Strike Split once you own it",h:"Thor",s:"dragoon",r:"elemental",eggs:"Still green eggs; 141 is the real goal",src:0},
       {rng:"141–170",goal:"Rare+ eggs start: farm here",weapon:"Full S-tier set, Mythic+3 if you can",hero:"Thor or Nyanja",runes:"Sword Strike Split build at Legendary+",h:"Thor",s:"dragoon",r:"strike",eggs:"Rare or better only; Legendary ~3% at 141",src:1},
       {rng:"171–190",goal:"Better egg odds",weapon:"Chaotic pieces and Godforge stars",hero:"Thor, with full resonance (Cleo, Wukong 5★, Otta)",runes:"Sword Strike Split at Mythic with damage enchants",h:"Thor",s:"dragoon",r:"strike",eggs:"181–190: Rare 73%, Epic 22%, Legendary 5%",src:1},
-      {rng:"191–200",goal:"End-game egg farm",weapon:"Full Chaotic with Godforge Descent",hero:"Thor; Demeter only with a Mythic Plant Crit",runes:"Mythic Sword Strike Split, or Plant Spirit for Demeter",h:"Thor",s:"dragoon",r:"strike",eggs:"191–200: Rare 70%, Epic 24%, Legendary 6%",src:1}
+      {rng:"191–200",goal:"End-game egg farm",weapon:"Full Chaotic with Godforge Descent",hero:"Thor; Demeter only with a Mythic Plant Crit",runes:"Mythic Sword Strike Split, or Plant Spirit for Demeter",h:"Thor",s:"dragoon",r:"strike",eggs:"191–200: Rare 70%, Epic 24%, Legendary 6%",src:1},
+      {rng:"201+",goal:"Top tiers: farm the lowest stage of your highest tier",weapon:"Full Chaotic with Godforge 5★ (Descent active)",hero:"Thor or an 8★ main like Nyanja, with full resonance",runes:"Mythic Sword Strike Split; fuse Sword of Time + Strike Potion (Edge of Time) to fit an extra damage rune",h:"Thor",s:"dragoon",r:"strike",eggs:"Not published above 200. Check the in-game rates; Legendary odds should keep rising",src:0}
     ],
     tips:["Solo: play Thor or Nyanja with Rootguard and stand next to the plant; standing still triggers Rootguard shields, Stand Strong and Root 'n' Rise.","Farm the lowest stage of your highest unlocked tier (141, 171, 181 or 191). Pushing your max stage risks wipes.","Grab energy orbs: they can save up to two minutes per match.","Weekly: 10 host tickets and up to 10 assists; full weekly rewards take 10 solo and 10 party runs. Party runs give monsters ×1.5 HP.","Quick Raid unlocks after you finish a normal run and tap the prompt after the final boss.","Shop: Spirit Pact Seeds first, then Enchantium."]
   }
@@ -1516,7 +1518,7 @@ function stageBlock(g){
       </dl>
       <button type="button" class="btn ghost sm" data-apply='${esc(JSON.stringify({h:st.h,s:st.s,r:st.r}))}'>Use this stage's build</button>
     </div>
-    <p class="src" style="margin:0">Egg odds and the 141 cut-off are from the guides; weapon, hero and rune picks per stage are inferred from how the builds scale. A new tier opens when you clear the campaign chapter ending in 1 (141, 171, 181, 191).</p>
+    <p class="src" style="margin:0">Egg odds and the 141 cut-off are from the guides; weapon, hero and rune picks per stage are inferred from how the builds scale. A new tier opens when you clear the campaign chapter ending in 1 (141, 171, 181, 191, and likely every 10 chapters after). Guides stop at stage 200, so the 201+ band is fully inferred.</p>
   </div>`;
 }
 function modeGuide(m){
