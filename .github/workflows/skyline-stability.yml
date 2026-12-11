@@ -375,6 +375,13 @@ jobs:
         if: (matrix.engine != 'webkit' || steps.wk.outcome == 'success')
         timeout-minutes: 5
         run: node skyline-estates/tests/verified-browser.cjs
+      - name: "Visual: ranked, weekend and friends online flows"
+        if: (matrix.engine != 'webkit' || steps.wk.outcome == 'success')
+        timeout-minutes: 5
+        run: |
+          node skyline-estates/tests/ranked-duel-browser.cjs
+          node skyline-estates/tests/weekend-tournament-browser.cjs
+          node skyline-estates/tests/friends-crews-browser.cjs
       - name: "Visual: competition-transactions"
         if: (matrix.engine != 'webkit' || steps.wk.outcome == 'success')
         timeout-minutes: 5

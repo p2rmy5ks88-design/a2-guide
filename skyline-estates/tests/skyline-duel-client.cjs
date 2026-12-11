@@ -3,7 +3,7 @@
 // casual match against the real composed service (in-memory store, fake ID tokens), with reconnect, a server-checked
 // building action, rejected out-of-turn input, untouched local saves and the classic online path unchanged.
 'use strict';
-const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const {chromium,webkit}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const crypto=require('node:crypto'),assert=require('node:assert/strict'),fs=require('node:fs'),http=require('node:http'),path=require('node:path');
 const {composeCompetition}=require('../competition/compose.cjs');
 const root=path.resolve(__dirname,'../..'),SVC='https://europe-west1-eko-estates.cloudfunctions.net/skylineCompetition';
@@ -19,7 +19,7 @@ function memoryDb(){const data={};const get=p=>p.split('/').reduce((o,k)=>o&&o[k
   const files=http.createServer((req,res)=>{const f=path.resolve(root,'.'+decodeURIComponent(req.url.split('?')[0]));if(!f.startsWith(root+path.sep)){res.writeHead(403).end();return}
     fs.readFile(f,(e,b)=>{res.writeHead(e?404:200,{'Content-Type':({'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp'})[path.extname(f)]||'application/octet-stream'});res.end(b)})});
   await new Promise(r=>files.listen(0,'127.0.0.1',r));const origin=`http://127.0.0.1:${files.address().port}`;
-  const browser=await chromium.launch({headless:true,args:['--disable-webgl'],...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});
+  const browser=process.env.VISUAL_ENGINE==='webkit'?await webkit.launch():await chromium.launch({headless:true,args:['--disable-webgl'],...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});
   const errors=[];const traffic={classicFirestore:0};
   async function app(token,nick){const ctx=await browser.newContext({serviceWorkers:'block',viewport:{width:430,height:932},storageState:{cookies:[],origins:[{origin,localStorage:[
       {name:'skylinePrefs',value:JSON.stringify({flat2d:true,nickSet:true,nick,welcomed:1,tutDone:1,stats:{games:9}})},{name:'skylineSave',value:'LOCAL-SAVE-MARKER'}]}]}});

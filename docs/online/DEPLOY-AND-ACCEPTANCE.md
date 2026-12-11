@@ -1,6 +1,6 @@
 # Skyline online rollout — owner-run commands
 
-Three ordered PRs: ranked Duel, Weekend Cup, friends/crews. Merge each by squash only after its current Stability gate is green. Do not dispatch native workflows or upload an app. Automatic PR validation does not publish to TestFlight.
+Three ordered PRs: ranked Duel #304, Weekend Cup #306, friends/crews #307. Merge each by squash only after its current Stability gate is green. Do not dispatch native workflows or upload an app. Automatic PR validation does not publish to TestFlight.
 
 ## Incident resolved
 
@@ -64,3 +64,7 @@ Do not replace the flags object. Do not change database rules. The checked-in ru
 ## Rollback and limits
 
 Set only the relevant feature flag false to stop new activity; do not erase results, friends or saved data. Started ranked matches keep their pinned ranking/event eligibility. Existing rooms remain playable. Protected state currently uses root ETag transactions; this is appropriate for a limited launch, not an unmeasured high-volume launch. Hall-of-fame finalization is lazy on the next authenticated read, not a scheduled job. Cosmetic event and crew badges appear in their respective panels; they do not alter gameplay. Live two-account production acceptance and physical-device performance remain owner checks after deployment. No real-money rewards or purchase settings are involved.
+
+## Local verification evidence
+
+Chromium (installed Chrome) and Playwright WebKit 26.5 both passed ranked two-player, Weekend Cup and friends/crew browser flows. The event/social dialogs were checked in an 844×390 CSS-pixel landscape viewport at DPR 2 (screenshots 1688×780). These are desktop browser-engine checks with fixture accounts, not physical iPhone or production account tests. Existing stability: 175 simulated games / 56 checks; save recovery: 41; competition service: 34; currency/SC regressions and ruleset checks passed. Required GitHub Stability gates remain the merge authority. No screenshots contain live participants or seeded production scores.

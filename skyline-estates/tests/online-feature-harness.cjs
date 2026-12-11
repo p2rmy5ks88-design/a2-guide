@@ -1,5 +1,5 @@
 'use strict';
-const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const {chromium,webkit}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const fs=require('node:fs'),http=require('node:http'),path=require('node:path'),assert=require('node:assert/strict');
 const {composeCompetition}=require('../competition/compose.cjs');
 module.exports=async function run(check){let data={},now=Date.UTC(2026,11,11,18),browser,server;const root=path.resolve(__dirname,'../..');
@@ -8,7 +8,7 @@ module.exports=async function run(check){let data={},now=Date.UTC(2026,11,11,18)
  const svc=composeCompetition({db,clock:()=>now,verifyIdToken:async token=>{if(!['alice','bob','cara'].includes(token))throw Error('fixture-auth');return{uid:token}}});
  try{server=http.createServer((req,res)=>{const file=path.resolve(root,'.'+decodeURIComponent(req.url.split('?')[0]));if(!file.startsWith(root+path.sep))return res.writeHead(403).end();fs.readFile(file,(e,b)=>{res.writeHead(e?404:200,{'Content-Type':({'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.png':'image/png','.webp':'image/webp'})[path.extname(file)]||'application/octet-stream'});res.end(e?'':b)})});
   await new Promise(r=>server.listen(0,'127.0.0.1',r));const origin='http://127.0.0.1:'+server.address().port;
-  browser=await chromium.launch({args:['--disable-webgl'],...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});const errors=[];
+  browser=process.env.VISUAL_ENGINE==='webkit'?await webkit.launch():await chromium.launch({args:['--disable-webgl'],...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});const errors=[];
   async function app(token){const context=await browser.newContext({viewport:{width:844,height:390},deviceScaleFactor:2,serviceWorkers:'block'});
    await context.addInitScript(()=>{localStorage.setItem('skylinePrefs',JSON.stringify({flat2d:true,nickSet:true,nick:'Ada',welcomed:1,tutDone:1,coins:1234,stats:{games:9}}));localStorage.setItem('skylineSave','LOCAL-SAVE-MARKER')});
    await context.route('**/*',async r=>{const url=r.request().url();if(url.startsWith(origin))return r.continue();const base='https://europe-west1-eko-estates.cloudfunctions.net/skylineCompetition';if(!url.startsWith(base))return r.abort();
