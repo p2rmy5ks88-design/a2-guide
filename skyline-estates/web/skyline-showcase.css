@@ -36,5 +36,6 @@
 .showcase-history button span{display:block;color:#efcf89}.showcase-history button small{color:#b9ced8;display:block}
 .showcase-history button:focus-visible{outline:3px solid #f5d488;outline-offset:2px}
 .sh-results-button{margin:6px 0;min-height:44px}
+.sh-results-button.sh-win{background:linear-gradient(180deg,#f6cf63,#d9a648);color:#10223f;border-color:#f6cf63;font-weight:800}
 @media(max-height:380px){#skyline-showcase .sh-shell{padding:10px;gap:7px;border-radius:14px}#skyline-showcase h2{font-size:19px}#skyline-showcase .sh-body{gap:10px;grid-template-columns:minmax(0,1fr) 255px}#skyline-showcase .sh-kicker{font-size:10px}}
 @media(max-width:600px) and (min-height:600px){#skyline-showcase .sh-body{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(150px,1fr) minmax(100px,.65fr)}#skyline-showcase .sh-footer{grid-template-columns:repeat(2,minmax(0,1fr))}}

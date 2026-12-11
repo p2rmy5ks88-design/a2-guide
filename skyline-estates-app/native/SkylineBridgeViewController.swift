@@ -1,5 +1,6 @@
 import Capacitor
 import Foundation
+import StoreKit
 import UIKit
 
 @objc(SkylineBridgeViewController)
@@ -7,6 +8,7 @@ class SkylineBridgeViewController: CAPBridgeViewController {
     override open func capacitorDidLoad() {
         bridge?.registerPluginInstance(SkylineAwakePlugin())
         bridge?.registerPluginInstance(SkylineHapticsPlugin())
+        bridge?.registerPluginInstance(SkylineReviewPlugin())
         if #available(iOS 15.0, *) {
             bridge?.registerPluginInstance(SkylineStoreKitPlugin())
             bridge?.registerPluginInstance(SkylineSharePlugin())
@@ -49,6 +51,26 @@ public class SkylineSharePlugin: CAPPlugin, CAPBridgedPlugin {
                 else { call.resolve(["completed": completed]) }
             }
             owner.present(sheet, animated: true)
+        }
+    }
+}
+
+// Asks iOS to show its standard "Enjoying Skyline Estates?" rating prompt. iOS decides whether it appears
+// (at most three times a year per person) and never tells the app what the player chose. No data in or out.
+@objc(SkylineReviewPlugin)
+public class SkylineReviewPlugin: CAPPlugin, CAPBridgedPlugin {
+    public let identifier = "SkylineReviewPlugin"
+    public let jsName = "SkylineReview"
+    public let pluginMethods: [CAPPluginMethod] = [CAPPluginMethod(name: "request", returnType: CAPPluginReturnPromise)]
+
+    @objc func request(_ call: CAPPluginCall) {
+        DispatchQueue.main.async { [weak self] in
+            guard let scene = self?.bridge?.viewController?.view.window?.windowScene, scene.activationState == .foregroundActive else {
+                call.resolve(["requested": false]); return
+            }
+            if #available(iOS 16.0, *) { AppStore.requestReview(in: scene) }
+            else { SKStoreReviewController.requestReview(in: scene) }
+            call.resolve(["requested": true])
         }
     }
 }
