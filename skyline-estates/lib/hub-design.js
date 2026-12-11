@@ -99,7 +99,7 @@
  html.light #title[data-hub=collection] .rf-filters>button{background:#fff!important;border-color:#dfe4ec!important;color:#2a3546!important}
  html.light #title[data-hub=progress] #track{--hub-bg:#f4f6fa}
  @media (max-height:420px){#title[data-hub] #pane{gap:6px}}
- @media (max-height:380px){#title[data-hub] #pane{gap:4px}#title[data-hub=progress] #track .scell .iart{width:28px!important;height:28px!important}#title[data-hub][data-hub] .home #pane>.subtabs,#title[data-hub][data-hub] #pane>.subtabs{margin:0!important;padding-top:2px!important;padding-bottom:2px!important;min-height:0!important;height:auto!important}#title[data-hub][data-hub] #pane>.subtabs>*{height:30px!important;min-height:30px!important}}`;
+ @media (max-height:430px){#title[data-hub] #pane{gap:4px}#title[data-hub=progress] #track .scell .iart{width:28px!important;height:28px!important}#title[data-hub][data-hub] .home #pane>.subtabs,#title[data-hub][data-hub] #pane>.subtabs{margin:0!important;padding-top:2px!important;padding-bottom:2px!important;min-height:0!important;height:auto!important}#title[data-hub][data-hub] #pane>.subtabs>*{height:30px!important;min-height:30px!important}}`;
  document.head.append(css);
  // XP percentage for the header bar where the hub header has no bar of its own.
  function xp(){try{const s=document.querySelector('#title[data-hub] #rprof .xpnext');if(!s)return;const row=s.parentElement;if(row.querySelector('.xpbar:not(.hub-xpbar)'))return;const m=s.textContent.match(/(\d+)%/);if(!m)return;
