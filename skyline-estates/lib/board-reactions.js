@@ -58,12 +58,13 @@ function avatarSrc(p){try{const A=window.SkylineAvatars;const id=A?A.resolve(p.c
 function screenOf(pid){try{const t=tok3&&tok3[pid];if(!t||!CAMM||!CAMM.vp)return null;const W=nodeWorld(t).M,x=W[12],y=W[13]+.9,z=W[14],m=CAMM.vp;
  const cx=m[0]*x+m[4]*y+m[8]*z+m[12],cy=m[1]*x+m[5]*y+m[9]*z+m[13],cw=m[3]*x+m[7]*y+m[11]*z+m[15];if(cw<=0)return null;
  const cv=GL&&GL.canvas,r=cv.getBoundingClientRect();return{x:r.left+(cx/cw+1)/2*r.width,y:r.top+(1-cy/cw)/2*r.height}}catch(e){return null}}
-function show(pid,kind,dur){if(PREF.reactions===false||!G||FAST||document.hidden)return;const p=G.players[pid];if(!p||p.bankrupt&&kind!=='dance')return;
- const K=KIND[kind];if(!K)return;const now=performance.now();if(last[pid]&&now-last[pid]<700&&kind!=='dance')return;last[pid]=now;
+// custom {em,cap}: an online emote from lib/online-emotes.js (shown even with avatar reactions off; it has its own mute).
+function show(pid,kind,dur,custom){if(!custom&&PREF.reactions===false||!G||FAST||document.hidden)return;const p=G.players[pid];if(!p||p.bankrupt&&kind!=='dance')return;
+ const K=custom?{em:String(custom.em).slice(0,8),cap:[String(custom.cap).slice(0,40)],ms:2600}:KIND[kind];if(!K)return;const now=performance.now();if(!custom&&last[pid]&&now-last[pid]<700&&kind!=='dance')return;last[pid]=now;
  if(live[pid]){live[pid].remove();delete live[pid]}
  const el=document.createElement('div');el.className='rx in k-'+(kind==='clapEnd'?'clap':kind);el.style.setProperty('--c',p.col||'#efc85f');
  el.innerHTML=`<div class="av"><img alt="" src="${avatarSrc(p)}" onerror="this.src='avatars/small/skyline_avatar_01_96.png'"><span class="em">${K.em}</span></div><span class="cap"></span><i class="tail"></i>`;
- let line=null;try{line=window.SkylinePersona&&SkylinePersona.line(p,kind)}catch(e){}el.querySelector('.cap').textContent=line||K.cap[Math.floor(Math.random()*K.cap.length)];layer.append(el);live[pid]=el;
+ let line=null;try{if(!custom)line=window.SkylinePersona&&SkylinePersona.line(p,kind)}catch(e){}el.querySelector('.cap').textContent=line||K.cap[Math.floor(Math.random()*K.cap.length)];layer.append(el);live[pid]=el;
  const life=Math.max(K.ms,(dur||0)*1000);let alive=true;
  const place=()=>{if(!alive)return;const s=screenOf(pid);if(s){const same=Object.keys(live).map(Number).filter(q=>G.players[q]&&G.players[q].pos===p.pos).sort((a,b)=>a-b),k=same.indexOf(pid),dx=same.length>1?(k-(same.length-1)/2)*72:0;const hw=(el.offsetWidth||90)/2+8,h=(el.offsetHeight||100)+24;el.style.left=Math.min(innerWidth-hw,Math.max(hw,s.x+dx))+'px';el.style.top=Math.min(innerHeight-8,Math.max(h,s.y))+'px';el.style.visibility=''}else el.style.visibility='hidden';requestAnimationFrame(place)};place();
  setTimeout(()=>{el.classList.add('out');setTimeout(()=>{alive=false;el.remove();if(live[pid]===el)delete live[pid]},300)},life)}
