@@ -69,7 +69,7 @@ function createLivingCityService({db,verifyIdToken,root=path.resolve(__dirname,'
       const prev=JSON.parse(r.match);
       try{st=await eng().act(prev,uid,{revision:b.revision,answer:b.answer})}catch(e){if(e instanceof EngineError){if(r.test)await bump(r.code,'rejected',e.code);fail(e.status,e.code)}throw e}
       const audit=r.test?tally(r.audit,'answered',prev.boundary&&prev.boundary.type,b.answer.assets):r.audit;
-      const next={...r,match:JSON.stringify(st),status:st.over?'finished':'playing',revision:r.revision+1,...(audit?{audit}:{}),...(r.duel?{deadline:clock()+DUEL_TURN_MS}:{})};await commit(r.code,r.revision,next);await settleDuel(next,st);return{game:eng().view(st,uid)}},
+      const next={...r,match:JSON.stringify(st),status:st.over?'finished':'playing',...(st.over?{finishedAt:clock()}:{}),revision:r.revision+1,...(audit?{audit}:{}),...(r.duel?{deadline:clock()+DUEL_TURN_MS}:{})};await commit(r.code,r.revision,next);await settleDuel(next,st);return{game:eng().view(st,uid)}},
     // Skyline Duel matchmaking (Stage 4, first come first served; ratings come in Stage 5). One waiting slot per pool
     // (test or live). Calling again refreshes your place and returns your match once paired. Entries expire after 60 s.
     async queue(token,b){return ranked.queue(token,b)},

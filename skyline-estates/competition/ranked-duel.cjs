@@ -14,7 +14,7 @@ function candidate(q,uid,rating,at){return Object.entries(q.wait||{}).filter(([u
  .sort((a,b)=>Math.abs(a[1].rating-rating)-Math.abs(b[1].rating-rating)||a[1].at-b[1].at||a[0].localeCompare(b[0]))[0]}
 function queue(root,test){root.lcq??={};const q=root.lcq[test?'test':'live']??={};q.wait??={};q.matches??={};return q}
 // One root transaction makes results, both records, rematch accounting and rewards inseparable.
-function settle(root,room,result,at){if(!room.queued||room.status!=='finished'||!room.ranked)return false;
+function settle(root,room,result,at){at=room.finishedAt??at;if(!room.queued||room.status!=='finished'||!room.ranked)return false;
  const s=ladder(root,!!room.test,DR.seasonOf(room.created));s.r??={};s.m??={};s.p??={};if(s.m[room.code]?.result)return false;
  const uids=room.seats.map(s=>s.uid);if(uids.length!==2||uids[0]===uids[1])return false;
  const pair=uids.slice().sort().join('~'),date=day(at),p=s.p[pair]??={};const n=p[date]=(p[date]||0)+1,rated=n<=2;
