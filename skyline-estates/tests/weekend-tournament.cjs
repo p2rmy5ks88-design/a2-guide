@@ -12,4 +12,5 @@ for(let i=1;i<13;i++)W.contribute(root,{...room,code:'match'+i},out,friday+3000,
 assert.equal(event.rows.a.points,100,'ten games per UTC day');
 W.finalize(root,end);const hall=root.weekend.live[W.windowAt(friday).key].podium;assert.equal(hall[0].name,'Ada');
 event.rows.b.points=999;W.finalize(root,end+1000);assert.deepEqual(root.weekend.live[W.windowAt(friday).key].podium,hall,'finalized winners cannot change');
+const Rank=require('../competition/ranked-duel.cjs'),lateRoot={};Rank.settle(lateRoot,{...room,queued:true,status:'finished',finishedAt:end-1},{winner:'a',order:[{uid:'a',worth:2},{uid:'b',worth:1}]},end+1000);assert.equal(lateRoot.weekend?.live?.[W.windowAt(friday).key]?.rows.a.points,10,'a committed Sunday finish is recoverable on Monday');
 console.log('PASS weekend UTC boundaries, server-only scoring, replay/rematch/daily limits, immutable hall of fame');

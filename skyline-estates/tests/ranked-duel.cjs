@@ -20,7 +20,7 @@ const client={rules:[1,2],lc:1},svc=createLivingCityService({db,clock:()=>now,ve
  const s=ladder(data,false,DR.seasonOf(now));s.r={alice:{r:2000,rd:100,vol:.06,games:10},bob:{r:1000,rd:100,vol:.06,games:10},cara:{r:2050,rd:100,vol:.06,games:10}};
  assert.ok((await svc.queue('alice',{name:'Alice',client})).waiting);
  assert.ok((await svc.queue('bob',{name:'Bob',client,rating:2000})).waiting,'client cannot choose a rating');
- conflict=true;const m=await svc.queue('cara',{name:'Cara',client});assert.ok(m.matched);assert.ok(data.unrelated.preserved);
+ conflict=true;const m=await svc.queue('cara',{name:'Cara',client});assert.ok(m.matched);assert.ok(data.unrelated.preserved);const seed=JSON.parse(data.lc[m.code].match).seed;assert.match(seed,/^[0-9a-f]{32}$/,'server dice seed has 128 bits of cryptographic randomness');assert.notEqual(seed,m.code+data.lc[m.code].created);
  assert.deepEqual(await svc.queue('alice',{name:'Alice',client}),m,'lost acknowledgement returns same room');
  await svc.queueCancel('alice');assert.deepEqual(await svc.queue('alice',{name:'Alice',client}),m,'cancel cannot discard a paired rival');
  assert.equal(Object.keys(data.lc).length,1);assert.deepEqual(data.lc[m.code].seats.map(x=>x.uid),['alice','cara']);

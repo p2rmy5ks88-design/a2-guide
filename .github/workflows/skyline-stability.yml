@@ -108,6 +108,11 @@ jobs:
           t 'node skyline-estates/tests/ranked-duel-browser.cjs'
           t 'node skyline-estates/tests/weekend-tournament.cjs'
           t 'node skyline-estates/tests/weekend-tournament-browser.cjs'
+          t 'node skyline-estates/tests/duel-finish-atomic.cjs'
+          t 'node skyline-estates/tests/lc-concurrency.cjs'
+          t 'node skyline-estates/tests/online-features-security.cjs'
+          t 'node skyline-estates/tests/friends-crews.cjs'
+          t 'node skyline-estates/tests/friends-crews-browser.cjs'
           t 'node skyline-estates/tests/skyline-duel-client.cjs'
           t 'node skyline-estates/tests/keep-awake-browser.cjs'
           t 'node skyline-estates/tests/harbour-ring-rules.cjs'
@@ -372,6 +377,13 @@ jobs:
         if: (matrix.engine != 'webkit' || steps.wk.outcome == 'success')
         timeout-minutes: 5
         run: node skyline-estates/tests/verified-browser.cjs
+      - name: "Visual: ranked, weekend and friends online flows"
+        if: (matrix.engine != 'webkit' || steps.wk.outcome == 'success')
+        timeout-minutes: 5
+        run: |
+          node skyline-estates/tests/ranked-duel-browser.cjs
+          node skyline-estates/tests/weekend-tournament-browser.cjs
+          node skyline-estates/tests/friends-crews-browser.cjs
       - name: "Visual: competition-transactions"
         if: (matrix.engine != 'webkit' || steps.wk.outcome == 'success')
         timeout-minutes: 5

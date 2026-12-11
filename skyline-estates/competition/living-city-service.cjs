@@ -14,14 +14,14 @@ const {createRankedDuel}=require('./ranked-duel.cjs');
 const fail=(s,c)=>{throw new ServiceError(s,c)};
 const CODE=/^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{5}$/,LC_CLIENT_MIN=1,MAX_SEATS=4;
 const plain=x=>x&&typeof x==='object'&&!Array.isArray(x);
-function cleanName(v){if(typeof v!=='string')fail(400,'invalid-name');const s=v.trim();if(!s||s.length>12||/[<>\x00-\x1f\x7f]/.test(s))fail(400,'invalid-name');return s}
+const {nickname:cleanName}=require('./nickname.cjs');
 function requireClient(c){if(!plain(c)||!Array.isArray(c.rules)||!c.rules.includes(2)||!Number.isInteger(c.lc)||c.lc<LC_CLIENT_MIN)fail(426,'client-upgrade-required')}
 const DUEL_TURN_MS=25000;
 function createLivingCityService({db,verifyIdToken,root=path.resolve(__dirname,'..'),clock=Date.now,randomBytes=crypto.randomBytes,flagTtlMs=15000}){
   if(!db||typeof verifyIdToken!=='function')throw Error('Privileged store and verified auth required');
   const identity=identityVerifier(verifyIdToken);
   async function claims(token){const uid=await identity(token);let c={};try{c=await verifyIdToken(token,true)||{}}catch{}return{uid,c}}
-  const emailHash=c=>{const prov=c.firebase&&c.firebase.sign_in_provider;if(!c.email||prov==='anonymous'||prov==='custom')return null;if(prov==='password'&&c.email_verified!==true)return null;return crypto.createHash('sha256').update(String(c.email).trim().toLowerCase()).digest('hex')};let engine=null;const eng=()=>engine||(engine=createEngine(root));
+  const emailHash=c=>{const prov=c.firebase&&c.firebase.sign_in_provider;if(!c.email||prov==='anonymous'||prov==='custom')return null;if(prov==='password'&&c.email_verified!==true)return null;return crypto.createHash('sha256').update(String(c.email).trim().toLowerCase()).digest('hex')};let engine=null;const eng=()=>{if(engine)return engine;const raw=createEngine(root);let tail=Promise.resolve();engine={...raw};for(const key of ['create','act','timeout','result'])engine[key]=(...args)=>{const task=tail.then(()=>raw[key](...args));tail=task.catch(()=>{});return task};return engine};
   let flagCache={at:-1e12,on:false,test:null,ranked:false};
   async function read(p){let v=null;await db.ref('skylineV2').transaction(cur=>{v=p.split('/').slice(1).reduce((a,k)=>a&&a[k],cur)||null;return cur});return v}
   async function flags(){if(clock()-flagCache.at<flagTtlMs)return flagCache;let on=false,test=null,ranked=false;try{const f=await read('skylineV2/flags');on=!!(f&&f.lcOnline===true);ranked=!!(f&&f.duelRanked===true);const t=f&&f.lcTest;
@@ -69,7 +69,7 @@ function createLivingCityService({db,verifyIdToken,root=path.resolve(__dirname,'
       const prev=JSON.parse(r.match);
       try{st=await eng().act(prev,uid,{revision:b.revision,answer:b.answer})}catch(e){if(e instanceof EngineError){if(r.test)await bump(r.code,'rejected',e.code);fail(e.status,e.code)}throw e}
       const audit=r.test?tally(r.audit,'answered',prev.boundary&&prev.boundary.type,b.answer.assets):r.audit;
-      const next={...r,match:JSON.stringify(st),status:st.over?'finished':'playing',revision:r.revision+1,...(audit?{audit}:{}),...(r.duel?{deadline:clock()+DUEL_TURN_MS}:{})};await commit(r.code,r.revision,next);await settleDuel(next,st);return{game:eng().view(st,uid)}},
+      const next={...r,match:JSON.stringify(st),status:st.over?'finished':'playing',...(st.over?{finishedAt:clock()}:{}),revision:r.revision+1,...(audit?{audit}:{}),...(r.duel?{deadline:clock()+DUEL_TURN_MS}:{})};if(st.over&&next.queued)await ranked.commitFinished(next,st,r.revision);else await commit(r.code,r.revision,next);return{game:eng().view(st,uid)}},
     // Skyline Duel matchmaking (Stage 4, first come first served; ratings come in Stage 5). One waiting slot per pool
     // (test or live). Calling again refreshes your place and returns your match once paired. Entries expire after 60 s.
     async queue(token,b){return ranked.queue(token,b)},
@@ -91,6 +91,6 @@ function createLivingCityService({db,verifyIdToken,root=path.resolve(__dirname,'
     async timeout(token,b){const uid=await identity(token);const r=await member(b&&b.code,uid);if(!r.duel)fail(400,'not-a-duel');if(r.status!=='playing')fail(409,'not-playing');
       if(!Number.isSafeInteger(b.revision))fail(400,'invalid-action');const prev=JSON.parse(r.match);if(b.revision!==prev.revision)fail(409,'stale-revision');
       if(clock()<r.deadline)fail(409,'not-yet');let st;try{st=await eng().timeout(prev)}catch(e){if(e instanceof EngineError)fail(e.status,e.code);throw e}
-      const next={...r,match:JSON.stringify(st),status:st.over?'finished':'playing',revision:r.revision+1,deadline:clock()+DUEL_TURN_MS};await commit(r.code,r.revision,next);await settleDuel(next,st);return{game:eng().view(st,uid),forfeit:st.forfeit??null}},
+      const next={...r,match:JSON.stringify(st),status:st.over?'finished':'playing',revision:r.revision+1,deadline:clock()+DUEL_TURN_MS};if(st.over&&next.queued)await ranked.commitFinished(next,st,r.revision);else await commit(r.code,r.revision,next);return{game:eng().view(st,uid),forfeit:st.forfeit??null}},
     async state(token,b){const uid=await identity(token);const r=await member(b&&b.code,uid);if(r.status==='finished')await settleDuel(r,JSON.parse(r.match));return{...lobbyView(r,uid),game:r.match?eng().view(JSON.parse(r.match),uid):null,...(r.duel&&r.status==='playing'?{duel:true,turnMsLeft:Math.max(0,r.deadline-clock())}:{})}}}}
 module.exports={createLivingCityService,LC_CLIENT_MIN,DUEL_TURN_MS};

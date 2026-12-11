@@ -21,8 +21,8 @@ function createWeekendService({db,verifyIdToken,clock=Date.now}){const identity=
    hall:Object.entries(pool).filter(([,v])=>v.finalized).sort((a,b)=>b[0].localeCompare(a[0])).slice(0,12).map(([key,v])=>({key,podium:v.podium||[],badge:v.awards?.[uid]||null,claimed:!!v.claimed?.[uid]})),
    badges:root.weekendBadges?.[uid]||{}}};
  return{
-  async view(token){const uid=await identity(token);return transact(root=>{finalize(root,clock());return view(root,uid)})},
-  async claim(token,b){const uid=await identity(token);if(!/^w\d{4}-\d{2}-\d{2}$/.test(b?.key))throw new ServiceError(400,'invalid-event');
+  async view(token,b={}){const uid=await identity(token);if(!b||Object.keys(b).length)throw new ServiceError(400,'invalid-fields');return transact(root=>{finalize(root,clock());return view(root,uid)})},
+  async claim(token,b){const uid=await identity(token);if(!b||Object.keys(b).some(k=>k!=='key'))throw new ServiceError(400,'invalid-fields');if(!/^w\d{4}-\d{2}-\d{2}$/.test(b?.key))throw new ServiceError(400,'invalid-event');
    return transact(root=>{finalize(root,clock());const e=root.weekend?.live?.[b.key],badge=e?.awards?.[uid];if(!e?.finalized||!badge)throw new ServiceError(409,'reward-not-ready');
     e.claimed??={};if(!e.claimed[uid]){e.claimed[uid]=clock();root.weekendBadges??={};root.weekendBadges[uid]??={};root.weekendBadges[uid][b.key]=badge}return{badge,cosmetic:true}})}
  }
