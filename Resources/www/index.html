@@ -349,6 +349,15 @@ a{color:var(--accent)}
 
     <div id="m-sets" hidden style="display:grid;gap:12px">
       <div><h2>Gear sets</h2><p class="lede">The three S-tier sets plus the PvP mix.</p></div>
+      <div class="card buff">
+        <div class="row between"><h3>Mixed Build (Dec 2026)</h3><span class="tag t-inf">From video</span></div>
+        <p style="margin:0">A Dragoon + Oracle hybrid shown as the new strongest setup for both PvE and PvP. The Dragoon Crossbow, Ring and Boots stay in every version; what changes is the helmet and amulet.</p>
+        <div class="tablewrap"><table class="mixt" style="min-width:0">
+          <thead><tr><th></th><th>Weapon</th><th>Ring</th><th>Boots</th><th>Helmet</th><th>Amulet</th><th>Armor</th></tr></thead>
+          <tbody id="mixRows"></tbody>
+        </table></div>
+        <p class="src" style="margin:0">"With Wukong" means a 2★ Wukong wearing a skin at 3–5★. Pieces are read from the video's build picture; the golden PvP amulet looks like the Griffin Amulet (best guess). <span data-src="ytmix"></span></p>
+      </div>
       <div id="setCards" style="display:grid;gap:12px"></div>
       <div class="card">
         <h3>Gear piece tiers</h3>
@@ -679,6 +688,12 @@ button.code b{font-size:.9rem;overflow-wrap:anywhere}
 .stg-pick button[aria-pressed="true"]{background:linear-gradient(135deg,var(--accent-2),var(--accent));color:var(--accent-ink);border-color:transparent}
 .stg-card{display:grid;gap:8px}.stg-goal{margin:0;color:var(--accent);font-weight:600}
 .stg-card .btn{justify-self:start}
+
+.setdot{display:inline-block;font:600 .74rem var(--f-body);padding:3px 8px;border-radius:999px;white-space:nowrap}
+.s-dragoon{color:#F2706A;background:color-mix(in srgb,#F2706A 14%,transparent)}
+.s-oracle{color:#7CB8F0;background:color-mix(in srgb,#7CB8F0 14%,transparent)}
+.s-griffin{color:#E8B04B;background:color-mix(in srgb,#E8B04B 14%,transparent)}
+@media (max-width:600px){.mixt thead{display:none}.mixt tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 8px;padding:10px 12px;border-bottom:1px solid var(--hair)}.mixt td{border:0;padding:0;display:grid;gap:2px}.mixt td:first-child{grid-column:1/-1}.mixt td[data-l]::before{content:attr(data-l);font-size:.66rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}}
 </style>
 <script>
 /* =================== DATA (edit here when the meta shifts) =================== */
@@ -736,6 +751,7 @@ const SOURCES = {
   dcit:["Official Discord #game-updates — Island Treasure Hunt optimization (from 2 Jan 2027)",""],
   plyr:["Player loadout from in-game screenshots (Dec 2026)",""],
   mtpd:["mTurboGamer — Magic Plant Defense Best Build (Nov 2026)","https://mturbogamer.com/2026/11/archero-2-magic-plant-defense-best-build/"],
+  ytmix:["YouTube — New strongest hybrid build: Mixed Build (Dec 2026)","https://youtube.com/watch?v=mpBCIOn2ZXU"],
   ingame:["In-game rules (Airship Trade ⓘ pages and trade log, 20 Oct 2026)",""]
 };
 
@@ -776,8 +792,8 @@ const SETS = {
     perks:["Damage and crit rise the closer you are","Chaotic weapon: 20% less melee damage taken","Chaotic Amulet: healing hearts when hit nearby"],
     verdict:"Weak until Chaotic. Finish Oracle or Dragoon first, then take the Griffin Amulet.",src:["hubg"]},
   mix:{name:"Dragoon + Oracle/Griffin mix",short:"Mix",weapon:"Crossbow of the Dragoon",style:"PvP hybrid",
-    perks:["Dragoon Crossbow, Helmet, Boots","Oracle or Griffin Armor, Ring, Amulet","Griffin Amulet + Oracle Armor heart/shield synergy at Chaotic"],
-    verdict:"Recommended PvP layout; PGG also suggests mixing Dragoon with Griffin pieces.",src:["mtpa","pgg","hubg"]}
+    perks:["Dragoon Crossbow, Ring and Boots as the core in every version","Oracle Armor in every version; Oracle Amulet for PvE, Griffin Amulet for PvP","Helmet: Dragoon with a Wukong (2★ + 3–5★ skin), otherwise Oracle for PvE"],
+    verdict:"Dec 2026 'Mixed Build' (video guide) is now the main hybrid for both PvE and PvP; PGG also suggests mixing Dragoon with Griffin pieces.",src:["ytmix","mtpa","pgg","hubg"]}
 };
 
 /* ---- Hero stars, skins, gear grades ---- */
@@ -984,6 +1000,7 @@ const CHECKED = {
   "runes":"2026-12-08","mode:plant":"2026-12-11","event:2nd Anniversary: Two Years Together":"2026-12-08","event:Island Treasure (Dice)":"2026-12-08","event:Rumble Ladder":"2026-12-08","event:All-Star Cup":"2026-12-08","heroes":"2026-11-09","event:Halloween: Ghostly Path":"2026-11-09","event:Airship Trade":"2026-10-20","chapters":"2026-10-17"
 };
 const CHANGELOG = [
+  ["2026-12-12","Gear sets",["Mixed Build (Dragoon + Oracle hybrid) for PvE and PvP, with and without Wukong","Dragoon + Oracle/Griffin mix in the build checker updated to match"]],
   ["2026-12-11","Plant Defense 201+",["New 201+ stage band for top-tier players; guides only publish data up to 200"]],
   ["2026-12-11","Plant Defense stages",["Stage bands (1–50 up to 191–200) with weapon, hero, runes and egg odds, plus a one-tap build for each"]],
   ["2026-12-11","Magic Plant Defense",["\"Best for this mode\" panel in the build checker for every mode, with one-tap builds and heroes","Plant Defense: 4 builds (Sword Strike Split, Elemental Domain & Meteor, Oracle Tracking, Plant Spirit), weapons, 6 heroes, skills and farming tips","Three new Plant Defense rune presets and a Plant rune package"]],
@@ -1995,7 +2012,14 @@ const BUFF = [
   ["Sword Strike Aerie","Legendary +2","Very small chance of 1 more strike","25% chance of 1 more strike"],
   ["Sword Strike Aerie","Mythic","Small chance of 1 more strike","Giant Sword Slash can create a Swordwave that weakens enemies"]
 ];
+const MIXB = [
+  ["PvE · no Wukong","Dragoon","Dragoon","Dragoon","Oracle","Oracle","Oracle"],
+  ["PvP · no Wukong","Dragoon","Dragoon","Dragoon","Dragoon","Griffin?","Oracle"],
+  ["PvE · with Wukong","Dragoon","Dragoon","Dragoon","Dragoon","Oracle","Oracle"],
+  ["PvP · with Wukong","Dragoon","Dragoon","Dragoon","Dragoon","Griffin?","Oracle"]
+];
 function renderMore(){
+  $("#mixRows").innerHTML = MIXB.map(([lab,...c])=>`<tr><td><b>${esc(lab)}</b></td>${c.map((x,i)=>`<td data-l="${["Weapon","Ring","Boots","Helmet","Amulet","Armor"][i]}"><span class="setdot s-${x.replace("?","").toLowerCase()}">${esc(x)}</span></td>`).join("")}</tr>`).join("");
   $("#buffRows").innerHTML = BUFF.map(([r,g,a,b])=>`<tr><td><b>${esc(r)}</b></td><td>${esc(g)}</td><td class="src">${esc(a)}</td><td>${esc(b)}</td></tr>`).join("");
   $("#presetList").innerHTML = ["dragoon","oracle","griffin","any"].map(g=>{
     const items = Object.entries(PRESETS).filter(([,p])=>p.set===g);
