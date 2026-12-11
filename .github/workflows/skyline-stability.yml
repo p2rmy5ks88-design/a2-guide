@@ -108,6 +108,7 @@ jobs:
           t 'node skyline-estates/tests/ranked-duel-browser.cjs'
           t 'node skyline-estates/tests/weekend-tournament.cjs'
           t 'node skyline-estates/tests/weekend-tournament-browser.cjs'
+          t 'node skyline-estates/tests/lc-concurrency.cjs'
           t 'node skyline-estates/tests/online-features-security.cjs'
           t 'node skyline-estates/tests/friends-crews.cjs'
           t 'node skyline-estates/tests/friends-crews-browser.cjs'

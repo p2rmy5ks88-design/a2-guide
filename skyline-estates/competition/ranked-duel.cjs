@@ -36,7 +36,7 @@ function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requir
     const snapshot=await read(),at=clock(),q=queue(snapshot,test),active=q.matches[uid],r=record(snapshot,test,uid,at).r;
     if(active&&snapshot.lc?.[active]?.status==='playing')return{matched:true,code:active};
     const finished=active&&snapshot.lc?.[active];if(finished?.ranked&&finished.status==='finished'&&!ladder(snapshot,test,DR.seasonOf(finished.created)).m?.[active]?.result){
-     const result=engine().result(JSON.parse(finished.match));await db.ref('skylineV2').transaction(root=>{const room=root?.lc?.[active];if(room?.status==='finished')settle(root,room,result,clock());return root});continue}
+     const result=await engine().result(JSON.parse(finished.match));await db.ref('skylineV2').transaction(root=>{const room=root?.lc?.[active];if(room?.status==='finished')settle(root,room,result,clock());return root});continue}
 
     const rival=candidate(q,uid,r,at),code=code5();let room;
     if(rival){const seats=[{uid:rival[0],name:rival[1].name},{uid,name}],state=await engine().create({seats,set:{city:'skyline',mode:'timed',rounds:15,duel:1},seed:crypto.randomBytes(16).toString('hex')});
@@ -55,7 +55,7 @@ function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requir
      return root});if(response)return response;
    }fail(409,'queue-retry')},
   async cancel(token){const uid=await identity(token);await db.ref('skylineV2').transaction(root=>{if(!root)return root;for(const test of [false,true])delete queue(root,test).wait[uid];return root});return{ok:true}},
-  async settle(room,state){if(!room.queued||!state.over)return;const result=engine().result(state),at=clock();await db.ref('skylineV2').transaction(root=>{
+  async settle(room,state){if(!room.queued||!state.over)return;const result=await engine().result(state),at=clock();await db.ref('skylineV2').transaction(root=>{
    const current=root?.lc?.[room.code];if(!current||current.status!=='finished')return root;settle(root,current,result,at);return root})},
   read
  }

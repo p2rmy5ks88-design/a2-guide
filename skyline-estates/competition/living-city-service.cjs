@@ -21,7 +21,7 @@ function createLivingCityService({db,verifyIdToken,root=path.resolve(__dirname,'
   if(!db||typeof verifyIdToken!=='function')throw Error('Privileged store and verified auth required');
   const identity=identityVerifier(verifyIdToken);
   async function claims(token){const uid=await identity(token);let c={};try{c=await verifyIdToken(token,true)||{}}catch{}return{uid,c}}
-  const emailHash=c=>{const prov=c.firebase&&c.firebase.sign_in_provider;if(!c.email||prov==='anonymous'||prov==='custom')return null;if(prov==='password'&&c.email_verified!==true)return null;return crypto.createHash('sha256').update(String(c.email).trim().toLowerCase()).digest('hex')};let engine=null;const eng=()=>engine||(engine=createEngine(root));
+  const emailHash=c=>{const prov=c.firebase&&c.firebase.sign_in_provider;if(!c.email||prov==='anonymous'||prov==='custom')return null;if(prov==='password'&&c.email_verified!==true)return null;return crypto.createHash('sha256').update(String(c.email).trim().toLowerCase()).digest('hex')};let engine=null;const eng=()=>{if(engine)return engine;const raw=createEngine(root);let tail=Promise.resolve();engine={...raw};for(const key of ['create','act','timeout','result'])engine[key]=(...args)=>{const task=tail.then(()=>raw[key](...args));tail=task.catch(()=>{});return task};return engine};
   let flagCache={at:-1e12,on:false,test:null,ranked:false};
   async function read(p){let v=null;await db.ref('skylineV2').transaction(cur=>{v=p.split('/').slice(1).reduce((a,k)=>a&&a[k],cur)||null;return cur});return v}
   async function flags(){if(clock()-flagCache.at<flagTtlMs)return flagCache;let on=false,test=null,ranked=false;try{const f=await read('skylineV2/flags');on=!!(f&&f.lcOnline===true);ranked=!!(f&&f.duelRanked===true);const t=f&&f.lcTest;
