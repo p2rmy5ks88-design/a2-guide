@@ -98,11 +98,21 @@ function rulesFor(tab){const lc=LCON();switch(tab){
     ['The goal','Classic mode: be the last landlord standing. Round Limit: the richest after the set rounds wins. Quick Deal: everyone starts with two streets.'],
     ['Full colour sets','Own every street of one colour and the rent doubles. Build houses evenly, then a tower after four houses.'],
     ['Cards and Lockup','Lucky Break and City Hall draw cards. Police Check sends you to the Lockup: pay bail or roll doubles to get out.'],
-    ['Online rooms','Share a short room code. Online games always use the classic rules.']]];
+    ['Online rooms','Create a game and share the short room code, or tap Invite friends. Friends join from the app or the web link.'],
+    ['Board and building','The host picks the board, Classic or City Ventures (each colour spread over different sides, with charged streets), and the building rule: Colour sets, or Free-for-all (build on any street once you own any 2 streets).'],
+    ['Stickers','Tap 💬 (top right) to send a sticker: a short preset message that pops up over your token. There is no typing, and you can mute everyone else’s stickers.']]];
+  case 'tour':return['World Tour','A story across the eight cities of the world board',[
+    ['The journey','Nairobi, Lagos, Mumbai, Rio & São Paulo, London, Paris, Tokyo and New York. Ada, your Skyline Estates guide, meets you in each city with a new rival.'],
+    ['City goals','Every chapter has its own goal: own a city’s streets, build houses, collect rent, raise a tower or win the table. Reach the goal to clear the city and unlock the next.'],
+    ['Stars','★ Reach the city goal. ★ Win the match. ★ Reach the goal early. Replay any cleared city to collect missing stars.'],
+    ['Rules','Normal game rules in a Round Limit match. You can build once you own any 2 streets, like in Career.'],
+    ['Rewards','Clearing a city for the first time pays coins: from 2,000 in Nairobi up to 12,000 in New York.'],
+    ['Where','Game Modes → World Tour.']]];
   case 'coach':return['Coach and tips','Help while you play',[
     ['Skyline Coach','An optional voice that calls out purchases, cards and city events. Off by default; turn it on in Settings.'],
     ['Tips','Short tips appear the first time something happens in your first games. Skip them any time, or replay them here.'],
-    ['The tour','Replay the 4-slide tour from the button below.']]];
+    ['The tour','Replay the 4-slide tour from the button below.'],
+    ['Accessibility','Settings → Accessibility: Text size (Normal, Large, Extra large), Colour-blind streets (safe colours with a shape on each colour band) and Reduce motion.']]];
   default:return['Standard match',lc?'Play Solo, Pass & Play and Custom · Living City rules':'Play Solo, Pass & Play and Custom · classic rules',lc?[
     ['Winning','Play Solo is a 30-round Championship: the highest Championship Score after the last round wins (cash, streets, buildings, full-district and Landmark bonuses). The Final Bell marks the last five rounds. Bankrupt everyone else to win early.'],
     ['Your turn','Roll two dice and move. Passing START pays your salary. Buy an unowned street or send it to auction.'],
@@ -194,7 +204,7 @@ function careerRows(id){const r=CAREER_RULES.find(x=>x[0]===id)||CAREER_RULES[0]
   try{const st=window.SkylineCareer&&SkylineCareer.state();const i=CAREER_RULES.indexOf(r),next=st&&CAREER_RULES[i+1]&&st.find(b=>b.id===CAREER_RULES[i+1][0]);
     if(next){const prog=next.unlocked?'Unlocked.':'Your progress: '+next.requirements.map(q=>`${q.label} ${Math.min(q.have,q.need)}/${q.need}`).join(' · ');rows=rows.map(x=>x[0]==='Unlock next'?[x[0],x[1]+' '+prog]:x)}}catch(e){}
   return[r[1],r[2],rows]}
-const TABS=[['standard','Standard match'],['career','Skyline Career'],['duel','Skyline Duel'],['ring','Harbour Ring'],['classic','Online and classic rules'],['coach','Coach and tips']];
+const TABS=[['standard','Standard match'],['career','Skyline Career'],['tour','World Tour'],['duel','Skyline Duel'],['ring','Harbour Ring'],['classic','Online and classic rules'],['coach','Coach and tips']];
 paneLearn=function(T){const tab=TABS.some(t=>t[0]===setup.learnTab)?setup.learnTab:'standard';const cb=CAREER_RULES.some(c=>c[0]===setup.learnBoard)?setup.learnBoard:'origins';const [h,sub,rows]=tab==='career'?careerRows(cb):rulesFor(tab);
   T.innerHTML=`<div class="tv2-hub"><nav class="tv2-nav" aria-label="Rules" role="tablist">${TABS.map(([k,l])=>`<button type="button" role="tab" aria-selected="${k===tab}" class="${k===tab?'on':''}" data-lt="${k}">${l}</button>`).join('')}
       <div class="tv2-sp"></div><button type="button" class="tv2-b g" id="lTut">Replay the tour</button><button type="button" class="tv2-b" id="lTips">Replay tips</button></nav>
