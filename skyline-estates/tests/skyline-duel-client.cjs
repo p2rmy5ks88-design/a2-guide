@@ -43,6 +43,7 @@ function memoryDb(){const data={};const get=p=>p.split('/').reduce((o,k)=>o&&o[k
   await inDuel(B);await inDuel(A);
   const codes=await Promise.all([A,B].map(p=>p.evaluate(()=>SkylineLivingCityOnline._state.code)));assert.equal(codes[0],codes[1]);
   ok(`both players were matched into the same Duel room (${codes[0]}) and entered the game`);
+  const localProgress=await A.evaluate(()=>{const coins=PREF.coins,xp=PREF.xp;const result=progressGameEnd(standings()[0]);return{result,unchanged:PREF.coins===coins&&PREF.xp===xp}});assert.equal(localProgress.result,null);assert.equal(localProgress.unchanged,true);ok('authoritative rooms cannot grant local classic rewards or submit local standings');
   await A.locator('#duelTimer').waitFor({timeout:8000});await A.waitForFunction(()=>/\d/.test(document.querySelector('#duelTimer').textContent));const sec=+(await A.locator('#duelTimer').innerText());assert.ok(sec>0&&sec<=25,'ring shows '+sec);
   ok(`turn timer ring shows the seconds left for the move (${sec})`);
   if(OUT)for(const ui of ['dark','light']){await A.evaluate(u=>{PREF.ui=u;applyUI()},ui);await delay(400);await A.screenshot({path:path.join(OUT,`duel-online-${ui}.png`)})}

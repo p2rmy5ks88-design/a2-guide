@@ -33,6 +33,9 @@ function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requir
    for(let attempt=0;attempt<5;attempt++){
     const snapshot=await read(),at=clock(),q=queue(snapshot,test),active=q.matches[uid],r=record(snapshot,test,uid,at).r;
     if(active&&snapshot.lc?.[active]?.status==='playing')return{matched:true,code:active};
+    const finished=active&&snapshot.lc?.[active];if(finished?.ranked&&finished.status==='finished'&&!ladder(snapshot,test,DR.seasonOf(finished.created)).m?.[active]?.result){
+     const result=engine().result(JSON.parse(finished.match));await db.ref('skylineV2').transaction(root=>{const room=root?.lc?.[active];if(room?.status==='finished')settle(root,room,result,clock());return root});continue}
+
     const rival=candidate(q,uid,r,at),code=code5();let room;
     if(rival){const seats=[{uid:rival[0],name:rival[1].name},{uid,name}],state=await engine().create({seats,set:{city:'skyline',mode:'timed',rounds:15,duel:1},seed:code+at});
      room={v:1,rules:2,code,host:seats[0].uid,city:'skyline',status:'playing',seats,created:at,revision:2,duel:true,queued:true,
@@ -42,7 +45,7 @@ function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requir
      for(const [u,w] of Object.entries(live.wait))if(at-w.seen>=60000)delete live.wait[u];
      const best=candidate(live,uid,r,at);
      if(room){if(!best||best[0]!==rival[0]||JSON.stringify(best[1])!==JSON.stringify(rival[1])||root.lc?.[code])return root;
-      root.lc??={};root.lc[code]=room;delete live.wait[uid];delete live.wait[rival[0]];live.matches[uid]=live.matches[rival[0]]=code;response={matched:true,code};
+      room.ranked=test||root.flags?.duelRanked===true;room.weekend=root.flags?.weekendTournament===true;root.lc??={};root.lc[code]=room;delete live.wait[uid];delete live.wait[rival[0]];live.matches[uid]=live.matches[rival[0]]=code;response={matched:true,code};
      }else{if(best)return root;if(Object.keys(live.wait).length>=500&&!live.wait[uid])fail(503,'queue-full');
       live.wait[uid]={uid,name,rating:r,at:live.wait[uid]?.at||at,seen:at};response={waiting:true,seconds:60}}
      return root});if(response)return response;

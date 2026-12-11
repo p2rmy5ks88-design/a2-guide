@@ -44,7 +44,7 @@ function createLivingCityService({db,verifyIdToken,root=path.resolve(__dirname,'
   const ranked=createRankedDuel({db,clock,engine:eng,code5,admit,identity,cleanName,requireClient,fail,turnMs:DUEL_TURN_MS});
   const settleDuel=(room,st)=>ranked.settle(room,st);
   return{
-    async capabilities(){const f=await flags();return{livingCity:{version:2,online:f.on,test:!!f.test,minClient:LC_CLIENT_MIN,ranked:f.on&&f.ranked}}},
+    async capabilities(){const f=await flags();return{livingCity:{version:2,online:f.on,test:!!f.test,minClient:LC_CLIENT_MIN,ranked:false,rankedOnline:f.on&&f.ranked}}},
     async me(token){const f=await flags();if(!f.test)return{tester:false,on:f.on};const {c}=await claims(token);const h=emailHash(c);return{tester:!!(h&&f.test.testers.includes(h)),on:f.on}},
     async audit(token,b){const {uid}=await claims(token);const r=await member(b&&b.code,uid);if(!r.test)fail(403,'not-a-test-room');const m=r.match?JSON.parse(r.match):null,G=m&&m.G;
       return{code:r.code,test:true,status:r.status,revision:r.revision,audit:r.audit||{},match:G?{round:G.round,over:!!m.over,rv:G.rv,seats:G.players.map(p=>({human:!p.ai,bankrupt:!!p.bankrupt,cash:p.cash,underReview:!!p.cr})),
