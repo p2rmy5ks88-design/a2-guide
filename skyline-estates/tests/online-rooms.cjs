@@ -3,7 +3,7 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),cp=require('node:child_process');
 const root=path.resolve(__dirname,'../..'),source=process.env.SOURCE_REF?cp.execFileSync('git',['show',process.env.SOURCE_REF+':skyline-estates/game.html'],{cwd:root,encoding:'utf8'}):fs.readFileSync(path.join(root,'skyline-estates/game.html'),'utf8');
 function section(a,b){const i=source.indexOf(a),j=source.indexOf(b,i);assert.ok(i>=0&&j>i);return source.slice(i,j)}
-const production=section('const FIRE=(()=>','const SHARE_URL=')+section('function genCode(){','function pushState(){')+section('async function createOnline(){','/* games the player removed');
+const production=section('const FIRE=(()=>','const SHARE_URL=')+section('function genCode(){','function pushState(){')+section('function onlineOpts(){','/* games the player removed');
 const clone=v=>v==null?v:JSON.parse(JSON.stringify(v));
 function fixture(){
  const records=new Map(),calls=[],opened=[],messages=[],storage=new Map();let forced=[],randomByte=0,unauthorized=false,denied=false,offline=false;

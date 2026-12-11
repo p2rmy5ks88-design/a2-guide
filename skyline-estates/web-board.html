@@ -161,7 +161,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--navy);outline-o
 .tcols{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .tcol{min-width:0;background:var(--panel2);border-radius:14px;padding:8px;display:flex;flex-direction:column;gap:6px}
 .tcol h4{margin:0;font:13px var(--display);color:var(--muted);letter-spacing:.04em}
-.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}.olopts{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:center;margin:4px 0 6px}.olopts>span{font-size:12px;font-weight:800;color:var(--muted)}.olopts .seg{justify-self:start}
 .pchip{display:flex;align-items:center;gap:5px;padding:5px 9px;border-radius:999px;border:2px solid var(--line);background:#fff;font-size:12px;font-weight:700;color:var(--navy)}
 .pchip i{width:9px;height:9px;border-radius:50%;display:block;flex:none}
 .pchip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
@@ -2246,7 +2246,8 @@ function rentFor(i,dsum,o2={}){
 }
 const FFA=()=>!!(G&&G.set&&G.set.ffa);
 // Career Free-for-all (owner decision 6 Dec 2026): build on any street you own once you own at least 2 streets (any colours).
-const CAREER_FFA_MIN=2,careerFfa=()=>FFA()&&!!G.set.career,streetsOwned=pid=>G.own.reduce((n,o,j)=>n+(o.o===pid&&SQ[j].t==='prop'?1:0),0);
+// Online rooms get the same rule when the host picks Free-for-all building (set.ffa2, owner request 11 Dec 2026).
+const CAREER_FFA_MIN=2,careerFfa=()=>FFA()&&(!!G.set.career||!!G.set.ffa2),streetsOwned=pid=>G.own.reduce((n,o,j)=>n+(o.o===pid&&SQ[j].t==='prop'?1:0),0);
 const grp=(pid,g)=>FFA()?GROUPS[g].filter(j=>G.own[j].o===pid):GROUPS[g];
 function canBuild(pid,i){const s=SQ[i],o=G.own[i];if(s.t!=='prop'||o.o!==pid||(!FFA()&&!ownsAll(pid,s.g)))return false;if(careerFfa()&&streetsOwned(pid)<CAREER_FFA_MIN)return false;const gr=grp(pid,s.g);
   if(gr.some(j=>G.own[j].m)||o.h>=5)return false;if(G.set.even!==false&&o.h>Math.min(...gr.map(j=>G.own[j].h)))return false;
@@ -3143,7 +3144,7 @@ function validateSave(g){
   const n=g.players.length;
   if(!int(g.turn,0,n-1)||!int(g.round,1,Number.MAX_SAFE_INTEGER)||!obj(g.set)||!Array.isArray(g.log)||!g.log.every(x=>typeof x==='string'))return false;
   if(g.set.mode!=null&&!['classic','quick','timed'].includes(g.set.mode)||g.set.mode==='timed'&&!int(g.set.rounds,1,Number.MAX_SAFE_INTEGER))return false;
-  if(['minigames','perks','ffa','events','speedDie','pot','goDouble','jailRent','auction','even','interest'].some(k=>g.set[k]!=null&&typeof g.set[k]!=='boolean'))return false;
+  if(['minigames','perks','ffa','ffa2','events','speedDie','pot','goDouble','jailRent','auction','even','interest'].some(k=>g.set[k]!=null&&typeof g.set[k]!=='boolean'))return false;
   if(g.keys!=null&&(!Array.isArray(g.keys)||g.keys.length!==n||new Set(g.keys).size!==n||!g.keys.every(k=>int(k,2,99))))return false;
   if(g.set.city!=null&&!Object.prototype.hasOwnProperty.call(CITY_DATA,g.set.city))return false;
   if(!['busy','pre','post','jail','debt'].includes(g.phase)||g.doubles!=null&&!int(g.doubles,0,3)||g.first!=null&&!int(g.first,0,n-1))return false;
@@ -3162,11 +3163,13 @@ function validateSave(g){
 }
 function decodeRemoteGame(code,d){
   const int=(x,a,b)=>Number.isSafeInteger(x)&&x>=a&&x<=b;
-  if(!d||d.code!==code||d.ed!=='sk'||!['playing','over'].includes(d.status)||!int(d.seq,1,Number.MAX_SAFE_INTEGER)||typeof d.s!=='string'||!Array.isArray(d.seatIds))return null;
+  if(!d||d.code!==code||!['sk','sk2'].includes(d.ed)||!['playing','over'].includes(d.status)||!int(d.seq,1,Number.MAX_SAFE_INTEGER)||typeof d.s!=='string'||!Array.isArray(d.seatIds))return null;
   let g;try{g=JSON.parse(d.s)}catch(e){return null}
   if(!g||g.code!==code||g.seq!==d.seq||g.online!==true||g.sim||typeof g.over!=='boolean'||g.over!==(d.status==='over'))return null;
   // Reuse the pure economy/schema checks without weakening offline save validation.
   if(!validateSave({...g,online:false,over:false}))return null;
+  // Online rooms use the classic board or the City Ventures board only.
+  if(g.set&&g.set.layout!=null&&g.set.layout!=='scatter'||d.ed!==(g.set&&(g.set.layout==='scatter'||g.set.ffa2)?'sk2':'sk'))return null;
   const ids=g.players.filter(p=>p.uid!=null).map(p=>p.uid),members=d.seatIds;
   if(!ids.length||ids.some(u=>typeof u!=='string'||!u)||new Set(ids).size!==ids.length||new Set(members).size!==members.length||members.length!==ids.length||!members.every(u=>ids.includes(u))||!members.includes(NET.me)||!ids.includes(d.host))return null;
   if(g.players.some(p=>(p.uid==null&&!p.ai)||!TOKENS.concat(NEW_TOKENS).includes(p.tok)||!PCOL.includes(p.col)))return null;
@@ -3361,7 +3364,7 @@ const FIRE=(()=>{const C=window.EKO_FIREBASE;if(!C||!C.apiKey||!C.databaseURL)re
           return rows.filter(Boolean)}
         const eq=filters.find(f=>f[1]==='==');const all=(await req('GET','games',undefined,eq?'&orderBy='+encodeURIComponent('"'+eq[0]+'"')+'&equalTo='+encodeURIComponent(JSON.stringify(eq[2])):'')).val||{};
         const out=[];Object.keys(all).forEach(k=>{const v=all[k];if(!match(v,filters))return;
-          if(v.status==='lobby-sk'&&Date.now()-(v.at||0)>6*3600e3){purge(k).catch(()=>{});return}out.push({id:k,d:v})});
+          if(/^lobby-sk2?$/.test(v.status)&&Date.now()-(v.at||0)>6*3600e3){purge(k).catch(()=>{});return}out.push({id:k,d:v})});
         return out.sort((a,b)=>(b.d.at||0)-(a.d.at||0)).slice(0,lim)}
       const all=(await req('GET',p)).val||{};return Object.keys(all).filter(k=>match(all[k],filters)).sort().slice(0,lim).map(k=>({id:k,d:all[k]}))},
     async get(){const rows=await this.fetchDocs();return mk(rows,[])},
@@ -3429,7 +3432,7 @@ function spectatorPrompt(){
 }
 function endCheck(){if(alive().length<=1)return true;if(G.set.mode==='timed'&&G.round>G.set.rounds)return true;if(G.set.mode==='quick'&&G.players.some(p=>p.bankrupt))return true;return false}
 function onGameSnap(snap){
-  if(!NET.on||!snap.exists||NET.driving)return;const d=snap.data();if(!d||d.status==='lobby-sk')return;
+  if(!NET.on||!snap.exists||NET.driving)return;const d=snap.data();if(!d||/^lobby-sk2?$/.test(d.status))return;
   if(Number.isSafeInteger(d.seq)&&d.seq<=NET.seq)return;
   const ng=decodeRemoteGame(NET.code,d);if(!ng){if(!NET.badStateWarned){NET.badStateWarned=true;toast('An invalid game update was ignored. Waiting for the next update.')}return}
   NET.seq=d.seq;NET.pend=ng;if(NET.applyRun)return;NET.applyRun=true;
@@ -3486,7 +3489,7 @@ async function netStartGame(code,ref,data){
   onlineTick();
 }
 const SEATCOL=PCOL;
-function onlineCfgSummary(set){const m=MODES.find(x=>x[0]===set.mode)||MODES[0];const on=RULE_INFO.filter(r=>set[r[0]]).map(r=>r[1]);if(set.timer)on.push(set.timer+' sec turn timer');
+function onlineCfgSummary(set){const m=MODES.find(x=>x[0]===set.mode)||MODES[0];const on=[set.layout==='scatter'?'City Ventures board':'Classic board',set.ffa&&set.ffa2?'Free-for-all (own any 2 streets to build)':set.ffa?'Free-for-all building':'Build on full colour sets'].concat(RULE_INFO.filter(r=>set[r[0]]&&r[0]!=='ffa').map(r=>r[1]));if(set.timer)on.push(set.timer+' sec turn timer');
   return `${set.mode==='timed'?'Round limit':set.mode==='classic'?'Classic':m[1]}${set.mode==='timed'?' ('+set.rounds+' rounds)':''} · ${fmt(set.cash)} start · ${THEMES[set.theme]?THEMES[set.theme].name:'Lekki Beach'}${on.length?'<br><span class="muted">'+on.join(' · ')+'</span>':''}`}
 async function openOnline(pre){
   const db=await netInit();
@@ -3495,16 +3498,18 @@ async function openOnline(pre){
   let nick=myName(),tok=PREF.tok||setup.slots[0].tok||TOKENS[0];
   let unsubs=[];if(NET.backend==='firebase'&&FIRE)FIRE.sweep().catch(()=>{});
   const k=await modal({cls:'wide',html:`<div class="mh">Play online</div><div class="olme"><button class="tok" id="olTok" aria-label="Change token"></button><input id="olNick" maxlength="12" placeholder="Type your name" aria-label="Your name in the game"><span class="muted">Your name and token. Tap the token to change it.</span></div>
-    <div class="olgrid"><div class="olcard"><h4>Host a game</h4><div class="mtxt muted">Uses the mode, rules and location you set on the home screen.</div><div class="mtxt" id="olSet"></div><button class="btn pri" id="olNew">Create game</button></div>
+    <div class="olgrid"><div class="olcard"><h4>Host a game</h4><div class="olopts"><span>Board</span><div class="seg" id="olBoard"><button type="button" data-v="classic">Classic</button><button type="button" data-v="ventures">City Ventures</button></div><span>Building</span><div class="seg" id="olBuild"><button type="button" data-v="sets">Colour sets</button><button type="button" data-v="ffa">Free-for-all</button></div></div><div class="mtxt muted">Mode, cash and other rules come from the home screen.</div><div class="mtxt" id="olSet"></div><button class="btn pri" id="olNew">Create game</button></div>
     <div class="olcard"><h4>Join a game</h4><div class="olrow"><input id="olCode" maxlength="5" placeholder="Code" aria-label="Game code" autocapitalize="characters"><button class="btn" id="olJoin">Join</button></div><div class="mtxt muted" id="olErr"></div><h4>Open games</h4><div class="ollist" id="olOpen"><span class="muted">Looking for games…</span></div><h4>Your games in progress</h4><div class="ollist" id="olMine"><span class="muted">None</span></div></div></div>
     <div class="mtxt muted">${NET.backend==='claude'?'Friends need this page shared with them as <b>Editors</b> (Share menu, invite by email) and must be signed in to claude.ai.':'Friends can play on the Skyline Estates app or the web link. After you create a game, tap <b>Invite friends</b> to send them the code.'}</div>`,
     btns:[{k:'x',label:'Close'}],onMount:(pn,close)=>{
       const tb=pn.querySelector('#olTok'),ni=pn.querySelector('#olNick'),err=pn.querySelector('#olErr');tb.textContent=tok;tb.style.setProperty('--pc','#ffc61a');ni.value=nick;
       if(pre)pn.querySelector('#olCode').value=pre;
       tb.onclick=()=>{const TK=unlockedTokens();tok=TK[(TK.indexOf(tok)+1)%TK.length];tb.textContent=tok};ni.oninput=()=>nick=ni.value;
-      pn.querySelector('#olSet').innerHTML=onlineCfgSummary(cfgSetOnline());
+      const olDraw=()=>{const o=onlineOpts();[['#olBoard',o.board],['#olBuild',o.build]].forEach(([q,v])=>pn.querySelectorAll(q+' button').forEach(b=>b.classList.toggle('on',b.dataset.v===v)));pn.querySelector('#olSet').innerHTML=onlineCfgSummary(cfgSetOnline())};
+       [['#olBoard','board'],['#olBuild','build']].forEach(([q,k])=>pn.querySelectorAll(q+' button').forEach(b=>b.onclick=()=>{PREF.olOpts=Object.assign({},onlineOpts(),{[k]:b.dataset.v});savePref();olDraw()}));olDraw();
       const row=(d,label,act,kind)=>{const v=d.data();if(kind!=='mine'&&isBlocked(v.host))return;const r=el('div','olitem');r.innerHTML=`<b>${esc(v.code)}</b><span>${esc((v.seats&&v.seats[0]&&v.seats[0].name)||'Host')} · ${(v.seats||[]).length}/6</span>`;const b=el('button','sm go',label);b.onclick=()=>{if(!needName())return;close('x');keepName(nick,tok);act(v.code)};r.append(b);const x=el('button','sm olx','✕');x.setAttribute('aria-label','Remove from list '+v.code);x.title='Remove from list';x.onclick=async()=>{r.remove();if(kind==='open'&&v.host===NET.me){try{if(NET.backend==='firebase'&&FIRE)await FIRE.purge(v.code);else await db.doc('games/'+v.code).delete()}catch(e){}toast('Game closed and removed')}else toast('Removed from your list');hideGame(v.code)};r.append(x);return r};
-      unsubs.push(db.collection('games').where('status','==','lobby-sk').limit(20).onSnapshot(qs=>{const L=pn.querySelector('#olOpen');L.innerHTML='';const hg=hiddenGames();const docs=qs.docs.filter(d=>Date.now()-(d.data().at||0)<6*3600e3&&!hg[d.data().code]);if(!docs.length)L.innerHTML='<span class="muted">No open games right now. Create one, or ask a friend for their code.</span>';docs.forEach(d=>L.append(row(d,'Join',joinOnline,'open')))},()=>{}));
+      const openSets={};const drawOpen=()=>{const L=pn.querySelector('#olOpen');L.innerHTML='';const hg=hiddenGames();const docs=[].concat(...Object.values(openSets)).filter(d=>Date.now()-(d.data().at||0)<6*3600e3&&!hg[d.data().code]).sort((a,b)=>(b.data().at||0)-(a.data().at||0));if(!docs.length)L.innerHTML='<span class="muted">No open games right now. Create one, or ask a friend for their code.</span>';docs.forEach(d=>L.append(row(d,'Join',joinOnline,'open')))};
+      LOBBY_ST.forEach(st=>unsubs.push(db.collection('games').where('status','==',st).limit(20).onSnapshot(qs=>{openSets[st]=qs.docs;drawOpen()},()=>{})));
       unsubs.push(db.collection('games').where('seatIds','array-contains',NET.me).limit(20).onSnapshot(qs=>{const L=pn.querySelector('#olMine');L.innerHTML='';const hg=hiddenGames();const docs=qs.docs.filter(d=>d.data().status==='playing'&&!hg[d.data().code]);if(!docs.length)L.innerHTML='<span class="muted">None</span>';docs.forEach(d=>L.append(row(d,'Rejoin',joinOnline,'mine')))},()=>{}));
       const needName=()=>{if((nick||'').trim())return true;err.textContent='Type your name first, so your friends know who you are.';ni.focus();return false};
       pn.querySelector('#olNew').onclick=()=>{if(!needName())return;keepName(nick,tok);close('new')};
@@ -3514,12 +3519,20 @@ async function openOnline(pre){
   if(k==='new')createOnline();
 }
 function cfgSet(){return Object.assign({ai:setup.ai,speed:setup.speed,timer:setup.timer,mode:setup.mode,rounds:setup.rounds,city:setup.city,theme:setup.city,cash:setup.cash},setup.rules)}
-function cfgSetOnline(){const s=cfgSet();delete s.events2;delete s.marketPulse;return s}
+// Online board and building choices (owner request 11 Dec 2026): Classic board or the City Ventures board,
+// and colour-set building or Free-for-all (build once you own any 2 streets, as in Career).
+function onlineOpts(){const o=PREF.olOpts&&typeof PREF.olOpts==='object'?PREF.olOpts:{};
+  return{board:o.board==='ventures'?'ventures':'classic',build:o.build==='ffa'||o.build==null&&setup.rules&&setup.rules.ffa?'ffa':'sets'}}
+function withOnlineOpts(s){const o=onlineOpts();delete s.layout;delete s.ffa2;if(o.board==='ventures')s.layout='scatter';s.ffa=o.build==='ffa';if(s.ffa)s.ffa2=true;return s}
+function cfgSetOnline(){const s=cfgSet();delete s.events2;delete s.marketPulse;return withOnlineOpts(s)}
+// Rooms on the City Ventures board or with 2-street Free-for-all are tagged 'sk2' / 'lobby-sk2'. App versions
+// before these options only list and load 'sk' rooms, so they never join a match their board can't follow.
+const roomNeedsV2=set=>!!(set&&(set.layout==='scatter'||set.ffa2)),LOBBY_ST=['lobby-sk','lobby-sk2'];
 async function createOnline(){
   const db=NET.db;
   const tok0=setup.slots[0].tok||PREF.tok||TOKENS[0];const seat=Object.assign({uid:NET.me,name:cleanName(myName()||PREF.nick||'Player'),tok:tok0,col:SEATCOL[0],ai:false},seatExtras(tok0));
   try{for(let attempt=0;attempt<8;attempt++){
-    const code=genCode(),ref=db.doc('games/'+code),room={code,ed:'sk',host:NET.me,status:'lobby-sk',seats:[seat],seatIds:[NET.me],set:(s=>{delete s.events2;delete s.marketPulse;return s})(cfgSet()),at:Date.now(),seq:0};
+    const code=genCode(),ref=db.doc('games/'+code),set=cfgSetOnline(),v2=roomNeedsV2(set),room={code,ed:v2?'sk2':'sk',host:NET.me,status:v2?'lobby-sk2':'lobby-sk',seats:[seat],seatIds:[NET.me],set,at:Date.now(),seq:0};
     // Firebase creation must be atomic: an existing room is never replaced on collision.
     if(NET.backend==='firebase'){if(!await ref.create(room))continue}else await ref.set(room);
     lobby(code,ref);return;
@@ -3534,7 +3547,7 @@ async function joinOnline(code){unhideGame(code);
   const ref=NET.db.doc('games/'+code);let snap;try{snap=await ref.get()}catch(e){toast('Couldn’t reach the online service. Try again.');return}
   if(!snap.exists){toast(`No game with code ${code}. Check the code and try again.`);return}
   const d=snap.data();
-  if(d.status!=='lobby-sk'){if((d.seatIds||[]).includes(NET.me)&&d.status==='playing'){startOnlineFromDoc(code,ref,d);return}toast('That game has already started.');return}
+  if(!/^lobby-sk2?$/.test(d.status)){if((d.seatIds||[]).includes(NET.me)&&d.status==='playing'){startOnlineFromDoc(code,ref,d);return}toast('That game has already started.');return}
   if(!(d.seatIds||[]).includes(NET.me)){
     let ok=false;
     for(let a=0;a<6&&!ok;a++){const l=await ref.acquire({holder:NET.me,ttlMs:4000}).catch(()=>({acquired:false}));
@@ -3567,7 +3580,7 @@ function lobby(code,ref){
   pn.innerHTML='<div class="mh">Connecting…</div>';
   NET.unsubs.push(ref.onSnapshot(s=>{if(!s.exists){if(!started){close();netStop();toast('The host closed this game.')}return}latest=s.data();
     if(latest.status==='playing'&&!started){if(!(latest.seatIds||[]).includes(NET.me)){close();netStop();toast('The game started without you.');return}started=true;close();const unsub=NET.unsubs.splice(0);unsub.forEach(u=>u());startOnlineFromDoc(code,ref,latest);return}
-    if(latest.status==='lobby-sk'&&!(latest.seats||[]).some(x=>x.uid===NET.me)&&latest.host!==NET.me){close();netStop();toast('You were removed from the game.');return}
+    if(/^lobby-sk2?$/.test(latest.status)&&!(latest.seats||[]).some(x=>x.uid===NET.me)&&latest.host!==NET.me){close();netStop();toast('You were removed from the game.');return}
     draw()},()=>{pn.innerHTML='<div class="mh">Connection lost</div>';}));
 }
 async function hostStart(ref,d){
