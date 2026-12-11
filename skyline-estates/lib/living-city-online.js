@@ -8,7 +8,7 @@ const SVC=(window.SKYLINE_COMPETITION&&window.SKYLINE_COMPETITION.service)||'htt
 const CLIENT={rules:[1,2],lc:1},POLL_MS=1500;
 const S={cur:0,test:false,code:null,view:null,shownKey:null,pending:false,poll:0,queue:Promise.resolve(),cap:null,capAt:-1e12,epoch:0};
 const T=k=>({'living-city-online-disabled':'Living City rooms are switched off right now. Try classic online.','client-upgrade-required':'Update Skyline Estates to join Living City rooms.',
-  'room-not-found':'No Living City room with that code.','already-started':'That room has already started.','room-full':'That room is full.','not-a-member':'You are not in that room.',
+  'social-disabled':'Friends and crews are switched off right now.','invalid-code':'Check the code and try again.','invite-expired':'That invitation has expired. Ask your friend to send another.','crew-full':'This crew already has 20 members.','player-unavailable':'That player is unavailable.','lobby-required':'Create a Living City room first, then invite a friend.','goal-not-ready':'Complete 20 crew matches and contribute one yourself first.','friends-only':'Accept each other as friends before inviting.','invalid-fields':'That action is not supported.','slow-down':'Please wait a moment before trying again.','room-not-found':'No Living City room with that code.','already-started':'That room has already started.','room-full':'That room is full.','not-a-member':'You are not in that room.',
   'host-only':'Only the host can start the game.','invalid-seat-count':'A room needs 2 to 4 players.','stale-revision':'The game moved on. Updating…','not-your-decision':'It is not your move.',
   'illegal-asset-action':'That building or mortgage move is not allowed right now.','invalid-answer':'That move is not allowed.','sign-in':'Sign in or connect to the internet to play online.'}[k]||'Couldn’t reach the online service. Try again.');
 async function idToken(){
@@ -19,10 +19,11 @@ async function api(path,body){const tok=await idToken();let r;
   try{r=await fetch(SVC+path,{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+tok},body:JSON.stringify(body)})}catch(x){const e=Error('network');e.code='network';throw e}
   let j=null;try{j=await r.json()}catch(x){}if(!r.ok){const e=Error((j&&j.error)||'http-'+r.status);e.code=(j&&j.error)||'http';e.status=r.status;throw e}return j}
 async function available(){if(Date.now()-S.capAt<60000)return S.cap;
-  try{const ac=new AbortController(),to=setTimeout(()=>ac.abort(),3500);const r=await fetch(SVC+'/v1/competition/capabilities',{signal:ac.signal});clearTimeout(to);const j=await r.json();const L=j&&j.rulesets&&j.rulesets.livingCity;const fit=L&&L.ranked!==true&&(L.minClient||1)<=CLIENT.lc;S.cap=fit&&L.online===true?'on':fit&&L.test===true?'test':false}catch(e){S.cap=false}
+  try{const ac=new AbortController(),to=setTimeout(()=>ac.abort(),3500);const r=await fetch(SVC+'/v1/competition/capabilities',{signal:ac.signal});clearTimeout(to);const j=await r.json();const L=j&&j.rulesets&&j.rulesets.livingCity;S.ranked=!!(L&&(L.rankedOnline||L.ranked));const fit=L&&(L.minClient||1)<=CLIENT.lc;S.cap=fit&&L.online===true?'on':fit&&L.test===true?'test':false}catch(e){S.cap=false}
   if(S.cap==='test'){try{const me=await api('/v3/lc/me',{});if(!me.tester)S.cap=false}catch(e){S.cap=false}}
   S.capAt=Date.now();return S.cap}
 const live=()=>typeof G!=='undefined'&&G&&G.lcNet;
+{const previous=trackable;trackable=function(){return !live()&&previous.apply(this,arguments)}}
 /* ---------- local-state protection: an online room never touches saves, and only your seat is "local" ---------- */
 {const _s=save;save=function(){if(live())return false;return _s.apply(this,arguments)}}
 {const _c=clearSave;clearSave=function(){if(live())return false;return _c.apply(this,arguments)}}
@@ -64,7 +65,7 @@ async function present(d){const o=d.options||{},p=P(d.pid),ui=o.ui||{};
   if(d.type.startsWith('lc:'))return LCUI.decide(d.type.slice(3),p,o.spec||{});
   throw Error('unknown decision '+d.type)}
 async function pump(){const v=S.view;if(!v||!live())return;
-  if(v.over){stopLoop();cancelPrompt();forget();G.over=true;setPrompt('Game over.');$('#acts').innerHTML='';try{await finish()}catch(e){}return}
+  if(v.over){stopLoop();cancelPrompt();await duelClaim({code:S.code,game:v});forget();G.over=true;setPrompt('Game over.');$('#acts').innerHTML='';try{await finish()}catch(e){}return}
   const d=v.decision,k=keyOf(d);
   if(!d){S.shownKey=null;cancelPrompt();const w=v.waitingFor!=null&&P(v.waitingFor);setPrompt(w?`Waiting for <b>${esc(w.name)}</b>…`:'Waiting…');$('#acts').innerHTML='';startLoop();return}
   stopLoop();if(k===S.shownKey&&S.pending)return;cancelPrompt();S.shownKey=k;S.pending=true;const id=++S.cur;
@@ -113,14 +114,16 @@ async function join(code){try{const r=await api('/v3/lc/state',{code}).catch(()=
     const j=r&&r.status==='lobby'?r:await api('/v3/lc/join',{code,name:cleanName(myName()||PREF.nick||'Player'),client:CLIENT});return lobby(code,j)}
   catch(e){if(e.code==='not-a-member'||e.code==='room-not-found')forget();toast(T(e.code))}}
 async function menu(){const last=PREF.lcRoom&&Date.now()-PREF.lcRoom.at<2*864e5?PREF.lcRoom.code:null;
-  const k=await modal({cls:'wide',html:`<div class="mh">Living City online</div><div class="mtxt muted">Play the new rules with friends. The server runs the game, so every move is checked. Casual only.</div>
+  const k=await modal({cls:'wide',html:`<div class="mh">Living City online</div><div class="mtxt muted">Play the new rules with friends. The server runs the game, so every move is checked. Friend rooms are casual; matchmade Duels have a separate ranked ladder when enabled.</div>
     <div class="olgrid"><div class="olcard"><h4>Host a room</h4><div class="mtxt muted">You choose computer players and mode before starting.</div><button class="btn pri" id="lcNew">Create room</button></div>
-    <div class="olcard"><h4>Skyline Duel</h4><div class="mtxt muted">1 v 1 · 15 rounds · about 12 minutes. 25 seconds per move.</div><div class="olrow"><button class="btn pri" id="lcDuelQ">Find a match</button><button class="btn" id="lcDuelP">Practice</button><button class="btn" id="lcDuelB">Leaderboard</button></div><div class="mtxt muted">Challenge a friend: create a room and choose Skyline Duel.</div></div><div class="olcard"><h4>Join a room</h4><div class="olrow"><input id="lcCode" maxlength="5" placeholder="Code" aria-label="Room code" autocapitalize="characters"><button class="btn" id="lcJoin">Join</button></div>${last?`<h4>Your last room</h4><div class="olrow"><b>${esc(last)}</b><button class="btn" id="lcRe">Rejoin</button></div>`:''}<div class="mtxt muted" id="lcErr"></div></div></div>`,
+    <div class="olcard"><h4>Skyline Duel</h4><div class="mtxt muted">1 v 1 · 15 rounds · about 12 minutes. 25 seconds per move.</div><div class="olrow"><button class="btn pri" id="lcDuelQ">Find a match</button><button class="btn" id="lcDuelP">Practice</button><button class="btn" id="lcDuelB">Leaderboard</button><button class="btn" id="lcWeekend">Weekend Cup</button><button class="btn" id="lcSocial">Friends &amp; crews</button></div><div class="mtxt muted">Challenge a friend: create a room and choose Skyline Duel.</div></div><div class="olcard"><h4>Join a room</h4><div class="olrow"><input id="lcCode" maxlength="5" placeholder="Code" aria-label="Room code" autocapitalize="characters"><button class="btn" id="lcJoin">Join</button></div>${last?`<h4>Your last room</h4><div class="olrow"><b>${esc(last)}</b><button class="btn" id="lcRe">Rejoin</button></div>`:''}<div class="mtxt muted" id="lcErr"></div></div></div>`,
     btns:[{k:'x',label:'Close'}],onMount:(pn,close)=>{const err=pn.querySelector('#lcErr');
       const need=()=>{if((myName()||'').trim())return true;err.textContent='Set your player name in Play online first.';return false};
       pn.querySelector('#lcNew').onclick=async()=>{if(!need())return;try{const r=await api('/v3/lc/create',{name:cleanName(myName()),city:setup.city,client:CLIENT,test:S.cap==='test'});close('x');remember(r.code);lobby(r.code,r)}catch(e){err.textContent=T(e.code)}};
       pn.querySelector('#lcJoin').onclick=()=>{const c=(pn.querySelector('#lcCode').value||'').trim().toUpperCase();if(!/^[A-Z0-9]{5}$/.test(c)){err.textContent='Enter the 5-character room code.';return}if(!need())return;close('x');join(c)};
       const re=pn.querySelector('#lcRe');if(re)re.onclick=()=>{close('x');join(last)};
+      pn.querySelector('#lcSocial').onclick=()=>{close('x');socialShow()};
+      pn.querySelector('#lcWeekend').onclick=()=>{close('x');weekendShow()};
       pn.querySelector('#lcDuelQ').onclick=()=>{if(!need())return;close('x');duelQueue()};pn.querySelector('#lcDuelP').onclick=()=>{close('x');duelPractice()};pn.querySelector('#lcDuelB').onclick=()=>{close('x');duelBoardShow()}}});
   return k}
 {const _oo=openOnline;openOnline=async function(pre){const mode=pre?false:await available();if(mode){
@@ -131,10 +134,10 @@ async function menu(){const last=PREF.lcRoom&&Date.now()-PREF.lcRoom.at<2*864e5?
 /* ---------- Skyline Duel: matchmaking, practice and the turn timer ---------- */
 // Ranked Duel rewards are granted by the server and claimed once per match (friend rooms return nothing).
 const claimed=new Set();
-async function duelClaim(r){const g=r&&r.game;if(!g||!g.over||!g.G||!g.G.set||g.G.set.duel!==1||claimed.has(r.code))return;claimed.add(r.code);
-  try{const c=await api('/v3/duel/claim',{code:r.code});const rw=c.reward||{};if(rw.coins)addCoins(rw.coins,'Skyline Duel');if(rw.xp)addXP(rw.xp,'Skyline Duel');
+async function duelClaim(r){const g=r&&r.game;if(!g||!g.over||!g.G||!g.G.set||g.G.set.duel!==1||claimed.has(r.code))return;
+  try{const c=await api('/v3/duel/claim',{code:r.code});claimed.add(r.code);const rw=c.reward||{};if(rw.coins)addCoins(rw.coins,'Skyline Duel');if(rw.xp)addXP(rw.xp,'Skyline Duel');
     const me=await api('/v3/duel/me',{}).catch(()=>null);const d=c.rated?` · rating ${c.before} → ${c.after}`:' · unrated rematch';
-    toast(`${c.won?'Duel won':'Duel lost'}${rw.coins?` · +${rw.coins} coins · +${rw.xp} XP`:rw.capped?' · daily reward limit reached':''}${d}${me&&me.rec?` · ${me.rec.tier}`:''}`)}catch(e){}}
+    toast(`${c.draw?'Duel drawn':c.won?'Duel won':'Duel lost'}${rw.coins?` · +${rw.coins} coins · +${rw.xp} XP`:rw.capped?' · daily reward limit reached':''}${d}${me&&me.rec?` · ${me.rec.tier}`:''}`)}catch(e){}}
 async function duelBoardShow(){let b=null,me=null;try{[b,me]=await Promise.all([api('/v3/duel/leaderboard',{}),api('/v3/duel/me',{})])}catch(e){toast(T(e.code));return}
   const row=x=>`<div class="olitem${x.you?' on':''}"><b>${x.rank}. ${esc(x.name)}</b><span>${esc(x.tier)} · ${x.rating} · ${x.wins} wins</span></div>`;
   const days=Math.max(0,Math.ceil((b.endsAt-Date.now())/864e5)),r=me&&me.rec;
@@ -142,13 +145,34 @@ async function duelBoardShow(){let b=null,me=null;try{[b,me]=await Promise.all([
     <div class="mtxt">${r&&r.games?`You: <b>${esc(r.tier)}</b>${r.placementLeft?` · ${r.placementLeft} placement game${r.placementLeft===1?'':'s'} left`:` · ${r.wins}–${r.losses}`}`:'Play 5 ranked Duels to get your tier.'}</div>
     <div class="ollist">${b.top.length?b.top.map(row).join(''):'<div class="mtxt muted">No ranked players yet this season.</div>'}${b.you&&!b.top.some(x=>x.you)?row(b.you):''}</div>`,btns:[{k:'x',label:'Close',primary:true}]})}
 
+let socialHeartbeat=0;
+function startSocialHeartbeat(){if(socialHeartbeat)return;const ping=()=>{if(!document.hidden)api('/v3/social/view',{}).then(r=>document.querySelectorAll('[data-presence]').forEach(el=>{const f=r.friends.find(f=>f.code===el.dataset.presence);el.textContent=f&&f.online?' · Online':' · Offline'})).catch(()=>{})};socialHeartbeat=setInterval(ping,45000);addEventListener('visibilitychange',ping);ping()}
+try{if(localStorage.getItem('skylineSocialRegistered')==='1')startSocialHeartbeat()}catch(e){}
+async function socialShow(){let v;try{v=await api('/v3/social/view',{name:cleanName(myName()||PREF.nick||'Player')})}catch(e){toast(T(e.code));return}
+ const button=(action,label,code)=>'<button class="btn" data-social="'+action+'"'+(code?' data-code="'+esc(code)+'"':'')+'>'+label+'</button>';
+ const friend=f=>'<div class="olcard"><b>'+esc(f.name)+'</b><span data-presence="'+f.code+'">'+(f.online?' · Online':' · Offline')+'</span><div class="olrow">'+button('invite','Invite to room',f.code)+button('remove','Remove',f.code)+button('block','Block',f.code)+'</div></div>';
+ const c=v.crew,leader=v.leaderboard.map(r=>'<div class="olitem"><b>'+r.rank+'. '+esc(r.name)+(r.you?' · Your crew':'')+'</b><span>'+r.points+' points</span></div>').join('');
+ const crew=c?'<b>'+esc(c.name)+'</b><div class="mtxt">Crew invite code: <code>'+c.code+'</code> '+button('copyCrew','Copy crew code')+' · '+c.members.length+' / 20 members</div><div class="mtxt">Weekly goal: '+c.progress.games+' / '+c.progress.goal+' completed ranked player matches · '+c.progress.points+' points</div>'+c.members.map(m=>'<div>'+esc(m.name)+(m.owner?' · Captain':'')+'</div>').join('')+'<div class="olrow">'+(c.badge?'<b>City Builders badge collected</b>':button('claimCrew','Collect crew badge'))+button('leaveCrew','Leave crew')+'</div>':'<div class="olrow">'+button('createCrew','Create a crew')+'<input id="crewCode" maxlength="16" aria-label="Crew invite code" placeholder="Crew invite code">'+button('joinCrew','Join crew')+'</div>';
+ const room=PREF.lcRoom?.code||'';
+ let timer=0;
+ await modal({cls:'wide',html:'<div class="mh">Friends &amp; crews</div><div class="mtxt">Your friend code: <code>'+v.code+'</code> '+button('copyFriend','Copy code')+'</div><div class="mtxt muted">Share codes privately. No chat or custom messages. Online status is visible to friends and crew members.</div><div class="olrow"><input id="friendCode" aria-label="Friend code" maxlength="16" placeholder="Friend code">'+button('request','Add friend')+button('refresh','Refresh')+'</div><h3>Requests</h3>'+v.requests.map(f=>'<div class="olcard"><b>'+esc(f.name)+'</b><div class="olrow">'+button('accept','Accept friend',f.code)+button('decline','Decline',f.code)+'</div></div>').join('')+'<h3>Room invitations</h3>'+v.invites.map(f=>'<div class="olcard"><b>'+esc(f.name)+' · '+f.room+'</b><div class="olrow">'+button('acceptInvite','Join room',f.code)+button('declineInvite','Decline invitation',f.code)+'</div></div>').join('')+'<h3>Friends</h3><div class="mtxt"><label>Room to invite <input id="socialRoom" aria-label="Room to invite" maxlength="5" value="'+esc(room)+'"></label></div>'+v.friends.map(friend).join('')+'<h3>Your crew</h3>'+crew+'<h3>Weekly crew leaderboard</h3><div class="mtxt muted">Week of '+v.week+' UTC · Verified ranked matches only · Cosmetic goal badge</div>'+leader+'<div class="mtxt" role="status" id="socialErr"></div>',btns:[{k:'x',label:'Close',primary:true}],onMount:(pn,close)=>{
+ pn.querySelectorAll('[data-social]').forEach(b=>b.onclick=async()=>{b.disabled=true;const action=b.dataset.social;if(action==='copyFriend'||action==='copyCrew'){try{await navigator.clipboard.writeText(action==='copyFriend'?v.code:c.code);pn.querySelector('#socialErr').textContent='Code copied.'}catch(e){pn.querySelector('#socialErr').textContent='Share the code shown above.'}b.disabled=false;return}if(action==='refresh'){close('x');socialShow();return}let code=b.dataset.code;if(action==='request')code=pn.querySelector('#friendCode').value.trim().toUpperCase();if(action==='joinCrew')code=pn.querySelector('#crewCode').value.trim().toUpperCase();const body={action,...(code?{code}:{})};if(action==='invite')body.room=pn.querySelector('#socialRoom').value.trim().toUpperCase();
+  try{const r=await api('/v3/social/act',body);close('x');if(r.room)join(r.room);else socialShow()}catch(e){b.disabled=false;pn.querySelector('#socialErr').textContent=T(e.code)}});
+ try{localStorage.setItem('skylineSocialRegistered','1')}catch(e){}startSocialHeartbeat();
+ }})}
+
+async function weekendShow(){let v;try{v=await api('/v3/weekend/view',{})}catch(e){toast(T(e.code));return}
+ const row=r=>'<div class="olitem"><b>'+r.rank+'. '+esc(r.name)+(r.you?' · You':'')+'</b><span>'+r.points+' points · '+r.wins+' wins</span></div>';
+ const date=t=>new Date(t).toISOString().slice(0,16).replace('T',' ')+' UTC';
+ await modal({cls:'wide',html:'<div class="mh">Skyline Weekend Cup</div><div class="mtxt">'+(!v.enabled?'Event is switched off.':v.active?'Live until '+date(v.end):'Next event '+date(v.next))+'</div><div class="mtxt muted">Friday–Sunday UTC · Ranked Duels · 10 points for a win, 4 for a draw, 2 for a loss. First 10 eligible matches daily; third same-rival match does not score. Cosmetic badges only.</div><div class="ollist">'+(v.top.length?v.top.map(row).join(''):'No event results yet.')+(v.you&&!v.top.some(r=>r.you)?row(v.you):'')+'</div><h3>Hall of fame</h3>'+v.hall.map(h=>'<div class="olcard"><b>'+esc(h.key.slice(1))+'</b><div>'+h.podium.map(r=>r.rank+'. '+esc(r.name)+' · '+r.points).join('<br>')+'</div>'+(h.badge?'<div>'+esc(h.badge.replaceAll('-',' '))+'</div>'+(h.claimed?'<b>Badge collected</b>':'<button class="btn pri" data-cup="'+h.key+'">Collect cosmetic badge</button>'):'')+'</div>').join('')+'<div class="mtxt" id="cupErr"></div>',btns:[{k:'x',label:'Close',primary:true}],onMount:(pn,close)=>{pn.querySelectorAll('[data-cup]').forEach(b=>b.onclick=async()=>{b.disabled=true;try{await api('/v3/weekend/claim',{key:b.dataset.cup});close('x');weekendShow()}catch(e){b.disabled=false;pn.querySelector('#cupErr').textContent=T(e.code)}})}})}
+
 function duelPractice(){try{if(window.SkylineDuel){homeTab('play');setTimeout(()=>{const T=document.querySelector('#tabBody')||document.body;SkylineDuel.start(T)},50)}}catch(e){toast('Practice is not available right now.')}}
 async function duelQueue(){let t0=Date.now(),timer=0,stop=false;
-  const k=await modal({html:`<div class="mh">Skyline Duel</div><div class="mtxt">Finding a rival… <b id="dqS">0 s</b></div><div class="mtxt muted" id="dqMsg">You’ll be matched with the next player who searches.</div><div class="mtxt muted" id="lcErr"></div>`,
-    btns:[{k:'practice',label:'Practice instead'},{k:'x',label:'Cancel'}],onMount:(pn,close)=>{const tick=async()=>{if(stop||!pn.isConnected)return;const s=Math.round((Date.now()-t0)/1000);pn.querySelector('#dqS').textContent=s+' s';
+  const k=await modal({html:`<div class="mh">Skyline Duel</div><div class="mtxt">Finding a rival… <b id="dqS">0 s</b></div><div class="mtxt muted" id="dqMsg">Searching near your skill rating. The range widens as you wait.</div><div class="mtxt muted" id="lcErr"></div>`,
+    btns:[{k:'practice',label:'Practice instead'},{k:'x',label:'Cancel'}],onMount:(pn,close)=>{let busy=false;const tick=async()=>{if(stop||busy||!pn.isConnected)return;busy=true;const s=Math.round((Date.now()-t0)/1000);pn.querySelector('#dqS').textContent=s+' s';
         if(s>=45)pn.querySelector('#dqMsg').textContent='Nobody else is searching right now. Keep waiting, or practise against the computer.';
         try{const r=await api('/v3/lc/queue',{name:cleanName(myName()||PREF.nick||'Player'),client:CLIENT});if(r.matched){stop=true;clearInterval(timer);close('go');const st=await api('/v3/lc/state',{code:r.code});remember(r.code);enter(r.code,st.game);duelClock(st)}}
-        catch(e){pn.querySelector('#lcErr').textContent=T(e.code)}};tick();timer=setInterval(tick,3000)}}).catch(()=>'x');
+        catch(e){pn.querySelector('#lcErr').textContent=T(e.code)}finally{busy=false}};tick();timer=setInterval(tick,3000)}}).catch(()=>'x');
   stop=true;clearInterval(timer);if(k!=='go')api('/v3/lc/queue-cancel',{}).catch(()=>{});if(k==='practice')duelPractice()}
 // A small ring shows the seconds left for the current move. When it runs out, the server lets the AI play that turn.
 const DT={at:0,el:null,timer:0,asked:0};
@@ -158,5 +182,5 @@ function duelRing(on){if(!on){if(DT.el){DT.el.remove();DT.el=null}clearInterval(
   if(!DT.timer)DT.timer=setInterval(()=>{if(!S.view||!live()){duelRing(false);return}const left=Math.max(0,DT.at-Date.now()),sec=Math.ceil(left/1000);
     if(Date.now()-(DT.sync||0)>4000){DT.sync=Date.now();S.queue=S.queue.then(()=>refresh())}DT.el.textContent=sec;DT.el.style.setProperty('--p',Math.round(left/250)+'%');DT.el.style.opacity=DT.mine?1:.7;
     if(left<=0&&DT.asked!==DT.rev){DT.asked=DT.rev;api('/v3/lc/timeout',{code:S.code,revision:DT.rev}).then(r=>{if(r.forfeit!=null)toast('A player ran out of time three times: the Duel is over.');S.queue=S.queue.then(()=>refresh())}).catch(()=>{})}},250)}
-window.SkylineLivingCityOnline={version:1,client:CLIENT,available,join,menu,duelQueue,duelPractice,duelBoardShow,_state:S};
+window.SkylineLivingCityOnline={version:1,client:CLIENT,available,join,menu,duelQueue,duelPractice,duelBoardShow,weekendShow,socialShow,_state:S};
 })();

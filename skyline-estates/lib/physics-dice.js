@@ -68,6 +68,9 @@ function simulate(bodies){
     const calm=bodies.every(b=>Math.hypot(...b.v)<.06&&Math.hypot(...b.w)<.25&&b.p[1]<H+.03);
     still=calm?still+1:0;if(still>24&&t>.55)break;
   }
+  // End the bounded presentation path at rest, just as throwDice's existing final settle does.
+  // A cube can still rock on a corner at the time limit; that is not its displayed resting pose.
+  if(frames.length){const final=frames[frames.length-1];for(const f of final){f.p[1]=H;f.q=flatten(f.q)}}
   return{frames,hits};
 }
 // settle exactly flat on the face that is up (keeps the yaw it landed with)
