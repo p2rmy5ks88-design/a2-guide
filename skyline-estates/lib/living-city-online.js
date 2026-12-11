@@ -19,7 +19,7 @@ async function api(path,body){const tok=await idToken();let r;
   try{r=await fetch(SVC+path,{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+tok},body:JSON.stringify(body)})}catch(x){const e=Error('network');e.code='network';throw e}
   let j=null;try{j=await r.json()}catch(x){}if(!r.ok){const e=Error((j&&j.error)||'http-'+r.status);e.code=(j&&j.error)||'http';e.status=r.status;throw e}return j}
 async function available(){if(Date.now()-S.capAt<60000)return S.cap;
-  try{const ac=new AbortController(),to=setTimeout(()=>ac.abort(),3500);const r=await fetch(SVC+'/v1/competition/capabilities',{signal:ac.signal});clearTimeout(to);const j=await r.json();const L=j&&j.rulesets&&j.rulesets.livingCity;S.ranked=!!(L&&L.ranked);const fit=L&&(L.minClient||1)<=CLIENT.lc;S.cap=fit&&L.online===true?'on':fit&&L.test===true?'test':false}catch(e){S.cap=false}
+  try{const ac=new AbortController(),to=setTimeout(()=>ac.abort(),3500);const r=await fetch(SVC+'/v1/competition/capabilities',{signal:ac.signal});clearTimeout(to);const j=await r.json();const L=j&&j.rulesets&&j.rulesets.livingCity;S.ranked=!!(L&&(L.rankedOnline||L.ranked));const fit=L&&(L.minClient||1)<=CLIENT.lc;S.cap=fit&&L.online===true?'on':fit&&L.test===true?'test':false}catch(e){S.cap=false}
   if(S.cap==='test'){try{const me=await api('/v3/lc/me',{});if(!me.tester)S.cap=false}catch(e){S.cap=false}}
   S.capAt=Date.now();return S.cap}
 const live=()=>typeof G!=='undefined'&&G&&G.lcNet;

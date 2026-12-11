@@ -15,7 +15,7 @@ const db=createTransactionStore({databaseURL:'https://eko-estates-default-rtdb.e
 }});
 const client={rules:[1,2],lc:1},svc=createLivingCityService({db,clock:()=>now,verifyIdToken:async uid=>({uid})});
 (async()=>{
- assert.equal((await svc.capabilities()).livingCity.ranked,true);
+ assert.equal((await svc.capabilities()).livingCity.rankedOnline,true);
  const s=ladder(data,false,DR.seasonOf(now));s.r={alice:{r:2000,rd:100,vol:.06,games:10},bob:{r:1000,rd:100,vol:.06,games:10},cara:{r:2050,rd:100,vol:.06,games:10}};
  assert.ok((await svc.queue('alice',{name:'Alice',client})).waiting);
  assert.ok((await svc.queue('bob',{name:'Bob',client,rating:2000})).waiting,'client cannot choose a rating');
