@@ -1,6 +1,7 @@
 'use strict';
 const DR=require('./duel-rating.cjs');
 const Weekend=require('./weekend-tournament.cjs');
+const Social=require('./social-service.cjs');
 const copy=x=>JSON.parse(JSON.stringify(x));
 const day=t=>new Date(t).toISOString().slice(0,10);
 const ladder=(root,test,season)=>{root.duel??={};const pool=root.duel[test?'test':'live']??={};return pool['s'+season]??={r:{},m:{},p:{}}};
@@ -25,7 +26,7 @@ function settle(root,room,result,at){if(!room.queued||room.status!=='finished'||
    day:{date,n:d.n+(reward.capped?0:1)},name:room.seats.find(x=>x.uid===uid).name,updated:at};
   out[uid]={before:me.r,after:next.r,rated,won,draw,reward};
  }
- s.m[room.code]={at,uids,winner:draw?null:result.winner,result:out};Weekend.contribute(root,room,out,at,rated);return true}
+ s.m[room.code]={at,uids,winner:draw?null:result.winner,result:out};Weekend.contribute(root,room,out,at,rated);Social.contribute(root,room,out,at,rated);return true}
 function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requireClient,fail,turnMs}){
  const read=async()=>{let value;await db.ref('skylineV2').transaction(r=>{value=r||{};return r});return value};
  return{
@@ -45,7 +46,9 @@ function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requir
      for(const [u,w] of Object.entries(live.wait))if(at-w.seen>=60000)delete live.wait[u];
      const best=candidate(live,uid,r,at);
      if(room){if(!best||best[0]!==rival[0]||JSON.stringify(best[1])!==JSON.stringify(rival[1])||root.lc?.[code])return root;
-      room.ranked=test||root.flags?.duelRanked===true;room.weekend=root.flags?.weekendTournament===true;root.lc??={};root.lc[code]=room;delete live.wait[uid];delete live.wait[rival[0]];live.matches[uid]=live.matches[rival[0]]=code;response={matched:true,code};
+      if(root.flags?.social===true)room.crews=Object.fromEntries(room.seats.map(s=>[s.uid,root.social?.profiles?.[s.uid]?.crew||null]));
+      room.ranked=test||root.flags?.duelRanked===true;room.weekend=root.flags?.weekendTournament===true;
+      root.lc??={};root.lc[code]=room;delete live.wait[uid];delete live.wait[rival[0]];live.matches[uid]=live.matches[rival[0]]=code;response={matched:true,code};
      }else{if(best)return root;if(Object.keys(live.wait).length>=500&&!live.wait[uid])fail(503,'queue-full');
       live.wait[uid]={uid,name,rating:r,at:live.wait[uid]?.at||at,seen:at};response={waiting:true,seconds:60}}
      return root});if(response)return response;
