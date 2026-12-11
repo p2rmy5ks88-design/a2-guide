@@ -1,0 +1,130 @@
+/* Skyline Estates — World Tour story (owner request 11 Dec 2026).
+   Eight chapters, one for each city on the Skyline International board: Nairobi → Lagos → Mumbai → Brazil → London →
+   Paris → Tokyo → New York. Each chapter: a short story scene with Ada (your Skyline Estates guide) and a city rival,
+   a city goal, then a short Round-limit match. Stars: ★ city goal (clears the chapter and unlocks the next city),
+   ★ win the match, ★ city goal done early. First clear pays coins. Building follows the Career rule (own any 2 streets).
+   Entry: Game Modes → World Tour. Progress: PREF.tour = {stars:{<id>:0..3}, cleared:{<id>:true}}.
+   Rules are the normal game rules; the chapter only reads the board at the end of each round. */
+(()=>{
+ 'use strict';
+ if(window.SkylineWorldTour||typeof startFromSetup!=='function')return;
+ const GUIDE={name:'Ada',img:'avatars/small/skyline_avatar_07_96.png'};
+ const sumHouses=(pid,g)=>GROUPS[g].reduce((n,i)=>n+(G.own[i].o===pid?Math.min(G.own[i].h,5):0),0);
+ const ownsAllOf=(pid,g)=>GROUPS[g].every(i=>G.own[i].o===pid);
+ const ownsAny=(pid,g)=>GROUPS[g].some(i=>G.own[i].o===pid);
+ const rentIn=p=>p&&p.st?p.st.rent||0:0;
+ const CH=[
+  {id:'nairobi',g:'brown',city:'Nairobi',flag:'🇰🇪',title:'First Keys',rival:['Amara'],rounds:12,coins:2000,
+   goal:'Own both Nairobi streets',done:(me)=>ownsAllOf(me.id,'brown'),
+   intro:[['g','Welcome to the World Tour! I’m Ada. We start where every great skyline starts: small, smart and in Nairobi.'],['r','Moi Avenue is mine before lunch. Good luck, rookie!'],['g','Buy Moi Avenue and Kenyatta Avenue. Two streets, one city, your first set.']],
+   win:[['g','Nairobi is yours! On to Lagos. Pack light, the city moves fast.']],lose:[['g','So close. Try again: grab the Nairobi streets as soon as you land on them.']]},
+  {id:'lagos',g:'sky',city:'Lagos',flag:'🇳🇬',title:'Lagos Rush',rival:['Kofi'],rounds:14,coins:3000,
+   goal:'Own all three Lagos streets',done:(me)=>ownsAllOf(me.id,'sky'),
+   intro:[['g','Lagos! Allen Avenue, Admiralty Way and Awolowo Road. Everyone wants them.'],['r','I trade fast and I trade hard. Want to make a deal?'],['g','Collect all three Lagos streets. A smart trade can finish the job.']],
+   win:[['g','Three for three! Lagos loves you. Next stop: Mumbai, where we build.']],lose:[['g','Kofi held on this time. Trade for the last Lagos street if you can’t land on it.']]},
+  {id:'mumbai',g:'pink',city:'Mumbai',flag:'🇮🇳',title:'Build Mumbai',rival:['Ravi'],rounds:16,coins:4000,
+   goal:'Build 3 houses on Mumbai streets',done:(me)=>sumHouses(me.id,'pink')>=3,
+   intro:[['g','In Mumbai the sea breeze is free, but the houses are not!'],['r','Marine Drive views are the best in the world. I’m building first.'],['g','Own any 2 streets and you can build. Put 3 houses on Mumbai streets.']],
+   win:[['g','Look at that Mumbai skyline! Brazil is calling, and it pays rent.']],lose:[['g','Buy two streets early, then build on your Mumbai street.']]},
+  {id:'brazil',g:'orange',city:'Rio & São Paulo',flag:'🇧🇷',title:'Carnival Cash',rival:['Diego'],rounds:16,coins:5000,
+   goal:'Collect SC 400M in rent',done:(me)=>rentIn(me)>=400,
+   intro:[['g','Carnival season! Crowds everywhere, and every visitor pays rent.'],['r','Bring your dancing shoes, amigo. And your wallet!'],['g','Collect SC 400M in rent from your rivals. Houses make rent grow fast.']],
+   win:[['g','Your rent book is full! London next: time to beat the big money.']],lose:[['g','Build houses to raise your rent, then let the visitors come to you.']]},
+  {id:'london',g:'red',city:'London',flag:'🇬🇧',title:'The London Test',rival:['Omar','Nils'],rounds:18,coins:6000,
+   goal:'Own a London street and finish first',done:(me,won)=>won&&ownsAny(me.id,'red'),pre:(me)=>ownsAny(me.id,'red'),
+   intro:[['g','London. Two rivals, one table, and very polite trash talk.'],['r','Oxford Street? Regent Street? Bond Street? I shall have them all.'],['g','Own at least one London street and finish the match in first place.']],
+   win:[['g','Top of the table in London! Paris is waiting with something tall.']],lose:[['g','Keep your cash healthy and pick your fights. One London street is enough.']]},
+  {id:'paris',g:'yellow',city:'Paris',flag:'🇫🇷',title:'A Tower in Paris',rival:['Sofia','Lucas'],rounds:20,coins:7000,
+   goal:'Build a tower on a Paris street',done:(me)=>GROUPS.yellow.some(i=>G.own[i].o===me.id&&G.own[i].h>=5),
+   intro:[['g','Paris has the most famous tower in the world. Let’s add yours.'],['r','The Champs-Élysées is not for beginners, chérie.'],['g','Build all the way to a tower (5 levels) on one Paris street.']],
+   win:[['g','Magnifique! Your tower lights up Paris. Tokyo, here we come.']],lose:[['g','Focus your money on one Paris street and build it up level by level.']]},
+  {id:'tokyo',g:'green',city:'Tokyo',flag:'🇯🇵',title:'Tokyo Lights',rival:['Yuki','Ravi'],rounds:20,coins:8000,
+   goal:'Own all three Tokyo streets',done:(me)=>ownsAllOf(me.id,'green'),
+   intro:[['g','Omotesando, Shibuya, Ginza. Neon, crowds and the busiest crossing on Earth.'],['r','In Tokyo we plan ten moves ahead. Do you?'],['g','Own all three Tokyo streets. Trades count!']],
+   win:[['g','Tokyo is glowing in your colours. One city left: New York.']],lose:[['g','Tokyo streets go fast. Buy them on sight and trade for the last one.']]},
+  {id:'newyork',g:'navy',city:'New York',flag:'🇺🇸',title:'Top of the Skyline',rival:['Mei','Lucas'],rounds:24,coins:12000,
+   goal:'Own a New York street and win the match',done:(me,won)=>won&&ownsAny(me.id,'navy'),pre:(me)=>ownsAny(me.id,'navy'),
+   intro:[['g','New York. The final stop. Park Avenue and Fifth Avenue: the top of every skyline.'],['r','Everybody wants to make it here. Only one of us will.'],['g','Own a New York street and win. Do it, and the whole skyline is yours.']],
+   win:[['g','You did it! From Nairobi to New York: you own the skyline. World Tour complete! 🏆']],lose:[['g','The final boss is tough. Keep cash for New York prices and win the table.']]}];
+ const BY=Object.fromEntries(CH.map(c=>[c.id,c]));
+
+ const T=()=>{const p=typeof PREF!=='undefined'?PREF:null;if(!p)return{stars:{},cleared:{}};const t=p.tour&&typeof p.tour==='object'?p.tour:{};
+  p.tour={stars:t.stars&&typeof t.stars==='object'?t.stars:{},cleared:t.cleared&&typeof t.cleared==='object'?t.cleared:{}};return p.tour};
+ const unlocked=id=>{const k=CH.findIndex(c=>c.id===id);return k===0||(k>0&&!!T().cleared[CH[k-1].id])};
+ const save=()=>{try{savePref()}catch(e){}};
+ const me=()=>G&&G.players.find(p=>!p.ai&&p.owner)||G&&G.players.find(p=>!p.ai);
+ const metAt=new WeakMap();
+
+ // Goal watch: checked at the end of each round (the early star) and at the finish.
+ if(typeof advanceTurn==='function'){const _a=advanceTurn;advanceTurn=function(){const r=_a.apply(this,arguments);
+  try{const c=G&&G.set&&BY[G.set.tour];if(c&&!G.over&&!metAt.has(G)){const m=me();if(m&&(c.pre||c.done)(m,false))metAt.set(G,G.round)}}catch(e){}return r}}
+
+ // Score a finished chapter: pure, exported for tests.
+ function score(c,meP,won,round,metRound){const goal=!!c.done(meP,won);const early=goal&&(metRound!=null?metRound:round)<=Math.ceil(c.rounds*2/3);return{goal,won:!!won,early,stars:(goal?1:0)+(won?1:0)+(goal&&early?1:0)}}
+
+ if(typeof finish==='function'){const _f=finish;finish=async function(){const g=G;
+  try{const c=g&&g.set&&BY[g.set.tour];if(c&&!g.sim&&!(typeof FAST!=='undefined'&&FAST)){const m=me(),st=standings(),won=!!m&&st[0]===m&&!m.bankrupt;
+    const s=score(c,m,won,g.round,metAt.get(g)),t=T(),first=s.goal&&!t.cleared[c.id];
+    t.stars[c.id]=Math.max(t.stars[c.id]||0,s.stars);if(s.goal)t.cleared[c.id]=true;save();
+    if(first&&typeof addCoins==='function')try{addCoins(c.coins,'World Tour: '+c.city)}catch(e){}
+    await scene(c,s.goal?c.win:c.lose,{result:s,first})}}catch(e){console.warn('world tour',e)}
+  return _f.apply(this,arguments)}}
+
+ // ---------- story scenes ----------
+ const esc2=s=>String(s).replace(/[&<>"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[ch]);
+ const rivalImg=n=>{try{const A=window.SkylineAvatars;return'avatars/small/skyline_'+(A?A.resolve(n):'avatar_02')+'_96.png'}catch(e){return'avatars/small/skyline_avatar_02_96.png'}};
+ async function scene(c,lines,opt={}){let i=0;const res=opt.result;
+  const head=`<div class="wt-head"><span class="wt-flag">${c.flag}</span><div><small>World Tour · Chapter ${CH.indexOf(c)+1} of ${CH.length}</small><b>${esc2(c.title)}</b></div></div>`;
+  const body=()=>{const [who,text]=lines[i],guide=who==='g',name=guide?GUIDE.name:c.rival[0],img=guide?GUIDE.img:rivalImg(c.rival[0]);
+   return `<div class="wt-line ${guide?'g':'r'}"><img alt="" src="${img}" onerror="this.src='avatars/small/skyline_avatar_01_96.png'"><div class="wt-bub"><em>${esc2(name)}</em><p>${esc2(text)}</p></div></div>`};
+  const result=()=>res?`<div class="wt-res"><span class="wt-stars" aria-label="${res.stars} of 3 stars">${'★'.repeat(res.stars)}${'☆'.repeat(3-res.stars)}</span><ul><li class="${res.goal?'ok':''}">${res.goal?'✓':'✗'} ${esc2(c.goal)}</li><li class="${res.won?'ok':''}">${res.won?'✓':'✗'} Win the match</li><li class="${res.early?'ok':''}">${res.early?'✓':'✗'} ${c.pre?'Owned a '+esc2(c.city)+' street':'Goal reached'} by round ${Math.ceil(c.rounds*2/3)}</li></ul>${opt.first?`<div class="wt-coins">+${c.coins.toLocaleString()} coins</div>`:''}</div>`:'';
+  for(;;){const last=i>=lines.length-1;
+   const goalBox=`<div class="wt-goal"><b>Goal</b> ${esc2(c.goal)}</div>`;
+   const k=await modal({cls:'wide wt-scene',html:head+body()+(last?(res?result():opt.intro?goalBox:''):''),
+    btns:last?(opt.intro?[{k:'back',label:'Not now'},{k:'go',label:'Start match',primary:true}]:[{k:'ok',label:'Continue',primary:true}]):[{k:'skip',label:'Skip'},{k:'next',label:'Next',primary:true}]});
+   if(k==='next'){i++;continue}if(k==='skip'){i=lines.length-1;continue}return k}}
+
+ // ---------- chapter map ----------
+ async function open(){const t=T();sfxSafe();
+  const cards=CH.map((c,k)=>{const un=unlocked(c.id),s=t.stars[c.id]||0;return`<button type="button" class="wt-card${un?'':' locked'}${t.cleared[c.id]?' done':''}" data-id="${c.id}" ${un?'':'disabled aria-disabled="true"'}>
+   <span class="wt-num">${k+1}</span><span class="wt-flag">${un?c.flag:'🔒'}</span><b>${esc2(c.city)}</b><small>${esc2(c.title)}</small><span class="wt-stars">${'★'.repeat(s)}${'☆'.repeat(3-s)}</span></button>`}).join('');
+  const total=Object.values(t.stars).reduce((a,b)=>a+(+b||0),0);
+  let pick=null;
+  const k=await modal({cls:'wide wt-map',html:`<div class="mh">🌍 World Tour</div><div class="mtxt muted">Travel the world one city at a time. Clear a city’s goal to unlock the next. ${total} / ${CH.length*3} ★</div><div class="wt-grid">${cards}</div>`,
+   onMount:(pn,close)=>pn.querySelectorAll('.wt-card:not(.locked)').forEach(b=>b.onclick=()=>{pick=b.dataset.id;close('play')}),btns:[{k:'x',label:'Close'}]});
+  if(k==='play'&&pick)return play(pick)}
+ const sfxSafe=()=>{try{sfx('tap')}catch(e){}};
+
+ async function play(id){const c=BY[id];if(!c||!unlocked(id))return false;
+  const go=await scene(c,c.intro,{intro:true});if(go!=='go')return open();
+  return start(c)}
+ function start(c){const opp=c.rival.length;const slots=setup.slots.map((x,i)=>({...x,type:i===0?'human':i<=opp?'ai':'off',name:i===0?x.name:i<=opp?c.rival[i-1]:x.name}));
+  const cash=setup.cash;setup.cash=1500;
+  try{startFromSetup(document.querySelector('#pane')||document.body,slots,{tour:c.id,mode:'timed',rounds:c.rounds,ffa:true,ffa2:true,perks:false,minigames:false,events2:false})}finally{setup.cash=cash}
+  try{setTimeout(()=>{try{toast(`${c.flag} ${c.city}: ${c.goal}`)}catch(e){}},1400)}catch(e){}return true}
+
+ // ---------- entry: Game Modes → World Tour ----------
+ function addEntry(list){if(!list||list.querySelector('#qTour'))return;const b=document.createElement('button');b.type='button';b.id='qTour';b.className='hd-gm-item';
+  const t=T(),n=CH.filter(c=>t.cleared[c.id]).length;b.innerHTML=`<span class="ic" aria-hidden="true">🌍</span><span class="tx"><b>World Tour</b><small>Story · ${n} / ${CH.length} cities</small></span>`;b.onclick=()=>open();list.prepend(b)}
+ let wtPending=false;new MutationObserver(()=>{if(wtPending)return;wtPending=true;setTimeout(()=>{wtPending=false;document.querySelectorAll('.hd-gm-list').forEach(addEntry)},120)}).observe(document.documentElement,{childList:true,subtree:true});
+
+ const css=document.createElement('style');css.textContent=`
+ .wt-scene{max-width:min(620px,94vw)!important}
+ .wt-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}.wt-head .wt-flag{font-size:34px}.wt-head small{display:block;font:800 11px system-ui;letter-spacing:.08em;text-transform:uppercase;color:#c9b17a}.wt-head b{font:900 22px system-ui;color:#fff3d6}
+ .wt-line{display:flex;gap:12px;align-items:flex-end;margin:4px 0 8px}.wt-line.r{flex-direction:row-reverse}
+ .wt-line img{width:64px;height:64px;border-radius:50%;border:3px solid #e2b54a;flex:none;background:#10283f}.wt-line.r img{border-color:#7fb3ff}
+ .wt-bub{position:relative;background:#fff7e3;color:#2a1a05;border-radius:16px;padding:10px 14px;box-shadow:0 6px 18px #0006;max-width:78%}.wt-line.r .wt-bub{background:#e7f0ff;color:#0d2236}
+ .wt-bub em{display:block;font:800 12px system-ui;font-style:normal;opacity:.7}.wt-bub p{margin:2px 0 0;font:600 15px/1.35 system-ui}
+ .wt-goal{margin-top:8px;padding:8px 12px;border-radius:12px;background:#f2c45722;border:1px solid #f2c45788;color:#fff3d6;font:600 14px system-ui}.wt-goal b{color:#f2c457;margin-right:6px}
+ .wt-res{margin-top:6px;text-align:center}.wt-res .wt-stars{font-size:34px;color:#f2c457;letter-spacing:4px}.wt-res ul{list-style:none;padding:0;margin:6px 0;text-align:left;display:inline-block}.wt-res li{color:#b9c6d6;font:600 14px system-ui;margin:3px 0}.wt-res li.ok{color:#8be3a6}
+ .wt-coins{font:900 18px system-ui;color:#f2c457}
+ .wt-map{max-width:min(860px,96vw)!important}
+ .wt-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:8px}
+ .wt-card{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px;border-radius:14px;border:1px solid #ffffff22;background:#ffffff0d;color:#fff;cursor:pointer}
+ .wt-card .wt-num{position:absolute;left:8px;top:6px;font:800 11px system-ui;color:#c9b17a}.wt-card .wt-flag{font-size:26px}.wt-card b{font:800 14px system-ui}.wt-card small{font:600 11px system-ui;color:#b9c6d6}.wt-card .wt-stars{color:#f2c457;letter-spacing:2px}
+ .wt-card.done{border-color:#f2c45788}.wt-card.locked{opacity:.45;cursor:default}
+ @media(max-height:460px){.wt-line img{width:50px;height:50px}.wt-bub p{font-size:14px}.wt-grid{gap:6px}.wt-card{padding:6px 4px}.wt-card .wt-flag{font-size:22px}}`;
+ document.head.appendChild(css);
+
+ window.SkylineWorldTour=Object.freeze({CH,open,play,start,score,unlocked,progress:()=>JSON.parse(JSON.stringify(T()))});
+})();
