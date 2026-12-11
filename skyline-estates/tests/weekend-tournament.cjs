@@ -1,0 +1,15 @@
+'use strict';
+const assert=require('node:assert/strict');
+const W=require('../competition/weekend-tournament.cjs');
+const friday=Date.UTC(2026,11,11),end=friday+3*864e5;
+assert.equal(W.windowAt(friday-1).active,false);assert.equal(W.windowAt(friday).active,true);assert.equal(W.windowAt(end-1).active,true);assert.equal(W.windowAt(end).active,false);
+const root={},room={code:'ABCDE',created:friday,weekend:true,ranked:true,seats:[{uid:'a',name:'Ada'},{uid:'b',name:'Bob'}]},out={a:{won:true,draw:false},b:{won:false,draw:false}};
+assert.equal(W.contribute(root,room,out,friday+1000,true),true);assert.equal(W.contribute(root,room,out,friday+1000,true),false);
+let event=root.weekend.live[W.windowAt(friday).key];assert.equal(event.rows.a.points,10);assert.equal(event.rows.b.points,2);
+assert.equal(W.contribute(root,{...room,code:'ABCDF'},out,friday+2000,false),false,'unrated repeated rival cannot farm event');
+assert.equal(W.contribute(root,{...room,code:'ABCDG'},out,end,true),false,'late result is outside event');
+for(let i=1;i<13;i++)W.contribute(root,{...room,code:'match'+i},out,friday+3000,true);
+assert.equal(event.rows.a.points,100,'ten games per UTC day');
+W.finalize(root,end);const hall=root.weekend.live[W.windowAt(friday).key].podium;assert.equal(hall[0].name,'Ada');
+event.rows.b.points=999;W.finalize(root,end+1000);assert.deepEqual(root.weekend.live[W.windowAt(friday).key].podium,hall,'finalized winners cannot change');
+console.log('PASS weekend UTC boundaries, server-only scoring, replay/rematch/daily limits, immutable hall of fame');

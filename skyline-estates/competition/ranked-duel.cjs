@@ -1,5 +1,6 @@
 'use strict';
 const DR=require('./duel-rating.cjs');
+const Weekend=require('./weekend-tournament.cjs');
 const copy=x=>JSON.parse(JSON.stringify(x));
 const day=t=>new Date(t).toISOString().slice(0,10);
 const ladder=(root,test,season)=>{root.duel??={};const pool=root.duel[test?'test':'live']??={};return pool['s'+season]??={r:{},m:{},p:{}}};
@@ -24,7 +25,7 @@ function settle(root,room,result,at){if(!room.queued||room.status!=='finished'||
    day:{date,n:d.n+(reward.capped?0:1)},name:room.seats.find(x=>x.uid===uid).name,updated:at};
   out[uid]={before:me.r,after:next.r,rated,won,draw,reward};
  }
- s.m[room.code]={at,uids,winner:draw?null:result.winner,result:out};return true}
+ s.m[room.code]={at,uids,winner:draw?null:result.winner,result:out};Weekend.contribute(root,room,out,at,rated);return true}
 function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requireClient,fail,turnMs}){
  const read=async()=>{let value;await db.ref('skylineV2').transaction(r=>{value=r||{};return r});return value};
  return{
@@ -35,7 +36,7 @@ function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requir
     const rival=candidate(q,uid,r,at),code=code5();let room;
     if(rival){const seats=[{uid:rival[0],name:rival[1].name},{uid,name}],state=await engine().create({seats,set:{city:'skyline',mode:'timed',rounds:15,duel:1},seed:code+at});
      room={v:1,rules:2,code,host:seats[0].uid,city:'skyline',status:'playing',seats,created:at,revision:2,duel:true,queued:true,
-      ranked:test||snapshot.flags?.duelRanked===true,deadline:at+turnMs,match:JSON.stringify(state),...(test?{test:true}:{})}}
+      ranked:test||snapshot.flags?.duelRanked===true,weekend:snapshot.flags?.weekendTournament===true,deadline:at+turnMs,match:JSON.stringify(state),...(test?{test:true}:{})}}
     let response=null;await db.ref('skylineV2').transaction(root=>{response=null;root??={};const live=queue(root,test),active=live.matches[uid];
      if(active&&root.lc?.[active]?.status==='playing'){response={matched:true,code:active};return root}
      for(const [u,w] of Object.entries(live.wait))if(at-w.seen>=60000)delete live.wait[u];

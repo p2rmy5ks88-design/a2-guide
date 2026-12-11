@@ -106,6 +106,8 @@ jobs:
           t 'node skyline-estates/tests/skyline-duel-online.cjs'
           t 'node skyline-estates/tests/ranked-duel.cjs'
           t 'node skyline-estates/tests/ranked-duel-browser.cjs'
+          t 'node skyline-estates/tests/weekend-tournament.cjs'
+          t 'node skyline-estates/tests/weekend-tournament-browser.cjs'
           t 'node skyline-estates/tests/skyline-duel-client.cjs'
           t 'node skyline-estates/tests/keep-awake-browser.cjs'
           t 'node skyline-estates/tests/harbour-ring-rules.cjs'
