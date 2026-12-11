@@ -26,6 +26,8 @@ const client={rules:[1,2],lc:1},svc=createLivingCityService({db,clock:()=>now,ve
  assert.equal(Object.keys(data.lc).length,1);assert.deepEqual(data.lc[m.code].seats.map(x=>x.uid),['alice','cara']);
  assert.ok(data.lcq.live.wait.bob,'incompatible player keeps their place');
  now+=61000;assert.ok((await svc.queue('bob',{name:'Bob',client})).waiting);
+ const interrupted=data.lc[m.code];interrupted.status='finished';const final=JSON.parse(interrupted.match);final.over=true;interrupted.match=JSON.stringify(final);
+ await svc.queue('alice',{name:'Alice',client});assert.ok(ladder(data,false,DR.seasonOf(interrupted.created)).m[m.code].result.alice,'next search repairs a finished result whose settlement was interrupted');
  const room={code:'ABCDE',created:now,ranked:true,queued:true,status:'finished',seats:[{uid:'d',name:'D'},{uid:'e',name:'E'}]};
  const root={},result={winner:'d',order:[{uid:'d',worth:100,bankrupt:false},{uid:'e',worth:100,bankrupt:false}]};
  assert.equal(settle(root,room,result,now),true);assert.equal(settle(root,room,result,now),false);

@@ -32,6 +32,9 @@ function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requir
    for(let attempt=0;attempt<5;attempt++){
     const snapshot=await read(),at=clock(),q=queue(snapshot,test),active=q.matches[uid],r=record(snapshot,test,uid,at).r;
     if(active&&snapshot.lc?.[active]?.status==='playing')return{matched:true,code:active};
+    const finished=active&&snapshot.lc?.[active];if(finished?.ranked&&finished.status==='finished'&&!ladder(snapshot,test,DR.seasonOf(finished.created)).m?.[active]?.result){
+     const result=engine().result(JSON.parse(finished.match));await db.ref('skylineV2').transaction(root=>{const room=root?.lc?.[active];if(room?.status==='finished')settle(root,room,result,clock());return root});continue}
+
     const rival=candidate(q,uid,r,at),code=code5();let room;
     if(rival){const seats=[{uid:rival[0],name:rival[1].name},{uid,name}],state=await engine().create({seats,set:{city:'skyline',mode:'timed',rounds:15,duel:1},seed:code+at});
      room={v:1,rules:2,code,host:seats[0].uid,city:'skyline',status:'playing',seats,created:at,revision:2,duel:true,queued:true,
