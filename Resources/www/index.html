@@ -672,6 +672,13 @@ button.code b{font-size:.9rem;overflow-wrap:anywhere}
 .mg-hero span{font-size:.78rem;color:var(--muted)}.mg-hero.on{border-color:var(--accent)}
 .mg-more summary{cursor:pointer;font-weight:600;color:var(--accent);min-height:44px;display:flex;align-items:center}
 .mg-more ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:.88rem}
+
+.stg{display:grid;gap:10px;padding:12px;border-radius:14px;background:var(--raised);border:1px solid var(--hair)}
+.stg-pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.stg-pick button{min-height:44px;border-radius:10px;border:1px solid var(--hair);background:var(--surface);color:color-mix(in srgb,var(--fg) 75%,transparent);font:600 .85rem var(--f-mono);cursor:pointer}
+.stg-pick button[aria-pressed="true"]{background:linear-gradient(135deg,var(--accent-2),var(--accent));color:var(--accent-ink);border-color:transparent}
+.stg-card{display:grid;gap:8px}.stg-goal{margin:0;color:var(--accent);font-weight:600}
+.stg-card .btn{justify-self:start}
 </style>
 <script>
 /* =================== DATA (edit here when the meta shifts) =================== */
@@ -977,6 +984,7 @@ const CHECKED = {
   "runes":"2026-12-08","mode:plant":"2026-12-11","event:2nd Anniversary: Two Years Together":"2026-12-08","event:Island Treasure (Dice)":"2026-12-08","event:Rumble Ladder":"2026-12-08","event:All-Star Cup":"2026-12-08","heroes":"2026-11-09","event:Halloween: Ghostly Path":"2026-11-09","event:Airship Trade":"2026-10-20","chapters":"2026-10-17"
 };
 const CHANGELOG = [
+  ["2026-12-11","Plant Defense stages",["Stage bands (1–50 up to 191–200) with weapon, hero, runes and egg odds, plus a one-tap build for each"]],
   ["2026-12-11","Magic Plant Defense",["\"Best for this mode\" panel in the build checker for every mode, with one-tap builds and heroes","Plant Defense: 4 builds (Sword Strike Split, Elemental Domain & Meteor, Oracle Tracking, Plant Spirit), weapons, 6 heroes, skills and farming tips","Three new Plant Defense rune presets and a Plant rune package"]],
   ["2026-12-08","Dragoon presets",["Two new Dragoon rune presets in More → Runes: Potion engine (Meteor + Sword hybrid) and Sword Strike (v1.2.0 buff)","Build checker: Dragoon + Strike package in chapter modes now shows the Sword Strike preset"]],
   ["2026-12-08","v1.2.0 & 2nd Anniversary",["2nd Anniversary card with the week-by-week schedule (12 Dec – 8 Jan)","Gilgamesh and Enkidu added to heroes; new skins","Sword Strike buff table in More → Runes; Strike package flagged as buffed","Island Treasure: new reward tiers from 2 Jan","Chapters to 230 and Hard to 215; Sky Tower 4,500 floors; Rumble Squad and All-Star Cup changes","Game update v1.2.0 summary on this page"]],
@@ -1480,9 +1488,37 @@ const MODE_GUIDE = {
       {name:"Oracle main-weapon Tracking",tag:"Oracle",note:"Arrow of Echoes; take Tracking Eye, Multishot, Diagonal Arrow and Ricochet in the run.",h:"Thor",s:"oracle",r:"echoes"},
       {name:"Plant Spirit",tag:"End-game",note:"Demeter + Plant Crit. Not worth it for F2P or early/mid-game.",h:"Demeter",s:"oracle",r:"plant"}],
     skills:["Tracking Eye","Energy Ring","Energy Beam","Multishot","Diagonal Arrow","Ricochet"],
+    stages:[
+      {rng:"1–50",goal:"Learn the mode; green eggs",weapon:"Whatever S or Legendary weapon you have. The free Dragoon Crossbow (Carnival) is fine.",hero:"Nyanja or Thor (get your main to 5★)",runes:"Main-weapon basics: Sharp Arrow, Arrow Rain, Revive, Rabbit's Foot",h:"Nyanja",s:"dragoon",r:"echoes",eggs:"Green eggs only (stages 1–140)",src:0},
+      {rng:"51–100",goal:"Build AoE to stop the bombers",weapon:"Dragoon or Oracle set at Legendary or better",hero:"Thor, with Cleo and Otta resonance",runes:"Elemental seals and touches for steady AoE (Flamenox, Frostshock)",h:"Thor",s:"dragoon",r:"elemental",eggs:"Green eggs only",src:0},
+      {rng:"101–140",goal:"Push through to 141 for better eggs",weapon:"Full S-tier set at Mythic",hero:"Thor or Cleo",runes:"Elemental Domain & Meteor, or Sword Strike Split once you own it",h:"Thor",s:"dragoon",r:"elemental",eggs:"Still green eggs; 141 is the real goal",src:0},
+      {rng:"141–170",goal:"Rare+ eggs start: farm here",weapon:"Full S-tier set, Mythic+3 if you can",hero:"Thor or Nyanja",runes:"Sword Strike Split build at Legendary+",h:"Thor",s:"dragoon",r:"strike",eggs:"Rare or better only; Legendary ~3% at 141",src:1},
+      {rng:"171–190",goal:"Better egg odds",weapon:"Chaotic pieces and Godforge stars",hero:"Thor, with full resonance (Cleo, Wukong 5★, Otta)",runes:"Sword Strike Split at Mythic with damage enchants",h:"Thor",s:"dragoon",r:"strike",eggs:"181–190: Rare 73%, Epic 22%, Legendary 5%",src:1},
+      {rng:"191–200",goal:"End-game egg farm",weapon:"Full Chaotic with Godforge Descent",hero:"Thor; Demeter only with a Mythic Plant Crit",runes:"Mythic Sword Strike Split, or Plant Spirit for Demeter",h:"Thor",s:"dragoon",r:"strike",eggs:"191–200: Rare 70%, Epic 24%, Legendary 6%",src:1}
+    ],
     tips:["Solo: play Thor or Nyanja with Rootguard and stand next to the plant; standing still triggers Rootguard shields, Stand Strong and Root 'n' Rise.","Farm the lowest stage of your highest unlocked tier (141, 171, 181 or 191). Pushing your max stage risks wipes.","Grab energy orbs: they can save up to two minutes per match.","Weekly: 10 host tickets and up to 10 assists; full weekly rewards take 10 solo and 10 party runs. Party runs give monsters ×1.5 HP.","Quick Raid unlocks after you finish a normal run and tap the prompt after the final boss.","Shop: Spirit Pact Seeds first, then Enchantium."]
   }
 };
+let plantStage = (()=>{ try{ return +(localStorage.getItem("a2-plantstage")||3); }catch(_){ return 3; } })();
+function stageBlock(g){
+  const st = g.stages[Math.min(plantStage,g.stages.length-1)];
+  return `<div class="stg">
+    <span class="label">By stage</span>
+    <div class="stg-pick" role="group" aria-label="Plant Defense stage">${g.stages.map((x,i)=>`<button type="button" data-stage="${i}" aria-pressed="${i===plantStage}">${x.rng}</button>`).join("")}</div>
+    <div class="stg-card">
+      <div class="row between"><b>Stages ${st.rng}</b>${st.src?`<span class="tag t-src">Egg odds sourced</span>`:`<span class="tag t-inf">Inferred</span>`}</div>
+      <p class="stg-goal">${esc(st.goal)}</p>
+      <dl class="kv">
+        <dt>Weapon / set</dt><dd>${esc(st.weapon)}</dd>
+        <dt>Hero</dt><dd>${esc(st.hero)}</dd>
+        <dt>Runes</dt><dd>${esc(st.runes)}</dd>
+        <dt>Eggs</dt><dd>${esc(st.eggs)}</dd>
+      </dl>
+      <button type="button" class="btn ghost sm" data-apply='${esc(JSON.stringify({h:st.h,s:st.s,r:st.r}))}'>Use this stage's build</button>
+    </div>
+    <p class="src" style="margin:0">Egg odds and the 141 cut-off are from the guides; weapon, hero and rune picks per stage are inferred from how the builds scale. A new tier opens when you clear the campaign chapter ending in 1 (141, 171, 181, 191).</p>
+  </div>`;
+}
 function modeGuide(m){
   const g = MODE_GUIDE[m.key];
   const H=$("#b-hero").value, S=$("#b-set").value, R=$("#b-rune").value;
@@ -1492,6 +1528,7 @@ function modeGuide(m){
   const on = b => b.h===H && b.s===S && b.r===R;
   return `<div class="row between"><div><span class="label">Best for this mode</span><h3 style="margin-top:2px">${esc(m.name)}</h3></div>${g?`<span class="tag t-src">Guide</span>`:""}</div>
     <div class="mg-builds">${builds.map(b=>`<button type="button" class="mg-build${on(b)?" on":""}" data-apply='${esc(JSON.stringify({h:b.h,s:b.s,r:b.r}))}'><span class="mg-tag">${esc(b.tag)}</span><b>${esc(b.name)}</b><span>${esc(b.note)}</span><i>${on(b)?"In use":"Use this build"}</i></button>`).join("")}</div>
+    ${g&&g.stages?stageBlock(g):""}
     <dl class="kv">
       <dt>Weapon</dt><dd>${esc(g?g.weapon:(m.set?m.bestSet:"Gear is disabled in this mode"))}</dd>
       ${g?`<dt>Gear set</dt><dd>${esc(g.set)}</dd>`:""}
@@ -2011,6 +2048,8 @@ document.querySelector("nav.tabs").addEventListener("click", e=>{ const b=e.targ
 $("#b-hero").addEventListener("change", ()=>{ fillSkins(); renderResult(); });
 $("#resSlots").addEventListener("change", renderResult);
 $("#modeGuide").addEventListener("click", e=>{
+  const sg=e.target.closest("[data-stage]");
+  if(sg){ plantStage=+sg.dataset.stage; try{ localStorage.setItem("a2-plantstage",plantStage); }catch(_){} $("#modeGuide").innerHTML = modeGuide(modeByKey($("#b-mode").value)); return; }
   const b=e.target.closest("[data-apply]"), h=e.target.closest("[data-hero]");
   if(b){ const a=JSON.parse(b.dataset.apply); $("#b-hero").value=a.h; $("#b-set").value=a.s; $("#b-rune").value=a.r; fillSkins(); renderResult(); $("#result").scrollIntoView({behavior:"smooth",block:"start"}); }
   else if(h){ $("#b-hero").value=h.dataset.hero; fillSkins(); renderResult(); }
