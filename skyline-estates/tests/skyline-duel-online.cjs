@@ -54,6 +54,7 @@ const pick=b=>{const o=b.options||{};if(b.type==='actions')return o.keys.include
   const qa=(await call('state','tA',{code:qc})).body,qb=(await call('state','tB',{code:qc})).body;
   assert.equal(qa.status,'playing');assert.equal(qa.game.G.set.duel,1);assert.deepEqual(qa.seats.map(x=>x.you),[true,false]);assert.deepEqual(qb.seats.map(x=>x.you),[false,true]);
   ok('matchmaking: first player waits, second is paired into a started Duel, both see the same room');
+  db.data.skylineV2.lc[qc].status='finished';
   r=await call('queue','tA',{name:'Alice',client});assert.ok(r.body.waiting);now+=61000;r=await call('queue','tB',{name:'Bob',client});assert.ok(r.body.waiting,'an expired wait is not paired');
   await call('queueCancel','tB',{});r=await call('queue','tA',{name:'Alice',client});assert.ok(r.body.waiting,'cancel removes you from the queue');
   ok('queue entries expire after 60 s, and Cancel removes you');
@@ -62,7 +63,7 @@ const pick=b=>{const o=b.options||{};if(b.type==='actions')return o.keys.include
   const g1=DR.glicko2({r:1500,rd:350,vol:.06},{r:1500,rd:350,vol:.06},1);assert.ok(g1.r>1600&&g1.r<1700&&g1.rd<350,'glicko2 '+JSON.stringify(g1));
   const g2=DR.glicko2({r:1500,rd:200,vol:.06},{r:1400,rd:30,vol:.06},0);assert.ok(g2.r<1500);assert.equal(DR.tierOf({games:4,r:2000}),'Placement');assert.equal(DR.tierOf({games:5,r:1560}),'Gold');
   assert.deepEqual(DR.carry({r:1900,rd:60,vol:.06}),{r:1700,rd:200,vol:.06});ok('Glicko-2 rating, tiers after 5 placement games, soft season reset');
-  const quickDuel=async(loserTok)=>{await call('queueCancel','tA',{});await call('queueCancel','tB',{});now+=1000;await call('queue','tA',{name:'Alice',client});const m=(await call('queue','tB',{name:'Bob',client})).body;const c=m.code;
+  const quickDuel=async(loserTok)=>{await call('queueCancel','tA',{});await call('queueCancel','tB',{});now+=1000;await call('queue','tA',{name:'Alice',client});for(let i=0;i<6;i++){now+=15000;await call('queue','tA',{name:'Alice',client})}const m=(await call('queue','tB',{name:'Bob',client})).body;const c=m.code;
     for(let k=0;k<200;k++){const v=(await call('state','tA',{code:c})).body.game;if(v.over)break;const who=v.G.players[v.waitingFor].uid;now+=DUEL_TURN_MS+1;
       if(tok[who]===loserTok){await call('timeout',loserTok==='tA'?'tB':'tA',{code:c,revision:v.revision})}else{const vv=(await call('state',tok[who],{code:c})).body.game;await call('act',tok[who],{code:c,revision:vv.revision,answer:{value:pick(vv.decision)}})}}
     return c};

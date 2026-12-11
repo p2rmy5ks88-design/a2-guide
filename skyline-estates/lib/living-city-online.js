@@ -19,10 +19,11 @@ async function api(path,body){const tok=await idToken();let r;
   try{r=await fetch(SVC+path,{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+tok},body:JSON.stringify(body)})}catch(x){const e=Error('network');e.code='network';throw e}
   let j=null;try{j=await r.json()}catch(x){}if(!r.ok){const e=Error((j&&j.error)||'http-'+r.status);e.code=(j&&j.error)||'http';e.status=r.status;throw e}return j}
 async function available(){if(Date.now()-S.capAt<60000)return S.cap;
-  try{const ac=new AbortController(),to=setTimeout(()=>ac.abort(),3500);const r=await fetch(SVC+'/v1/competition/capabilities',{signal:ac.signal});clearTimeout(to);const j=await r.json();const L=j&&j.rulesets&&j.rulesets.livingCity;const fit=L&&L.ranked!==true&&(L.minClient||1)<=CLIENT.lc;S.cap=fit&&L.online===true?'on':fit&&L.test===true?'test':false}catch(e){S.cap=false}
+  try{const ac=new AbortController(),to=setTimeout(()=>ac.abort(),3500);const r=await fetch(SVC+'/v1/competition/capabilities',{signal:ac.signal});clearTimeout(to);const j=await r.json();const L=j&&j.rulesets&&j.rulesets.livingCity;S.ranked=!!(L&&(L.rankedOnline||L.ranked));const fit=L&&(L.minClient||1)<=CLIENT.lc;S.cap=fit&&L.online===true?'on':fit&&L.test===true?'test':false}catch(e){S.cap=false}
   if(S.cap==='test'){try{const me=await api('/v3/lc/me',{});if(!me.tester)S.cap=false}catch(e){S.cap=false}}
   S.capAt=Date.now();return S.cap}
 const live=()=>typeof G!=='undefined'&&G&&G.lcNet;
+{const previous=trackable;trackable=function(){return !live()&&previous.apply(this,arguments)}}
 /* ---------- local-state protection: an online room never touches saves, and only your seat is "local" ---------- */
 {const _s=save;save=function(){if(live())return false;return _s.apply(this,arguments)}}
 {const _c=clearSave;clearSave=function(){if(live())return false;return _c.apply(this,arguments)}}
@@ -64,7 +65,7 @@ async function present(d){const o=d.options||{},p=P(d.pid),ui=o.ui||{};
   if(d.type.startsWith('lc:'))return LCUI.decide(d.type.slice(3),p,o.spec||{});
   throw Error('unknown decision '+d.type)}
 async function pump(){const v=S.view;if(!v||!live())return;
-  if(v.over){stopLoop();cancelPrompt();forget();G.over=true;setPrompt('Game over.');$('#acts').innerHTML='';try{await finish()}catch(e){}return}
+  if(v.over){stopLoop();cancelPrompt();await duelClaim({code:S.code,game:v});forget();G.over=true;setPrompt('Game over.');$('#acts').innerHTML='';try{await finish()}catch(e){}return}
   const d=v.decision,k=keyOf(d);
   if(!d){S.shownKey=null;cancelPrompt();const w=v.waitingFor!=null&&P(v.waitingFor);setPrompt(w?`Waiting for <b>${esc(w.name)}</b>…`:'Waiting…');$('#acts').innerHTML='';startLoop();return}
   stopLoop();if(k===S.shownKey&&S.pending)return;cancelPrompt();S.shownKey=k;S.pending=true;const id=++S.cur;
@@ -113,7 +114,7 @@ async function join(code){try{const r=await api('/v3/lc/state',{code}).catch(()=
     const j=r&&r.status==='lobby'?r:await api('/v3/lc/join',{code,name:cleanName(myName()||PREF.nick||'Player'),client:CLIENT});return lobby(code,j)}
   catch(e){if(e.code==='not-a-member'||e.code==='room-not-found')forget();toast(T(e.code))}}
 async function menu(){const last=PREF.lcRoom&&Date.now()-PREF.lcRoom.at<2*864e5?PREF.lcRoom.code:null;
-  const k=await modal({cls:'wide',html:`<div class="mh">Living City online</div><div class="mtxt muted">Play the new rules with friends. The server runs the game, so every move is checked. Casual only.</div>
+  const k=await modal({cls:'wide',html:`<div class="mh">Living City online</div><div class="mtxt muted">Play the new rules with friends. The server runs the game, so every move is checked. Friend rooms are casual; matchmade Duels have a separate ranked ladder when enabled.</div>
     <div class="olgrid"><div class="olcard"><h4>Host a room</h4><div class="mtxt muted">You choose computer players and mode before starting.</div><button class="btn pri" id="lcNew">Create room</button></div>
     <div class="olcard"><h4>Skyline Duel</h4><div class="mtxt muted">1 v 1 · 15 rounds · about 12 minutes. 25 seconds per move.</div><div class="olrow"><button class="btn pri" id="lcDuelQ">Find a match</button><button class="btn" id="lcDuelP">Practice</button><button class="btn" id="lcDuelB">Leaderboard</button></div><div class="mtxt muted">Challenge a friend: create a room and choose Skyline Duel.</div></div><div class="olcard"><h4>Join a room</h4><div class="olrow"><input id="lcCode" maxlength="5" placeholder="Code" aria-label="Room code" autocapitalize="characters"><button class="btn" id="lcJoin">Join</button></div>${last?`<h4>Your last room</h4><div class="olrow"><b>${esc(last)}</b><button class="btn" id="lcRe">Rejoin</button></div>`:''}<div class="mtxt muted" id="lcErr"></div></div></div>`,
     btns:[{k:'x',label:'Close'}],onMount:(pn,close)=>{const err=pn.querySelector('#lcErr');
@@ -131,10 +132,10 @@ async function menu(){const last=PREF.lcRoom&&Date.now()-PREF.lcRoom.at<2*864e5?
 /* ---------- Skyline Duel: matchmaking, practice and the turn timer ---------- */
 // Ranked Duel rewards are granted by the server and claimed once per match (friend rooms return nothing).
 const claimed=new Set();
-async function duelClaim(r){const g=r&&r.game;if(!g||!g.over||!g.G||!g.G.set||g.G.set.duel!==1||claimed.has(r.code))return;claimed.add(r.code);
-  try{const c=await api('/v3/duel/claim',{code:r.code});const rw=c.reward||{};if(rw.coins)addCoins(rw.coins,'Skyline Duel');if(rw.xp)addXP(rw.xp,'Skyline Duel');
+async function duelClaim(r){const g=r&&r.game;if(!g||!g.over||!g.G||!g.G.set||g.G.set.duel!==1||claimed.has(r.code))return;
+  try{const c=await api('/v3/duel/claim',{code:r.code});claimed.add(r.code);const rw=c.reward||{};if(rw.coins)addCoins(rw.coins,'Skyline Duel');if(rw.xp)addXP(rw.xp,'Skyline Duel');
     const me=await api('/v3/duel/me',{}).catch(()=>null);const d=c.rated?` · rating ${c.before} → ${c.after}`:' · unrated rematch';
-    toast(`${c.won?'Duel won':'Duel lost'}${rw.coins?` · +${rw.coins} coins · +${rw.xp} XP`:rw.capped?' · daily reward limit reached':''}${d}${me&&me.rec?` · ${me.rec.tier}`:''}`)}catch(e){}}
+    toast(`${c.draw?'Duel drawn':c.won?'Duel won':'Duel lost'}${rw.coins?` · +${rw.coins} coins · +${rw.xp} XP`:rw.capped?' · daily reward limit reached':''}${d}${me&&me.rec?` · ${me.rec.tier}`:''}`)}catch(e){}}
 async function duelBoardShow(){let b=null,me=null;try{[b,me]=await Promise.all([api('/v3/duel/leaderboard',{}),api('/v3/duel/me',{})])}catch(e){toast(T(e.code));return}
   const row=x=>`<div class="olitem${x.you?' on':''}"><b>${x.rank}. ${esc(x.name)}</b><span>${esc(x.tier)} · ${x.rating} · ${x.wins} wins</span></div>`;
   const days=Math.max(0,Math.ceil((b.endsAt-Date.now())/864e5)),r=me&&me.rec;
@@ -144,11 +145,11 @@ async function duelBoardShow(){let b=null,me=null;try{[b,me]=await Promise.all([
 
 function duelPractice(){try{if(window.SkylineDuel){homeTab('play');setTimeout(()=>{const T=document.querySelector('#tabBody')||document.body;SkylineDuel.start(T)},50)}}catch(e){toast('Practice is not available right now.')}}
 async function duelQueue(){let t0=Date.now(),timer=0,stop=false;
-  const k=await modal({html:`<div class="mh">Skyline Duel</div><div class="mtxt">Finding a rival… <b id="dqS">0 s</b></div><div class="mtxt muted" id="dqMsg">You’ll be matched with the next player who searches.</div><div class="mtxt muted" id="lcErr"></div>`,
-    btns:[{k:'practice',label:'Practice instead'},{k:'x',label:'Cancel'}],onMount:(pn,close)=>{const tick=async()=>{if(stop||!pn.isConnected)return;const s=Math.round((Date.now()-t0)/1000);pn.querySelector('#dqS').textContent=s+' s';
+  const k=await modal({html:`<div class="mh">Skyline Duel</div><div class="mtxt">Finding a rival… <b id="dqS">0 s</b></div><div class="mtxt muted" id="dqMsg">Searching near your skill rating. The range widens as you wait.</div><div class="mtxt muted" id="lcErr"></div>`,
+    btns:[{k:'practice',label:'Practice instead'},{k:'x',label:'Cancel'}],onMount:(pn,close)=>{let busy=false;const tick=async()=>{if(stop||busy||!pn.isConnected)return;busy=true;const s=Math.round((Date.now()-t0)/1000);pn.querySelector('#dqS').textContent=s+' s';
         if(s>=45)pn.querySelector('#dqMsg').textContent='Nobody else is searching right now. Keep waiting, or practise against the computer.';
         try{const r=await api('/v3/lc/queue',{name:cleanName(myName()||PREF.nick||'Player'),client:CLIENT});if(r.matched){stop=true;clearInterval(timer);close('go');const st=await api('/v3/lc/state',{code:r.code});remember(r.code);enter(r.code,st.game);duelClock(st)}}
-        catch(e){pn.querySelector('#lcErr').textContent=T(e.code)}};tick();timer=setInterval(tick,3000)}}).catch(()=>'x');
+        catch(e){pn.querySelector('#lcErr').textContent=T(e.code)}finally{busy=false}};tick();timer=setInterval(tick,3000)}}).catch(()=>'x');
   stop=true;clearInterval(timer);if(k!=='go')api('/v3/lc/queue-cancel',{}).catch(()=>{});if(k==='practice')duelPractice()}
 // A small ring shows the seconds left for the current move. When it runs out, the server lets the AI play that turn.
 const DT={at:0,el:null,timer:0,asked:0};
