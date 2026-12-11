@@ -350,13 +350,32 @@ a{color:var(--accent)}
     <div id="m-sets" hidden style="display:grid;gap:12px">
       <div><h2>Gear sets</h2><p class="lede">The three S-tier sets plus the PvP mix.</p></div>
       <div class="card buff">
-        <div class="row between"><h3>Mixed Build (Dec 2026)</h3><span class="tag t-inf">From video</span></div>
+        <div class="row between"><h3>Mixed Build (Dec 2026)</h3><span class="tag t-src">Video guide</span></div>
         <p style="margin:0">A Dragoon + Oracle hybrid shown as the new strongest setup for both PvE and PvP. The Dragoon Crossbow, Ring and Boots stay in every version; what changes is the helmet and amulet.</p>
         <div class="tablewrap"><table class="mixt" style="min-width:0">
           <thead><tr><th></th><th>Weapon</th><th>Ring</th><th>Boots</th><th>Helmet</th><th>Amulet</th><th>Armor</th></tr></thead>
           <tbody id="mixRows"></tbody>
         </table></div>
-        <p class="src" style="margin:0">"With Wukong" means a 2★ Wukong wearing a skin at 3–5★. Pieces are read from the video's build picture; the golden PvP amulet looks like the Griffin Amulet (best guess). <span data-src="ytmix"></span></p>
+        <span class="label">Why each piece</span>
+        <ul class="mixwhy">
+          <li><b class="setdot s-dragoon">Dragoon Crossbow, Ring, Boots</b> The main source of explosions. Kept in every version.</li>
+          <li><b class="setdot s-oracle">Oracle Amulet</b> Extra damage and projectile split (PvE).</li>
+          <li><b class="setdot s-oracle">Oracle Helmet</b> An extra Multishot at Chaotic grade (PvE without Wukong).</li>
+          <li><b class="setdot s-oracle">Oracle Armor</b> Two diagonal arrows; at Chaotic, picking up a heart can give an invincibility shield. Kept in every version.</li>
+          <li><b class="setdot s-dragoon">Dragoon Helmet</b> Boosts explosions. Used in PvP, and in every version once you have Wukong.</li>
+          <li><b class="setdot s-griffin">Griffin Amulet</b> Drops extra hearts for healing and more invincibility shields (PvP).</li>
+        </ul>
+        <span class="label">With Wukong</span>
+        <p style="margin:0">Needs a 2★ Wukong wearing his <b>Awakened Stone Monkey</b> skin (skin at 3–5★). Combined with both luck skills, the Oracle Armor's heart shield reaches about a 90% chance, close to a permanent shield.</p>
+        <span class="label">How to build it fastest</span>
+        <ol class="mixwhy">
+          <li>Collect gear-swap orbs.</li>
+          <li>Summon your first set from the Mythstone Chest and max it out.</li>
+          <li>Then pull for the next set and swap whatever drops into the piece you need.</li>
+          <li>Get Wukong and start levelling his skin early; it takes a while.</li>
+          <li>The slower route: Chromatic Chest pulls for all three sets.</li>
+        </ol>
+        <p class="src" style="margin:0">From the video "Archero 2: The Best Hybrid Build for PvP & PvE (Full Strategy Guide)", which credits the player Litchling. The guide says the build becomes a necessity in late stages, where enemy projectiles and damage get extreme. <span data-src="ytmix"></span></p>
       </div>
       <div id="setCards" style="display:grid;gap:12px"></div>
       <div class="card">
@@ -694,6 +713,10 @@ button.code b{font-size:.9rem;overflow-wrap:anywhere}
 .s-oracle{color:#7CB8F0;background:color-mix(in srgb,#7CB8F0 14%,transparent)}
 .s-griffin{color:#E8B04B;background:color-mix(in srgb,#E8B04B 14%,transparent)}
 @media (max-width:600px){.mixt thead{display:none}.mixt tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 8px;padding:10px 12px;border-bottom:1px solid var(--hair)}.mixt td{border:0;padding:0;display:grid;gap:2px}.mixt td:first-child{grid-column:1/-1}.mixt td[data-l]::before{content:attr(data-l);font-size:.66rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}}
+
+.mixwhy{margin:0;padding-left:0;list-style:none;display:grid;gap:8px;font-size:.88rem}
+ol.mixwhy{padding-left:20px;list-style:decimal}
+.mixwhy .setdot{margin-right:6px}
 </style>
 <script>
 /* =================== DATA (edit here when the meta shifts) =================== */
@@ -751,7 +774,7 @@ const SOURCES = {
   dcit:["Official Discord #game-updates — Island Treasure Hunt optimization (from 2 Jan 2027)",""],
   plyr:["Player loadout from in-game screenshots (Dec 2026)",""],
   mtpd:["mTurboGamer — Magic Plant Defense Best Build (Nov 2026)","https://mturbogamer.com/2026/11/archero-2-magic-plant-defense-best-build/"],
-  ytmix:["YouTube — New strongest hybrid build: Mixed Build (Dec 2026)","https://youtube.com/watch?v=mpBCIOn2ZXU"],
+  ytmix:["YouTube — The Best Hybrid Build for PvP & PvE (Dec 2026)","https://youtube.com/watch?v=mpBCIOn2ZXU"],
   ingame:["In-game rules (Airship Trade ⓘ pages and trade log, 20 Oct 2026)",""]
 };
 
@@ -792,7 +815,7 @@ const SETS = {
     perks:["Damage and crit rise the closer you are","Chaotic weapon: 20% less melee damage taken","Chaotic Amulet: healing hearts when hit nearby"],
     verdict:"Weak until Chaotic. Finish Oracle or Dragoon first, then take the Griffin Amulet.",src:["hubg"]},
   mix:{name:"Dragoon + Oracle/Griffin mix",short:"Mix",weapon:"Crossbow of the Dragoon",style:"PvP hybrid",
-    perks:["Dragoon Crossbow, Ring and Boots as the core in every version","Oracle Armor in every version; Oracle Amulet for PvE, Griffin Amulet for PvP","Helmet: Dragoon with a Wukong (2★ + 3–5★ skin), otherwise Oracle for PvE"],
+    perks:["Dragoon Crossbow, Ring and Boots as the core in every version","Oracle Armor in every version; Oracle Amulet for PvE, Griffin Amulet for PvP","Helmet: Dragoon with a 2★ Wukong in his Awakened Stone Monkey skin, otherwise Oracle for PvE"],
     verdict:"Dec 2026 'Mixed Build' (video guide) is now the main hybrid for both PvE and PvP; PGG also suggests mixing Dragoon with Griffin pieces.",src:["ytmix","mtpa","pgg","hubg"]}
 };
 
@@ -1000,6 +1023,7 @@ const CHECKED = {
   "runes":"2026-12-08","mode:plant":"2026-12-11","event:2nd Anniversary: Two Years Together":"2026-12-08","event:Island Treasure (Dice)":"2026-12-08","event:Rumble Ladder":"2026-12-08","event:All-Star Cup":"2026-12-08","heroes":"2026-11-09","event:Halloween: Ghostly Path":"2026-11-09","event:Airship Trade":"2026-10-20","chapters":"2026-10-17"
 };
 const CHANGELOG = [
+  ["2026-12-12","Mixed Build details",["Confirmed from the full video: Griffin Amulet for PvP, why each piece is used, the Wukong skin requirement and the fastest way to build it"]],
   ["2026-12-12","Gear sets",["Mixed Build (Dragoon + Oracle hybrid) for PvE and PvP, with and without Wukong","Dragoon + Oracle/Griffin mix in the build checker updated to match"]],
   ["2026-12-11","Plant Defense 201+",["New 201+ stage band for top-tier players; guides only publish data up to 200"]],
   ["2026-12-11","Plant Defense stages",["Stage bands (1–50 up to 191–200) with weapon, hero, runes and egg odds, plus a one-tap build for each"]],
@@ -2014,9 +2038,9 @@ const BUFF = [
 ];
 const MIXB = [
   ["PvE · no Wukong","Dragoon","Dragoon","Dragoon","Oracle","Oracle","Oracle"],
-  ["PvP · no Wukong","Dragoon","Dragoon","Dragoon","Dragoon","Griffin?","Oracle"],
+  ["PvP · no Wukong","Dragoon","Dragoon","Dragoon","Dragoon","Griffin","Oracle"],
   ["PvE · with Wukong","Dragoon","Dragoon","Dragoon","Dragoon","Oracle","Oracle"],
-  ["PvP · with Wukong","Dragoon","Dragoon","Dragoon","Dragoon","Griffin?","Oracle"]
+  ["PvP · with Wukong","Dragoon","Dragoon","Dragoon","Dragoon","Griffin","Oracle"]
 ];
 function renderMore(){
   $("#mixRows").innerHTML = MIXB.map(([lab,...c])=>`<tr><td><b>${esc(lab)}</b></td>${c.map((x,i)=>`<td data-l="${["Weapon","Ring","Boots","Helmet","Amulet","Armor"][i]}"><span class="setdot s-${x.replace("?","").toLowerCase()}">${esc(x)}</span></td>`).join("")}</tr>`).join("");
