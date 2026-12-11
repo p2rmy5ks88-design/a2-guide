@@ -56,7 +56,7 @@ const root=path.resolve(__dirname,'../..'),report={matches:[],errors:[]},delay=m
     check('natural terminal outcome',mode==='classic'?survivors.length===1:mode==='quick'?survivors.length<n:s.round===21||survivors.length===1);check('winner displayed and saves cleared',(await page.locator('#modals .ov:not(.bye) .mh').innerText()).startsWith(m.winner+' is the landlord')&&s.saveCleared);check('save and continue preserves the turn',m.resumed);check('cash and building banks hold throughout',m.samples>10&&s.errors.length===0);
     const showcase=await page.evaluate(()=>{const r=SkylineShowcase.capture(0);return{ok:!!r&&r.netWorth===(P(0).bankrupt?0:netWorth(P(0)))&&r.properties===G.own.filter(o=>o.o===0).length,baseline:JSON.stringify({G,coins:PREF.coins,xp:PREF.xp,trophies:PREF.trophies,sc:SkylineEarnedCash.balance()})}});
     check('naturally completed match produces actual Showcase statistics',showcase.ok);
-    await page.getByRole('button',{name:'View My Skyline',exact:true}).click();await page.locator('#skyline-showcase [data-share]:not(:disabled)').waitFor();
+    await page.getByRole('button',{name:/Share my (win|skyline)/}).click();await page.locator('#skyline-showcase [data-share]:not(:disabled)').waitFor();
     if(process.env.RUNNER_TEMP)await page.screenshot({path:path.join(process.env.RUNNER_TEMP,'skyline-showcase-natural-'+mode+'.png')});
     await page.locator('#skyline-showcase [data-close]').click();
     check('Showcase returns to natural results without changing game or rewards',showcase.baseline===await page.evaluate(()=>JSON.stringify({G,coins:PREF.coins,xp:PREF.xp,trophies:PREF.trophies,sc:SkylineEarnedCash.balance()})));
