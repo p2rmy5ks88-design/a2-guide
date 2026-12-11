@@ -69,7 +69,7 @@ function createLivingCityService({db,verifyIdToken,root=path.resolve(__dirname,'
       const prev=JSON.parse(r.match);
       try{st=await eng().act(prev,uid,{revision:b.revision,answer:b.answer})}catch(e){if(e instanceof EngineError){if(r.test)await bump(r.code,'rejected',e.code);fail(e.status,e.code)}throw e}
       const audit=r.test?tally(r.audit,'answered',prev.boundary&&prev.boundary.type,b.answer.assets):r.audit;
-      const next={...r,match:JSON.stringify(st),status:st.over?'finished':'playing',...(st.over?{finishedAt:clock()}:{}),revision:r.revision+1,...(audit?{audit}:{}),...(r.duel?{deadline:clock()+DUEL_TURN_MS}:{})};await commit(r.code,r.revision,next);await settleDuel(next,st);return{game:eng().view(st,uid)}},
+      const next={...r,match:JSON.stringify(st),status:st.over?'finished':'playing',...(st.over?{finishedAt:clock()}:{}),revision:r.revision+1,...(audit?{audit}:{}),...(r.duel?{deadline:clock()+DUEL_TURN_MS}:{})};if(st.over&&next.queued)await ranked.commitFinished(next,st,r.revision);else await commit(r.code,r.revision,next);return{game:eng().view(st,uid)}},
     // Skyline Duel matchmaking (Stage 4, first come first served; ratings come in Stage 5). One waiting slot per pool
     // (test or live). Calling again refreshes your place and returns your match once paired. Entries expire after 60 s.
     async queue(token,b){return ranked.queue(token,b)},
@@ -91,6 +91,6 @@ function createLivingCityService({db,verifyIdToken,root=path.resolve(__dirname,'
     async timeout(token,b){const uid=await identity(token);const r=await member(b&&b.code,uid);if(!r.duel)fail(400,'not-a-duel');if(r.status!=='playing')fail(409,'not-playing');
       if(!Number.isSafeInteger(b.revision))fail(400,'invalid-action');const prev=JSON.parse(r.match);if(b.revision!==prev.revision)fail(409,'stale-revision');
       if(clock()<r.deadline)fail(409,'not-yet');let st;try{st=await eng().timeout(prev)}catch(e){if(e instanceof EngineError)fail(e.status,e.code);throw e}
-      const next={...r,match:JSON.stringify(st),status:st.over?'finished':'playing',revision:r.revision+1,deadline:clock()+DUEL_TURN_MS};await commit(r.code,r.revision,next);await settleDuel(next,st);return{game:eng().view(st,uid),forfeit:st.forfeit??null}},
+      const next={...r,match:JSON.stringify(st),status:st.over?'finished':'playing',revision:r.revision+1,deadline:clock()+DUEL_TURN_MS};if(st.over&&next.queued)await ranked.commitFinished(next,st,r.revision);else await commit(r.code,r.revision,next);return{game:eng().view(st,uid),forfeit:st.forfeit??null}},
     async state(token,b){const uid=await identity(token);const r=await member(b&&b.code,uid);if(r.status==='finished')await settleDuel(r,JSON.parse(r.match));return{...lobbyView(r,uid),game:r.match?eng().view(JSON.parse(r.match),uid):null,...(r.duel&&r.status==='playing'?{duel:true,turnMsLeft:Math.max(0,r.deadline-clock())}:{})}}}}
 module.exports={createLivingCityService,LC_CLIENT_MIN,DUEL_TURN_MS};

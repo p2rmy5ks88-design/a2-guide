@@ -23,6 +23,7 @@ python3 build.py --check
 node security/service/ruleset.test.cjs
 node tests/competition-transactions.cjs
 node tests/competition-service.cjs
+node tests/duel-finish-atomic.cjs
 node tests/lc-concurrency.cjs
 node tests/ranked-duel.cjs
 node tests/weekend-tournament.cjs
@@ -71,3 +72,5 @@ Set only the relevant feature flag false to stop new activity; do not erase resu
 Chromium (installed Chrome) and Playwright WebKit 26.5 both passed ranked two-player, Weekend Cup and friends/crew browser flows. The event/social dialogs were checked in an 844×390 CSS-pixel landscape viewport at DPR 2 (screenshots 1688×780). These are desktop browser-engine checks with fixture accounts, not physical iPhone or production account tests. Existing stability: 175 simulated games / 56 checks; save recovery: 41; competition service: 34; currency/SC regressions and ruleset checks passed. Required GitHub Stability gates remain the merge authority. No screenshots contain live participants or seeded production scores.
 
 The final deployment also includes server-only hardening: source-pinned nickname filtering, cryptographic match seeds, private test/live crew separation, persistent request limits, and serialized shared-rules VM operations. The concurrent-room test must pass before deployment. Do not deploy the ranked-only intermediate snapshot; deploy main after all three PRs are merged.
+
+Final match completion, both rating records, and event/crew projections are committed in one protected root transaction. A simulated persistence interruption proves that the final move can be retried without leaving an unscored finished room.

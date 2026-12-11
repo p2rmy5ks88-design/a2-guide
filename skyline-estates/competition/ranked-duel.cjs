@@ -55,6 +55,8 @@ function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requir
      return root});if(response)return response;
    }fail(409,'queue-retry')},
   async cancel(token){const uid=await identity(token);await db.ref('skylineV2').transaction(root=>{if(!root)return root;for(const test of [false,true])delete queue(root,test).wait[uid];return root});return{ok:true}},
+  async commitFinished(room,state,expectedRevision){const result=await engine().result(state);let committed=false;
+   await db.ref('skylineV2').transaction(root=>{committed=false;if(root?.lc?.[room.code]?.revision!==expectedRevision)return root;const next={...room,finishedAt:clock()};root.lc[room.code]=next;settle(root,next,result,next.finishedAt);committed=true;return root});if(!committed)fail(409,'stale-revision')},
   async settle(room,state){if(!room.queued||!state.over)return;const result=await engine().result(state),at=clock();await db.ref('skylineV2').transaction(root=>{
    const current=root?.lc?.[room.code];if(!current||current.status!=='finished')return root;settle(root,current,result,at);return root})},
   read
