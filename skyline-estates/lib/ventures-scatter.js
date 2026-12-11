@@ -46,6 +46,8 @@ if(typeof applyCity==='function'){const _a=applyCity;applyCity=function(){const 
 // New matches: lay out the board first, and strip the per-square estate extras the classic seat carries.
 if(typeof newGame==='function'){const _n=newGame;newGame=function(cfg){const lay=cfg&&cfg.set&&cfg.set.layout;apply(lay);
  if(MAPS[lay]&&cfg&&Array.isArray(cfg.players))cfg.players.forEach(p=>{p.estate={};p.ep={}});return _n.apply(this,arguments)}}
+// Online guests receive the host's match directly (no newGame/startWith): lay the board out before it is drawn.
+if(typeof buildBoard==='function'){const _b=buildBoard;buildBoard=function(){try{if(typeof G!=='undefined'&&G&&G.online&&G.set)apply(G.set.layout)}catch(e){}return _b.apply(this,arguments)}}
 // Resumed matches carry the layout in G.set.
 if(typeof startWith==='function'){const _s=startWith;startWith=function(g){apply(g&&g.set&&g.set.layout);return _s.apply(this,arguments)}}
 if(typeof collectEstate==='function'){const _c=collectEstate;collectEstate=function(){if(current&&G&&G.set&&MAPS[G.set.layout])return;return _c.apply(this,arguments)}}
