@@ -23,6 +23,7 @@ async function available(){if(Date.now()-S.capAt<60000)return S.cap;
   if(S.cap==='test'){try{const me=await api('/v3/lc/me',{});if(!me.tester)S.cap=false}catch(e){S.cap=false}}
   S.capAt=Date.now();return S.cap}
 const live=()=>typeof G!=='undefined'&&G&&G.lcNet;
+{const previous=trackable;trackable=function(){return !live()&&previous.apply(this,arguments)}}
 /* ---------- local-state protection: an online room never touches saves, and only your seat is "local" ---------- */
 {const _s=save;save=function(){if(live())return false;return _s.apply(this,arguments)}}
 {const _c=clearSave;clearSave=function(){if(live())return false;return _c.apply(this,arguments)}}

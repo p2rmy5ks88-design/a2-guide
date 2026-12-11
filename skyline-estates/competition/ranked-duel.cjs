@@ -41,7 +41,7 @@ function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requir
      for(const [u,w] of Object.entries(live.wait))if(at-w.seen>=60000)delete live.wait[u];
      const best=candidate(live,uid,r,at);
      if(room){if(!best||best[0]!==rival[0]||JSON.stringify(best[1])!==JSON.stringify(rival[1])||root.lc?.[code])return root;
-      root.lc??={};root.lc[code]=room;delete live.wait[uid];delete live.wait[rival[0]];live.matches[uid]=live.matches[rival[0]]=code;response={matched:true,code};
+      room.ranked=test||root.flags?.duelRanked===true;root.lc??={};root.lc[code]=room;delete live.wait[uid];delete live.wait[rival[0]];live.matches[uid]=live.matches[rival[0]]=code;response={matched:true,code};
      }else{if(best)return root;if(Object.keys(live.wait).length>=500&&!live.wait[uid])fail(503,'queue-full');
       live.wait[uid]={uid,name,rating:r,at:live.wait[uid]?.at||at,seen:at};response={waiting:true,seconds:60}}
      return root});if(response)return response;
