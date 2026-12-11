@@ -4,7 +4,7 @@ const {identityVerifier,ServiceError}=require('../security/service/admission.cjs
 const fail=(s,c)=>{throw new ServiceError(s,c)},CODE=/^[A-F0-9]{16}$/;
 const {nickname}=require('./nickname.cjs');
 function week(at){const d=new Date(at),t=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate())-((d.getUTCDay()+6)%7)*864e5;return new Date(t).toISOString().slice(0,10)}
-function contribute(root,room,out,at,rated){if(!rated||!room.ranked||!room.crews)return;const s=root.social;if(!s)return;const w=week(at),date=new Date(at).toISOString().slice(0,10);
+function contribute(root,room,out,at,rated){if(room.test||!rated||!room.ranked||!room.crews)return;const s=root.social;if(!s)return;const w=week(at),date=new Date(at).toISOString().slice(0,10);
  for(const seat of room.seats){const code=room.crews[seat.uid],crew=s.crews?.[code];if(!crew?.members?.[seat.uid]||s.profiles?.[seat.uid]?.crew!==code)continue;
   crew.weeks??={};const p=crew.weeks[w]??={points:0,games:0,members:{},days:{}};p.members??={};p.days??={};const key=seat.uid+'~'+date;if((p.days[key]||0)>=10)continue;
   const result=out[seat.uid];p.points+=result.won?10:result.draw?4:2;p.games++;p.members[seat.uid]=(p.members[seat.uid]||0)+1;p.days[key]=(p.days[key]||0)+1}
