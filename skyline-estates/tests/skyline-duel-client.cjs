@@ -32,9 +32,10 @@ function memoryDb(){const data={};const get=p=>p.split('/').reduce((o,k)=>o&&o[k
     await page.addStyleTag({content:'*,*::before,*::after{animation:none!important;transition:none!important}'});
     await page.evaluate(tok=>{sleep=ms=>new Promise(r=>setTimeout(r,Math.min(ms||0,5)));window.SkylineAccounts=Object.assign(window.SkylineAccounts||{},{enabled:()=>true,player:async()=>({uid:'x',token:tok})})},token);
     return page}
-  db.set('skylineV2/flags',{lcOnline:true});const OUT=process.argv[2]||'';
+  db.set('skylineV2/flags',{lcOnline:true,duelRanked:process.env.SKYLINE_RANKED_TEST==='1'});const OUT=process.argv[2]||'';
   const A=await app('tA','Alice'),B=await app('tB','Bob');
   for(const p of [A,B])await p.evaluate(()=>{SkylineLivingCityOnline._state.capAt=-1e12});
+  if(process.env.SKYLINE_RANKED_TEST==='1'){assert.equal(await A.evaluate(()=>SkylineLivingCityOnline.available()),'on');assert.equal(await A.evaluate(()=>SkylineLivingCityOnline._state.ranked),true);ok('ranked capability preserves room access and enables the ladder');}
   A.evaluate(()=>SkylineLivingCityOnline.duelQueue()).catch(()=>{});await A.locator('#dqS').waitFor({timeout:10000});
   assert.match(await A.locator('#modals').innerText(),/Finding a rival/);ok('Find a match shows the search screen with a timer and Cancel / Practice');
   await delay(1200);B.evaluate(()=>SkylineLivingCityOnline.duelQueue()).catch(()=>{});
@@ -54,7 +55,7 @@ function memoryDb(){const data={};const get=p=>p.split('/').reduce((o,k)=>o&&o[k
   ok('Leaderboard shows the season, days left and your placement status');
   // Practice: a labelled offline Duel against the computer.
   await B.evaluate(()=>{showTitle()});await delay(300);await B.evaluate(()=>SkylineLivingCityOnline.duelPractice());
-  await B.waitForFunction(()=>{try{return G&&!G.lcNet&&G.set.duel===1&&G.players[1].ai}catch(e){return false}},null,{timeout:10000});
+  await B.waitForFunction(()=>{try{return G&&!G.lcNet&&G.set.duel===1&&G.players[1].ai}catch(e){return false}},null,{timeout:10000}).catch(async e=>{console.error(await B.evaluate(()=>({set:G&&G.set,net:G&&G.lcNet,players:G&&G.players.map(p=>({ai:p.ai})),modal:document.querySelector('#modals')?.innerText})));throw e});
   assert.equal(await B.locator('#duelTimer').count(),0);ok('Practice starts an offline Duel against the computer, without the online timer');
   assert.deepEqual(errors,[]);ok('no browser errors');
   await browser.close();files.close();console.log(`SKYLINE DUEL CLIENT ${n} checks`);
