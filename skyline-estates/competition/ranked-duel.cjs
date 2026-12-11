@@ -1,5 +1,6 @@
 'use strict';
 const DR=require('./duel-rating.cjs');
+const crypto=require('node:crypto');
 const Weekend=require('./weekend-tournament.cjs');
 const Social=require('./social-service.cjs');
 const copy=x=>JSON.parse(JSON.stringify(x));
@@ -38,7 +39,7 @@ function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requir
      const result=engine().result(JSON.parse(finished.match));await db.ref('skylineV2').transaction(root=>{const room=root?.lc?.[active];if(room?.status==='finished')settle(root,room,result,clock());return root});continue}
 
     const rival=candidate(q,uid,r,at),code=code5();let room;
-    if(rival){const seats=[{uid:rival[0],name:rival[1].name},{uid,name}],state=await engine().create({seats,set:{city:'skyline',mode:'timed',rounds:15,duel:1},seed:code+at});
+    if(rival){const seats=[{uid:rival[0],name:rival[1].name},{uid,name}],state=await engine().create({seats,set:{city:'skyline',mode:'timed',rounds:15,duel:1},seed:crypto.randomBytes(16).toString('hex')});
      room={v:1,rules:2,code,host:seats[0].uid,city:'skyline',status:'playing',seats,created:at,revision:2,duel:true,queued:true,
       ranked:test||snapshot.flags?.duelRanked===true,weekend:snapshot.flags?.weekendTournament===true,deadline:at+turnMs,match:JSON.stringify(state),...(test?{test:true}:{})}}
     let response=null;await db.ref('skylineV2').transaction(root=>{response=null;root??={};const live=queue(root,test),active=live.matches[uid];
