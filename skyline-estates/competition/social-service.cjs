@@ -2,7 +2,7 @@
 const crypto=require('node:crypto');
 const {identityVerifier,ServiceError}=require('../security/service/admission.cjs');
 const fail=(s,c)=>{throw new ServiceError(s,c)},CODE=/^[A-F0-9]{16}$/;
-const nickname=n=>{if(typeof n!=='string'||!n.trim()||n.trim().length>12||/[<>\x00-\x1f\x7f]/.test(n))fail(400,'invalid-name');return n.trim()};
+const {nickname}=require('./nickname.cjs');
 function week(at){const d=new Date(at),t=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate())-((d.getUTCDay()+6)%7)*864e5;return new Date(t).toISOString().slice(0,10)}
 function contribute(root,room,out,at,rated){if(!rated||!room.ranked||!room.crews)return;const s=root.social;if(!s)return;const w=week(at),date=new Date(at).toISOString().slice(0,10);
  for(const seat of room.seats){const code=room.crews[seat.uid],crew=s.crews?.[code];if(!crew?.members?.[seat.uid]||s.profiles?.[seat.uid]?.crew!==code)continue;

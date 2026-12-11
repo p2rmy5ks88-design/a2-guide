@@ -14,7 +14,7 @@ const {createRankedDuel}=require('./ranked-duel.cjs');
 const fail=(s,c)=>{throw new ServiceError(s,c)};
 const CODE=/^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{5}$/,LC_CLIENT_MIN=1,MAX_SEATS=4;
 const plain=x=>x&&typeof x==='object'&&!Array.isArray(x);
-function cleanName(v){if(typeof v!=='string')fail(400,'invalid-name');const s=v.trim();if(!s||s.length>12||/[<>\x00-\x1f\x7f]/.test(s))fail(400,'invalid-name');return s}
+const {nickname:cleanName}=require('./nickname.cjs');
 function requireClient(c){if(!plain(c)||!Array.isArray(c.rules)||!c.rules.includes(2)||!Number.isInteger(c.lc)||c.lc<LC_CLIENT_MIN)fail(426,'client-upgrade-required')}
 const DUEL_TURN_MS=25000;
 function createLivingCityService({db,verifyIdToken,root=path.resolve(__dirname,'..'),clock=Date.now,randomBytes=crypto.randomBytes,flagTtlMs=15000}){

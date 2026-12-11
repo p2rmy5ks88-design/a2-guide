@@ -1,9 +1,10 @@
 'use strict';
 const assert=require('node:assert/strict');
-const {createSocialService,contribute}=require('../competition/social-service.cjs');
+const {createSocialService,contribute,nickname}=require('../competition/social-service.cjs');
 let root={flags:{social:true}},now=Date.UTC(2026,11,11,18);
 const db={ref(p){assert.equal(p,'skylineV2');return{async transaction(fn){const next=fn(structuredClone(root));if(next!==undefined)root=next}}}};
 const svc=createSocialService({db,clock:()=>now,verifyIdToken:async uid=>({uid})});
+assert.equal(nickname('shit'),'Player','server applies the existing game nickname filter');assert.equal(nickname(' Ada '),'Ada');
 (async()=>{const a=await svc.view('alice',{name:'Ada'}),b=await svc.view('bob',{name:'Bob'});
  await svc.act('alice',{action:'request',code:b.code});assert.equal((await svc.view('bob',{})).requests[0].name,'Ada');
  assert.equal((await svc.view('alice',{})).friends.length,0,'request alone reveals no presence');
