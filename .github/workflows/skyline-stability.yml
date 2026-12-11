@@ -78,6 +78,7 @@ jobs:
           t 'node skyline-estates/tests/turn-guard-browser.cjs'
           t 'node skyline-estates/tests/growth-browser.cjs'
           t 'node skyline-estates/tests/online-ventures-browser.cjs'
+          t 'node skyline-estates/tests/a11y-browser.cjs'
           t 'node skyline-estates/tests/boards-7-10-browser.cjs'
           t 'node skyline-estates/tests/testflight-hotfix-browser.cjs'
           t 'node skyline-estates/tests/portfolio-integrated-browser.cjs'
