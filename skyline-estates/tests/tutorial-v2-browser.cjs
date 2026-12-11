@@ -60,7 +60,9 @@ const TYPES={'.html':'text/html','.js':'text/javascript','.css':'text/css','.jso
   assert.match(await p.locator('.tv2-body').textContent(),/Skyline Duel/);ok('Skyline Duel intro: Full rules opens the Duel page of How to play');
   // Rules hub.
   const hub=await p.evaluate(()=>[...document.querySelectorAll('.tv2-nav [role=tab]')].map(x=>x.textContent));
-  assert.deepEqual(hub,['Standard match','Skyline Career','Skyline Duel','Harbour Ring','Online and classic rules','Coach and tips']);
+  assert.deepEqual(hub,['Standard match','Skyline Career','World Tour','Skyline Duel','Harbour Ring','Online and classic rules','Coach and tips']);
+  await p.click('.tv2-nav [data-lt="tour"]');assert.match(await p.locator('.tv2-body').textContent(),/Nairobi, Lagos, Mumbai/);
+  await p.click('.tv2-nav [data-lt="classic"]');assert.match(await p.locator('.tv2-body').textContent(),/City Ventures/);assert.match(await p.locator('.tv2-body').textContent(),/Stickers/);
   // Skyline Career: one page per board, picked with chips (26 Nov 2026).
   await p.click('.tv2-nav [data-lt="career"]');assert.equal(await p.locator('.tv2-chips [data-cb]').count(),10);assert.match(await p.locator('.tv2-body').textContent(),/Skyline Origins/);
   await p.click('.tv2-chips [data-cb="crossroads"]');assert.match(await p.locator('.tv2-body').textContent(),/Night Market/);
