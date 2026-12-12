@@ -86,6 +86,7 @@ jobs:
           t 'node skyline-estates/tests/tour-boards-browser.cjs'
           t 'node skyline-estates/tests/collection-ladder-browser.cjs'
           t 'node skyline-estates/tests/season-design-browser.cjs'
+          t 'node skyline-estates/tests/power-ups-browser.cjs'
           t 'node skyline-estates/tests/boards-7-10-browser.cjs'
           t 'node skyline-estates/tests/testflight-hotfix-browser.cjs'
           t 'node skyline-estates/tests/portfolio-integrated-browser.cjs'
