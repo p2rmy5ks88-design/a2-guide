@@ -100,7 +100,7 @@
   return start(c)}
  function start(c){const opp=c.rival.length;const slots=setup.slots.map((x,i)=>({...x,type:i===0?'human':i<=opp?'ai':'off',name:i===0?x.name:i<=opp?c.rival[i-1]:x.name}));
   const cash=setup.cash;setup.cash=1500;
-  try{startFromSetup(document.querySelector('#pane')||document.body,slots,{tour:c.id,mode:'timed',rounds:c.rounds,ffa:true,ffa2:true,perks:false,minigames:false,events2:false})}finally{setup.cash=cash}
+  try{startFromSetup(document.querySelector('#pane')||document.body,slots,{tour:c.id,...((()=>{try{const k=window.SkylineTourSkins&&SkylineTourSkins.key(c.id);return k?{theme:k}:{}}catch(e){return {}}})()),mode:'timed',rounds:c.rounds,ffa:true,ffa2:true,perks:false,minigames:false,events2:false})}finally{setup.cash=cash}
   try{setTimeout(()=>{try{toast(`${c.flag} ${c.city}: ${c.goal}`)}catch(e){}},1400)}catch(e){}return true}
 
  // ---------- entry: Game Modes → World Tour ----------

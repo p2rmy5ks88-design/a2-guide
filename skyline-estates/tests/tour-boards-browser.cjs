@@ -35,10 +35,14 @@ const MONO=['Old Kent Road','Whitechapel','King\'s Cross Station','Kings Cross S
  check('the London chapter plays on the London board',lon.active==='london'&&lon.first==='Lewisham'&&lon.top==='Canary Wharf'&&lon.names.includes('Forest Hill'));
  check('London transport is London’s',lon.rail==='The Tube');
  check('the board uses London’s colours',lon.pal);
+ const skin=await p.evaluate(()=>({theme:CUR_THEME,board:BOARDS[CUR_THEME]&&BOARDS[CUR_THEME].tag,frame:BOARDS[CUR_THEME]&&BOARDS[CUR_THEME].frame,all:SkylineWorldTour.CH.every(c=>!!SkylineTourSkins.key(c.id)),
+  frames:new Set(SkylineWorldTour.CH.map(c=>BOARDS['wt_'+c.id].frame+BOARDS['wt_'+c.id].cell)).size}));
+ check('the London chapter uses the London skin',skin.theme==='wt_london'&&/LONDON/.test(skin.board||''));
+ check('every city has its own skin (8 different board looks)',skin.all&&skin.frames===8);
 
  await p.evaluate(()=>{showTitle()});await p.waitForTimeout(500);
- const back=await p.evaluate(()=>({n:SQ[PROP_IDX[0]].n,gc:GC.brown,active:SkylineTourBoards.active()}));
- check('the title screen brings the classic board and colours back',back.n===classic.n&&back.gc===classic.gc&&back.active===null);
+ const back=await p.evaluate(()=>({n:SQ[PROP_IDX[0]].n,gc:GC.brown,active:SkylineTourBoards.active(),theme:CUR_THEME}));
+check('the title screen brings the classic board, skin and colours back',back.n===classic.n&&back.gc===classic.gc&&back.active===null&&!/^wt_/.test(back.theme));
 
  await p.evaluate(()=>{PREF.a11y=Object.assign({},PREF.a11y,{cb:true});applyA11y();});const cbGC=await p.evaluate(()=>GC.brown);
  await p.evaluate(()=>{SkylineWorldTour.start(SkylineWorldTour.CH.find(c=>c.id==='tokyo'))});await p.waitForFunction(()=>G&&G.set&&G.set.tour==='tokyo');await p.waitForTimeout(300);
