@@ -1,5 +1,5 @@
 /* Skyline Estates — World Tour story (owner request 11 Dec 2026).
-   Eight chapters, one for each city on the Skyline International board: Nairobi → Lagos → Mumbai → Brazil → London →
+   Eight chapters, each played on that city’s own board (lib/tour-boards.js): Nairobi → Lagos → Mumbai → Brazil → London →
    Paris → Tokyo → New York. Each chapter: a short story scene with Ada (your Skyline Estates guide) and a city rival,
    a city goal, then a short Round-limit match. Stars: ★ city goal (clears the chapter and unlocks the next city),
    ★ win the match, ★ city goal done early. First clear pays coins. Building follows the Career rule (own any 2 streets).
@@ -15,36 +15,36 @@
  const rentIn=p=>p&&p.st?p.st.rent||0:0;
  const CH=[
   {id:'nairobi',g:'brown',city:'Nairobi',flag:'🇰🇪',title:'First Keys',rival:['Amara'],rounds:12,coins:2000,
-   goal:'Own both Nairobi streets',done:(me)=>ownsAllOf(me.id,'brown'),
-   intro:[['g','Welcome to the World Tour! I’m Ada. We start where every great skyline starts: small, smart and in Nairobi.'],['r','Moi Avenue is mine before lunch. Good luck, rookie!'],['g','Buy Moi Avenue and Kenyatta Avenue. Two streets, one city, your first set.']],
-   win:[['g','Nairobi is yours! On to Lagos. Pack light, the city moves fast.']],lose:[['g','So close. Try again: grab the Nairobi streets as soon as you land on them.']]},
+   goal:'Own Kariobangi and Umoja',done:(me)=>ownsAllOf(me.id,'brown'),
+   intro:[['g','Welcome to the World Tour! I’m Ada. We start where every great skyline starts: small, smart and in Nairobi.'],['r','Kariobangi is mine before lunch. Good luck, rookie!'],['g','This is Nairobi’s own board. Buy Kariobangi and Umoja: two streets, your first set.']],
+   win:[['g','Nairobi is yours! On to Lagos. Pack light, the city moves fast.']],lose:[['g','So close. Try again: grab Kariobangi and Umoja as soon as you land on them.']]},
   {id:'lagos',g:'sky',city:'Lagos',flag:'🇳🇬',title:'Lagos Rush',rival:['Kofi'],rounds:14,coins:3000,
-   goal:'Own all three Lagos streets',done:(me)=>ownsAllOf(me.id,'sky'),
-   intro:[['g','Lagos! Allen Avenue, Admiralty Way and Awolowo Road. Everyone wants them.'],['r','I trade fast and I trade hard. Want to make a deal?'],['g','Collect all three Lagos streets. A smart trade can finish the job.']],
-   win:[['g','Three for three! Lagos loves you. Next stop: Mumbai, where we build.']],lose:[['g','Kofi held on this time. Trade for the last Lagos street if you can’t land on it.']]},
+   goal:'Own Oshodi, Ebute Metta and Yaba',done:(me)=>ownsAllOf(me.id,'sky'),
+   intro:[['g','Lagos! Oshodi, Ebute Metta and Yaba. Everyone wants them.'],['r','I trade fast and I trade hard. Want to make a deal?'],['g','Collect all three. A smart trade can finish the job.']],
+   win:[['g','Three for three! Lagos loves you. Next stop: Mumbai, where we build.']],lose:[['g','Kofi held on this time. Trade for the last one if you can’t land on it.']]},
   {id:'mumbai',g:'pink',city:'Mumbai',flag:'🇮🇳',title:'Build Mumbai',rival:['Ravi'],rounds:16,coins:4000,
-   goal:'Build 3 houses on Mumbai streets',done:(me)=>sumHouses(me.id,'pink')>=3,
-   intro:[['g','In Mumbai the sea breeze is free, but the houses are not!'],['r','Marine Drive views are the best in the world. I’m building first.'],['g','Own any 2 streets and you can build. Put 3 houses on Mumbai streets.']],
-   win:[['g','Look at that Mumbai skyline! Brazil is calling, and it pays rent.']],lose:[['g','Buy two streets early, then build on your Mumbai street.']]},
+   goal:'Build 3 houses on Mahim, Matunga or Dadar',done:(me)=>sumHouses(me.id,'pink')>=3,
+   intro:[['g','In Mumbai the sea breeze is free, but the houses are not!'],['r','Dadar has the best food in the city. I’m building first.'],['g','Own any 2 streets and you can build. Put 3 houses on Mahim, Matunga or Dadar.']],
+   win:[['g','Look at that Mumbai skyline! Brazil is calling, and it pays rent.']],lose:[['g','Buy two streets early, then build on Mahim, Matunga or Dadar.']]},
   {id:'brazil',g:'orange',city:'Rio & São Paulo',flag:'🇧🇷',title:'Carnival Cash',rival:['Diego'],rounds:16,coins:5000,
    goal:'Collect SC 400M in rent',done:(me)=>rentIn(me)>=400,
    intro:[['g','Carnival season! Crowds everywhere, and every visitor pays rent.'],['r','Bring your dancing shoes, amigo. And your wallet!'],['g','Collect SC 400M in rent from your rivals. Houses make rent grow fast.']],
    win:[['g','Your rent book is full! London next: time to beat the big money.']],lose:[['g','Build houses to raise your rent, then let the visitors come to you.']]},
   {id:'london',g:'red',city:'London',flag:'🇬🇧',title:'The London Test',rival:['Omar','Nils'],rounds:18,coins:6000,
-   goal:'Own a London street and finish first',done:(me,won)=>won&&ownsAny(me.id,'red'),pre:(me)=>ownsAny(me.id,'red'),
-   intro:[['g','London. Two rivals, one table, and very polite trash talk.'],['r','Oxford Street? Regent Street? Bond Street? I shall have them all.'],['g','Own at least one London street and finish the match in first place.']],
-   win:[['g','Top of the table in London! Paris is waiting with something tall.']],lose:[['g','Keep your cash healthy and pick your fights. One London street is enough.']]},
+   goal:'Own Southbank, Soho or Covent Garden and finish first',done:(me,won)=>won&&ownsAny(me.id,'red'),pre:(me)=>ownsAny(me.id,'red'),
+   intro:[['g','London. Two rivals, one table, and very polite trash talk.'],['r','Southbank? Soho? Covent Garden? I shall have them all.'],['g','Own Southbank, Soho or Covent Garden and finish the match in first place.']],
+   win:[['g','Top of the table in London! Paris is waiting with something tall.']],lose:[['g','Keep your cash healthy and pick your fights. One of those three is enough.']]},
   {id:'paris',g:'yellow',city:'Paris',flag:'🇫🇷',title:'A Tower in Paris',rival:['Sofia','Lucas'],rounds:20,coins:7000,
-   goal:'Build a tower on a Paris street',done:(me)=>GROUPS.yellow.some(i=>G.own[i].o===me.id&&G.own[i].h>=5),
-   intro:[['g','Paris has the most famous tower in the world. Let’s add yours.'],['r','The Champs-Élysées is not for beginners, chérie.'],['g','Build all the way to a tower (5 levels) on one Paris street.']],
-   win:[['g','Magnifique! Your tower lights up Paris. Tokyo, here we come.']],lose:[['g','Focus your money on one Paris street and build it up level by level.']]},
+   goal:'Build a tower on Passy, Invalides or Saint-Germain',done:(me)=>GROUPS.yellow.some(i=>G.own[i].o===me.id&&G.own[i].h>=5),
+   intro:[['g','Paris has the most famous tower in the world. Let’s add yours.'],['r','Saint-Germain is not for beginners, chérie.'],['g','Build all the way to a tower (5 levels) on Passy, Invalides or Saint-Germain.']],
+   win:[['g','Magnifique! Your tower lights up Paris. Tokyo, here we come.']],lose:[['g','Focus your money on one of those streets and build it up level by level.']]},
   {id:'tokyo',g:'green',city:'Tokyo',flag:'🇯🇵',title:'Tokyo Lights',rival:['Yuki','Ravi'],rounds:20,coins:8000,
-   goal:'Own all three Tokyo streets',done:(me)=>ownsAllOf(me.id,'green'),
-   intro:[['g','Omotesando, Shibuya, Ginza. Neon, crowds and the busiest crossing on Earth.'],['r','In Tokyo we plan ten moves ahead. Do you?'],['g','Own all three Tokyo streets. Trades count!']],
-   win:[['g','Tokyo is glowing in your colours. One city left: New York.']],lose:[['g','Tokyo streets go fast. Buy them on sight and trade for the last one.']]},
+   goal:'Own Hiroo, Aoyama and Roppongi',done:(me)=>ownsAllOf(me.id,'green'),
+   intro:[['g','Tokyo! Neon, crowds and the busiest crossing on Earth. Hiroo, Aoyama and Roppongi are the prize.'],['r','In Tokyo we plan ten moves ahead. Do you?'],['g','Own Hiroo, Aoyama and Roppongi. Trades count!']],
+   win:[['g','Tokyo is glowing in your colours. One city left: New York.']],lose:[['g','Those three go fast. Buy them on sight and trade for the last one.']]},
   {id:'newyork',g:'navy',city:'New York',flag:'🇺🇸',title:'Top of the Skyline',rival:['Mei','Lucas'],rounds:24,coins:12000,
-   goal:'Own a New York street and win the match',done:(me,won)=>won&&ownsAny(me.id,'navy'),pre:(me)=>ownsAny(me.id,'navy'),
-   intro:[['g','New York. The final stop. Park Avenue and Fifth Avenue: the top of every skyline.'],['r','Everybody wants to make it here. Only one of us will.'],['g','Own a New York street and win. Do it, and the whole skyline is yours.']],
+   goal:'Own Tribeca or Billionaires’ Row and win',done:(me,won)=>won&&ownsAny(me.id,'navy'),pre:(me)=>ownsAny(me.id,'navy'),
+   intro:[['g','New York. The final stop. Tribeca and Billionaires’ Row: the top of every skyline.'],['r','Everybody wants to make it here. Only one of us will.'],['g','Own Tribeca or Billionaires’ Row and win. Do it, and the whole skyline is yours.']],
    win:[['g','You did it! From Nairobi to New York: you own the skyline. World Tour complete! 🏆']],lose:[['g','The final boss is tough. Keep cash for New York prices and win the table.']]}];
  const BY=Object.fromEntries(CH.map(c=>[c.id,c]));
 
@@ -86,7 +86,7 @@
 
  // ---------- chapter map ----------
  async function open(){const t=T();sfxSafe();
-  const cards=CH.map((c,k)=>{const un=unlocked(c.id),s=t.stars[c.id]||0;return`<button type="button" class="wt-card${un?'':' locked'}${t.cleared[c.id]?' done':''}" data-id="${c.id}" ${un?'':'disabled aria-disabled="true"'}>
+  const cards=CH.map((c,k)=>{const un=unlocked(c.id),s=t.stars[c.id]||0;return`<button type="button" class="wt-card${un?'':' locked'}${t.cleared[c.id]?' done':''}" data-id="${c.id}" style="${(()=>{try{const B=window.SkylineTourBoards&&SkylineTourBoards.board(c.id);return B?`--wa:${B.ac};--wb:${B.bg};--wp:linear-gradient(90deg,${Object.values(B.pal).join(',')})`:''}catch(e){return ''}})()}" ${un?'':'disabled aria-disabled="true"'}>
    <span class="wt-num">${k+1}</span><span class="wt-flag">${un?c.flag:'🔒'}</span><b>${esc2(c.city)}</b><small>${esc2(c.title)}</small><span class="wt-stars">${'★'.repeat(s)}${'☆'.repeat(3-s)}</span></button>`}).join('');
   const total=Object.values(t.stars).reduce((a,b)=>a+(+b||0),0);
   let pick=null;
@@ -123,7 +123,9 @@
  .wt-card{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px;border-radius:14px;border:1px solid #ffffff22;background:#ffffff0d;color:#fff;cursor:pointer}
  .wt-card .wt-num{position:absolute;left:8px;top:6px;font:800 11px system-ui;color:#c9b17a}.wt-card .wt-flag{font-size:26px}.wt-card b{font:800 14px system-ui}.wt-card small{font:600 11px system-ui;color:#b9c6d6}.wt-card .wt-stars{color:#f2c457;letter-spacing:2px}
  .wt-card.done{border-color:#f2c45788}.wt-card.locked{opacity:.45;cursor:default}
- @media(max-height:460px){.wt-line img{width:50px;height:50px}.wt-bub p{font-size:14px}.wt-grid{gap:6px}.wt-card{padding:6px 4px}.wt-card .wt-flag{font-size:22px}}`;
+ @media(max-height:460px){.wt-line img{width:50px;height:50px}.wt-bub p{font-size:14px}.wt-grid{gap:6px}.wt-card{padding:6px 4px}
+ .wt-card[style*="--wa"]{background:linear-gradient(180deg,color-mix(in srgb,var(--wb) 70%,transparent),#ffffff0a);border-color:color-mix(in srgb,var(--wa) 45%,transparent);overflow:hidden}
+ .wt-card[style*="--wa"]::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--wp)}.wt-card .wt-flag{font-size:22px}}`;
  document.head.appendChild(css);
 
  window.SkylineWorldTour=Object.freeze({CH,open,play,start,score,unlocked,progress:()=>JSON.parse(JSON.stringify(T()))});
