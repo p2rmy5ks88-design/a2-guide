@@ -15,17 +15,17 @@
  const rentIn=p=>p&&p.st?p.st.rent||0:0;
  const CH=[
   {id:'nairobi',g:'brown',city:'Nairobi',flag:'🇰🇪',title:'First Keys',rival:['Amara'],rounds:12,coins:2000,
-   goal:'Own Kariobangi and Umoja',done:(me)=>ownsAllOf(me.id,'brown'),
-   intro:[['g','Welcome to the World Tour! I’m Ada. We start where every great skyline starts: small, smart and in Nairobi.'],['r','Kariobangi is mine before lunch. Good luck, rookie!'],['g','This is Nairobi’s own board. Buy Kariobangi and Umoja: two streets, your first set.']],
-   win:[['g','Nairobi is yours! On to Lagos. Pack light, the city moves fast.']],lose:[['g','So close. Try again: grab Kariobangi and Umoja as soon as you land on them.']]},
+   goal:'Own Kariobangi, Umoja and Eastleigh',done:(me)=>ownsAllOf(me.id,'brown'),
+   intro:[['g','Welcome to the World Tour! I’m Ada. We start where every great skyline starts: small, smart and in Nairobi.'],['r','Kariobangi is mine before lunch. Good luck, rookie!'],['g','This is Nairobi’s own board. Buy Kariobangi, Umoja and Eastleigh: three streets, your first set.']],
+   win:[['g','Nairobi is yours! On to Lagos. Pack light, the city moves fast.']],lose:[['g','So close. Try again: grab Kariobangi, Umoja and Eastleigh as soon as you land on them.']]},
   {id:'lagos',g:'sky',city:'Lagos',flag:'🇳🇬',title:'Lagos Rush',rival:['Kofi'],rounds:14,coins:3000,
-   goal:'Own Oshodi, Ebute Metta and Yaba',done:(me)=>ownsAllOf(me.id,'sky'),
-   intro:[['g','Lagos! Oshodi, Ebute Metta and Yaba. Everyone wants them.'],['r','I trade fast and I trade hard. Want to make a deal?'],['g','Collect all three. A smart trade can finish the job.']],
+   goal:'Own Ebute Metta, Yaba and Surulere',done:(me)=>ownsAllOf(me.id,'sky'),
+   intro:[['g','Lagos! Ebute Metta, Yaba and Surulere. Everyone wants them.'],['r','I trade fast and I trade hard. Want to make a deal?'],['g','Collect all three. A smart trade can finish the job.']],
    win:[['g','Three for three! Lagos loves you. Next stop: Mumbai, where we build.']],lose:[['g','Kofi held on this time. Trade for the last one if you can’t land on it.']]},
   {id:'mumbai',g:'pink',city:'Mumbai',flag:'🇮🇳',title:'Build Mumbai',rival:['Ravi'],rounds:16,coins:4000,
-   goal:'Build 3 houses on Mahim, Matunga or Dadar',done:(me)=>sumHouses(me.id,'pink')>=3,
-   intro:[['g','In Mumbai the sea breeze is free, but the houses are not!'],['r','Dadar has the best food in the city. I’m building first.'],['g','Own any 2 streets and you can build. Put 3 houses on Mahim, Matunga or Dadar.']],
-   win:[['g','Look at that Mumbai skyline! Brazil is calling, and it pays rent.']],lose:[['g','Buy two streets early, then build on Mahim, Matunga or Dadar.']]},
+   goal:'Build 3 houses on Matunga, Dadar or Goregaon',done:(me)=>sumHouses(me.id,'pink')>=3,
+   intro:[['g','In Mumbai the sea breeze is free, but the houses are not!'],['r','Dadar has the best food in the city. I’m building first.'],['g','Own any 2 streets and you can build. Put 3 houses on Matunga, Dadar or Goregaon.']],
+   win:[['g','Look at that Mumbai skyline! Brazil is calling, and it pays rent.']],lose:[['g','Buy two streets early, then build on Matunga, Dadar or Goregaon.']]},
   {id:'brazil',g:'orange',city:'Rio & São Paulo',flag:'🇧🇷',title:'Carnival Cash',rival:['Diego'],rounds:16,coins:5000,
    goal:'Collect SC 400M in rent',done:(me)=>rentIn(me)>=400,
    intro:[['g','Carnival season! Crowds everywhere, and every visitor pays rent.'],['r','Bring your dancing shoes, amigo. And your wallet!'],['g','Collect SC 400M in rent from your rivals. Houses make rent grow fast.']],
@@ -128,5 +128,45 @@
  .wt-card[style*="--wa"]::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--wp)}.wt-card .wt-flag{font-size:22px}}`;
  document.head.appendChild(css);
 
- window.SkylineWorldTour=Object.freeze({CH,open,play,start,score,unlocked,progress:()=>JSON.parse(JSON.stringify(T()))});
+
+ // In-match goal card (owner request 12 Dec 2026): what this chapter asks for, live progress, the early-star round,
+ // and a notice when the goal is reached. Sits under the player cards on the left.
+ function prog(c,m){const own=g=>GROUPS[g].filter(i=>G.own[i].o===m.id).length,n=g=>GROUPS[g].length;
+  switch(c.id){
+   case 'mumbai':{const h=Math.min(3,sumHouses(m.id,'pink'));return{have:h,need:3,txt:h+' / 3 houses'}}
+   case 'brazil':{const r=Math.min(400,Math.round(rentIn(m)));return{have:r,need:400,txt:'SC '+r+'M / 400M rent'}}
+   case 'paris':{const l=Math.min(5,Math.max(0,...GROUPS.yellow.map(i=>G.own[i].o===m.id?G.own[i].h:0)));return{have:l,need:5,txt:'Level '+l+' / 5 (tower)'}}
+   case 'london':case 'newyork':{const k=ownsAny(m.id,c.g)?1:0;return{have:k,need:1,txt:k?'Street owned · now finish first':'0 / 1 owned',winNeeded:1}}
+   default:{const k=own(c.g);return{have:k,need:n(c.g),txt:k+' / '+n(c.g)+' owned'}}}}
+ const hit=new WeakMap();
+ function hudTick(){try{
+  let el=document.getElementById('wtGoal');const c=G&&G.set&&!G.online&&BY[G.set.tour],m=c&&me();
+  const ui=document.getElementById('ui');if(!c||!m||G.over||(ui&&ui.hidden)){if(el)el.hidden=true;return}
+  if(!el){el=document.createElement('button');el.type='button';el.id='wtGoal';el.onclick=()=>{try{toast(`${c.city} goal: ${c.goal}. Stars: goal, win the match, goal by round ${Math.ceil(c.rounds*2/3)}.`)}catch(e){}};document.body.appendChild(el)}
+  const P=prog(c,m),met=!!(c.pre||c.done)(m,false)||(!P.winNeeded&&P.have>=P.need),early=Math.ceil(c.rounds*2/3),late=!met&&G.round>early;
+  if(met&&!hit.get(G)){hit.set(G,1);el.classList.add('pop');setTimeout(()=>el.classList.remove('pop'),1600);try{toast(P.winNeeded?'Goal set up! Now finish first to clear '+c.city+'.':'★ Goal reached! '+c.city+' is cleared when the match ends.');sfx&&sfx('win')}catch(e){}}
+  const pct=Math.max(0,Math.min(100,P.have/P.need*100));
+  const html=`<span class="wg-top"><span class="wg-flag">${c.flag}</span><span class="wg-lbl">${met?(P.winNeeded?'NOW FINISH FIRST':'GOAL REACHED'):'CITY GOAL'}</span></span><b>${esc2(c.goal)}</b><span class="wg-bar"><i style="width:${met?100:pct}%"></i></span><small>${esc2(met&&!P.winNeeded?'✓ Done · win the match for ★★':P.txt)}${met?'':late?' · early ★ missed':' · ★ by round '+early}</small>`;
+  if(el.dataset.h!==html){el.innerHTML=html;el.dataset.h=html}
+  el.classList.toggle('met',met);el.setAttribute('aria-label',`City goal: ${c.goal}. ${P.txt}.`);
+  const ro=document.getElementById('roster'),ra=document.getElementById('radio'),rr=ro&&ro.getBoundingClientRect(),limit=(ra&&!ra.hidden&&ra.offsetParent?ra.getBoundingClientRect().top:(document.getElementById('round')||{getBoundingClientRect:()=>({top:innerHeight})}).getBoundingClientRect().top)-8;
+  el.style.top=Math.round((rr&&rr.height?rr.bottom:62)+8)+'px';el.hidden=false;
+  el.classList.toggle('slim',el.getBoundingClientRect().bottom>limit)}catch(e){}}
+ if(typeof renderRoster==='function'){const _r=renderRoster;renderRoster=function(){const x=_r.apply(this,arguments);hudTick();return x}}
+ setInterval(hudTick,1200);addEventListener('resize',hudTick);
+ {const st=document.createElement('style');st.textContent=`
+ #wtGoal{position:fixed;left:max(16px,env(safe-area-inset-left,0px));width:190px;z-index:30;display:grid;gap:3px;text-align:left;padding:8px 10px 9px;border-radius:16px;background:rgba(11,20,36,.9);border:1px solid rgba(242,196,87,.45);color:#f4f6fb;box-shadow:0 6px 18px rgba(0,0,0,.35);font:600 11px system-ui;cursor:pointer;transition:transform .25s,border-color .3s}
+ #wtGoal[hidden]{display:none}
+ #wtGoal .wg-top{display:flex;align-items:center;gap:6px}#wtGoal .wg-flag{font-size:13px;line-height:1}
+ #wtGoal .wg-lbl{font:800 9.5px system-ui;letter-spacing:.12em;color:#f2c457}
+ #wtGoal b{font:800 12.5px/1.2 system-ui;color:#fff;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+ #wtGoal .wg-bar{display:block;height:5px;border-radius:3px;background:rgba(255,255,255,.14);overflow:hidden;justify-items:start}
+ #wtGoal .wg-bar i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,#d9a845,#f4d28b);justify-self:start;transition:width .5s}
+ #wtGoal small{font:600 10.5px system-ui;color:#c9d3e2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ #wtGoal.met{border-color:#4fd58a}#wtGoal.met .wg-lbl{color:#6ee7a0}#wtGoal.met .wg-bar i{background:linear-gradient(90deg,#2fbf71,#7ff0b0)}
+ #wtGoal.pop{transform:scale(1.06)}
+ #wtGoal.slim{padding:6px 10px}#wtGoal.slim .wg-top,#wtGoal.slim .wg-bar{display:none}#wtGoal.slim b{-webkit-line-clamp:1;font-size:11.5px}
+ html.light #wtGoal{background:rgba(255,255,255,.95);color:#13284a;border-color:rgba(201,150,40,.55)}html.light #wtGoal b{color:#13284a}html.light #wtGoal small{color:#4c5d78}html.light #wtGoal .wg-bar{background:#e3e7ef}
+ @media (prefers-reduced-motion:reduce){#wtGoal,#wtGoal .wg-bar i{transition:none}#wtGoal.pop{transform:none}}`;document.head.appendChild(st)}
+ window.SkylineWorldTour=Object.freeze({CH,open,play,start,score,unlocked,prog,hud:hudTick,progress:()=>JSON.parse(JSON.stringify(T()))});
 })();
