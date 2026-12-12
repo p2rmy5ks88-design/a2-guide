@@ -1,0 +1,90 @@
+/* City Forge · Skyline look (12 Dec 2026, owner request: "too different from the main game").
+   Same rules, the classic board's look: system type (no serif), navy glass cards with avatars, Skyline cash (SC),
+   one compact materials bar, four bottom buttons (Build · Market · Goals · Roll), and a settings sheet. Loaded after city-forge.css. */
+:root{--sk-navy:#13284a;--sk-glass:#0f2238ee;--sk-line:#ffffff1f;--sk-gold:#f2c457;--sk-gold2:#e2a93a;--sk-ink:#f4f6fb;--sk-mute:#b7c3d6}
+body,button,select,input,#dialog,#dialog h2,#dialog.classic-menu h2,.brand b,.sheet h1,h1,h2,h3{font-family:'Outfit','Segoe UI',system-ui,-apple-system,sans-serif!important}
+#dialog h2,#dialog.classic-menu h2{font-weight:800!important;font-size:24px!important;letter-spacing:0;color:var(--sk-ink)!important}
+.section-label{font-size:10px!important;letter-spacing:.14em!important;color:var(--sk-gold)!important;font-weight:800}
+
+/* brand: a small mode badge, like the classic board's mode chip */
+.brand{gap:0!important}.brand span,.brand small{display:none!important}
+.brand b{display:inline-flex;align-items:center;gap:6px;font:800 13px/1 'Outfit',system-ui,sans-serif!important;letter-spacing:.08em;color:var(--sk-ink)!important;background:var(--sk-glass);border:1px solid var(--sk-line);padding:9px 12px;border-radius:999px;box-shadow:0 4px 14px #0006}
+.brand b::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--sk-gold)}
+.roundpill,.whoturn,.pulsechip{background:var(--sk-glass)!important;border:1px solid var(--sk-line)!important;color:var(--sk-ink)!important;border-radius:999px!important;font-weight:800!important;box-shadow:0 4px 14px #0006}
+.whoturn.mine{border-color:var(--sk-gold)!important}
+
+/* roster: classic board cards: avatar, name, money, points */
+#roster{width:190px!important;gap:6px!important}
+#roster .seat{display:grid!important;grid-template-columns:38px 1fr;grid-template-rows:auto auto auto;column-gap:8px;align-items:center;padding:5px 10px 5px 5px!important;border-radius:18px!important;background:var(--sk-glass)!important;border:1px solid var(--sk-line)!important;box-shadow:0 4px 14px #0006}
+#roster .seat .sav{grid-row:1/4;width:38px;height:38px;border-radius:50%;object-fit:cover;border:3px solid var(--seat);background:#fff}
+#roster .seat b{font-size:13px!important;color:var(--sk-ink)!important;display:flex;align-items:center;gap:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#roster .seat .aitag{font:800 9px system-ui;letter-spacing:.06em;padding:2px 5px;border-radius:6px;background:#ffffff1a;color:var(--sk-mute)}
+#roster .seat strong{font-size:15px!important;font-weight:800!important;color:var(--sk-ink)!important;line-height:1.1}
+#roster .seat small{display:block!important;font-size:10.5px!important;color:var(--sk-mute)!important;white-space:nowrap}
+#roster .seat.active{box-shadow:0 0 0 2px var(--sk-gold),0 6px 16px #0007!important;border-color:transparent!important;transform:translateX(6px)}
+#roster .seat .now{background:var(--sk-gold)!important;color:#1a1406!important;border-radius:999px!important;left:46px!important}
+#roster .seat .dot,#roster .seat .badge{display:none}
+
+/* money pill */
+.coinpill{background:var(--sk-glass)!important;border:1px solid var(--sk-gold)!important;border-radius:16px!important;box-shadow:0 4px 14px #0006}
+
+/* bottom: one materials bar (left) and four buttons (right) */
+.dock{background:transparent!important;border:none!important;box-shadow:none!important}
+.dock .playerbar{background:var(--sk-glass)!important;border:1px solid var(--sk-line)!important;border-radius:16px!important;box-shadow:0 4px 14px #0006}
+.resources{display:grid!important;grid-template-columns:repeat(4,auto);gap:4px 10px!important}
+.resource{display:flex!important;align-items:center;gap:4px;padding:0!important;background:none!important;border:none!important;min-width:0}
+.resource i{font-style:normal;width:20px;height:20px;border-radius:6px;display:grid;place-items:center;font-size:12px;background:#ffffff14;color:var(--sk-gold)}
+.resource b{font-size:14px;font-weight:800;color:var(--sk-ink)}.resource span{display:none!important}
+#actionsLeft{font-size:11px!important;color:var(--sk-mute)!important;margin-top:4px}
+.commandbar{gap:8px!important;background:none!important;border:none!important;box-shadow:none!important}
+.commandbar #supply,.commandbar #trade,.commandbar #contracts,.commandbar #civic{display:none!important}
+.commandbar button{min-height:48px!important;border-radius:999px!important;padding:0 16px!important;font-weight:800!important;font-size:14px!important;background:var(--sk-glass)!important;color:var(--sk-ink)!important;border:1px solid var(--sk-line)!important;box-shadow:0 4px 14px #0006}
+.commandbar #build{border-color:var(--sk-gold)!important;color:var(--sk-gold)!important}
+.commandbar #goals{position:relative}
+.commandbar #goals[data-n]:not([data-n=""])::after{content:attr(data-n);position:absolute;top:-6px;right:-4px;min-width:18px;height:18px;border-radius:9px;background:#e8463c;color:#fff;font:800 11px/18px system-ui;text-align:center;padding:0 4px}
+.commandbar .primary,#mainAction{background:linear-gradient(180deg,#ffd76a,var(--sk-gold2))!important;color:#2a1a02!important;border:none!important;font-size:16px!important;padding:0 22px!important;box-shadow:0 4px 0 #a8741f,0 8px 18px #0007!important;letter-spacing:.02em}
+.commandbar button:disabled{opacity:.45}
+#assistBtn{border-color:#7fd3ff!important;color:#bfe9ff!important}
+
+/* dialogs: navy glass sheets like the classic board's menus */
+#dialog{background:linear-gradient(160deg,#16305a,#0c1d36)!important;color:var(--sk-ink)!important;border:1px solid #ffffff26!important;border-radius:22px!important;box-shadow:0 24px 60px #000a}
+#dialog p,#dialog small{color:var(--sk-mute)}
+#dialogFooter button{border-radius:999px!important;font-weight:800}
+#dialogFooter button.primary{background:linear-gradient(180deg,#ffd76a,var(--sk-gold2))!important;color:#2a1a02!important;border:none!important}
+.choose2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.choose2 .choice{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:14px 16px;border-radius:16px;background:#ffffff0d;border:1px solid #ffffff26;min-height:84px}
+.choose2 .choice b{font-size:17px;font-weight:800;color:var(--sk-ink)}.choose2 .choice small{font-size:12px;color:var(--sk-mute)}
+.choose2 .choice:not(:disabled):hover,.choose2 .choice:focus-visible{border-color:var(--sk-gold)}
+.srows{display:grid;gap:2px;margin:6px 0 10px}
+.srow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #ffffff14}
+.srow span b{display:block;font-size:14px}.srow span small{font-size:11.5px}
+.sseg{display:flex;flex:none;border-radius:999px;background:#ffffff12;padding:3px;gap:2px}
+.sseg button{min-height:34px!important;border:none!important;background:none!important;border-radius:999px!important;padding:0 12px!important;font-size:12.5px!important;font-weight:800!important;color:var(--sk-mute)!important}
+.sseg button.on{background:var(--sk-gold)!important;color:#1a1406!important}
+.slinks{display:flex;flex-wrap:wrap;gap:8px}.slinks button{border-radius:999px!important;padding:0 14px!important;font-weight:700}
+#dialog.settings{max-width:620px}
+
+/* setup: tap chips */
+.vh{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;opacity:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.chips .chip{white-space:pre-line;line-height:1.15;min-height:44px;padding:6px 12px;border-radius:12px;background:#ffffff0d;border:1px solid #ffffff2a;font-weight:800;font-size:13px;text-align:left}
+.chips .chip.on{border:2px solid var(--sk-gold);background:#f2c45722}
+.sheet.setup{background:linear-gradient(160deg,#16305a,#0c1d36)!important;border:1px solid #ffffff26!important;border-radius:22px!important}
+.sheet.setup h1{font:800 30px/1.05 'Outfit',system-ui,sans-serif!important;letter-spacing:.02em;color:var(--sk-ink)}
+.setupgrid label{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--sk-mute)}
+.sheet.setup #start{background:linear-gradient(180deg,#ffd76a,var(--sk-gold2))!important;color:#2a1a02!important;border:none!important;border-radius:999px!important;font-weight:800}
+
+/* Daylight */
+html.light{--sk-glass:#ffffffee;--sk-line:#13284a22;--sk-ink:#13284a;--sk-mute:#4c5d78}
+html.light #dialog,html.light .sheet.setup{background:#fbfcfe!important;color:#13284a!important;border-color:#13284a1f!important}
+html.light #roster .seat .sav{background:#fff}
+html.light .resource i,html.light .sseg,html.light .choose2 .choice,html.light .chips .chip{background:#13284a0d}
+html.light .commandbar button{color:#13284a!important}
+@media(max-height:470px){#roster{width:168px!important}#roster .seat{grid-template-columns:32px 1fr}#roster .seat .sav{width:32px;height:32px}#roster .seat small{display:none!important}
+ .commandbar button{min-height:44px!important;padding:0 12px!important;font-size:13px!important}#mainAction{font-size:15px!important}}
+@media(max-width:600px){.choose2{grid-template-columns:1fr}}
+/* Practice: your cash is already on your roster card, so the separate cash pill is hidden and the roster moves up. */
+body:not(.forge-funded) .coinpill{display:none!important}
+body:not(.forge-funded) #roster{top:calc(var(--safe-t,0px) + 64px)!important}
+@media(max-height:470px){body:not(.forge-funded) #roster{top:calc(var(--safe-t,0px) + 56px)!important}#roster .seat{padding:3px 8px 3px 3px!important}
+ .srow{padding:5px 0}.srow span small{display:none}#dialog.settings h2{font-size:20px!important}.slinks button{min-height:38px}}
