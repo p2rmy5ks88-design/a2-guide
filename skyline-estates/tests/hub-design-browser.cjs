@@ -40,6 +40,12 @@ const TYPES={'.html':'text/html','.js':'text/javascript','.css':'text/css','.png
 
  await p.evaluate(()=>document.documentElement.classList.add('light'));await open('tokens');
  check('Daylight still marks the hub',(await geo()).hub==='collection');
+ await p.waitForTimeout(900);
+ const fills=await p.evaluate(()=>[...document.querySelectorAll('#title .xpbar i,#title .hub-xpbar i')].filter(i=>i.offsetParent).map(i=>Math.abs(i.getBoundingClientRect().left-i.parentElement.getBoundingClientRect().left)));
+ check('the level bar shows on Collection and its fill starts at the left edge',fills.length>0&&fills.every(d=>d<1.5));
+ await open('season');await p.waitForTimeout(300);
+ const f2=await p.evaluate(()=>[...document.querySelectorAll('#title .xpbar i,#title .hub-xpbar i')].filter(i=>i.offsetParent).map(i=>Math.abs(i.getBoundingClientRect().left-i.parentElement.getBoundingClientRect().left)));
+ check('on Progress the level bar fill starts at the left edge',f2.length>0&&f2.every(d=>d<1.5));
  check('no page errors',errors.length===0);
  console.log(`hub-design-browser: ${passed} checks passed`);
 })().catch(e=>{console.error(e);process.exitCode=1}).finally(async()=>{await browser?.close();server?.close()});
