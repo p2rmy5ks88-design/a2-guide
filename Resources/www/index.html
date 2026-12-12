@@ -212,6 +212,26 @@ a{color:var(--accent)}
       <span class="hero-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></span>
       <div class="hero-text"><span class="eyebrow">Game modes</span><h2>Starting builds by mode</h2><p class="lede">Proven starting points, not the only way to play. What counts in each mode, the full 13-rune preset, gear, heroes and skills. Chapter and Sky Tower modes let you switch between Dragoon, Oracle and Griffin. <span class="tag t-src">Sourced</span> = a guide states it. <span class="tag t-inf">Inferred</span> = follows from sourced facts.</p></div>
     </header>
+    <details class="fold farm" id="farmCard" open>
+      <summary><div><h3>Best chapters to farm</h3><div class="sub">Runes, gear, scrolls and gold · 5 Energy per run</div></div><span class="cyc">Farming</span></summary>
+      <div class="body">
+        <div class="farm-grid">
+          <div class="farm-tile top"><span class="farm-k">Runes + gear</span><b>Hard Mode Ch. 5</b><span>Up to 5 items per run (usually 2 gear + 3 runes) in under 3 minutes. The best overall farm.</span></div>
+          <div class="farm-tile"><span class="farm-k">Gear drops</span><b>Ch. 20 · 30 · 40 · 47</b><span>Timed chapters: about 1.9 gear per run. Slower, but good semi-AFK on 2× speed.</span></div>
+          <div class="farm-tile"><span class="farm-k">Gold + EXP + gear</span><b>Ch. 19</b><span>Single-room "bridge" chapter: 3–4 minutes on 2×, little movement. The early-to-mid sweet spot.</span></div>
+          <div class="farm-tile"><span class="farm-k">Gold + EXP (strong accounts)</span><b>Ch. 31 · 36</b><span>High-tier bridge chapters. Ch. 36 has 7 bosses and clears in under 4 minutes on 2×.</span></div>
+          <div class="farm-tile"><span class="farm-k">Semi-AFK</span><b>Breeze Prairie · Molten Grotto</b><span>Short 6-minute timed stages (Ch. 4 and Ch. 7).</span></div>
+        </div>
+        <span class="label">Scrolls and runes outside chapters</span>
+        <dl class="kv">
+          <dt>Gear Scrolls</dt><dd>The main upgrade wall in chapters 1–15. Best sources: Sky Tower floor rewards, the Gold Cave (gold, gems and scrolls) and replaying easy chapters.</dd>
+          <dt>Runes</dt><dd>Besides H5 drops, dig in Rune Ruins with Shovels. Shovels come from Sky Tower rewards and the guild (Monster Invasion) shop.</dd>
+          <dt>Gold</dt><dd>The real bottleneck from chapter 20 on: high-level upgrades cost up to 900,000 Gold per level. Run the Gold Cave and use every Quick Hunt daily.</dd>
+          <dt>Until 8 Jan</dt><dd>Anniversary week 2 (from 26 Dec): Calamity Rift can appear in Campaign, Hard and Quick Hunt, so farming those weeks pays extra.</dd>
+        </dl>
+        <p class="src" style="margin:0">Sources: <span data-src="mtfarm"></span>, <span data-src="mtlvl"></span>, <span data-src="thfarm"></span>. Guides don't say whether higher hard chapters drop better grades; if H5 drops are too low-grade for your account, compare a few runs on your highest comfortable hard chapter.</p>
+      </div>
+    </details>
     <div id="modeList" style="display:grid;gap:10px"></div>
   </section>
 
@@ -717,6 +737,12 @@ button.code b{font-size:.9rem;overflow-wrap:anywhere}
 .mixwhy{margin:0;padding-left:0;list-style:none;display:grid;gap:8px;font-size:.88rem}
 ol.mixwhy{padding-left:20px;list-style:decimal}
 .mixwhy .setdot{margin-right:6px}
+
+.farm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.farm-tile{display:grid;gap:3px;align-content:start;padding:12px;border-radius:14px;background:var(--raised);border:1px solid var(--hair)}
+.farm-tile.top{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,var(--raised))}
+.farm-tile b{font-size:1rem}.farm-tile span:last-child{font-size:.82rem;color:color-mix(in srgb,var(--fg) 72%,transparent);line-height:1.45}
+.farm-k{font:700 .62rem var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
 </style>
 <script>
 /* =================== DATA (edit here when the meta shifts) =================== */
@@ -775,6 +801,9 @@ const SOURCES = {
   plyr:["Player loadout from in-game screenshots (Dec 2026)",""],
   mtpd:["mTurboGamer — Magic Plant Defense Best Build (Nov 2026)","https://mturbogamer.com/2026/11/archero-2-magic-plant-defense-best-build/"],
   ytmix:["YouTube — The Best Hybrid Build for PvP & PvE (Dec 2026)","https://youtube.com/watch?v=mpBCIOn2ZXU"],
+  mtfarm:["mTurboGamer — Equipment Upgrade & Farming Guide (Oct 2026)","https://mturbogamer.com/2026/10/archero-2-equipment-upgrade-farming-guide/"],
+  mtlvl:["mTurboGamer — Fast Leveling Guide (Oct 2026)","https://mturbogamer.com/2026/10/archero-2-level-up-fast/"],
+  thfarm:["Theria Games — Efficient Farming Guide","https://theriagames.com/?p=96118"],
   ingame:["In-game rules (Airship Trade ⓘ pages and trade log, 20 Oct 2026)",""]
 };
 
@@ -1023,6 +1052,7 @@ const CHECKED = {
   "runes":"2026-12-08","mode:plant":"2026-12-11","event:2nd Anniversary: Two Years Together":"2026-12-08","event:Island Treasure (Dice)":"2026-12-08","event:Rumble Ladder":"2026-12-08","event:All-Star Cup":"2026-12-08","heroes":"2026-11-09","event:Halloween: Ghostly Path":"2026-11-09","event:Airship Trade":"2026-10-20","chapters":"2026-10-17"
 };
 const CHANGELOG = [
+  ["2026-12-12","Modes",["Best chapters to farm: Hard 5 for runes and gear, timed and bridge chapters, plus where scrolls, shovels and gold come from"]],
   ["2026-12-12","Mixed Build details",["Confirmed from the full video: Griffin Amulet for PvP, why each piece is used, the Wukong skin requirement and the fastest way to build it"]],
   ["2026-12-12","Gear sets",["Mixed Build (Dragoon + Oracle hybrid) for PvE and PvP, with and without Wukong","Dragoon + Oracle/Griffin mix in the build checker updated to match"]],
   ["2026-12-11","Plant Defense 201+",["New 201+ stage band for top-tier players; guides only publish data up to 200"]],
