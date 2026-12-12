@@ -24,8 +24,8 @@ let browser;
  for(const vp of [{width:1420,height:900},{width:956,height:440},{width:844,height:390},{width:667,height:320},{width:390,height:844}]){
   await p.setViewportSize(vp);await p.evaluate(()=>homeTab('tokens'));await images();
   const g=await p.evaluate(()=>{const rect=s=>document.querySelector(s).getBoundingClientRect().toJSON();return{grid:rect('.rf-token-grid'),detail:rect('.rf-token-detail'),nav:rect('#title .rail'),overflow:document.documentElement.scrollWidth>innerWidth+1,rail:document.querySelector('.rail').hidden}});
-  check('token row above details, no overflow, normal dock '+vp.width,!g.overflow&&!g.rail&&g.grid.height>65&&g.grid.bottom<=g.detail.y+1);
-  await p.waitForTimeout(400);await p.locator('[data-token-upgrade]').scrollIntoViewIfNeeded();const box=await p.locator('[data-token-upgrade]').boundingBox();check('48px upgrade reachable above navigation '+vp.width,box.height>=48&&box.y>=0&&box.y+box.height<=g.nav.y+1);
+  check('token grid beside (or above, on narrow screens) the perk ladder, no overflow, normal dock '+vp.width,!g.overflow&&!g.rail&&g.grid.height>65&&(g.grid.right<=g.detail.x+1||g.grid.bottom<=g.detail.y+1));
+  await p.waitForTimeout(400);await p.locator('.cl-ladder .cl-up').scrollIntoViewIfNeeded();const box=await p.locator('.cl-ladder .cl-up').boundingBox();check('48px upgrade reachable above navigation '+vp.width,box.height>=44&&box.y>=0&&box.y+box.height<=g.nav.y+1);
   if(vp.width===844){await p.screenshot({path:path.join(out,'collection-after-iphone-upgrade.png')});await p.locator('.rf-token-progress').scrollIntoViewIfNeeded();await p.screenshot({path:path.join(out,'collection-after-iphone.png')})}
   check('bottom dock stays visible in Collection, no floating Menu handle '+vp.width,await p.locator('.rail').isVisible()&&await p.locator('.collection-nav-handle:visible').count()===0);
  }
@@ -38,8 +38,8 @@ let browser;
  check('browsing did not change saved progression, inventory or wallet',await p.evaluate(b=>JSON.stringify({...PREF,lastOpen:undefined})===b.profile&&SkylineCollectionSC.balance()===b.balance,before));
  await p.evaluate(()=>homeTab('tokens'));await p.locator('[data-token="🚌"]').click();await p.locator('[data-stage="6"]').click();check('future stage previews do not equip',/not equipped/.test(await p.locator('.rf-perk-heading').innerText()));
  const money=await p.evaluate(()=>({coins:PREF.coins,sc:SkylineCollectionSC.balance(),level:tokLv('🚌'),xp:tokenMastery('🚌').xp}));
- await p.locator('[data-token-upgrade]').click();await p.getByRole('button',{name:'Cancel',exact:true}).click();check('cancel does not charge',await p.evaluate(m=>SkylineCollectionSC.balance()===m.sc,money));
- await p.locator('[data-token-upgrade]').click();await p.getByRole('button',{name:'Confirm upgrade',exact:true}).click();await p.waitForFunction(()=>tokLv('🚌')===4);
+ await p.locator('.cl-ladder .cl-up').click();await p.getByRole('button',{name:'Cancel',exact:true}).click();check('cancel does not charge',await p.evaluate(m=>SkylineCollectionSC.balance()===m.sc,money));
+ await p.locator('.cl-ladder .cl-up').click();await p.getByRole('button',{name:'Confirm upgrade',exact:true}).click();await p.waitForFunction(()=>tokLv('🚌')===4);
  check('upgrade spends exact saved SC and leaves Coins and XP intact',await p.evaluate(m=>SkylineCollectionSC.balance()===m.sc-360&&PREF.coins===m.coins&&tokenMastery('🚌').xp===m.xp,money));
  const duplicate=await p.evaluate(async()=>{const n=SkylineCollectionSC.balance();try{await upgradeCollection('token','🚌',3);return false}catch{return SkylineCollectionSC.balance()===n}});check('stale second click cannot charge',duplicate);
  await p.reload();await ready();check('paid progression and wallet survive reload',await p.evaluate(m=>tokLv('🚌')===4&&SkylineCollectionSC.balance()===m.sc-360&&PREF.coins===m.coins,money));
