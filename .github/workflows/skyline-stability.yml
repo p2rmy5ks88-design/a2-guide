@@ -83,6 +83,7 @@ jobs:
           t 'node skyline-estates/tests/world-tour-browser.cjs'
           t 'node skyline-estates/tests/classic-fx-browser.cjs'
           t 'node skyline-estates/tests/hub-design-browser.cjs'
+          t 'node skyline-estates/tests/tour-boards-browser.cjs'
           t 'node skyline-estates/tests/boards-7-10-browser.cjs'
           t 'node skyline-estates/tests/testflight-hotfix-browser.cjs'
           t 'node skyline-estates/tests/portfolio-integrated-browser.cjs'

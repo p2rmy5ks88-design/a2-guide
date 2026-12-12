@@ -33,7 +33,7 @@ const TYPES={'.html':'text/html','.js':'text/javascript','.css':'text/css','.png
  await p.locator('.ov:not(.bye)').last().getByRole('button',{name:'Next',exact:true}).click();
  check('rival line uses the rival’s name',(await p.locator('.ov:not(.bye) .wt-scene .wt-bub em').innerText())==='Amara');
  await p.locator('.ov:not(.bye)').last().getByRole('button',{name:'Skip',exact:true}).click();
- check('last intro line shows the goal and Start match',(await p.locator('.ov:not(.bye) .wt-goal').innerText()).includes('Own both Nairobi streets')&&(await p.locator('.ov:not(.bye)').last().getByRole('button',{name:'Start match'}).count())===1);
+ check('last intro line shows the goal and Start match',(await p.locator('.ov:not(.bye) .wt-goal').innerText()).includes('Own Kariobangi and Umoja')&&(await p.locator('.ov:not(.bye)').last().getByRole('button',{name:'Start match'}).count())===1);
  await p.locator('.ov:not(.bye)').last().getByRole('button',{name:'Start match'}).click();await p.waitForFunction(()=>G&&G.set&&G.set.tour==='nairobi');
  const set=await p.evaluate(()=>({t:G.set.tour,mode:G.set.mode,r:G.set.rounds,ffa:G.set.ffa,ffa2:G.set.ffa2,names:G.players.map(x=>x.name),ai:G.players.map(x=>x.ai),cash:G.cash0}));
  check('chapter match: Round limit, 2-street building rule, rival Amara',set.mode==='timed'&&set.r===12&&set.ffa&&set.ffa2&&set.names[1]==='Amara'&&set.ai.join()==='false,true'&&set.cash===1500);
