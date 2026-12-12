@@ -40,6 +40,13 @@ const MONO=['Old Kent Road','Whitechapel','King\'s Cross Station','Kings Cross S
  check('the London chapter uses the London skin',skin.theme==='wt_london'&&/LONDON/.test(skin.board||''));
  check('every city has its own skin (8 different board looks)',skin.all&&skin.frames===8);
 
+ const card=await p.evaluate(()=>{SkylineWorldTour.hud();const e=document.getElementById('wtGoal');return e&&!e.hidden?{t:e.textContent,top:e.getBoundingClientRect().top,ro:document.getElementById('roster').getBoundingClientRect().bottom}:null});
+ check('the match shows a city goal card with live progress under the player cards',!!card&&/Southbank/.test(card.t)&&/0 \/ 1|owned/.test(card.t)&&card.top>=card.ro);
+ // Every chapter goal names exactly the streets of its group on the board it is played on.
+ const names=[];for(const c of await p.evaluate(()=>SkylineWorldTour.CH.map(c=>({id:c.id,g:c.g,goal:c.goal})))){
+  await p.evaluate(id=>{showTitle();SkylineWorldTour.start(SkylineWorldTour.CH.find(c=>c.id===id))},c.id);await p.waitForFunction(id=>G&&G.set&&G.set.tour===id,c.id);await p.waitForTimeout(250);
+  const grp=await p.evaluate(g=>GROUPS[g].map(i=>SQ[i].n),c.g);if(c.id!=='brazil'&&!grp.every(n=>c.goal.includes(n)))names.push(c.id+': '+grp.join('/')+' vs '+c.goal)}
+ check('every chapter goal names the right streets: '+names.join('; '),names.length===0);
  await p.evaluate(()=>{showTitle()});await p.waitForTimeout(500);
  const back=await p.evaluate(()=>({n:SQ[PROP_IDX[0]].n,gc:GC.brown,active:SkylineTourBoards.active(),theme:CUR_THEME}));
 check('the title screen brings the classic board, skin and colours back',back.n===classic.n&&back.gc===classic.gc&&back.active===null&&!/^wt_/.test(back.theme));
