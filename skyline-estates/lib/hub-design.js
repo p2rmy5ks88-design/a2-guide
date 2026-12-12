@@ -33,7 +33,7 @@
  #title[data-hub] #rprof .ri b small{display:inline;white-space:nowrap;font-weight:600;opacity:.8}
  #title[data-hub] #rprof .xprow{position:static!important;display:flex!important;align-items:center!important;gap:6px;margin:0!important;width:150px!important;height:auto!important}
  #title[data-hub] #rprof .xprow .xpbar{flex:1;height:5px}
- #title[data-hub] #rprof .hub-xpbar{flex:1;display:block;height:5px;border-radius:3px;background:rgba(255,255,255,.14);overflow:hidden}#title[data-hub] #rprof .hub-xpbar i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,#ffe39a,${G2})}
+ #title[data-hub] #rprof .hub-xpbar{flex:0 0 92px;display:block;height:5px;border-radius:3px;background:rgba(255,255,255,.14);overflow:hidden}#title[data-hub] #rprof .hub-xpbar i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,#ffe39a,${G2})}
  html.light #title[data-hub] #rprof .hub-xpbar{background:#e3e7ef}
  #title[data-hub] #rprof .xpnext{font:700 10px/1 system-ui;opacity:.85}
 
@@ -98,11 +98,15 @@
  html.light #title[data-hub=collection] .rf-filters{--hub-bg:#f4f6fa}
  html.light #title[data-hub=collection] .rf-filters>button{background:#fff!important;border-color:#dfe4ec!important;color:#2a3546!important}
  html.light #title[data-hub=progress] #track{--hub-bg:#f4f6fa}
+ /* Progress fills always start at the left edge. An ancestor sets justify-items:center, and newer WebKit/Chromium honour
+    justify-self in block layout, which centred the fill inside its track (owner screenshot, Dec 2026). */
+ .xpbar,.hub-xpbar,.bar,[role=progressbar],.rf-xp-track{justify-items:start!important;text-align:left}
+ .xpbar>*,.hub-xpbar>*,.bar>*,[role=progressbar]>*,.rf-xp-track>*{justify-self:start!important;margin-left:0!important;margin-right:auto!important}
  @media (max-height:420px){#title[data-hub] #pane{gap:6px}}
  @media (max-height:430px){#title[data-hub] #pane{gap:4px}#title[data-hub=progress] #track .scell .iart{width:28px!important;height:28px!important}#title[data-hub][data-hub] .home #pane>.subtabs,#title[data-hub][data-hub] #pane>.subtabs{margin:0!important;padding-top:2px!important;padding-bottom:2px!important;min-height:0!important;height:auto!important}#title[data-hub][data-hub] #pane>.subtabs>*{height:30px!important;min-height:30px!important}}`;
  document.head.append(css);
  // XP percentage for the header bar where the hub header has no bar of its own.
- function xp(){try{const s=document.querySelector('#title[data-hub] #rprof .xpnext');if(!s)return;const row=s.parentElement;if(row.querySelector('.xpbar:not(.hub-xpbar)'))return;const m=s.textContent.match(/(\d+)%/);if(!m)return;
+ function xp(){try{const s=document.querySelector('#title[data-hub] #rprof .xpnext');if(!s)return;const row=s.parentElement;const own=row.querySelector('.xpbar:not(.hub-xpbar)');if(own&&own.offsetParent){row.querySelector('.hub-xpbar')?.remove();return}const m=s.textContent.match(/(\d+)%/);if(!m)return;
   let bar=row.querySelector('.hub-xpbar');if(!bar){bar=document.createElement('span');bar.className='hub-xpbar';bar.setAttribute('aria-hidden','true');bar.innerHTML='<i></i>';row.prepend(bar)}bar.firstChild.style.width=m[1]+'%'}catch(e){}}
  setInterval(xp,800);
  window.SkylineHubDesign=Object.freeze({hubOf,mark,summary});
