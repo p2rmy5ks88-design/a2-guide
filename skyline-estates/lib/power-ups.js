@@ -71,7 +71,7 @@
  setInterval(paintBtn,1000);
 
  const css=document.createElement('style');css.textContent=`
- #puBtn{position:fixed;z-index:31;right:calc(max(16px,env(safe-area-inset-right,0px)) + 76px);top:calc(env(safe-area-inset-top,0px) + 12px);display:flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;background:rgba(11,20,36,.92);border:1.5px solid rgba(255,255,255,.2);color:#f4f6fb;font:700 13px system-ui;box-shadow:0 6px 16px rgba(0,0,0,.35)}
+ #puBtn{position:fixed;z-index:31;right:calc(max(16px,env(safe-area-inset-right,0px)) + 168px);bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 14px);display:flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;background:rgba(11,20,36,.92);border:1.5px solid rgba(255,255,255,.2);color:#f4f6fb;font:700 13px system-ui;box-shadow:0 6px 16px rgba(0,0,0,.35)}
  #puBtn[hidden]{display:none}#puBtn span{font-size:18px}
  #puBtn.ready{border-color:#f2c457;box-shadow:0 0 0 2px rgba(242,196,87,.35),0 6px 16px rgba(0,0,0,.35)}
  .pu-flash{position:fixed;inset:0;z-index:40;pointer-events:none;animation:puf .9s ease-out forwards}
