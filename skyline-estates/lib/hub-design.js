@@ -102,6 +102,10 @@
     justify-self in block layout, which centred the fill inside its track (owner screenshot, Dec 2026). */
  .xpbar,.hub-xpbar,.bar,[role=progressbar],.rf-xp-track{justify-items:start!important;text-align:left}
  .xpbar>*,.hub-xpbar>*,.bar>*,[role=progressbar]>*,.rf-xp-track>*{justify-self:start!important;margin-left:0!important;margin-right:auto!important}
+ /* Trophy count on Home (owner request, 13 Dec 2026): compact "🏆 1,037"; the league name shows on the other tabs. */
+ #title .home.hd-on #rprof #tbLeague{display:inline-flex!important;align-items:center;gap:6px}
+ #title .home.hd-on #tbLeague .lg-n{display:none}
+ #tbLeague svg{color:#f2c457}
  @media (max-height:420px){#title[data-hub] #pane{gap:6px}}
  @media (max-height:430px){#title[data-hub] #pane{gap:4px}#title[data-hub=progress] #track .scell .iart{width:28px!important;height:28px!important}#title[data-hub][data-hub] .home #pane>.subtabs,#title[data-hub][data-hub] #pane>.subtabs{margin:0!important;padding-top:2px!important;padding-bottom:2px!important;min-height:0!important;height:auto!important}#title[data-hub][data-hub] #pane>.subtabs>*{height:30px!important;min-height:30px!important}}`;
  document.head.append(css);
@@ -109,5 +113,7 @@
  function xp(){try{const s=document.querySelector('#title[data-hub] #rprof .xpnext');if(!s)return;const row=s.parentElement;const own=row.querySelector('.xpbar:not(.hub-xpbar)');if(own&&own.offsetParent){row.querySelector('.hub-xpbar')?.remove();return}const m=s.textContent.match(/(\d+)%/);if(!m)return;
   let bar=row.querySelector('.hub-xpbar');if(!bar){bar=document.createElement('span');bar.className='hub-xpbar';bar.setAttribute('aria-hidden','true');bar.innerHTML='<i></i>';row.prepend(bar)}bar.firstChild.style.width=m[1]+'%'}catch(e){}}
  setInterval(xp,800);
+function trophyPill(){try{const b=document.querySelector('#tbLeague b');if(!b||b.querySelector('.lg-n'))return;const m=b.textContent.match(/^(.*?)\s*·\s*(\d+)$/);if(m)b.innerHTML=`<span class="lg-n">${m[1]} · </span>${(+m[2]).toLocaleString('en-US')}`}catch(e){}}
+setInterval(trophyPill,700);
  window.SkylineHubDesign=Object.freeze({hubOf,mark,summary});
 })();
