@@ -100,7 +100,8 @@ function rulesFor(tab){const lc=LCON();switch(tab){
     ['Cards and Lockup','Lucky Break and City Hall draw cards. Police Check sends you to the Lockup: pay bail or roll doubles to get out.'],
     ['Online rooms','Create a game and share the short room code, or tap Invite friends. Friends join from the app or the web link.'],
     ['Board and building','The host picks the board, Classic or City Ventures (each colour spread over different sides, with charged streets), and the building rule: Colour sets, or Free-for-all (build on any street once you own any 2 streets).'],
-    ['Stickers','Tap 💬 (top right) to send a sticker: a short preset message that pops up over your token. There is no typing, and you can mute everyone else’s stickers.']]];
+    ['Stickers','Tap 💬 (top right) to send a sticker: a short preset message that pops up over your token. There is no typing, and you can mute everyone else’s stickers.'],
+    ['Power-ups (trial house rule)','Off unless you turn it on under More house rules, and only in casual offline matches (never online, Ranked or the Weekend Cup). Drawing a Lucky Break or City Hall card can also give you one power-up, shown beside Roll: ⚡ Lightning Strike knocks one level off a rival’s building (they get half the build cost back), 🔎 Inspector stops rent on a rival’s property this round and next, 🛡️ Shield blocks the next one aimed at you. Whoever is in first place can’t use attacks.']]];
   case 'tour':return['World Tour','A story across the eight cities of the world board',[
     ['The journey','Nairobi, Lagos, Mumbai, Rio & São Paulo, London, Paris, Tokyo and New York. Ada, your Skyline Estates guide, meets you in each city with a new rival.'],
     ['City goals','Every chapter has its own goal: own a city’s streets, build houses, collect rent, raise a tower or win the table. Reach the goal to clear the city and unlock the next.'],
