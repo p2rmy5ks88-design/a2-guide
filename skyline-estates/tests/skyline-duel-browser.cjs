@@ -17,7 +17,7 @@ const TYPES={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript
   await p.goto(origin+'/skyline-estates/index.html');await p.locator('#boot').waitFor({state:'detached',timeout:30000});
   await p.evaluate(()=>homeTab('play'));await p.locator('#hdModes').click();await p.locator('#qDuel').waitFor();
   assert.ok(await p.evaluate(()=>document.querySelector('#qDuel').closest('.hd-gm-list')&&document.querySelector('#qDuel .ic svg')));ok('Skyline Duel sits beside the other game modes, with its own paired-piece icon');
-  await p.locator('#qDuel').click();await p.waitForFunction(()=>{try{return G&&G.set.duel===1}catch(e){return false}});
+  await p.locator('#qDuel').click();await p.locator('#modals .ov button',{hasText:'Practice vs AI'}).click();ok('the Duel card offers an online match and Practice vs AI');await p.waitForFunction(()=>{try{return G&&G.set.duel===1}catch(e){return false}});
   const st=await p.evaluate(()=>({n:G.players.length,ai:G.players.map(x=>!!x.ai),rounds:G.set.rounds,champ:G.set.championship,mode:G.set.mode,
     dealt:[0,1].map(id=>G.own.filter((o,i)=>o.o===id&&SQ[i].t==='prop').map(i=>0).length),value:[0,1].map(id=>G.own.reduce((a,o,i)=>a+(o.o===id?SQ[i].p:0),0)),
     cash:G.players.map(x=>x.cash),first:G.first,late:G.lateBonus,active:skylineChampionshipActive()}));

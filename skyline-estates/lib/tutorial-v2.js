@@ -82,11 +82,14 @@ wrapEntry('qDuel','duel');wrapEntry('qRing','ring');
 /* ---------- 6. How to play: the rules hub ---------- */
 const fmtM=n=>{try{return loc(`{m${n}}`)}catch(e){return 'SC '+n+'M'}};
 function rulesFor(tab){const lc=LCON();switch(tab){
-  case 'duel':return['Skyline Duel','1 vs 1 · offline against the computer, ranked online when it is on',[
+  case 'duel':return['Skyline Duel','Online 1 vs 1 against real players · practice against the computer',[
+    ['Finding a match','Tap Skyline Duel, then Find an online match. You’re paired with a player near your skill; the search widens the longer you wait. Practice vs AI plays the same rules offline.'],
     ['The deal','Six streets are dealt at the start, three each, split so both sides are worth about the same. Both players start on the same cash.'],
     ['No trades','Trading is off. Streets come from the board, auctions and your own building.'],
     ['Length','15 rounds. The highest Championship Score wins; the Final Bell covers the last five rounds.'],
-    ['Ranked','Online ranked Duels use a skill rating and seasons. A turn has 25 seconds; if it runs out, the game plays it for you.']]];
+    ['Power-ups','Always on in a Duel. A Lucky Break or City Hall card can also give you one: ⚡ Lightning Strike drops a rival building one level (they get half the build cost back), 🔎 Inspector stops rent on a rival property this round and next, 🛡️ Shield blocks the next attack. Tap the power-up beside Roll on your turn. Whoever leads can’t attack. The server checks every move, so nobody can cheat.'],
+    ['Trophies and leaderboard','Online Duels use a skill rating and seasons. Wins earn trophies (shown on Home) and move you up the Duel leaderboard; losses can cost a few.'],
+    ['Turn timer','A turn has 25 seconds; if it runs out, the game plays it for you. Three timeouts in a row forfeit the match.']]];
   case 'ring':return['Harbour Ring','New board · 1 vs computer · preview',[
     ['The board','24 spaces: 8 districts of two real streets from 8 different cities, 4 corners and 4 special spaces. The cities change every match.'],
     ['Your move','Roll two dice and move by either die or the total. Salary is paid for every full lap from your own start.'],
@@ -101,7 +104,7 @@ function rulesFor(tab){const lc=LCON();switch(tab){
     ['Online rooms','Create a game and share the short room code, or tap Invite friends. Friends join from the app or the web link.'],
     ['Board and building','The host picks the board, Classic or City Ventures (each colour spread over different sides, with charged streets), and the building rule: Colour sets, or Free-for-all (build on any street once you own any 2 streets).'],
     ['Stickers','Tap 💬 (top right) to send a sticker: a short preset message that pops up over your token. There is no typing, and you can mute everyone else’s stickers.'],
-    ['Power-ups (trial house rule)','Off unless you turn it on under More house rules, and only in casual offline matches (never online, Ranked or the Weekend Cup). Drawing a Lucky Break or City Hall card can also give you one power-up, shown beside Roll: ⚡ Lightning Strike knocks one level off a rival’s building (they get half the build cost back), 🔎 Inspector stops rent on a rival’s property this round and next, 🛡️ Shield blocks the next one aimed at you. Whoever is in first place can’t use attacks.']]];
+    ['Power-ups','Always on in Skyline Duel. In other offline matches turn them on under More house rules (they stay off in casual online rooms). Drawing a Lucky Break or City Hall card can also give you one power-up, shown beside Roll: ⚡ Lightning Strike knocks one level off a rival’s building (they get half the build cost back), 🔎 Inspector stops rent on a rival’s property this round and next, 🛡️ Shield blocks the next one aimed at you. Whoever is in first place can’t use attacks.']]];
   case 'tour':return['World Tour','A story across the eight cities of the world board',[
     ['The journey','Nairobi, Lagos, Mumbai, Rio & São Paulo, London, Paris, Tokyo and New York. Ada, your Skyline Estates guide, meets you in each city with a new rival.'],
     ['City goals','Every chapter has its own goal: own a city’s streets, build houses, collect rent, raise a tower or win the table. Reach the goal to clear the city and unlock the next.'],

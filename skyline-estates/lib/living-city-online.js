@@ -182,5 +182,7 @@ function duelRing(on){if(!on){if(DT.el){DT.el.remove();DT.el=null}clearInterval(
   if(!DT.timer)DT.timer=setInterval(()=>{if(!S.view||!live()){duelRing(false);return}const left=Math.max(0,DT.at-Date.now()),sec=Math.ceil(left/1000);
     if(Date.now()-(DT.sync||0)>4000){DT.sync=Date.now();S.queue=S.queue.then(()=>refresh())}DT.el.textContent=sec;DT.el.style.setProperty('--p',Math.round(left/250)+'%');DT.el.style.opacity=DT.mine?1:.7;
     if(left<=0&&DT.asked!==DT.rev){DT.asked=DT.rev;api('/v3/lc/timeout',{code:S.code,revision:DT.rev}).then(r=>{if(r.forfeit!=null)toast('A player ran out of time three times: the Duel is over.');S.queue=S.queue.then(()=>refresh())}).catch(()=>{})}},250)}
-window.SkylineLivingCityOnline={version:1,client:CLIENT,available,join,menu,duelQueue,duelPractice,duelBoardShow,weekendShow,socialShow,_state:S};
+// Power-ups (Skyline Duel): sent like building or selling; the server re-checks and applies them (shared puCanUse/puApply).
+function sendAsset(kind,i){if(!live())return false;if(!myActions()){toast('You can use it on your turn.');return false}send({assets:[{kind,square:i}]},true);return true}
+window.SkylineLivingCityOnline={version:1,client:CLIENT,available,join,menu,duelQueue,duelPractice,duelBoardShow,weekendShow,socialShow,sendAsset,_state:S};
 })();

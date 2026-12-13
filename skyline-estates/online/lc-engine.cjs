@@ -15,8 +15,8 @@ function __decide(type,pid,options,valid){
   if(__E.cursor<__E.tape.length){const e=__E.tape[__E.cursor];if(e.type!==type||e.pid!==pid)throw Error('out-of-order-answer');if(!valid(e.value))throw Error('invalid-answer');__E.cursor++;return e.value}
   throw new __Stop({type,pid,options})}
 function __assetOps(pid){while(__E.cursor<__E.tape.length&&__E.tape[__E.cursor].type==='asset'&&__E.tape[__E.cursor].pid===pid){const {kind,square:i}=__E.tape[__E.cursor].value;
-    const ok={build:canBuild,sell:canSell,mortgage:canMortgage,redeem:canUnmort}[kind];if(!ok||!Number.isInteger(i)||!ok(pid,i))throw Error('illegal-asset-action');
-    ({build,sell,mortgage,redeem:unmortgage})[kind](pid,i);__E.cursor++}}
+    const ok={build:canBuild,sell:canSell,mortgage:canMortgage,redeem:canUnmort,power:puCanUse}[kind];if(!ok||!Number.isInteger(i)||!ok(pid,i))throw Error('illegal-asset-action');
+    ({build,sell,mortgage,redeem:unmortgage,power:puApply})[kind](pid,i);__E.cursor++}}
 sleep=()=>Promise.resolve();ttStart=()=>{};ttStop=()=>{};
 function __btns(b){return b.map(x=>({k:x.k,label:String(x.label||''),primary:!!x.primary,danger:!!x.danger,disabled:!!x.disabled}))}
 function __cut(h){h=String(h||'');return h.length>12000?h.slice(0,12000):h}

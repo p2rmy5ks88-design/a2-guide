@@ -336,3 +336,31 @@ function lcDuelSetup(){if(!G||!G.set||G.set.duel!==1||G.players.length!==2||G.du
   pick.forEach((i,k)=>{G.own[i].o=best.m>>k&1?0:1});
   const base=Math.min(...G.players.map(p=>p.cash));G.players.forEach(p=>{p.cash=base+DUEL.bonus});G.duelDealt=1;return true}
 {const _ap=aiProposeTrade;aiProposeTrade=function(){if(G&&G.set&&G.set.duel===1)return null;return _ap.apply(this,arguments)}}
+
+/* ---------- Power-ups (shared rules; owner 13 Dec 2026) ----------
+   On in every Skyline Duel (online ranked and practice vs AI) and in local casual matches with the 'powers' house rule.
+   This block is the single source of truth for the server (online/lc-engine.cjs runs this file with seeded randomness)
+   and the app: earning a card, what each card does, who may use it on whom. lib/power-ups.js adds only the buttons,
+   the target picker, local AI use and sending the move to the server ({kind:'power',square} asset op).
+   ⚡ bolt: a rival building drops one level (owner gets the usual half build cost back, as a sale).
+   🔎 insp: a rival property collects no rent this round and next.   🛡️ shield: blocks the next attack, then is used up.
+   The player in first place (net worth) cannot use attacks. One card held at a time; 40% chance after a card draw. */
+const PU_CARDS={bolt:{ic:'⚡',name:'Lightning Strike',atk:1},insp:{ic:'🔎',name:'Inspector',atk:1},shield:{ic:'🛡️',name:'Shield',atk:0}};
+function puOn(){try{return !!(G&&G.set&&!G.sim&&(G.set.duel===1||G.set.powers&&!G.online&&!G.lcNet))}catch(e){return false}}
+function puState(){G.pu=G.pu&&typeof G.pu==='object'?G.pu:{};G.pu.hand=G.pu.hand||{};G.pu.closed=G.pu.closed||{};return G.pu}
+function puHeld(pid){return puOn()?puState().hand[pid]||null:null}
+function puLeader(pid){const alive=G.players.filter(q=>!q.bankrupt);if(alive.length<2)return false;const top=alive.slice().sort((a,b)=>netWorth(b)-netWorth(a)||a.id-b.id)[0];return top.id===pid}
+function puClosed(i){return puOn()&&(puState().closed[i]||0)>=G.round}
+function puTargetOk(pid,k,i){const o=G.own[i];if(!o||o.o<0||o.o===pid)return false;const q=P(o.o);if(!q||q.bankrupt)return false;
+  if(k==='bolt')return SQ[i].t==='prop'&&o.h>0;if(k==='insp')return !o.m&&!puClosed(i);return false}
+function puTargets(pid,k){const out=[];for(let i=0;i<SQ.length;i++)if(puTargetOk(pid,k,i))out.push(i);return out}
+function puCanUse(pid,i){const k=puHeld(pid);return !!(k&&PU_CARDS[k].atk&&!puLeader(pid)&&Number.isInteger(i)&&puTargetOk(pid,k,i))}
+function puApply(pid,i){if(!puCanUse(pid,i))return false;const S=puState(),k=S.hand[pid],o=G.own[i],owner=P(o.o),me=P(pid);delete S.hand[pid];
+  if(S.hand[owner.id]==='shield'){delete S.hand[owner.id];log(`🛡️ ${owner.name}’s Shield blocked ${me.name}’s ${PU_CARDS[k].name}.`);G.puFx={k:'shield',i,at:G.round};return true}
+  if(k==='bolt'){sell(owner.id,i);log(`⚡ ${me.name} struck ${SQ[i].n}: ${owner.name}’s building drops a level (half the build cost refunded).`)}
+  else{S.closed[i]=G.round+1;log(`🔎 ${me.name} sent the Inspector to ${SQ[i].n}: no rent there until the end of next round.`)}
+  G.puFx={k,i,at:G.round};return true}
+function puEarn(p){if(!puOn()||!p||p.bankrupt)return null;const S=puState();if(S.hand[p.id]||Math.random()>=.4)return null;
+  const r=Math.random(),k=r<.4?'bolt':r<.7?'insp':'shield';S.hand[p.id]=k;log(`${PU_CARDS[k].ic} ${p.name} got a power-up: ${PU_CARDS[k].name}.`);return k}
+{const _d=drawCard;drawCard=async function(p){const r=await _d.apply(this,arguments);try{puEarn(p)}catch(e){}return r}}
+{const _r=rentFor;rentFor=function(i){if(puClosed(i))return 0;return _r.apply(this,arguments)}}
