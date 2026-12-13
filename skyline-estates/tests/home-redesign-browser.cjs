@@ -20,7 +20,7 @@ const types={'.html':'text/html','.js':'text/javascript','.jpg':'image/jpeg','.p
   season:document.querySelector('#qSeason b')?.textContent,seasonWant:seasonName(season().n),spot:!!document.querySelector('#hdSpot'),spotWant:!!spotNow(),cards:document.querySelectorAll('.hd-card').length,awardsOnHome:!!document.querySelector('#hdAwards'),gmHidden:document.querySelector('#hdGM')?.hidden,
   dock:[...document.querySelectorAll('.hd-di')].map(b=>b.textContent.trim()),on:document.querySelector('.hd-di.on')?.textContent.trim(),rail:getComputedStyle(document.querySelector('#title .rail')).position,gems:/gem|💎/i.test(document.querySelector('#rprof').innerHTML)}));
  check('header shows the saved player name and level (rank lives in the profile)',st.name==='PowerLi'&&st.lvl===st.want,st);
- check('coin pill shows the real balance, league pill stays off the City screen (no invented currency)',st.coins===st.pc&&!st.leagueShown&&!st.gems,st);
+ check('coin pill shows the real balance, the trophy pill shows on the City screen (owner request, 13 Dec 2026), no invented currency',st.coins===st.pc&&st.leagueShown&&!st.gems,st);
  check('city block comes from game state; no country line while there is one board',st.city===st.cityWant&&(st.countryN>1?st.eyebrow===st.countryWant:st.eyebrow==null),st);
  check('one gold main action: Play Solo, or Continue Match when a match is saved',st.main===(st.saved?'Continue Match':'Play Solo'),st);
  check('one card in the lower right: the live Spotlight, otherwise the season',st.cards===1&&st.spot===st.spotWant&&(st.spot||st.season===st.seasonWant)&&!st.awardsOnHome,st);
