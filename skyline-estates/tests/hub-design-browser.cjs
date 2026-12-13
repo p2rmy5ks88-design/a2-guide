@@ -46,6 +46,9 @@ const TYPES={'.html':'text/html','.js':'text/javascript','.css':'text/css','.png
  await open('season');await p.waitForTimeout(300);
  const f2=await p.evaluate(()=>[...document.querySelectorAll('#title .xpbar i,#title .hub-xpbar i')].filter(i=>i.offsetParent).map(i=>Math.abs(i.getBoundingClientRect().left-i.parentElement.getBoundingClientRect().left)));
  check('on Progress the level bar fill starts at the left edge',f2.length>0&&f2.every(d=>d<1.5));
+ await p.evaluate(()=>{PREF.trophies=1037;document.documentElement.classList.remove('light');setup.tab='play';showTitle()});await p.waitForTimeout(1000);
+ const tp=await p.evaluate(()=>{const e=document.querySelector('#tbLeague'),c=document.querySelector('#tbCoins'),g=document.querySelector('#hdGear');if(!e)return null;const r=e.getBoundingClientRect(),rc=c.getBoundingClientRect(),rg=g?g.getBoundingClientRect():{left:9999};return{t:e.textContent.trim(),w:r.width,clear:r.left>=rc.right-1&&r.right<=rg.left+1}});
+ check('Home shows the trophy count beside the coins',!!tp&&tp.w>40&&/1,037/.test(tp.t)&&tp.clear);
  check('no page errors',errors.length===0);
  console.log(`hub-design-browser: ${passed} checks passed`);
 })().catch(e=>{console.error(e);process.exitCode=1}).finally(async()=>{await browser?.close();server?.close()});
