@@ -32,6 +32,7 @@ const TYPES={'.html':'text/html','.js':'text/javascript','.css':'text/css','.png
  const ai=await p.evaluate(async()=>{newGame({players:[{name:'You',tok:'🚌',col:'#e44',ai:false},{name:'Rival',tok:'🛺',col:'#44e',ai:true}],cash:1500,set:Object.assign(cfgSet(),{powers:true,mode:'classic'})});G.sim=false;const [a,b]=G.players;a.ai=true;const i=PROP_IDX[7];G.own[i].o=b.id;G.own[i].h=2;a.cash=50;b.cash=6000;
   SkylinePowerUps.give(a,'bolt');const _o=FAST;try{FAST=true}catch(e){}await aiPostTurn(a);try{FAST=_o}catch(e){}return{h:G.own[i].h,used:!SkylinePowerUps.held(a)}});
  check('an AI behind the leader strikes the leader',ai.h===1&&ai.used);
+ check('Skyline Duel always has power-ups, even without the house rule',await p.evaluate(()=>{const g=newGame({players:[{name:'A',tok:'🚌',col:'#e44',ai:false},{name:'B',tok:'🛺',col:'#44e',ai:true}],cash:1500,set:Object.assign(cfgSet(),{powers:false,duel:1,mode:'timed'})});G.sim=false;return SkylinePowerUps.on()}));
  check('no page errors',errors.length===0);
  console.log(`power-ups-browser: ${passed} checks passed`);
 })().catch(e=>{console.error(e);process.exitCode=1}).finally(async()=>{await browser?.close();server?.close()});
