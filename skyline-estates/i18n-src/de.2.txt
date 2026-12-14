@@ -1,0 +1,260 @@
+520|Vorschau: {@0}
+521|Vorschau.
+522|Vorherige Figur
+523|Profilmenü
+524|Fortschritt
+525|Der Fortschritt zählt innerhalb eines Spiels.
+526|Fortschritt, Neuheiten
+527|Grundstücke
+528|Immobilienmogul
+529|Alte Saisonwertungen des Geräts veröffentlichen (nicht verifiziert)
+530|Gültiges lokales Spiel: {#0} {#1} pro Sieg; bis zu drei pro Tag. Mindestens {#2} Runden, {#3} Minuten und {#4} erfasste Aktionen. Online-Ergebnisse werden für diese Belohnung nicht verifiziert.
+531|Schnell
+532|Flinke Finger
+533|WÜRFELN
+534|Radio aus
+535|Ränge
+536|Selten
+537|Seltenheit
+538|Seltenheit und Meisterschaft
+539|Erreiche Chaotisch, um diese Figur mit einer anderen Chaotischen Straße-&-Schiene-Figur zu verschmelzen.
+540|Erreiche eine Tagesserie von {#0} Tagen
+541|Erreiche eine Tagesserie von {#0} Tagen.
+542|Erreiche Stufe {#0}
+543|Erreiche die {@0}-Liga
+544|Erreiche die {@0}-Liga.
+545|Erreiche Stufe {#0} in einer Saison.
+546|Erreiche in einem Spiel ein Vermögen von {#0}.
+547|Reaktionen
+548|Bereit zum Offline-Spielen
+549|Realistische Reiter
+550|Letzte Buchungen
+551|Aktualisierung fehlgeschlagen · erneut versuchen
+552|Normal
+553|Verlässliche Route
+554|Meine alte Saisonzeile entfernen
+555|Miete in brasilianischen Straßen {#0} · Runden {#1}–{#2}
+556|Hier siehst du die Miete, die du ab jetzt kassierst, und wie viel davon aus deinem Anwesensbonus stammt.
+557|Tour wiederholen
+558|Wiederhole die Tour mit {#0} Folien über die Schaltfläche unten.
+559|Tipps wiederholen
+560|Benötigte EP
+561|Reservefonds
+562|Zurücksetzen So., {#0}. Dez. {#1}:{#2} UTC
+563|Zurücksetzen in {#0} Std {#1} Min · {#2}:{#3} UTC
+564|Prüfen
+565|Belohnung bei Silber
+566|Belohnung:
+567|Belohnungen
+568|Die Belohnungen sind ein Vorschlag und werden noch nicht vergeben. Sobald sie aktiv sind, zählen nur verifizierte gewertete Ergebnisse (nie Training oder reine Gerätewertungen), und jeder Spieler fordert sie einmal nach Saisonende am {#0}.{#1}.{#2} an
+569|Lass dich treiben: Stürme schieben dich voran.
+570|Nimm die Tram zur Straße, die du willst.
+571|Mit {@0} fahren
+572|Reiter auf Figuren
+573|Rio & São Paulo
+574|Aufsteiger
+575|Flussführer
+576|Straße & Schiene
+577|Würfeln
+578|Würfle den Stern auf dem Turbowürfel.
+579|Würfle dreimal hintereinander einen Pasch.
+580|Würfle mit zwei Würfeln und ziehe um einen Würfel oder die Summe. Gehalt gibt es für jede volle Runde ab deinem eigenen Start.
+581|Würfle mit zwei Würfeln und ziehe. Über {@0} gibt es dein Gehalt. Kaufe eine freie Straße oder schicke sie in die Auktion.
+582|Würfle mit zwei Würfeln und ziehe dann um einen Würfel oder die Summe. Die erreichbaren Felder leuchten auf.
+583|Dachgarten
+584|Raumcode
+585|Rundenlimit: Nach {#0} Runden gewinnt der Reichste.
+586|Runde {#0}
+587|Runde {#0} · {@0} ist dran
+588|Runde {#0} · 🏠 {#1} · 🏙️ {#2} · 🏷️ {#3}
+589|Runde {#0}/{#1} · 🏠 {#2} · 🏙️ {#3} · 🏷️ {#4}
+590|Königliche Dividende
+591|Regeln
+592|Führt den Vorstand und das Brett.
+593|SC
+594|SAISON {#0}
+595|SKYLINE ESTATES
+596|SKYLINE FM {#0}
+597|Sichere Passage
+598|Dasselbe Skyline Cash, eine neue Art zu bauen. Spiele gratis oder setze Münzen: Nicht ausgegebene Münzen kommen zurück, ein Sieg bringt einen Bonus.
+599|Namen speichern
+600|{#0} sparen
+601|Gespeicherte SC-Meilensteine: erster Turm {#0} · drei Türme {#1} · alle Stadtauszeichnungen {#2}. Nur neue gültige lokale Erfolge; jeweils einmal.
+602|Gespeichertes verdientes Skyline Cash · getrennt vom Spielgeld
+603|Saison
+604|Saison- und Stadtziele
+605|Saison- und Stadtziele · {#0} bereit · Ziele ansehen
+606|Saison / wöchentlich
+607|Saisonkletterer
+608|Saison-Bauträger
+609|Fortschritt Saison-Bauträger
+610|Saison-Investor
+611|Fortschritt Saison-Investor
+612|Saison-EP bis zur nächsten Stufe
+613|Saison- und Stadtziele
+614|Saisonbelohnungen
+615|Saisonpfad
+616|Saisonpfad, Stufe {#0} (gratis)
+617|Saison {#0} Premium
+618|Rangliste Saison {#0}
+619|Saison {#0} · Hafenlichter-Ranglistenbelohnungen
+620|Zweite Chance
+621|In Bewegung ansehen
+622|Servergesteuerte Spiele nutzen {#0}, {#1} Runden, zwei menschliche Spieler, Figuren auf Stufe eins und keine Vorteile, Ereignisse, Hilfen oder Minispiele. Nur beendete Spiele mit mindestens fünf Runden und zwei Minuten zählen. Pro Spieler zählen bis zu drei Ergebnisse pro UTC-Tag. Lokale oder lockere Wertungen kommen nie in diese Rangliste. Keine Geldbörsenübertragungen, Münzen oder Kaufvorteile.
+623|Gruppensammler
+624|Stelle jeden Freund auf Mensch und tippe auf Spiel starten
+625|Spiel einrichten
+626|Lege deinen Benutzernamen fest.
+627|Einstellungen
+628|Einstellungskategorien
+629|Einstellungen → Barrierefreiheit: Textgröße (Normal, Groß, Extragroß), farbenblinde Straßen (sichere Farben mit einer Form auf jedem Farbband) und Bewegung reduzieren.
+630|Sieben-Tage-Serie
+631|Mein Anwesen teilen
+632|Teilen ↗
+633|Shop
+634|Knapp bei Kasse
+635|Kurze Tipps erscheinen, wenn in deinen ersten Spielen etwas zum ersten Mal passiert. Überspringe sie jederzeit oder sieh sie dir hier noch mal an.
+636|Abkürzungsbauer
+637|Brettkarte anzeigen
+638|Zeigt die Figurenbilder auf dem Brett. Ausschalten für {#0}D-Modelle mit Reitern. Gilt ab dem nächsten Spiel.
+639|Melde dich an oder verbinde dich mit dem Internet, um online zu spielen.
+640|Silber
+641|Silber-Kronentrophäe
+642|Silber-Wappenabzeichen
+643|Zu Beginn werden sechs Straßen verteilt, drei für jeden, so dass beide Seiten ungefähr gleich viel wert sind. Beide starten mit gleich viel Geld.
+644|Sechs Straßen verteilt
+645|Tipps überspringen
+646|Skyline After Hours
+647|Skyline Apex
+648|Skyline Aurora
+649|Skyline-Baron · {#0} Münzen
+650|Skyline Career
+651|Skyline Cash
+652|Skyline Cash wird für Grundstücksgeschäfte im Spiel genutzt. Verdiente SC-Belohnungen werden getrennt gespeichert. Gib sie im Portfolio für dauerhafte Seltenheits-Upgrades von Gebäuden aus oder für optionale Boni im Solotraining.
+653|Skyline-Cash-Geldbörse: {#0}. Einnahmen, Verlauf und Verwendung ansehen.
+654|Skyline Coach
+655|Skyline-Münzen
+656|Skyline-Münzen · Shop, Kosmetik und Premium-Freischaltungen
+657|Skyline Duel
+658|Skyline Ember Isle
+659|Skyline Estates
+660|Skyline-Gala-Rahmen + {@0} {#0} Münzen
+661|Skyline-Gala-Rahmen + {@0} {#0} Münzen. Gesperrt
+662|Skyline-Zentrale
+663|Skyline-Ikone
+664|Skyline International
+665|Skyline-Legende
+666|Skyline-Legende · {#0} Münzen
+667|Skyline-Macher
+668|Skyline Monsoon
+669|Skyline Orbit
+670|Skyline Origins
+671|Skyline Platin
+672|Skyline Tramline
+673|Skyline {@0}
+674|Durchschlüpfen
+675|Soziale Privatsphäre
+676|Verkauft!
+677|Solotraining ist optional: bis zu {#0} und {#1} des Startgelds. Unterstützte Spiele bringen keinen normalen Profilfortschritt.
+678|Solo gegen KI
+679|Sortieren
+680|Figuren sortieren
+681|Blitzhändler
+682|Gib gespeicherte SC im Portfolio für dauerhafte Gebäude-Upgrades aus. Spielgeld ist getrennt; Trainingsboni bringen keinen Fortschritt.
+683|Drehen
+684|Im Fokus
+685|Im Fokus: Gartensockel, {#0} von {#1} Spielen, Belohnung Gartensockel
+686|Im Fokus: Dachgarten, {#0} von {#1} Spielen, Belohnung Dachgarten
+687|Standard
+688|Standardspiel
+689|Sterne
+690|Starte deine Sammlung
+691|Einsteiger
+692|Startgeld
+693|Beständiger Topf
+694|Sticker
+695|Stein
+696|Geschichte · {#0} / {#1} Städte
+697|Strategische Stadtereignisse
+698|Serie
+699|Umgebung · Episch
+700|Umgebung · Legendär
+701|Umgebung · Selten
+702|Umgebungen
+703|Übernahme
+704|Übernahmen
+705|Tippe auf Skyline Duel, dann auf Online-Spiel finden. Du wirst mit jemandem auf deinem Niveau gepaart; je länger du wartest, desto breiter die Suche. Training gegen KI spielt dieselben Regeln offline.
+706|Tippe auf einen Bezirk, um seine Straßen zu sehen. Episch oder besser auf jeder Straße =
+707|Tippe auf ein Feld des Bretts, um seine Besitzurkunde zu sehen.
+708|Tippen zum Würfeln oder halten zum Schütteln
+709|Tippen zum Wechseln: Tipps → Auto (spielt jeden Zug) → Aus
+710|Tippe auf 💬 (oben rechts), um einen Sticker zu senden: eine kurze vorgefertigte Nachricht, die über deiner Figur erscheint. Kein Tippen nötig, und du kannst die Sticker der anderen stummschalten.
+711|Mieter
+712|Die Astronautin
+713|Die Bauherrin · Hält ein Geldpolster, vervollständigt Bezirke und bebaut sie. Tauscht selten.
+714|Die Bauherrin, KI · Bauherrin
+715|Der Bauträger
+716|Die Managerin
+717|Der Großspieler · Gibt mutig aus, um schnell zu wachsen, und kauft fast jede Straße, auf der er landet.
+718|Der Großspieler, KI · Investor
+719|Die London-Probe
+720|Die Produzentin
+721|Der Hai · Blockiert gegnerische Bezirke, sammelt Verkehrsknoten und Versorger und sucht Tauschgeschäfte.
+722|Der Hai, KI · Händler
+723|Das Brett
+724|Die Verteilung
+725|Das Finale: Fülle den Tresor, hol dir die Krone.
+726|Das Ziel
+727|Der Gastgeber wählt das Brett, {@0} oder City Ventures (jede Farbe auf verschiedene Seiten verteilt, mit aufgeladenen Straßen), und die Bauregel: Farbgruppen oder freies Bauen (baue auf jeder Straße, sobald du beliebige {#0} Straßen besitzt).
+728|Die Reise
+729|Die Tour
+730|Das {#0}D-Brett braucht viel weniger Akku und läuft auf jedem Gerät. Ein Wechsel startet den Spielbildschirm neu; dein Fortschritt bleibt erhalten.
+731|Die Brettumgebung {@0}.
+732|Design
+733|Nachdenken
+734|Diese Woche
+735|Stufe
+736|Stufe {#0}
+737|Tipps
+738|Heutige Ziele
+739|Figurenschmiede
+740|Figurenfortschritt
+741|Figurensammlung
+742|Entwicklungsstufen der Figuren
+743|Figurenvorteile
+744|Figurenvorteile online
+745|Siege mit der Figur
+746|Figurenwerkstatt →
+747|Figuren
+748|Figuren gestikulieren, und Avatare tauchen auf dem Brett auf und reagieren: Kauf, Miete, Zahltag, Pasch, Arrest und Sieg. Auch in der Brettleiste.
+749|Figuren im Duell
+750|Lichter von Tokio
+751|Zu schnell
+752|Ganz oben auf der Skyline
+753|Saison-EP gesamt: {#0}
+754|Turmbauer
+755|Tauschen
+756|Tausche, belaste eine Straße für ihren halben Preis oder verkaufe Gebäude zur Hälfte zurück. Wenn du dann immer noch nicht zahlen kannst, bist du raus.
+757|Tauschen ist aus. Straßen kommen vom Brett, aus Auktionen und durch eigenes Bauen.
+758|Umsteigeknoten
+759|Verkehrsmagnat
+760|Reise Stadt für Stadt um die Welt. Erreiche das Ziel einer Stadt, um die nächste freizuschalten. {#0} / {#1} ★
+761|Trophäen und Rangliste
+762|Trophäenpunkte
+763|Feinjustiert
+764|Radio ein- oder ausschalten
+765|Zugtimer
+766|Dreh dein Handy für die beste Ansicht quer.
+767|Zwei oder mehr Straßen in einem Bezirk: Miete {#0}. Der ganze Bezirk: Baue Flachbau, Mittelhochbau und Hochhaus und bestimme ein Wahrzeichen, die einzige Straße, die zum Wolkenkratzer werden kann.
+768|Tycoon
+769|Premium freischalten
+770|Schalte alle Charaktere außer der Legende frei.
+771|Schalte die Figur {@0} frei.
+772|Schalte {#0} Charaktere frei.
+773|Freigeschaltet
+774|Nicht ausgegebene Münzen + Bonus bei Sieg
+775|Verbessere eine Straße im Portfolio, um ihre Miete in jedem Spiel zu erhöhen: bis zu {#0} bei Mythisch, plus bis zu {#1} durch Meisterschaft.
+776|Verbessere eine Figur auf Chaotisch.
+777|Verbessere eine Figur auf Episch.
+778|Verbessere eine Figur auf Legendär.
+779|Verbessere eine Figur auf Mythisch.

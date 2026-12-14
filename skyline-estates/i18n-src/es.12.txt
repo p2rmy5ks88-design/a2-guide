@@ -1,0 +1,31 @@
+3375|UNA NUEVA FORMA DE JUGAR A SKYLINE ESTATES
+3376|Una ciudad construida entre todos
+3377|Te espera un nuevo skyline
+3378|ASAMBLEA
+3379|CONSTRUYE UNA CIUDAD DIGNA DE COMPARTIR
+3380|Tablero 3D del frente marítimo de City Forge
+3381|Asegura una parcela, desarróllala, intercambia o recolecta suministros. Todos producen entre rondas. Nadie queda eliminado.
+3382|Cerrar detalles
+3383|DESARROLLO DE BARRIOS
+3384|Cada turno: tira y luego haz dos acciones.
+3385|PUERTO
+3386|Clasificación en directo
+3387|Primera edición local · guardado independiente · sin compras ni recompensas del perfil
+3388|Larga · {#0} rondas
+3389|Duración de la partida
+3390|Abrir menú del juego
+3391|Estilo de juego
+3392|Rápida · {#0} rondas
+3393|Reanudar tu ciudad
+3394|Volver a Skyline Estates
+3395|Da forma a una ciudad junto al mar. Intercambia materiales, gana contratos públicos y crea barrios con carácter.
+3396|Velocidad: normal
+3397|Estándar · {#0} rondas
+3398|Empezar a construir
+3399|EL PROYECTO DEL FRENTE MARÍTIMO
+3400|Vista general del tablero
+3401|← Volver a Skyline Estates
+3402|▤ Contratos
+3403|▥ Suministros
+3404|◈ Vista
+3405|✧ Proyecto cívico

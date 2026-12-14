@@ -1,0 +1,330 @@
+2715|Difficulté
+2716|Style de jeu
+2717|Couleur complète
+2718|N’importe quelles {#0} rues
+2719|Assistance automatique
+2720|· Préparation Carrière · départ {#0}
+2721|📖 Comment jouer
+2722|▶ Commencer
+2723|{@0} {@1} — Comment jouer
+2724|Cinq plateaux · gagnez pour débloquer le suivant
+2725|Mode Carrière,
+2726|vous en possédez {#0} sur {#1} : loyers perçus {#2}
+2727|{#0} sans propriétaire : achetez-en une pour partager le bonus
+2728|vous pouvez construire sur {#0} {@0}{#1} avec {#2} de remise maintenant
+2729|vous en possédez {#0} sur {#1} : complétez le quartier pour profiter de la remise
+2730|Pour
+2731|{#0} par étape à chaque tour
+2732|{#0} et {#1} d’acier à chaque tour
+2733|{#0} d’énergie à chaque tour
+2734|{#0} de verre à chaque tour
+2735|Une ville plus récente est enregistrée dans une autre fenêtre. Rechargez pour la continuer.
+2736|Le stockage de l’appareil est indisponible. Ce match ne peut pas être enregistré.
+2737|Retour à la ville
+2738|· étape
+2739|La {#0}D est indisponible. Utilisez le plateau accessible des parcelles.
+2740|★ {#0} pts · {#1} construits
+2741|· réponse à l’échange
+2742|· tour de l’IA
+2743|· assistance auto
+2744|· votre tour
+2745|Explorez, puis construisez
+2746|Ville terminée
+2747|Faites un choix
+2748|⚄ Lancer et explorer
+2749|Choisir une commande
+2750|Examiner l’échange
+2751|/ {#0} contributions civiques
+2752|· Touchez Construire pour choisir une parcelle.
+2753|· Enregistrement indisponible
+2754|: lancez pour explorer, puis faites deux actions.
+2755|Réservée. Choisissez un bâtiment ci-dessous (une action).
+2756|Parcelle libre. Réservez-la pour {#0} crédits (une action), puis construisez dessus (une action).
+2757|Réserver la parcelle ·
+2758|Entièrement développé. Ce projet façonne désormais le skyline.
+2759|Améliorer à l’étape
+2760|Construire
+2761|PV par étape
+2762|Aucune action d’IA disponible. Enregistrez et reprenez cette ville.
+2763|Passer à
+2764|Le bâtisseur suivant a deux actions après l’exploration. Vos matériaux et vos points sont toujours publics.
+2765|, une proposition
+2766|Accepter l’échange
+2767|Chaque option coûte une action. La collecte est gratuite. Échangez deux matériaux identiques contre un d’un autre type.
+2768|en stock ·
+2769|Collecter {#0} · gratuit
+2770|Acheter {#0} ·
+2771|Vendre {#0} ·
+2772|Petite commission · {#0} crédits
+2773|Échanger {#0} → {#1}
+2774|Échange de matériaux
+2775|Une action. Donnez deux unités et recevez une unité d’un autre matériau.
+2776|Donner {#0}
+2777|Recevoir {#0}
+2778|Échanger
+2779|Proposer un échange de ressources
+2780|Proposer coûte une action. L’autre bâtisseur peut accepter ou refuser. L’IA accepte une valeur de matériaux égale ou supérieure.
+2781|Échanger avec
+2782|Vous donnez
+2783|Vous recevez
+2784|Proposer l’échange
+2785|Bâtir avec un but
+2786|Remplissez les conditions d’un contrat, puis réclamez-le pour une action. Chaque contrat ne peut être attribué qu’une fois dans cette ville.
+2787|prestige · +
+2788|Livrer le contrat
+2789|Conditions non remplies
+2790|Tous les contrats ont été attribués. Construisez pour l’adjacence, la diversité et les points civiques.
+2791|Un monument que tout le monde bâtit
+2792|Apportez {#0} d’acier, {#1} de verre, {#2} d’énergie et {#3} crédits pour {#4} points civiques. Il y a huit places de contribution. Cela ne termine pas le match plus tôt.
+2793|/ {#0} places remplies
+2794|Contribuer · {#0} points
+2795|remporte City Forge
+2796|· liens
+2797|· quartiers mixtes
+2798|· civique
+2799|· monument
+2800|· prestige
+2801|Revenez à Skyline Home pour récupérer vos
+2802|pièces de match inutilisées et
+2803|bonus du vainqueur. La récupération se fait une fois par match financé.
+2804|Ville d’entraînement : aucun Skyline Coin ni XP n’est attribué.
+2805|Inspecter la ville
+2806|Récupérer les pièces et accueil
+2807|Nouvelle ville
+2808|Bâtissez une ville à partager
+2809|{#0} Explorez.
+2810|Lancez et parcourez le front de mer pour gagner des matériaux, des revenus ou une Commande d’architecte.
+2811|{#0} Choisissez deux actions.
+2812|{#0} Créez des quartiers.
+2813|Des bâtiments identiques adjacents dans un quartier rapportent {#0} point de lien. Deux types de bâtiments ou plus à vous dans un quartier rapportent {#1} points de diversité. Chaque projet peut atteindre l’étape trois.
+2814|{#0} Produisez ensemble.
+2815|Chaque nouveau tour, tout le monde reçoit {#0} crédits et {#1} d’acier. Les logements rapportent des revenus, les marchés des crédits et de l’acier, les jardins de l’énergie et les tours du verre. On stocke jusqu’à {#2} de chaque matériau.
+2816|{#0} Finissez loyalement.
+2817|Pouls de la ville et course au monument
+2818|Tous les trois tours, un Pouls de la ville modifie la ville pour ce tour : boom de la construction, subvention, pénurie de verre, etc. Le premier bâtisseur avec trois projets qui paie {#0} crédits, {#1} d’acier, {#2} de verre et {#3} d’énergie érige le Harbor Bridge pour {#4} PV. Il n’y en a qu’un.
+2819|Assistance auto et coach
+2820|Pièces et récompenses enregistrées
+2821|La collecte gratuite et les commissions laissent toujours un coup utile. Prendre le temps de planifier peut battre la plus haute tour.
+2822|Skyline FM {#0} · Kenstylez. Utilise le même réglage radio et la même playlist que le plateau classique.
+2823|Radio : activée · couper
+2824|Radio : coupée · activer
+2825|Classement de la ville
+2826|Terminez tous les tours pour gagner un bonus du vainqueur. Arrêter plus tôt rend les pièces inutilisées vérifiées, dans la limite de votre réserve.
+2827|Terminer et revenir
+2828|Attendez la fin du déplacement avant d’ouvrir le menu.
+2829|Déplacements des pions et tours des rivaux
+2830|Légère
+2831|Les astuces suggèrent votre meilleur coup
+2832|Jeu automatique
+2833|Voix du coach
+2834|Skyline FM {#0}
+2835|La même radio que le plateau classique
+2836|Suivre
+2837|L’enregistrement sur l’appareil est indisponible.
+2838|Votre ville est enregistrée après chaque action.
+2839|✦ Jouer ce tour pour moi
+2840|Classement et fin de partie
+2841|Le jeu automatique est activé. Touchez Arrêter l’assistance pour reprendre la main.
+2842|Coach activé. J’annoncerai les grands moments.
+2843|L’assistance joue ce tour pour vous.
+2844|Enregistrer et revenir à l’accueil
+2845|Vous pouvez échanger pendant votre tour, après le lancer.
+2846|Afficher tout le plateau
+2847|Choisissez un résultat pour continuer ce tour.
+2848|Joueurs humains
+2849|Adversaires IA
+2850|Réservation de pièces indisponible
+2851|Revenez au profil Skyline d’origine pour reprendre ce match financé. Aucune pièce n’a été modifiée ici.
+2852|Commencer une nouvelle ville ?
+2853|Cela remplace uniquement votre sauvegarde City Forge. Le reste de votre progression Skyline reste inchangé.
+2854|Garder la ville actuelle
+2855|Commencer une nouvelle ville
+2856|Impossible d’ouvrir la sauvegarde
+2857|La sauvegarde City Forge est endommagée ou provient d’une autre version. Elle a été laissée intacte. Commencez une nouvelle ville seulement si vous voulez la remplacer.
+2858|Revenez à votre ville financée depuis l’Accueil
+2859|Ouvrez City Forge depuis le profil Skyline qui a réservé ces pièces. Votre sauvegarde reste intacte.
+2860|Commencez ou reprenez une ville pour construire.
+2861|Cette ville est terminée. Commencez-en une nouvelle pour reconstruire.
+2862|Laissez le pion finir son déplacement avant de construire.
+2863|Attendez votre tour, puis lancez et explorez pour recevoir deux actions.
+2864|Lancez et explorez d’abord. Vous aurez ensuite deux actions pour réserver des parcelles et construire.
+2865|Terminez le choix en cours, puis revenez ici pour construire.
+2866|Lancer et explorer
+2867|Réserver une parcelle
+2868|· {#0} action · n’importe quelle parcelle libre
+2869|Construire dessus
+2870|{#0} action · payez le coût ci-dessous
+2871|Améliorer
+2872|à l’étape {#0} · plus de PV à chaque étape
+2873|Il vous reste {#0} action · {#1}
+2874|Il vous reste {#0} actions · {#1}
+2875|Étape {#0} : {#1}
+2876|{#0} PV par étape · {#1}
+2877|Construire et améliorer
+2878|vous l’avez ·
+2879|il vous manque (utilisez Fournitures)
+2880|Vos parcelles
+2881|Parcelles libres · {#0} chacune
+2882|Aucune pour l’instant. Réservez une parcelle libre ci-dessous.
+2883|Vide · choisissez un bâtiment
+2884|Ouest
+2885|Centre
+2886|Est
+2887|s sont
+2888|Vos pièces de match
+2889|L’entraînement utilise uniquement l’argent du match. Rien n’est retiré ni ajouté à vos pièces enregistrées.
+2890|Terminez le match et chaque pièce restante retourne dans vos pièces enregistrées
+2891|Si le match se terminait maintenant, vous récupéreriez
+2892|Finir votre tour
+2893|Collecter {#0}
+2894|Acheter {#0}
+2895|Échanger {#0}
+2896|contre {#0}
+2897|Prendre une petite commission ({#0})
+2898|Réserver n°
+2899|Livrer le contrat «
+2900|Contribuer à l’Assemblée du port
+2901|Ériger le
+2902|Choisir :
+2903|Érigé par {@0} · {#0} PV
+2904|🌉 Course au monument · {@0}
+2905|Le premier bâtisseur à l’ériger marque {#0} PV. Il faut {#1} projets (vous en avez {#2}) et {#3}
+2906|L’ériger · {#0} action
+2907|Un nouveau Pouls de la ville arrive tous les trois tours.
+2908|⚡ Pouls au tour
+2909|Pouls de la ville :
+2910|Vous avez érigé
+2911|! Plus
+2912|points.
+2913|Érigé par
+2914|Dernier tour ! Faites compter chaque action.
+2915|Dernier tour
+2916|Faites compter chaque action
+2917|Contrat prêt :
+2918|À vous.
+2919|· répondez à l’échange
+2920|▥ Construire
+2921|Construire ou améliorer une parcelle
+2922|⇄ Marché
+2923|Obtenez ce qu’il vous faut
+2924|Chaque option utilise une action.
+2925|Collectez, achetez ou vendez des matériaux, ou prenez une petite commission
+2926|⇄ Échange
+2927|Proposer un marché de matériaux à un rival
+2928|Marquer gros
+2929|Les contrats et l’Assemblée du port rapportent des points en plus.
+2930|prêt à livrer ·
+2931|✧ Assemblée du port
+2932|pièces enregistrées réservées ·
+2933|bonus du vainqueur, plus les pièces inutilisées. Plus aucun prélèvement sur le portefeuille pendant la partie.
+2934|Ouvrir la ville financée
+2935|Les pièces réservées restent liées au profil Skyline d’origine. Terminez et récupérez depuis l’Accueil.
+2936|Commencer l’entraînement gratuit
+2937|Entraînement uniquement · sans coût ni récompense. Passez par Skyline Home pour financer un match.
+2938|City Forge n’a pas pu mettre à jour vos pièces.
+2939|Pièces City Forge rendues
+2940|Pièces de match inutilisées :
+2941|Bonus du vainqueur :
+2942|Votre solde :
+2943|Retour à Skyline Estates
+2944|Votre ville financée est réservée
+2945|pièces sont réservées pour ce match. Reprenez-le ou récupérez ses pièces inutilisées vérifiées, sans bonus du vainqueur.
+2946|Reprendre la ville
+2947|Rendre les pièces inutilisées
+2948|Noah
+2949|Vous +
+2950|Continuer
+2951|Découverte de la ville
+2952|+ bonus si vous gagnez
+2953|+ bonus si vous gagnez votre place
+2954|Il vous faut {#0} pièces de plus pour ce niveau. Choisissez un niveau inférieur ou jouez l’Entraînement.
+2955|Il faut
+2956|Investir
+2957|et jouer
+2958|City Forge est indisponible.
+2959|Bois
+2960|Acier
+2961|Verre
+2962|Énergie
+2963|Lantern Quay
+2964|Azure Reach
+2965|Copper Works
+2966|Sunward Commons
+2967|Harbor Gate
+2968|Scierie
+2969|Commande d’architecte
+2970|Fonderie d’acier
+2971|Pavillon du ferry
+2972|Atelier de verre
+2973|Appel d’offres
+2974|Bourse de l’énergie
+2975|Forum civique
+2976|Dépôt de bois
+2977|Quai de l’acier
+2978|Promenade Skyline
+2979|Verrerie
+2980|Jetée de l’énergie
+2981|Dividende urbain
+2982|Marché des bâtisseurs
+2983|Salle des échanges
+2984|Jardin suspendu
+2985|Tour phare
+2986|Un chez-soi
+2987|Deux projets de logement
+2988|Des rues plus fraîches
+2989|Entreprise locale
+2990|Un nouvel horizon
+2991|Trois types de bâtiments différents
+2992|Construit pour durer
+2993|Un projet à l’étape trois
+2994|Récupérez du bois ou touchez de petits honoraires de conception.
+2995|Récupérer {#0} de bois
+2996|Honoraires de conception · {#0} crédits
+2997|Partenariat solaire
+2998|Choisissez l’énergie propre ou un vitrage spécial.
+2999|Gagner {#0} d’énergie
+3000|Gagner {#0} de verre
+3001|Atelier de quartier
+3002|Les habitants aident votre prochain projet.
+3003|Gagner {#0} de bois {#1} d’acier
+3004|Subvention de quartier · {#0} crédits
+3005|Fabrication de précision
+3006|Un atelier propose un surplus utile.
+3007|Gagner {#0} d’acier
+3008|Gagner {#0} de verre {#1} d’énergie
+3009|Fête du front de mer
+3010|La ville célèbre son skyline qui grandit.
+3011|Revenus des visiteurs · {#0} crédits
+3012|Exposer votre travail · {#0} de prestige
+3013|Boom de la construction
+3014|Subvention municipale
+3015|Pénurie de verre
+3016|Fête des jardins
+3017|Chaque Jardin suspendu que vous possédez rapporte {#0} de prestige.
+3018|Afflux d’acier
+3019|Chaque bâtisseur reçoit {#0} d’acier.
+3020|Les contrats livrés ce tour rapportent {#0} de prestige en plus.
+3021|Harbor Bridge
+3022|Bienvenue dans City Forge. Bâtissez une ville à partager.
+3023|remporte City Forge !
+3024|Dernier tour !
+3025|Production de la ville livrée.
+3026| : échange de ressources.
+3027|a refusé l’échange.
+3028|a vendu des matériaux.
+3029|a échangé {#0}
+3030|a livré «
+3031|de prestige.
+3032|a contribué à l’Assemblée du port · {#0} points civiques.
+3033|a proposé un échange de ressources.
+3034|Action non valide
+3035|Cette action n’est pas disponible pour l’instant.
+3036|Sauvegarde City Forge incompatible ou endommagée.
+3037|Impossible de lire cette sauvegarde City Forge.
+3038|Terminez ou réglez d’abord votre match City Forge réservé.
+3039|Un nouveau reçu de match est nécessaire.
+3040|Pas assez de pièces pour le match complet.
+3041|Ce match a déjà été réglé ou n’a pas de réservation de pièces.
+3042|Revenez au compte joueur d’origine pour récupérer cette ville.
+3043|La ville enregistrée ne correspond pas à son reçu de financement. Elle n’a pas été payée.
+3044|Terminez le match pour récupérer son résultat.

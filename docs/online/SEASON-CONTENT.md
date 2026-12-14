@@ -22,7 +22,7 @@ Open Firebase console → project **eko-estates** → Realtime Database → Data
 ```
 
 - **name** is required and can be up to 24 characters. **tagline** is optional, up to 80 characters. **accent** is a `#rrggbb` colour.
-- **free** and **prem** set rewards for tiers 1–40. Any tier you leave out keeps its built-in reward. Coins are paid exactly as written (1–100,000). Boosters can be 1–10.
+- **free** and **prem** set rewards for tiers 1–40. Any tier you leave out keeps its built-in reward. Coins are paid exactly as written (1–100,000). Boosters can be 1–10, and Forge Cores (`cores`) 1–5.
 - Items must already exist in the app:
   - dice: midnight, gold, mint, candy, marble
   - fin: gold, chrome, ruby, obsidian, neon, crystal
@@ -40,3 +40,29 @@ These are content changes only (text, colour and rewards from the existing catal
 
 - Leagues → rankings show every player in ranked Skyline Duels this season, plus how many have played at least one.
 - Firebase console → Authentication → Users lists every player who has connected online, with "Created" and "Signed in" dates.
+
+## Inbox messages (news, updates, events)
+
+In the same place (Realtime Database → skylineV2), add a child **inbox**, then one entry per message with a short id of your choice (letters, digits, `-` or `_`), for example `season2-launch`:
+
+```json
+{
+  "title": "Season 2 starts Friday",
+  "body": "New name, new rewards and Forge Cores on the Season track.",
+  "kind": "event",
+  "at": 1797552000000,
+  "until": 1798416000000,
+  "pinned": false
+}
+```
+
+- **title** can be up to 60 characters and **body** up to 600. A line break in the body shows as a new line. Text containing `<` or `>` is rejected.
+- **kind** is `news` (the default), `update`, `event` or `maintenance`, and sets the icon.
+- **at** and **until** are times in milliseconds (epochconverter.com converts dates). **at** is when the message appears; leave it out to show it now. **until** is optional; after it, the message disappears.
+- `"pinned": true` keeps a message at the top. `"enabled": false` hides it without deleting it.
+- Players see up to 20 messages: pinned first, then newest. A red number on the Home inbox icon counts unread ones. The app checks every 10 minutes and whenever it's opened, and it keeps the messages for offline reading.
+- Messages are text only: no links and no rewards. To gift something, publish a promo code (see below) and mention it in the message.
+
+## Promo codes (coins, XP, SC, Forge Cores)
+
+A code can grant any mix of `coins`, `xp`, `sc` (earned SC, in the same units the wallet shows) and `cores` (Forge Cores). Each account can redeem a code once, before its `until` time. To add one, give Claude the code, the rewards and the end date. The app stores only a hash of the code, so it can't be read from the game. Coins and XP are also added to the cloud profile's promo table.

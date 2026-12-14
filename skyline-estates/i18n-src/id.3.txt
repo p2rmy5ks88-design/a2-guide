@@ -1,0 +1,285 @@
+780|Biaya peningkatan
+781|Tingkatkan seharga {#0}
+782|Peningkatan
+783|Pakai
+784|Pakai SC di latihan solo
+785|Dipakai di latihan solo
+786|Tersangka biasa
+787|Kompetisi terverifikasi
+788|Terverifikasi · Skyline Duel
+789|Kemenangan
+790|Lihat roda
+791|Tampilan
+792|BONUS MENANG
+793|Dompet dan riwayat
+794|Melambai
+795|Cara mendapatkan
+796|Piala akhir pekan
+797|Tantangan mingguan
+798|Kontrak mingguan
+799|Tantangan Estat mingguan
+800|Reset mingguan: Sel {#0} Des {#1}:{#2}:{#3} GMT · Hadiah mingguan yang didapat dikreditkan otomatis saat selesai.
+801|Minggu {#0}/{#1}
+802|Selamat datang di Skyline Estates. Yang pertama membangkrutkan semua orang menang.
+803|Selamat datang di {@0}! Aku Ada. Kita mulai dari tempat setiap cakrawala hebat dimulai: kecil, cerdas, dan di Nairobi.
+804|Penghasilan Estatmu
+805|Saat Skyline FM diputar, jendela-jendela kota berkilau mengikuti irama.
+806|Di mana
+807|Seluruh papan
+808|Siapa yang main?
+809|Kenapa tidak!
+810|Menang
+811|Menangkan permainan dengan Pembagian Cepat.
+812|Menangkan permainan dengan batas ronde.
+813|Menangkan permainan dengan bangun bebas aktif.
+814|Menangkan permainan tanpa membangun satu rumah pun.
+815|Menangkan permainan.
+816|Menangkan satu etape Grand Apex di Pekerjaan Sipil.
+817|Menangkan permainan {@0} dalam kurang dari {#0} ronde.
+818|Menang setelah uangmu turun di bawah {#0}.
+819|Menangkan lelang
+820|Menangkan lelang di bawah setengah harga.
+821|Menangkan permainan online.
+822|Menangkan di setiap papan untuk membuka papan berikutnya.
+823|Menangkan {#0} permainan Skyline Origins ({#1}/{#2}) → membuka City Ventures
+824|Menangkan {#0} lelang.
+825|Menangkan {#0} permainan
+826|Menangkan {#0} permainan ({#1}/{#2})
+827|Menangkan {#0} permainan.
+828|Menangkan {#0} permainan City Ventures yang memenuhi syarat
+829|Menangkan {#0} permainan Skyline After Hours yang memenuhi syarat
+830|Menangkan {#0} permainan Skyline Apex yang memenuhi syarat
+831|Menangkan {#0} permainan Skyline Aurora yang memenuhi syarat
+832|Menangkan {#0} permainan Skyline Ember Isle yang memenuhi syarat
+833|Menangkan {#0} permainan Skyline Monsoon yang memenuhi syarat
+834|Menangkan {#0} permainan Skyline Orbit yang memenuhi syarat
+835|Menangkan {#0} permainan Skyline Origins yang memenuhi syarat
+836|Menangkan {#0} permainan Skyline Tramline yang memenuhi syarat
+837|Menang {#0}, peringkat kedua {#1}, peringkat lain {#2}. Penguasaan token bisa menambah hingga {#3} lagi.
+838|Cuci mata
+839|Kemenangan
+840|Langkah juara
+841|Dengan grup lengkap kamu bisa membangun. Setiap rumah menaikkan sewa jauh; empat rumah memberi ruang untuk menara.
+842|Keajaiban
+843|Pameran Dunia
+844|XP
+845|KAMU DI SINI
+846|KAMU DAPAT KEMBALI
+847|KAMU INVESTASIKAN
+848|LIGAMU · MUSIM {#0}
+849|GILIRANMU
+850|Ya!
+851|Kamu lawan komputer
+852|Kamu memilih pemain komputer dan mode sebelum mulai.
+853|Kamu dan {#0} teman
+854|Kamu dan {#0} teman
+855|Koinmu
+856|Koleksimu
+857|Investasimu menjadi anggaran permainanmu: menutup setiap pembangunan dan pembelian sepanjang permainan, dan tak ada lagi yang diambil dari koin tersimpanmu. Di akhir, setiap koin permainan yang tak terpakai kembali kepadamu, dan kemenangan menambah bonus. Lebih banyak lawan dan level lebih tinggi berarti bonus lebih besar. Keluar lebih awal mengembalikan koin tak terpakai tanpa bonus. Lawan dan teman bermain dengan anggaran setara yang hanya berlaku di permainan. Latihan tidak memakan biaya dan tidak memberi apa pun.
+858|Langkahmu
+859|{#0} permainanmu berikutnya
+860|Lencana pemainmu bersinar emas.
+861|Profil dan karaktermu
+862|Propertimu
+863|SC tersimpanmu
+864|Tokenmu berdiri di atas cincin emas.
+865|Tokenmu, kelangkaannya, dan fusi Ascendant tampil penuh, tetapi keunggulan token mati di Duel peringkat, jadi setiap pertandingan adalah keterampilan lawan keterampilan. Setiap kemenangan peringkat juga memberi satu Inti Tempa (hingga {#0} per hari).
+866|Giliranmu
+867|Giliranmu! Ketuk
+868|Nama penggunamu
+869|Kamu sudah memutar hari ini. Kembali besok.
+870|dan lapisan token {@0}.
+871|koin
+872|rumah dan menara {#0} lebih murah di semua jalan · ronde terakhir
+873|normal
+874|dari {#0}
+875|aktif, ini acara pertama (ronde {#0}): membangun {#1} lebih murah selama satu ronde. Permainan standar tidak berubah.
+876|membuka permainan di lantai {#0}. Permainan berlanjut berurutan dari sana. {@0} bermain terakhir dan mendapat bonus mulai terlambat {#1}.
+877|dimainkan · Lv
+878|sewa jalan Brasil {#0} · ronde terakhir
+879|sewa jalan Brasil {#0} · {#1} ronde lagi
+880|bonus grup
+881|Lingkar
+882|Lingkar, {@0}, Perak, butuh {#0} kemenangan
+883|minggu ini (tak perlu menang). Satu permainan dihitung sekali, saat selesai, untuk pemain {#0} di perangkat ini. Permainan solo dan oper-dan-main dihitung; permainan online dan yang belum selesai (belum) dihitung.
+884|tiga permainan {@0}
+885|untuk melempar dadu dan bergerak.
+886|kemenangan ·
+887|{#0} + {@0} ✈️ + latar {@1}
+888|{#0} / {#1} XP
+889|{#0} / {#1} permainan
+890|{#0} / {#1} poin kelangkaan menuju kota yang seluruhnya Mitis
+891|{#0} / {#1} minggu ini · {#2} koin
+892|{#0} / {#1} · Berlangsung
+893|{#0} koin
+894|{#0} Inti Tempa {#1} koin
+895|{#0} Inti Tempa {#1} koin+{#2}. Terkunci
+896|{#0} Inti Tempa {#1} koin. Terkunci
+897|{#0} Tiket Keberuntungan
+898|{#0} Tiket Keberuntungan · sewa pertama setengah harga
+899|{#0} Tiket Keberuntungan
+900|{#0} Tiket Keberuntungan · sewa pertama setengah harga
+901|{#0} Mitis
+902|{#0} LAWAN {#1} · {#2} RONDE
+903|{#0} XP
+904|{#0} XP ke tingkat {#1} · berikutnya: {#2} koin
+905|{#0} XP · {#1} koin · {#2}
+906|{#0} avatar
+907|{#0} kota di setiap permainan
+908|{#0} koin
+909|{#0} koin dan {#1} XP musim untuk setiap tantangan mingguan.
+910|{#0} koin untuk setiap tiga target hari ini, bonus {#1} untuk ketiganya, dan bonus rentetan hingga {#2}
+911|{#0} koin {#1}× XP ganda
+912|{#0} koin {#1}× XP ganda+{#2}. Terkunci
+913|{#0} koin {#1}× XP ganda. Terkunci
+914|{#0} koin. Cara mendapat lebih banyak
+915|{#0} koin. Terkunci
+916|{#0} permainan selesai · {#1} kemenangan token. XP mencatat permainan; peningkatan butuh SC tersimpan dan kemenangan.
+917|{#0} hari
+918|{#0} dari {#1} selesai · target baru pukul {#2}:{#3} UTC
+919|{#0} dari {#1} didapat
+920|{#0} dari {#1} landmark terkumpul
+921|{#0} dari {#1} token terkumpul
+922|{#0} pemain
+923|{#0} lawan
+924|{#0} lawan
+925|{#0} ronde
+926|{#0} ronde · ~{#1} mnt
+927|{#0} ronde. Skor Kejuaraan tertinggi menang; Lonceng Terakhir mencakup lima ronde terakhir.
+928|{#0} dihemat
+929|{#0} dihemat · {#1} koin · {#2} XP
+930|{#0} dihemat · {#1} koin · {#2} XP · dadu {@0}
+931|{#0} dihemat · {#1} koin · {#2} XP · lapisan {@0}
+932|{#0} XP musim {#1} koin
+933|{#0} XP musim · {#1} koin
+934|{#0} petak: {#1} distrik berisi dua jalan nyata dari {#2} kota berbeda, {#3} sudut, dan {#4} petak khusus. Kotanya berubah setiap permainan.
+935|{#0} ke Lv {#1}
+936|{#0} lawan {#1} · {#2} ronde · sekitar {#3} menit. {#4} detik per langkah.
+937|{#0} lawan {#1} · papan baru
+938|Rentetan {#0} hari
+939|{#0}/{#1} Penghargaan Kota
+940|{#0}/{#1} terkumpul
+941|{#0}/{#1} misi harian
+942|{#0}/{#1} kemenangan
+943|{#0}/{#1} kemenangan
+944|Papan {#0}D
+945|Kota {#0}D
+946|Papan permainan {#0}D
+947|{#0}× XP ganda
+948|{#0}× XP ganda
+949|{#0}–{#1} pemain di perangkat ini
+950|{@0} Cash
+951|Ilustrasi Kaotis {@0}
+952|Ilustrasi Biasa {@0}
+953|Ketahanan {@0}
+954|Ilustrasi Epik {@0}
+955|Mata {@0}
+956|Ilustrasi Legendaris {@0}
+957|Ilustrasi Mitis {@0}
+958|Paviliun {@0}
+959|Paviliun {@0}, Keajaiban, {@1}, butuh Juara {@2}
+960|Ilustrasi Langka {@0}
+961|{@0} Standar
+962|{@0} dan {@1} mengambil kartu. {@2} mengirimmu ke sel: bayar jaminan atau dapat dobel untuk keluar.
+963|Gaya papan {@0}
+964|{@0} membeli {@1}
+965|{@0} membeli {@1} seharga {#0}
+966|{@0} menagih {#0}
+967|Barang koleksi {@0}
+968|Piala mahkota {@0}
+969|Dadu {@0}
+970|Dadu {@0}. Terkunci
+971|{@0} mengambil Sponsori Pameran Dunia dan memilih: Relawan · {#0}
+972|{@0} mengambil: Bebas Lewat: selesaikan Tinjauan Sipil seketika. Simpan kartu ini.
+973|{@0} mengambil: Denda izin terlambat. Bayar {#0}.
+974|Lapisan {@0}
+975|Lapisan {@0}+{#0}. Terkunci
+976|Lapisan {@0}. Terkunci
+977|Set landmark {@0}
+978|Mode {@0}: jadilah tuan tanah terakhir yang bertahan. Batas ronde: yang terkaya setelah ronde yang ditetapkan menang. Pembagian Cepat: semua mulai dengan dua jalan.
+979|{@0} membayar {#0}
+980|{@0} membayar {#0} kepada {@1}
+981|{@0} melewati Mulai, {#0}
+982|Lencana lambang {@0}
+983|{@0} · Bab {#0} dari {#1}
+984|{@0} · Hadiah
+985|{@0} · Ronde {#0} · {@1}
+986|{@0} · {#0} koin
+987|{@0} · {@1}: Bebas Lewat: selesaikan Tinjauan Sipil seketika. Simpan kartu ini.
+988|{@0} · {@1}: Denda izin terlambat. Bayar {#0}.
+989|{@0} · {@1}: Pameran Dunia mencari sponsor. Dukung untuk kenaikan sewa singkat di distrik terkuatmu, atau jadi relawan untuk uang saku kecil. → Relawan · {#0}
+990|{@0}, {@1}, Perunggu, butuh {#0} kemenangan
+991|{@0}, {@1}, {@2}, butuh Juara Kota
+992|{@0}. Terkunci
+993|{@0}: detail
+994|{@0}: bayar {#0}
+995|{@0}: sewa {#0} kepada {@1}
+996|{@0}{#0}. Terkunci
+997|Giliran {@0}
+998|· Diberikan sekali di akhir permainan
+999|· Terakhir
+1000|· Level {#0} Taipan
+1001|· Kedua dari {#0}+
+1002|· reset Min {#0} Des {#1}:{#2} UTC
+1003| sedang giliran
+1004|← Main
+1005|↑ Tingkatkan seharga {#0}
+1006|⌄ Sembunyikan navigasi
+1007|▶ Main
+1008|▶ Main {@0}
+1009|★ Capai target kota. ★ Menangkan permainan. ★ Capai target lebih awal. Mainkan ulang kota yang selesai untuk mengambil bintang yang terlewat.
+1010|✓ Terpasang
+1011|✦ Bantuan
+1012|⟳ Segarkan
+1013|🏗️ Ledakan pembangunan telah berakhir.
+1014|🏗️ Ledakan pembangunan: rumah dan menara {#0} lebih murah di semua jalan, hanya ronde {#1}.
+1015|🏷️ {#0} dijual · 🏠 {#1} · 🏙️ {#2}
+1016|🔒 Terkunci
+1017|🗝️ Kunci Skyline
+1018|🗝️ {@0} mengambil lantai teratas ({#0}) dan membuka permainan. {@1} mendapat bonus mulai terlambat {#1}.
+1019|🥁 Pameran Dunia telah berakhir.
+1020|🥁 Pameran Dunia: sewa jalan Brasil {#0}, ronde {#1}–{#2}
+1021|🪙 Cara mendapat koin
+1022|🪙 Koin Skyline
+1023|🪙 {#0} + {@0} ✈️ + latar {@1}
+1024|Semua
+1025|Kilat
+1026|Penguat
+1027|Kota
+1028|Kode
+1029|Malam
+1030|Siang
+1031|Dentum
+1032|Encore
+1033|Lapisan
+1034|Menengah
+1035|Gabung
+1036|Landmark
+1037|Peringkat
+1038|Tujuan
+1039|Lempar
+1040|Lewati
+1041|Taruhan
+1042|Nama pengguna
+1043|Bahasa
+1044|Menu, aturan, dan teks permainan. Nama jalan dan kota tetap seperti aslinya.
+1045|Sistem
+1046|Gabungkan
+1047|Pisahkan
+1048|Simpan
+1049|Batal
+1050|Keren!
+1051|Kelola fusi
+1052|Buka Tempa Token
+1053|Ascendant
+1054|Riwayat tempa:
+1055|Belum ada pesan. Berita, pembaruan, dan acara Skyline Estates muncul di sini.
+1056|Berita
+1057|Pembaruan
+1058|Acara
+1059|Pemeliharaan
+1060|Disematkan
+1061|Kotak masuk, {#0} baru
+1062|Selesaikan pertandinganmu dulu.
+1063|Pilih dua token.
+1064|Pilih dua token yang berbeda.

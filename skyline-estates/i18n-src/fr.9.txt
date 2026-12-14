@@ -1,0 +1,330 @@
+2385|Testez la fenêtre de connexion Apple sur cet iPhone. Ce test ne crée pas de compte joueur Firebase et ne déplace pas vos pièces.
+2386|Apple a renvoyé un identifiant de connexion. Les comptes joueurs en ligne sont toujours en pause.
+2387|Connexion à votre compte…
+2388|Votre compte joueur
+2389|Se connecter à Skyline Estates
+2390|Connecté
+2391|Méthodes liées :
+2392|Autre
+2393|Vérifiez votre e-mail avant d’utiliser un portefeuille payant.
+2394|Envoyer l’e-mail de vérification
+2395|E-mail de vérification envoyé.
+2396|J’ai vérifié mon e-mail
+2397|État du compte actualisé.
+2398|Lier
+2399|Méthode de connexion liée au même compte joueur.
+2400|Lier un e-mail
+2401|Se déconnecter
+2402|Déconnecté. La progression de l’appareil est inchangée.
+2403|Supprimer le compte
+2404|Continuer avec
+2405|Connecté. La progression de l’appareil est inchangée.
+2406|Adresse e-mail
+2407|Mot de passe
+2408|Supprimez votre compte en ligne et la progression cloud associée. La progression de l’appareil reste ici. Action irréversible.
+2409|Les pièces de votre compte, y compris celles achetées avec de l’argent réel, et les objets de collection enregistrés sur votre compte sont supprimés avec lui. L’accès via Apple est révoqué. Les données nécessaires pour prévenir la fraude au remboursement sont conservées sans votre nom ni votre identifiant de compte.
+2410|Je comprends que la suppression du compte est définitive.
+2411|Créer un compte e-mail
+2412|Supprimer le compte définitivement
+2413|Se connecter par e-mail
+2414|Compte créé. Envoyez un e-mail de vérification pour le sécuriser.
+2415|Compte mis à jour. La progression de l’appareil est inchangée.
+2416|J’ai déjà un compte
+2417|Créer un compte e-mail
+2418|Mot de passe oublié ?
+2419|Si un compte utilise cet e-mail, les instructions de récupération ont été envoyées.
+2420|Retour au compte
+2421|La sauvegarde cloud est disponible une fois connecté et après avoir choisi comment relier votre progression. Une sauvegarde sur l’appareil est conservée.
+2422|La progression reste sur cet appareil jusqu’à ce que la synchronisation cloud soit prête. La connexion ne remplace jamais votre sauvegarde locale.
+2423|🌙 Marché de nuit ! {@0} {#0} de la ville
+2424|🌙 {@0} a ouvert un Marché de nuit !
+2425|Bâtisseur
+2426|Garde un matelas de liquidités, complète des quartiers et y construit. Échange rarement.
+2427|Négociant
+2428|Dépense hardiment pour grandir vite et achète la plupart des rues où il tombe.
+2429|Bloque {@0} à {#0}
+2430|Revenu régulier
+2431|Construit vers {#0}
+2432|Un pied à {#0}
+2433|Garde un matelas de liquidités
+2434|Pas rentable à ce prix
+2435|Podium
+2436|Vous êtes tombé ici, vous gagnez donc les égalités.
+2437|🏗️ Grands Travaux · {@0}
+2438|{@0}, offre secrète pour le
+2439|du Grand Apex.
+2440|Mise à prix
+2441|votre offre {#0}
+2442|Les offres sont secrètes. Une étape par joueur. {#0}
+2443|Votre offre :
+2444|🔒 Sceller l’offre
+2445|Passer
+2446|🏗️ Grands Travaux : le Grand Apex est achevé
+2447|🏗️ Grands Travaux : personne ne peut encore enchérir pour le {@0} (rues nécessaires sur deux côtés)
+2448|🏗️ Enchère scellée pour le {@0}
+2449|Aucune offre pour le {@0}
+2450|🏗️ {@0} construit le {@1} !
+2451|🌗 Ombre de l’Apex ! {#0} pour {@0}
+2452|Paiement de l’Apex à la fin :
+2453|👑 Le Grand Apex est achevé !
+2454|Nuit polaire
+2455|loyer ×{#0}
+2456|🧊 Côté gelé : loyer ×{#0}
+2457|🌌 L’aurore passe à {@0} : loyer ×{#0} là-bas
+2458|🧊 Rue gelée : demi-loyer
+2459|{@0} a payé un loyer sur une rue illuminée
+2460|🌌 Vœu boréal
+2461|Vos {#0} éclats illuminent le ciel. Choisissez votre vœu :
+2462|🏠 Maison gratuite sur {@0}
+2463|🌌 Vœu boréal ! Maison gratuite sur {@0}
+2464|🌌 Vœu boréal ! {#0}
+2465|❄️ Éclat d’aurore pour {@0} ! {#0}/{#1}
+2466|est tombé sur une rue illuminée
+2467|a acheté une rue illuminée
+2468|Nom enregistré
+2469|■ Arrêter l’assistance
+2470|Arrêter l’assistance
+2471|Astuces désactivées
+2472|Auto ⟳
+2473|Mode d’assistance automatique :
+2474|joue chaque tour
+2475|Le Requin
+2476|Bloqué. Évidemment.
+2477|Payez. Ce sont les affaires.
+2478|Ka-ching. Merci.
+2479|Vous allez le regretter.
+2480|Mettez-le sur mon ardoise.
+2481|Mes avocats en entendront parler.
+2482|Je reviens dans une minute.
+2483|Un plaisir de faire affaire.
+2484|Les prix viennent de grimper.
+2485|Encore. Évidemment.
+2486|Série en or.
+2487|C’est un piège !
+2488|Prévisible.
+2489|La ville est à moi.
+2490|Pas mal… pour un amateur.
+2491|Le Bâtisseur
+2492|Un rendement sain.
+2493|Dans le budget.
+2494|Une dépense mineure.
+2495|Inscrit en perte.
+2496|Très irrégulier !
+2497|J’exige un audit.
+2498|Croissance régulière.
+2499|On pose les fondations.
+2500|Un étage de plus !
+2501|Intérêts composés !
+2502|Une erreur d’écriture !
+2503|Construit pour durer.
+2504|Une partie bien menée.
+2505|Le Flambeur
+2506|Gagné, gagné !
+2507|Vite gagné, vite dépensé !
+2508|Ça valait le risque !
+2509|Coup dur !
+2510|On laisse tout !
+2511|Des mises plus grosses !
+2512|DOUBLE ! On laisse tout !
+2513|Relance-les !
+2514|J’ai trop tenté ma chance…
+2515|Jackpot !
+2516|La prochaine fois, c’est la banque qui gagne.
+2517|Gestes : désactivés
+2518|Attention : un troisième double d’affilée, c’est l’excès de vitesse et direction la cellule !
+2519|Trois doubles d’affilée
+2520|Plus gros loyer
+2521|{@0} a payé {#0} à {@1} sur {#1}
+2522|K.-O.
+2523|{@0} a fait faillite au tour {#0}
+2524|La remontée
+2525|{@0} est passé de la dernière place à la victoire.
+2526|Excès de vitesse !
+2527|{@0} a fait trois doubles et file droit en cellule.
+2528|Première tour
+2529|{@0} a érigé la première tour sur {#0}
+2530|Moment
+2531|Temps forts du match
+2532|Voir les résultats
+2533|Temps forts du match · {#0}/{#1}
+2534|Temps forts du match…
+2535|Bas
+2536|Gauche
+2537|Haut
+2538|Droite
+2539|Réglage en cours…
+2540|Skyline FM est à l’antenne
+2541|Allumer la radio Skyline FM
+2542|C’est parti !
+2543|On construit !
+2544|À moi !
+2545|Adjugé pour moi !
+2546|Bel achat !
+2547|Dans le portefeuille !
+2548|Jour de paie !
+2549|Merci !
+2550|De l’argent !
+2551|Construit !
+2552|Belle affaire !
+2553|Ça a de l’allure !
+2554|Pas encore…
+2555|De la petite monnaie.
+2556|Pris !
+2557|Pas la cellule !
+2558|Je suis innocent !
+2559|Champion !
+2560|J’ai gagné !
+2561|Magnat du skyline !
+2562|Bien joué !
+2563|Belle partie !
+2564|Dés brûlants !
+2565|Encore !
+2566|Trois doubles ?!
+2567|Arrêté !
+2568|Propriété et développement
+2569|Périmètre carré de {#0} cases
+2570|Dés autour du périmètre
+2571|Meilleur score de Championnat à la limite de tours, ou dernier joueur solvable.
+2572|Six coins de pouvoir
+2573|Plateau {@0} de {#0} cases avec chaque couleur répartie sur différents côtés
+2574|Lancez deux dés et avancez dans le sens horaire
+2575|Possédez une couleur entière pour construire, comme sur le plateau classique.
+2576|Plateau {@0} de {#0} cases avec une paire de marché multicolore sur chaque côté
+2577|Trajets en tram
+2578|Plateau {@0} de {#0} cases avec une boucle de tram et quatre arrêts
+2579|Construisez le Grand Apex
+2580|Suivez l’aurore
+2581|Plateau {@0} de {#0} cases en habillage Nuit polaire avec le Prisme d’aurore sur un lac gelé
+2582|Suivez le courant
+2583|Plateau {@0} de {#0} cases en habillage Jade de mousson avec le Tourbillon de lotus
+2584|Bravez les éruptions
+2585|Plateau {@0} de {#0} cases en habillage {@1} Braise avec le Pic de braise au centre
+2586|Utilisez l’attraction de la lune
+2587|Plateau {@0} de {#0} cases en habillage Espace profond avec une planète à anneaux au centre
+2588|Remportez le Coffre de {@0}
+2589|Plateau {@0} de {#0} cases en habillage {@1} royal avec le Coffre de {@2} au centre
+2590|Terminez le tutoriel de {@0}
+2591|Relevez {#0} défi à {@0}
+2592|Relevez {#0} défis à {@0}
+2593|Crossroads Capital
+2594|victoire ×
+2595|Votre victoire
+2596|Votre match
+2597|{#0} versé
+2598|{@0} verse {#0} fois les récompenses habituelles pour ce résultat.
+2599|Super
+2600|skylineCareerInbox:
+2601|ce n’était pas un match de Carrière
+2602|il a été simulé ou accéléré
+2603|les matchs en ligne ne comptent pas
+2604|il a été lancé avec du Skyline Cash enregistré
+2605|il n’était pas terminé
+2606|il n’a pas été terminé sur cet appareil
+2607|aucun profil joueur ne le possédait
+2608|il s’est terminé avant le tour {#0}
+2609|il était déjà enregistré
+2610|il n’a pas pu être enregistré
+2611|Non compté pour la Carrière
+2612|Ce match n’a pas compté car
+2613|Les victoires ne comptent que contre des joueurs ordinateur en Normal ou Difficile.
+2614|débloqué !
+2615|Victoire de Carrière comptée
+2616|Match de Carrière compté
+2617|Pour débloquer {@0} :
+2618|Tous les plateaux de Carrière sont débloqués.
+2619|Tous les plateaux de Carrière sont débloqués.'
+2620|Ouvrir le tutoriel
+2621|{#0} tours · XP de maîtrise uniquement
+2622|{#0} tours · environ {#1} min
+2623|Prolongée
+2624|Illimitée
+2625|Jouer jusqu’à ce qu’il reste un joueur
+2626|Entraînement court · XP de maîtrise uniquement
+2627|Récompenses de victoire :
+2628|Une victoire de Carrière Standard ou Prolongée valide rapporte
+2629|en Skyline Coins et Skyline Cash (SC). Revenez dans Skyline Estates après le match pour les récupérer. Les matchs rapides ne rapportent que de l’XP de maîtrise de Carrière.
+2630|Objectif :
+2631|être le joueur le plus riche après {#0} tours (Rapide : {#1}), ou le dernier debout.
+2632|À chaque tour, un nuage d’orage stationne au-dessus d’un côté du plateau. Arrêtez-vous de ce côté (hors coins) et le courant vous emporte de
+2633|{#0} cases en avant
+2634|avant votre arrêt.
+2635|Le côté que l’orage vient de quitter est
+2636|: ses rues rapportent
+2637|{#0} de loyer
+2638|L’indicateur en haut montre le côté de l’orage, le côté fertile et la prochaine destination de l’orage.
+2639|lancez, avancez, achetez, encaissez, construisez et échangez comme sur le plateau classique.
+2640|Skyline Monsoon rapporte
+2641|{#0}× les pièces et SC habituels du match
+2642|Tous les
+2643|le Pic de braise entre en éruption sur un côté du plateau (l’indicateur montre lequel, à l’avance).
+2644|La lave fait tomber
+2645|de chaque rue construite de ce côté (un hôtel redescend à {#0} maisons), sauf si son propriétaire détient la
+2646|de ce côté : la gare est votre bouclier contre la lave.
+2647|Chaque éruption laisse
+2648|{#0} gemmes de braise
+2649|de ce côté. Arrêtez-vous sur l’une pour toucher
+2650|Skyline Ember Isle rapporte
+2651|Une grosse lune flotte au-dessus de
+2652|{#0} cases
+2653|du plateau et se déplace à chaque tour.
+2654|Arrêtez-vous dessous et sa gravité vous tire
+2655|d’une case en avant ou en arrière
+2656|: à vous de choisir (les joueurs ordinateur prennent la meilleure case).
+2657|Un tour sur trois est une
+2658|: les rues dessous rapportent
+2659|Skyline Orbit rapporte
+2660|Chaque taxe et frais payé à la banque va dans le
+2661|Coffre de {@0}
+2662|, qui s’ouvre à {#0}.
+2663|Au début de votre tour, si vous possédez
+2664|des couleurs complètes sur deux côtés différents
+2665|et que le coffre contient au moins {#0}, vous
+2666|raflez tout
+2667|À chaque tour, un
+2668|Décret royal
+2669|Aurore
+2670|Mousson
+2671|(un côté {#0}) ou
+2672|(rues d’une couleur dont le propriétaire en possède {#0} ou plus, {#1}).
+2673|Skyline {@0} rapporte
+2674|Le Prisme d’aurore :
+2675|un cristal flotte au-dessus du lac gelé central. À chaque tour, il pivote et illumine
+2676|un groupe de couleur
+2677|, et un éclair d’aurore frappe quand un loyer y est payé. L’indicateur en haut montre la couleur illuminée et la suivante, pour anticiper.
+2678|🧊 Givre :
+2679|le côté du plateau opposé à l’aurore gèle. Le loyer de ses rues est
+2680|ce tour-là : c’est un côté bon marché à traverser.
+2681|vous gagnez un éclat en vous arrêtant sur une de vos rues illuminées, en achetant une rue illuminée et quand un rival vous paie un loyer sur votre rue illuminée. Avec
+2682|{#0} éclats
+2683|vous faites un
+2684|Vœu boréal
+2685|: une maison gratuite sur une couleur que vous possédez entièrement, ou
+2686|Skyline Aurora rapporte
+2687|La nouveauté :
+2688|un tram parcourt la boucle intérieure avec un arrêt de chaque côté (les quatre cases de transport). En vous arrêtant à un arrêt, vous pouvez payer un
+2689|ticket de {#0}
+2690|pour aller à l’arrêt suivant. Avant de choisir, vous voyez la rue où vous descendrez, si elle est à vendre et le loyer éventuel.
+2691|un trajet par tour et pas de jour de paie pour le trajet, même en passant le Départ. Le reste est le plateau classique : achat, loyer, construction et échange.
+2692|Tramline rapporte
+2693|être le joueur le plus riche après {#0} tours (Rapide : {#1}), ou le dernier debout. Les paiements de l’Apex comptent.
+2694|Le Grand Apex :
+2695|les joueurs construisent la pièce maîtresse sur l’île de la marina en trois étapes : Podium → Tour → {@0}.
+2696|Grands Travaux :
+2697|les deux cases de taxe sont des Grands Travaux (pas de taxe). S’y arrêter ouvre une
+2698|à la fin, le détenteur d’une étape encore solvable récupère son offre plus un bonus : Podium {#0}, Tour {#1}, {@0} {#2}. Immobilisez de l’argent dans la tour ou gardez-le pour les rues et les loyers.
+2699|Couronnement :
+2700|quand le {@0} est posé, des feux d’artifice éclatent et chaque détenteur d’étape reçoit {#0}.
+2701|Ombre de l’Apex :
+2702|une fois le {@0} construit, son ombre couvre un côté du plateau et se déplace à chaque tour. Un rival qui paie un loyer sur une rue dans l’ombre verse aussi au détenteur du {@1} un supplément de {#0} de ce loyer.
+2703|Skyline Apex rapporte
+2704|chaque côté du plateau a une paire signalée de rues voisines de deux couleurs différentes. Possédez les deux et un
+2705|🌙 Marché de nuit
+2706|s’ouvre derrière elles : les auvents se déploient et les guirlandes s’allument.
+2707|Bonus du Marché de nuit :
+2708|la première fois à chaque tour qu’un rival paie un loyer à l’un de vos marchés, la ville vous verse un bonus de
+2709|{#0} de ce loyer
+2710|c’est le plateau classique, mais les trois rues de chaque couleur sont réparties sur différents côtés du plateau, toujours séparées par d’autres rues. Il faut parcourir tout le plateau pour compléter une couleur.
+2711|⚡ Chaîne :
+2712|possédez deux rues d’une couleur et elles se chargent : des éclairs crépitent dessus et elles rapportent
+2713|, et le rival qui s’y arrête reçoit une décharge. Possédez toute la couleur et cela fonctionne comme sur le plateau classique : loyer double, construction possible et l’éclair frappe plus fort.
+2714|lancez, avancez, achetez ou mettez aux enchères, payez le loyer, construisez et échangez comme sur le plateau classique.

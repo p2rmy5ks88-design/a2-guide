@@ -1,0 +1,330 @@
+2385|Teste das Apple-Anmeldefenster auf diesem iPhone. Dieser Test erstellt kein Firebase-Spielerkonto und verschiebt keine Münzen.
+2386|Apple hat Anmeldedaten geliefert. Online-Spielerkonten sind weiterhin pausiert.
+2387|Verbindung zu deinem Konto…
+2388|Dein Spielerkonto
+2389|Bei Skyline Estates anmelden
+2390|Angemeldet
+2391|Verknüpfte Methoden:
+2392|Andere
+2393|Bestätige deine E-Mail, bevor du eine bezahlte Geldbörse nutzt.
+2394|Bestätigungs-E-Mail senden
+2395|Bestätigungs-E-Mail gesendet.
+2396|Ich habe meine E-Mail bestätigt
+2397|Kontostatus aktualisiert.
+2398|Verknüpfen
+2399|Anmeldemethode mit demselben Spielerkonto verknüpft.
+2400|E-Mail verknüpfen
+2401|Abmelden
+2402|Abgemeldet. Der Gerätefortschritt ist unverändert.
+2403|Konto entfernen
+2404|Weiter mit
+2405|Angemeldet. Der Gerätefortschritt ist unverändert.
+2406|E-Mail-Adresse
+2407|Passwort
+2408|Entferne dein Online-Konto und den zugehörigen Cloud-Fortschritt. Der Gerätefortschritt bleibt hier. Das kann nicht rückgängig gemacht werden.
+2409|Münzen in deinem Konto, auch mit echtem Geld gekaufte, und im Konto gespeicherte Sammlungsobjekte werden mit gelöscht. Der Zugriff über die Apple-Anmeldung wird widerrufen. Zur Verhinderung von Erstattungsbetrug nötige Daten werden ohne deinen Namen oder deine Konto-ID aufbewahrt.
+2410|Ich verstehe, dass das Entfernen des Kontos endgültig ist.
+2411|E-Mail-Konto erstellen
+2412|Konto endgültig entfernen
+2413|Mit E-Mail anmelden
+2414|Konto erstellt. Sende eine Bestätigungs-E-Mail, um es zu sichern.
+2415|Konto aktualisiert. Der Gerätefortschritt ist unverändert.
+2416|Ich habe schon ein Konto
+2417|Ein E-Mail-Konto erstellen
+2418|Passwort vergessen?
+2419|Falls ein Konto diese E-Mail nutzt, wurden Anweisungen zur Wiederherstellung gesendet.
+2420|Zurück zum Konto
+2421|Cloud-Speicherung ist verfügbar, sobald du dich angemeldet und gewählt hast, wie dein Fortschritt verbunden wird. Eine Gerätesicherung bleibt erhalten.
+2422|Der Fortschritt bleibt auf diesem Gerät, bis die Cloud-Synchronisierung bereit ist. Eine Anmeldung ersetzt nie deinen lokalen Spielstand.
+2423|🌙 Nachtmarkt! {@0} {#0} von der Stadt
+2424|🌙 {@0} hat einen Nachtmarkt eröffnet!
+2425|Baumeister
+2426|Hält ein Bargeldpolster, vervollständigt Viertel und bebaut sie. Tauscht selten.
+2427|Händler
+2428|Gibt mutig aus, um schnell zu wachsen, und kauft die meisten Straßen, auf denen er landet.
+2429|Blockiert {@0} in {#0}
+2430|Stetiges Einkommen
+2431|Baut auf {#0} hin
+2432|Ein Fuß in {#0}
+2433|Hält ein Bargeldpolster
+2434|Zu diesem Preis lohnt es sich nicht
+2435|Podium
+2436|Du bist hier gelandet, also gewinnst du bei Gleichstand.
+2437|🏗️ Bürgerbau · {@0}
+2438|{@0}, verdecktes Gebot für die Stufe
+2439|des Grand Apex.
+2440|Mindestgebot
+2441|dein Gebot {#0}
+2442|Gebote sind geheim. Eine Stufe pro Spieler. {#0}
+2443|Dein Gebot:
+2444|🔒 Gebot versiegeln
+2445|Passen
+2446|🏗️ Bürgerbau: Der Grand Apex ist fertig
+2447|🏗️ Bürgerbau: Noch niemand kann auf {@0} bieten (Straßen auf zwei Seiten nötig)
+2448|🏗️ Verdeckte Auktion für {@0}
+2449|Keine Gebote für {@0}
+2450|🏗️ {@0} baut {@1}!
+2451|🌗 Apex-Schatten! {#0} an {@0}
+2452|Apex-Auszahlung am Ende:
+2453|👑 Der Grand Apex ist fertig!
+2454|Polarnacht
+2455|×{#0} Miete
+2456|🧊 Gefrorene Seite ×{#0} Miete
+2457|🌌 Die Aurora zieht nach {@0} – dort Miete ×{#0}
+2458|🧊 Gefrorene Straße: halbe Miete
+2459|{@0} hat auf einer leuchtenden Straße Miete gezahlt
+2460|🌌 Nordlichtwunsch
+2461|Deine {#0} Splitter erhellen den Himmel. Wähle deinen Wunsch:
+2462|🏠 Gratis-Haus auf {@0}
+2463|🌌 Nordlichtwunsch! Gratis-Haus auf {@0}
+2464|🌌 Nordlichtwunsch! {#0}
+2465|❄️ Aurorasplitter für {@0}! {#0}/{#1}
+2466|ist auf einer leuchtenden Straße gelandet
+2467|hat eine leuchtende Straße gekauft
+2468|Name gespeichert
+2469|■ Assistent stoppen
+2470|Assistent stoppen
+2471|Tipps aus
+2472|Auto ⟳
+2473|Auto-Assistent:
+2474|spielt jeden Zug
+2475|Der Hai
+2476|Mich blockiert. Natürlich.
+2477|Zahl. So ist das Geschäft.
+2478|Ka-ching. Danke.
+2479|Das wirst du bereuen.
+2480|Schreib’s an.
+2481|Davon werden meine Anwälte hören.
+2482|Bin gleich zurück.
+2483|Angenehme Geschäfte.
+2484|Die Preise sind gerade gestiegen.
+2485|Schon wieder. Natürlich.
+2486|Glückssträhne.
+2487|Das ist eine Falle!
+2488|Vorhersehbar.
+2489|Die Stadt gehört mir.
+2490|Nicht schlecht … für einen Amateur.
+2491|Der Baumeister
+2492|Eine gesunde Rendite.
+2493|Im Budget.
+2494|Eine kleine Ausgabe.
+2495|Als Verlust verbucht.
+2496|Höchst unregelmäßig!
+2497|Ich verlange eine Prüfung.
+2498|Stetiges Wachstum.
+2499|Das Fundament wird gelegt.
+2500|Noch ein Stockwerk!
+2501|Zinseszins!
+2502|Ein Buchungsfehler!
+2503|Für die Ewigkeit gebaut.
+2504|Ein gut geführtes Spiel.
+2505|Der Zocker
+2506|Gewonnen, gewonnen!
+2507|Wie gewonnen, so zerronnen!
+2508|Das Risiko war’s wert!
+2509|Pech gehabt!
+2510|Alles stehen lassen!
+2511|Höhere Einsätze!
+2512|PASCH! Alles stehen lassen!
+2513|Nochmal würfeln!
+2514|Das Glück überstrapaziert …
+2515|Jackpot!
+2516|Nächstes Mal gewinnt die Bank.
+2517|Gesten: aus
+2518|Vorsicht: Ein dritter Pasch in Folge heißt Raserei – ab ins Arrest!
+2519|Drei Pasch in Folge
+2520|Höchste Miete
+2521|{@0} zahlte {#0} an {@1} auf {#1}
+2522|K.o.
+2523|{@0} ging in Runde {#0} pleite
+2524|Das Comeback
+2525|{@0} kletterte vom letzten Platz zum Sieg.
+2526|Raserei!
+2527|{@0} würfelte drei Pasch und ging direkt ins Arrest.
+2528|Erster Turm
+2529|{@0} errichtete den ersten Turm auf {#0}
+2530|Moment
+2531|Match-Highlights
+2532|Ergebnisse ansehen
+2533|Match-Highlights · {#0}/{#1}
+2534|Match-Highlights …
+2535|Unten
+2536|Links
+2537|Oben
+2538|Rechts
+2539|Sender wird gesucht …
+2540|Skyline FM läuft
+2541|Radio Skyline FM einschalten
+2542|Los geht’s!
+2543|Lass uns bauen!
+2544|Meins!
+2545|An mich verkauft!
+2546|Guter Kauf!
+2547|Ab ins Portfolio!
+2548|Zahltag!
+2549|Danke!
+2550|Geld!
+2551|Gebaut!
+2552|Guter Deal!
+2553|Sieht gut aus!
+2554|Nicht schon wieder …
+2555|Kleingeld.
+2556|Erwischt!
+2557|Nicht ins Arrest!
+2558|Ich bin unschuldig!
+2559|Champion!
+2560|Ich gewinne!
+2561|Skyline-Mogul!
+2562|Gut gespielt!
+2563|Gutes Spiel!
+2564|Heiße Würfel!
+2565|Nochmal!
+2566|Drei Pasch?!
+2567|Angehalten!
+2568|Besitz und Ausbau
+2569|Quadratischer Rand mit {#0} Feldern
+2570|Würfeln entlang des Rands
+2571|Höchste Meisterschaftswertung am Rundenlimit oder letzter zahlungsfähiger Spieler.
+2572|Sechs Machtecken
+2573|{@0}-Brett mit {#0} Feldern, jede Farbe auf verschiedene Seiten verteilt
+2574|Wirf zwei Würfel und zieh im Uhrzeigersinn
+2575|Besitze eine ganze Farbe, um zu bauen – wie auf dem klassischen Brett.
+2576|{@0}-Brett mit {#0} Feldern und einem gemischtfarbigen Marktpaar auf jeder Seite
+2577|Tramfahrten
+2578|{@0}-Brett mit {#0} Feldern, Tramschleife und vier Haltestellen
+2579|Baue den Grand Apex
+2580|Folge der Aurora
+2581|{@0}-Brett mit {#0} Feldern im Polarnacht-Design mit dem Auroraprisma auf einem gefrorenen See
+2582|Reite die Strömung
+2583|{@0}-Brett mit {#0} Feldern im Monsun-Jade-Design mit dem Lotus-Strudel
+2584|Trotze den Ausbrüchen
+2585|{@0}-Brett mit {#0} Feldern im {@1}-Glut-Design mit dem Glutgipfel in der Mitte
+2586|Nutze die Anziehung des Mondes
+2587|{@0}-Brett mit {#0} Feldern im Deep-Space-Design mit einem beringten Planeten in der Mitte
+2588|Hol dir den {@0}-Tresor
+2589|{@0}-Brett mit {#0} Feldern im Royal-{@1}-Design mit dem {@2}-Tresor in der Mitte
+2590|Schließe das Tutorial von {@0} ab
+2591|Schließe {#0} Herausforderung in {@0} ab
+2592|Schließe {#0} Herausforderungen in {@0} ab
+2593|Crossroads Capital
+2594|Sieg ×
+2595|Dein Sieg
+2596|Dein Match
+2597|{#0} ausgezahlt
+2598|{@0} zahlt für dieses Ergebnis das {#0}-Fache der üblichen Belohnungen.
+2599|Super
+2600|skylineCareerInbox:
+2601|es war kein Karriere-Match
+2602|es wurde simuliert oder vorgespult
+2603|Online-Matches zählen nicht
+2604|es wurde mit gespeichertem Skyline Cash gestartet
+2605|es wurde nicht beendet
+2606|es wurde nicht auf diesem Gerät beendet
+2607|kein Spielerprofil besaß es
+2608|es endete vor Runde {#0}
+2609|es war bereits erfasst
+2610|es konnte nicht gespeichert werden
+2611|Zählt nicht für die Karriere
+2612|Dieses Match zählte nicht, weil
+2613|Siege zählen nur gegen Computerspieler auf Normal oder Schwer.
+2614|freigeschaltet!
+2615|Karrieresieg gezählt
+2616|Karriere-Match gezählt
+2617|Zum Freischalten von {@0}:
+2618|Alle Karrierebretter sind freigeschaltet.
+2619|Alle Karrierebretter sind freigeschaltet.'
+2620|Tutorial öffnen
+2621|{#0} Runden · nur Meisterschafts-XP
+2622|{#0} Runden · etwa {#1} Min.
+2623|Erweitert
+2624|Unbegrenzt
+2625|Spielen, bis ein Spieler übrig ist
+2626|Kurzes Training · nur Meisterschafts-XP
+2627|Siegbelohnungen:
+2628|Ein gültiger Karrieresieg im Standard- oder Erweitert-Modus zahlt
+2629|in Skyline Coins und Skyline Cash (SC). Kehre nach dem Match zu Skyline Estates zurück, um sie abzuholen. Schnelle Matches bringen nur Karriere-Meisterschafts-XP.
+2630|Ziel:
+2631|nach {#0} Runden (Schnell: {#1}) der reichste Spieler oder der letzte Überlebende sein.
+2632|Jede Runde hängt eine Sturmwolke über einer Seite des Bretts. Landest du auf dieser Seite (außer Ecken), reißt dich die Strömung
+2633|{#0} Felder vorwärts
+2634|, bevor du landest.
+2635|Die Seite, die der Sturm gerade verlassen hat, ist
+2636|: Ihre Straßen bringen
+2637|{#0} Miete
+2638|Die Anzeige oben zeigt die Sturmseite, die fruchtbare Seite und wohin der Sturm als Nächstes zieht.
+2639|Würfeln, ziehen, kaufen, Miete, bauen und tauschen wie auf dem klassischen Brett.
+2640|Skyline Monsoon zahlt
+2641|das {#0}-Fache der üblichen Match-Münzen und SC
+2642|Alle
+2643|bricht der Glutgipfel über einer Seite des Bretts aus (die Anzeige zeigt vorab, welche).
+2644|Lava reißt
+2645|von jeder bebauten Straße dort ab (ein Hotel fällt auf {#0} Häuser), außer ihr Besitzer hält den
+2646|dieser Seite: Der Bahnhof ist dein Lavaschild.
+2647|Jeder Ausbruch hinterlässt
+2648|{#0} Glutedelsteine
+2649|auf dieser Seite. Lande auf einem und kassiere
+2650|Skyline Ember Isle zahlt
+2651|Ein großer Mond schwebt über
+2652|{#0} Feldern
+2653|des Bretts und zieht jede Runde weiter.
+2654|Landest du darunter, zieht dich seine Schwerkraft
+2655|ein Feld vor oder zurück
+2656|: Du wählst (Computerspieler nehmen das bessere Feld).
+2657|Jede dritte Runde ist eine
+2658|: Straßen darunter bringen
+2659|Skyline Orbit zahlt
+2660|Jede Steuer und Gebühr an die Bank fließt in den
+2661|{@0}-Tresor
+2662|, der sich bei {#0} öffnet.
+2663|Wenn du zu Beginn deines Zugs
+2664|komplette Farben auf zwei verschiedenen Seiten
+2665|besitzt und der Tresor mindestens {#0} enthält,
+2666|räumst du alles ab
+2667|Jede Runde ein
+2668|Königliches Dekret
+2669|Aurora
+2670|Monsun
+2671|(eine Seite {#0}) oder
+2672|(Straßen einer Farbe, deren Besitzer {#0} oder mehr hält, {#1}).
+2673|Skyline {@0} zahlt
+2674|Das Auroraprisma:
+2675|Ein Kristall schwebt über dem gefrorenen See in der Mitte. Jede Runde dreht er sich und lässt
+2676|eine Farbgruppe
+2677|leuchten, und ein Aurorablitz schlägt ein, wenn dort gezahlt wird. Die Anzeige oben zeigt die leuchtende und die nächste Farbe, damit du planen kannst.
+2678|🧊 Frost:
+2679|Die der Aurora gegenüberliegende Seite gefriert. Die Miete auf ihren Straßen beträgt
+2680|in dieser Runde – eine günstige Seite zum Durchqueren.
+2681|Du bekommst einen Splitter, wenn du auf deiner leuchtenden Straße landest, eine leuchtende Straße kaufst oder ein Rivale dir auf deiner leuchtenden Straße Miete zahlt. Mit
+2682|{#0} Splittern
+2683|hast du einen
+2684|Nordlichtwunsch
+2685|: ein Gratis-Haus auf einer Farbe, die dir komplett gehört, oder
+2686|Skyline Aurora zahlt
+2687|Der Clou:
+2688|Eine Tram fährt die innere Schleife mit einer Haltestelle auf jeder Seite (die vier Verkehrsfelder). Landest du an einer Haltestelle, kannst du
+2689|{#0} Fahrpreis
+2690|zahlen, um zur nächsten Haltestelle zu fahren. Vor der Wahl siehst du die Straße, auf der du aussteigst, ob sie zum Verkauf steht und welche Miete dort fällig wäre.
+2691|eine Fahrt pro Zug und kein Zahltag für die Fahrt, auch nicht über Los. Alles andere ist das klassische Brett: kaufen, Miete, bauen und tauschen.
+2692|Tramline zahlt
+2693|nach {#0} Runden (Schnell: {#1}) der reichste Spieler oder der letzte Überlebende sein. Apex-Auszahlungen zählen.
+2694|Der Grand Apex:
+2695|Die Spieler bauen das Herzstück auf der Yachthafeninsel in drei Stufen: Podium → Turm → {@0}.
+2696|Bürgerbau:
+2697|Die beiden Steuerfelder sind Bürgerbau (keine Steuer). Wer dort landet, eröffnet eine
+2698|Am Ende erhält ein noch zahlungsfähiger Stufeninhaber sein Gebot zurück plus Bonus: Podium {#0}, Turm {#1}, {@0} {#2}. Binde Bargeld im Turm oder behalte es für Straßen und Miete.
+2699|Richtfest:
+2700|Wenn {@0} gesetzt wird, steigt ein Feuerwerk auf und jeder Stufeninhaber erhält {#0}.
+2701|Apex-Schatten:
+2702|Nach dem Bau von {@0} liegt sein Schatten über einer Seite des Bretts und wandert jede Runde. Ein Rivale, der auf einer Straße im Schatten Miete zahlt, zahlt dem Inhaber von {@1} zusätzlich {#0} dieser Miete.
+2703|Skyline Apex zahlt
+2704|Jede Seite des Bretts hat ein markiertes Paar benachbarter Straßen in zwei verschiedenen Farben. Besitze beide, und ein
+2705|🌙 Nachtmarkt
+2706|öffnet dahinter: Markisen klappen auf und Lichterketten gehen an.
+2707|Nachtmarkt-Bonus:
+2708|Das erste Mal pro Runde, wenn ein Rivale an einem deiner Märkte Miete zahlt, zahlt dir die Stadt einen Bonus von
+2709|{#0} dieser Miete
+2710|Das ist das klassische Brett, aber die drei Straßen jeder Farbe sind über verschiedene Seiten verteilt, immer mit anderen Straßen dazwischen. Du musst das ganze Brett bereisen, um eine Farbe zu vervollständigen.
+2711|⚡ Kette:
+2712|Besitze zwei Straßen einer Farbe, und beide laden sich auf: Blitze knistern darauf und sie bringen
+2713|, und ein Rivale, der dort landet, bekommt einen Schlag. Besitze die ganze Farbe, und es läuft wie auf dem klassischen Brett: doppelte Miete, du kannst bauen, und der Blitz schlägt härter zu.
+2714|Würfeln, ziehen, kaufen oder versteigern, Miete zahlen, bauen und tauschen wie auf dem klassischen Brett.

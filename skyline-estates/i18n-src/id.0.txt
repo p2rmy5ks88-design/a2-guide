@@ -1,0 +1,260 @@
+0|(AI) mengelola properti…
+1|(AI) sedang bermain…
+2|(AI) melempar dadu…
+3|, giliranmu.
+4|/ {#0} landmark
+5|/ {#0} token
+6|/ {#0} · {#1} lagi ke Perak
+7|: rumah pertama di sana setengah harga di setiap permainan.
+8|Sebuah menara di Paris
+9|Pijakan di Mumbai
+10|Pijakan di Paris
+11|Pijakan di Tokyo
+12|Latar marmer mengilap bertatahkan emas.
+13|Hadiah kedua di semua {#0} tingkat
+14|Investasi yang kokoh.
+15|Perjalanan melintasi delapan kota di papan dunia
+16|Satu giliran berlangsung {#0} detik; jika waktunya habis, permainan memainkannya untukmu. Tiga kali kehabisan waktu berturut-turut berarti kalah.
+17|AI
+18|AI SEDANG BERMAIN
+19|Tingkat AI
+20|AI · Pembangun
+21|AI · Investor
+22|AI · Pedagang
+23|Terima / bandingkan hasil
+24|Terima undangan santai
+25|Aksesibilitas
+26|Akun dan pemulihan
+27|Siap.
+28|Dari semua permainan minggu ini
+29|Mahir
+30|Setelah ronde {#0}, Skor Kejuaraan tertinggi menang. Lonceng Terakhir berbunyi di lima ronde terakhir.
+31|Setelah ronde {#0}, kekayaan tertinggi menang; setiap menara menambah bonus. Lonceng Terakhir menaikkan sewa di tiga ronde terakhir.
+32|Agen kekacauan
+33|Semua ({#0})
+34|Aku pertaruhkan semuanya di sini!
+35|Selalu aktif di Skyline Duel. Di permainan offline lain, nyalakan di Aturan rumah lainnya (tetap mati di ruang online santai). Mengambil kartu {@0} atau {@1} juga bisa memberimu power-up, yang muncul di samping Lempar: ⚡ Petir menurunkan satu tingkat bangunan lawan (pemiliknya mendapat kembali setengah biaya), 🔎 Inspektur menghentikan sewa satu jalan lawan ronde ini dan berikutnya, 🛡️ Perisai menahan serangan berikutnya ke kamu. Pemain teratas tidak bisa menyerang.
+36|Selalu aktif di Duel. Kartu {@0} atau {@1} juga bisa memberimu satu: ⚡ Petir menurunkan satu tingkat bangunan lawan (pemiliknya mendapat kembali setengah biaya), 🔎 Inspektur menghentikan sewa satu jalan lawan ronde ini dan berikutnya, 🛡️ Perisai menahan serangan berikutnya. Ketuk power-up di samping Lempar saat giliranmu. Pemimpin tidak bisa menyerang. Server memeriksa setiap langkah, jadi tak ada yang bisa curang.
+37|Suara opsional yang mengumumkan pembelian, kartu, dan acara kota. Mati secara bawaan; nyalakan di Pengaturan.
+38|Satu lagi untuk koleksiku.
+39|Jawab {#0} pertanyaan Kuis Dunia dengan benar.
+40|Kota mana saja
+41|Tampilan dan kamera
+42|Bantuan giliran ini
+43|Balai lelang
+44|Audio
+45|Mode bantuan: petunjuk
+46|Tersedia · tersimpan di perangkat ini
+47|Avatar dan nama
+48|Avatar {#0}
+49|Avatar gratis dan hanya mengubah tampilanmu. Token dan kekuatannya tetap sama.
+50|Rata-rata bonus sewa
+51|Penghargaan
+52|BANGUN · INVESTASI · TUMBUH
+53|Kembali
+54|Saldo saat bermain: {#0} koin.
+55|Bangkrutkan pemain lain.
+56|Bangkrutkan {#0} pemain dalam satu permainan.
+57|Pemburu diskon
+58|Tampilan dasar
+59|Melawan waktu
+60|Tawaran dan pengambilalihan
+61|Koleksi besar
+62|Basal hitam dan lava menyala.
+63|Juara papan: {#0} dari {#1}
+64|Papan dan pembangunan
+65|Tampilan papan
+66|Papan {#0}
+67|Perunggu
+68|Piala mahkota perunggu
+69|Liga Perunggu, {#0} piala
+70|Lencana lambang perunggu
+71|Perunggu ·
+72|Perunggu · {#0}
+73|Bangun Mumbai
+74|Bangun kota pelabuhan bersama
+75|Bangun sebuah menara.
+76|Bangun tanpa memiliki seluruh grup warna (bangun bebas).
+77|Bangun {#0} rumah di permainan yang memenuhi syarat
+78|Bangun {#0} rumah dalam satu permainan yang selesai
+79|Menuju Lagos
+80|Menuju London
+81|Menuju Nairobi
+82|Menuju Tokyo
+83|Peningkatan bangunan
+84|Bangunan
+85|Beli barang dengan koin.
+86|Beli jalan di permainan {@0} mana pun. Setiap jalan yang kamu miliki bergabung dengan Estatmu untuk selamanya.
+87|Beli jalan, lengkapi grup, bangun cakrawalamu.
+88|Beli jalan. Bangun menara. Kuasai cakrawala.
+89|Beli jalannya, atau lewati lalu kalian berdua menawar diam-diam. Tawaran tertinggi menang; jika seri, tidak terjual.
+90|Beli {@0} seharga {#0} koin
+91|Beli
+92|KOTA SOROTAN · MINGGU INI
+93|Kamera
+94|Kamera: ikuti token
+95|Jago kartu
+96|Kartu dan sel
+97|Karier
+98|Papan karier
+99|Papan karier melipatgandakan koin dan SC permainan ini: City Ventures ×{#0} After Hours ×{#1} Tramline ×{#2} Apex ×{#3} Aurora ×{#4} Monsoon ×{#5} Ember Isle ×{#6} Orbit ×{#7} dan {@0} ×{#8} Menang di City Ventures memberi {#9} koin; menang di Skyline {@1} memberi {#10}
+100|Mode karier, {#0} dari {#1} papan terbuka
+101|Pesta rombongan
+102|Ruang online santai dan teman memakai keunggulan tokenmu, termasuk kekuatan gabungan token Ascendant; game akan bertanya saat online jika lemparan ulang tersedia. Skyline Duel peringkat tetap mematikan keunggulan.
+103|Tangkap {#0} lembar uang dalam satu ronde Tangkap Uang.
+104|Rayakan
+105|Tantang teman
+106|Tantang teman: buat ruang dan pilih Skyline Duel.
+107|Juara
+108|Juara {@0}
+109|Lapisan token juara · {#0}× XP ganda
+110|Kejuaraan · Ronde {#0}/{#1}
+111|Ganti token pemain {#0}: {@0}
+112|Kaotis
+113|Karakter
+114|Karakter dan profil
+115|Karakter bereaksi selama permainan.
+116|Karakter menunggangi token model {#0}D.
+117|Karakter, token, dan bingkai yang kamu dapat dari bermain.
+118|Pilih avatarmu
+119|Pilih langkahmu
+120|City Forge
+121|Kota sorotan · Skyline International
+122|City Ventures
+123|Bawaan kota
+124|Acara kota · 🏗️ Ledakan pembangunan
+125|Acara kota: Ledakan pembangunan: rumah dan menara {#0} lebih murah di semua jalan · ronde terakhir
+126|Acara kota: Pameran Dunia: sewa jalan Brasil {#0} · ronde terakhir
+127|Acara kota: Pameran Dunia: sewa jalan Brasil {#0} · {#1} ronde lagi
+128|Acara kota
+129|Acara kota: acara berikutnya di ronde {#0}
+130|Target kota
+131|Menyelesaikan kota untuk pertama kali memberi koin: dari {#0} di Nairobi hingga {#1} di New York.
+132|Tutup
+133|Tutup mode permainan
+134|Pelatih dan tips
+135|Koin
+136|Koin didapat dari bermain. Tanpa iklan, tanpa pembelian. Belanjakan untuk token, lapisan, dadu, latar, dan peningkatan. Terpisah dari uang yang dipakai membeli jalan di dalam permainan.
+137|Tagih sewa di Brasil {#0} kali
+138|Tagih {#0} atau lebih dari satu sewa.
+139|Tagih sewa {#0} dalam satu permainan
+140|Terkumpul
+141|Kumpulkan jaringannya
+142|Koleksi
+143|Kategori koleksi
+144|Keunggulan koleksi
+145|Raja comeback
+146|Biasa
+147|Selesai
+148|Selesaikan satu tukar
+149|Selesaikan tutorial Skyline Origins
+150|Selesaikan target hari ini untuk bonus.
+151|Selesaikan {#0} tantangan puncak di Skyline Apex
+152|Selesaikan {#0} tantangan arus di Skyline Monsoon
+153|Selesaikan {#0} tantangan distrik di City Ventures
+154|Selesaikan {#0} tantangan permata di Skyline Ember Isle
+155|Selesaikan {#0} tantangan landmark di Skyline After Hours
+156|Selesaikan {#0} tantangan tawar-menawar di Skyline Tramline
+157|Selesaikan {#0} tantangan orbit di Skyline Orbit
+158|Selesaikan {#0} tukar.
+159|Selesaikan {#0} tantangan harapan di Skyline Aurora
+160|Permainan selesai
+161|Tantangan mingguan selesai: {#0}.
+162|Hubungkan kompetisi terverifikasi
+163|Lanjutkan permainan
+164|Lanjut →
+165|Kontrak · Investor {@0}
+166|Sudut
+167|Lapisan kosmetik
+168|Tidak bisa menjangkau layanan online. Periksa koneksi internet lalu coba lagi.
+169|Peringkat tidak bisa dimuat. Periksa koneksi lalu ketuk Segarkan.
+170|Buat permainan dan bagikan kode ruang singkatnya, atau ketuk Undang teman. Teman bergabung dari aplikasi atau tautan web.
+171|Buat tantangan
+172|Buat ruang
+173|Saat ini
+174|Keunggulan saat ini
+175|Tahap saat ini
+176|Tahap saat ini · aktif saat keunggulan koleksi menyala
+177|Permainan kustom
+178|Harian
+179|Tantangan harian
+180|Acara harian
+181|Acara harian · Hari Pembangun
+182|Target harian
+183|Pilihan harian
+184|Hari {#0}
+185|Jago transaksi
+186|Detail: tidak tersedia · offline
+187|Kembangkan {#0} properti di Mumbai
+188|Pengembang
+189|Ledakan pembangunan
+190|Pedagang setia
+191|Berlian
+192|Dadu
+193|Dadu berguling, memantul, dan bertabrakan dengan fisika nyata, dan sewa menghujani koin. Hasil setiap lemparan tetap ditentukan permainan.
+194|Dadu · Biasa
+195|Dadu · Epik
+196|Dadu · Legendaris
+197|Dadu · Langka
+198|Alas pajangan
+199|Bonus grup distrik
+200|Distrik
+201|Selesai
+202|Jangan tampilkan lagi
+203|XP ganda × {#0}
+204|Lain kali, gandakan atau hangus!
+205|Dobel! Lempar lagi
+206|Ambil {#0} kartu {@0} atau {@1}.
+207|Melaju di jalan sambil bergoyang pelan dan deru mesin.
+208|Setiap warna tersebar di papan. Hubungkan jalanmu dengan rantai listrik.
+209|Setiap distrik berisi dua jalan nyata dari satu kota di permainan. Miliki keduanya untuk membangun; yang terkaya setelah ronde {#0} menang.
+210|Semua mulai dengan tiga jalan bernilai serupa dan uang yang sama.
+211|Dapatkan medali kota perunggu.
+212|Dapatkan medali kota {@0}.
+213|Dapatkan semua piala lain.
+214|Dapatkan landmark perunggu ({#0} kemenangan di papan International) →
+215|Dapatkan “Penumpang Setia”: selesaikan {#0} permainan.
+216|Dapatkan “Cap Paspor”: selesaikan {#0} permainan.
+217|Dapatkan “Skyline Platinum”: dapatkan semua piala lain.
+218|Didapat ({#0})
+219|Dompet SC yang didapat: {#0}
+220|Hadiah target musim/kota yang didapat:
+221|Didapat musim ini
+222|Mudah
+223|Misi harian yang memenuhi syarat: {#0}; hingga tiga per hari.
+224|Misi selesai yang memenuhi syarat juga memberi {#0} masing-masing; maksimal tiga per hari. Tersimpan di perangkat ini.
+225|Bingkai profil elite · {#0}× XP ganda
+226|Berakhir dalam
+227|Epik
+228|Terpasang
+229|Terpasang ✓
+230|Pencapaian Estat
+231|Kemajuan Estat: {#0} dari {#1} poin kelangkaan
+232|Setiap XP yang didapat juga dihitung di sini. Tantangan mingguan masing-masing memberi {#0} XP musim dan {#1} koin. Yang kamu klaim jadi milikmu, dan barang yang sudah kamu punya diganti koin.
+233|Setiap XP yang didapat memajukanmu di musim ini. Tingkat gratis memberi {#0}–{#1} koin, ditambah {#2} SC setiap lima tingkat.
+234|Setiap bab punya target sendiri: memiliki jalan di sebuah kota, membangun rumah, menagih sewa, mendirikan menara, atau memenangkan meja. Capai target untuk menyelesaikan kota dan membuka kota berikutnya.
+235|Pemandangan khas tiap kota
+236|Setiap jalan yang kamu tambahkan berasal dari papan: beli, menangkan lewat lelang, atau bangun di atas yang kamu punya.
+237|Setiap {#0} ronde, gunung berapi meletus di satu sisi.
+238|Semua orang
+239|Semua mengambil kunci ke lantai acak di menara tertinggi {@0}. Lantai tertinggi membuka permainan.
+240|Tahap evolusi
+241|Harga sangat bagus.
+242|Yang sudah kamu buka tetap milikmu. Peningkatan berlaku untuk permainan berikutnya dan tersimpan di perangkat ini.
+243|Ahli
+244|LANTAI
+245|Angin baik
+246|Izin cepat dan kredit murah di seluruh kota. Di permainan {@0} dengan
+247|Aku merasa beruntung!
+248|Penggemar festival
+249|Cari pertandingan
+250|Mencari pertandingan
+251|Selesaikan satu target harian setiap hari untuk mempertahankannya
+252|Selesaikan permainan dengan {#0} atau lebih aturan rumah opsional aktif.
+253|Selesaikan ketiga target
+254|Selesaikan permainan online.
+255|Selesaikan permainan papan
+256|Selesaikan permainan pertamamu.
+257|Selesaikan {#0} permainan yang memenuhi syarat
+258|Selesaikan {#0} permainan
+259|Selesaikan {#0} permainan.

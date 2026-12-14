@@ -192,6 +192,7 @@
   paneAch=function(panel){const result=oldAch.apply(this,arguments);const note=document.createElement('p');note.className='sc-awards-note';note.textContent='Saved SC milestones: first tower SC '+R.firstTower+'M · three towers SC '+R.threeTowers+'M · all City Awards SC '+R.cityCollection+'M. New eligible local achievements only; once each.';panel.querySelector('.achbody')?.prepend(note);return result};
   const style=document.createElement('link');style.rel='stylesheet';style.href='./lib/skyline-earned-cash.css';document.head.append(style);
   addEventListener('storage',e=>{if(e.key?.startsWith(SkylineSCWallet.PREFIX))refresh()});
+  addEventListener('skyline-sc-change',()=>refresh());
   window.SkylineEarnedCash=Object.freeze({version:'earned-wallet-1',balance,view,open:openWallet,rules:R,toggleBonus});
   refresh();
 })();

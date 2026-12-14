@@ -1,0 +1,31 @@
+3375|CARA BARU BERMAIN SKYLINE ESTATES
+3376|Kota yang dibangun bersama
+3377|Cakrawala baru menanti
+3378|MAJELIS
+3379|BANGUN KOTA YANG LAYAK DIBAGIKAN
+3380|Papan tepi laut 3D City Forge
+3381|Amankan petak, kembangkan, bertukar, atau kumpulkan persediaan. Semua berproduksi di antara ronde. Tidak ada yang tersingkir.
+3382|Tutup detail
+3383|PEMBANGUNAN DISTRIK
+3384|Setiap giliran: lempar, lalu lakukan dua aksi.
+3385|PELABUHAN
+3386|Peringkat langsung
+3387|Edisi lokal pertama · simpanan terpisah · tanpa pembelian atau hadiah profil
+3388|Panjang · {#0} ronde
+3389|Durasi pertandingan
+3390|Buka menu permainan
+3391|Gaya bermain
+3392|Cepat · {#0} ronde
+3393|Lanjutkan kotamu
+3394|Kembali ke Skyline Estates
+3395|Bentuk kota tepi laut. Tukar material, menangkan kontrak publik, dan bangun lingkungan yang berkarakter.
+3396|Kecepatan: normal
+3397|Standar · {#0} ronde
+3398|Mulai membangun
+3399|PROYEK TEPI LAUT
+3400|Ringkasan papan
+3401|← Kembali ke Skyline Estates
+3402|▤ Kontrak
+3403|▥ Persediaan
+3404|◈ Tampilan
+3405|✧ Proyek warga

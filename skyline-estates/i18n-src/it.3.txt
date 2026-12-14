@@ -1,0 +1,285 @@
+780|Costo del miglioramento
+781|Migliora per {#0}
+782|Miglioramenti
+783|Usa
+784|Usa SC nell’allenamento in solitario
+785|Usati nell’allenamento in solitario
+786|Il solito sospetto
+787|Competizione verificata
+788|Verificato · Skyline Duel
+789|Vittoria
+790|Vedi la ruota
+791|Visualizzazione
+792|BONUS VITTORIA
+793|Portafoglio e cronologia
+794|Saluta
+795|Come guadagnare
+796|Coppa del weekend
+797|Sfide settimanali
+798|Contratti settimanali
+799|Sfida settimanale della tenuta
+800|Azzeramento settimanale: mar {#0} dic {#1}:{#2}:{#3} GMT · Le ricompense settimanali ottenute vengono accreditate automaticamente al completamento.
+801|Settimana {#0}/{#1}
+802|Benvenuto in Skyline Estates. Vince chi manda per primo tutti gli altri in bancarotta.
+803|Benvenuto in {@0}! Sono Ada. Cominciamo dove comincia ogni grande skyline: in piccolo, con astuzia, e a Nairobi.
+804|Quanto ha reso la tua tenuta
+805|Quando suona Skyline FM, le finestre della città brillano a ritmo.
+806|Dove
+807|Tutto il tabellone
+808|Chi gioca?
+809|Perché no!
+810|Vinci
+811|Vinci una partita con Distribuzione rapida.
+812|Vinci una partita a turni limitati.
+813|Vinci una partita con la costruzione libera attiva.
+814|Vinci una partita senza costruire nemmeno una casa.
+815|Vinci una partita.
+816|Vinci una tappa del Grande Apex alle Opere civiche.
+817|Vinci una partita {@0} in meno di {#0} turni.
+818|Vinci dopo che il tuo denaro è sceso sotto {#0}.
+819|Vinci un’asta
+820|Vinci un’asta a meno di metà prezzo.
+821|Vinci una partita online.
+822|Vinci su ogni tabellone per sbloccare il successivo.
+823|Vinci {#0} partite in Skyline Origins ({#1}/{#2}) → sblocca City Ventures
+824|Vinci {#0} aste.
+825|Vinci {#0} partite
+826|Vinci {#0} partite ({#1}/{#2})
+827|Vinci {#0} partite.
+828|Vinci {#0} partite valide in City Ventures
+829|Vinci {#0} partite valide in Skyline After Hours
+830|Vinci {#0} partite valide in Skyline Apex
+831|Vinci {#0} partite valide in Skyline Aurora
+832|Vinci {#0} partite valide in Skyline Ember Isle
+833|Vinci {#0} partite valide in Skyline Monsoon
+834|Vinci {#0} partite valide in Skyline Orbit
+835|Vinci {#0} partite valide in Skyline Origins
+836|Vinci {#0} partite valide in Skyline Tramline
+837|Vittoria {#0}, secondo posto {#1}, altri posti {#2}. La maestria della pedina può aggiungere fino a {#3} in più.
+838|Vetrinista
+839|Vittoria
+840|Passo vincente
+841|Con un gruppo completo puoi costruire. Ogni casa alza molto l’affitto; quattro case lasciano spazio a una torre.
+842|Meraviglia
+843|Expo mondiale
+844|XP
+845|SEI QUI
+846|RECUPERI
+847|INVESTI
+848|LA TUA LEGA · STAGIONE {#0}
+849|TOCCA A TE
+850|Sì!
+851|Tu contro il computer
+852|Scegli i giocatori computer e la modalità prima di iniziare.
+853|Tu e {#0} amico
+854|Tu e {#0} amici
+855|Le tue monete
+856|La tua collezione
+857|Il tuo investimento diventa il budget della partita: copre ogni costruzione e acquisto per tutta la partita, e nient’altro viene preso dalle tue monete salvate. Alla fine ogni moneta di partita non spesa torna a te, e una vittoria aggiunge il bonus. Più avversari e un livello più alto danno un bonus più grande. Uscire prima restituisce le monete non spese senza bonus. Avversari e amici giocano con budget uguali validi solo per la partita. L’allenamento non costa nulla e non rende nulla.
+858|La tua mossa
+859|Le tue prossime {#0} partite
+860|Il tuo distintivo di giocatore brilla d’oro.
+861|Il tuo profilo e i tuoi personaggi
+862|Le tue proprietà
+863|I tuoi SC salvati
+864|La tua pedina poggia su un anello dorato.
+865|La tua pedina, la sua rarità e una fusione Ascesa si vedono per intero, ma i vantaggi delle pedine sono disattivati nei Duelli classificati, così ogni partita è abilità contro abilità. Ogni vittoria classificata dà anche un Nucleo della forgia (fino a {#0} al giorno).
+866|Tocca a te
+867|Tocca a te! Tocca
+868|Il tuo nome utente
+869|Hai già girato la ruota oggi. Torna domani.
+870|e la finitura pedina {@0}.
+871|monete
+872|case e torri costano {#0} in meno in tutte le vie · ultimo turno
+873|normale
+874|di {#0}
+875|attivo, è il primo evento (turno {#0}): costruire costa {#1} in meno per un turno. Le partite standard non cambiano.
+876|apre la partita al piano {#0}. Il gioco prosegue in ordine da lì. {@0} gioca per ultimo e riceve un bonus di partenza tardiva di {#1}.
+877|giocate · Liv
+878|affitto nelle vie del Brasile {#0} · ultimo turno
+879|affitto nelle vie del Brasile {#0} · ancora {#1} turni
+880|bonus gruppo
+881|l’Anello
+882|l’Anello, {@0}, Argento, richiede {#0} vittorie
+883|questa settimana (non serve vincere). Una partita conta una volta, quando finisce, per il giocatore {#0} su questo dispositivo. Le partite in solitario e Passa e gioca contano; quelle online e non concluse non (ancora).
+884|tre partite {@0}
+885|per tirare i dadi e muoverti.
+886|vittorie ·
+887|{#0} + {@0} ✈️ + ambiente {@1}
+888|{#0} / {#1} XP
+889|{#0} / {#1} partite
+890|{#0} / {#1} punti rarità verso una città tutta Mitica
+891|{#0} / {#1} questa settimana · {#2} monete
+892|{#0} / {#1} · In corso
+893|{#0} monete
+894|{#0} Nucleo della forgia {#1} monete
+895|{#0} Nucleo della forgia {#1} monete+{#2}. Bloccato
+896|{#0} Nucleo della forgia {#1} monete. Bloccato
+897|{#0} Pass fortuna
+898|{#0} Pass fortuna · primo affitto a metà
+899|{#0} Pass fortuna
+900|{#0} Pass fortuna · primo affitto a metà
+901|{#0} Mitico
+902|{#0} CONTRO {#1} · {#2} TURNI
+903|{#0} XP
+904|{#0} XP al livello {#1} · poi: {#2} monete
+905|{#0} XP · {#1} monete · {#2}
+906|{#0} avatar
+907|{#0} città in ogni partita
+908|{#0} monete
+909|{#0} monete e {#1} XP stagionale per ogni sfida settimanale.
+910|{#0} monete per ognuno dei tre obiettivi di oggi, {#1} di bonus per tutti e tre e un bonus serie fino a {#2}
+911|{#0} monete {#1}× XP doppia
+912|{#0} monete {#1}× XP doppia+{#2}. Bloccato
+913|{#0} monete {#1}× XP doppia. Bloccato
+914|{#0} monete. Come guadagnarne di più
+915|{#0} monete. Bloccato
+916|{#0} partite concluse · {#1} vittorie con pedine. La XP registra il gioco; i miglioramenti richiedono SC salvati e vittorie.
+917|{#0} giorni
+918|{#0} su {#1} completati · nuovi obiettivi alle {#2}:{#3} UTC
+919|{#0} su {#1} ottenuti
+920|{#0} monumenti su {#1} raccolti
+921|{#0} pedine su {#1} raccolte
+922|{#0} giocatori
+923|{#0} avversario
+924|{#0} avversari
+925|{#0} turni
+926|{#0} turni · ~{#1} min
+927|{#0} turni. Vince il Punteggio campionato più alto; la Campana finale copre gli ultimi cinque turni.
+928|{#0} risparmiati
+929|{#0} risparmiati · {#1} monete · {#2} XP
+930|{#0} risparmiati · {#1} monete · {#2} XP · dadi {@0}
+931|{#0} risparmiati · {#1} monete · {#2} XP · finitura {@0}
+932|{#0} XP stagionale {#1} monete
+933|{#0} XP stagionale · {#1} monete
+934|{#0} caselle: {#1} quartieri di due vie reali di {#2} città diverse, {#3} angoli e {#4} caselle speciali. Le città cambiano a ogni partita.
+935|{#0} al Liv {#1}
+936|{#0} contro {#1} · {#2} turni · circa {#3} minuti. {#4} secondi per mossa.
+937|{#0} contro {#1} · nuovo tabellone
+938|Serie di {#0} giorni
+939|{#0}/{#1} Premi cittadini
+940|{#0}/{#1} raccolti
+941|{#0}/{#1} missioni giornaliere
+942|{#0}/{#1} vittoria
+943|{#0}/{#1} vittorie
+944|Tabellone {#0}D
+945|Città {#0}D
+946|Tabellone di gioco {#0}D
+947|{#0}× XP doppia
+948|{#0}× XP doppia
+949|{#0}–{#1} giocatori su questo dispositivo
+950|{@0} Cash
+951|Illustrazione Caotica di {@0}
+952|Illustrazione Comune di {@0}
+953|Resistenza di {@0}
+954|Illustrazione Epica di {@0}
+955|Occhio di {@0}
+956|Illustrazione Leggendaria di {@0}
+957|Illustrazione Mitica di {@0}
+958|Padiglione {@0}
+959|Padiglione {@0}, Meraviglia, {@1}, richiede Campione di {@2}
+960|Illustrazione Rara di {@0}
+961|{@0} Standard
+962|{@0} e {@1} fanno pescare carte. {@2} ti manda in cella: paga la cauzione o fai un doppio per uscire.
+963|Stile di tabellone {@0}
+964|{@0} ha comprato {@1}
+965|{@0} ha comprato {@1} per {#0}
+966|{@0} ha incassato {#0}
+967|Oggetto da collezione {@0}
+968|Trofeo corona {@0}
+969|Dadi {@0}
+970|Dadi {@0}. Bloccato
+971|{@0} ha pescato Sponsorizza l’Expo mondiale e ha scelto: Volontariato · {#0}
+972|{@0} ha pescato: Lasciapassare: risolvi subito una Revisione civica. Tieni questa carta.
+973|{@0} ha pescato: Penale per permesso in ritardo. Paga {#0}.
+974|Finitura {@0}
+975|Finitura {@0}+{#0}. Bloccato
+976|Finitura {@0}. Bloccato
+977|Set di monumenti {@0}
+978|Modalità {@0}: resta l’ultimo proprietario in gioco. Turni limitati: vince il più ricco dopo i turni stabiliti. Distribuzione rapida: tutti iniziano con due vie.
+979|{@0} ha pagato {#0}
+980|{@0} ha pagato {#0} a {@1}
+981|{@0} è passato dal Via, {#0}
+982|Distintivo stemma {@0}
+983|{@0} · Capitolo {#0} di {#1}
+984|{@0} · Ricompensa
+985|{@0} · Turno {#0} · {@1}
+986|{@0} · {#0} monete
+987|{@0} · {@1}: Lasciapassare: risolvi subito una Revisione civica. Tieni questa carta.
+988|{@0} · {@1}: Penale per permesso in ritardo. Paga {#0}.
+989|{@0} · {@1}: L’Expo mondiale cerca sponsor. Sostienila per un breve aumento degli affitti nel tuo quartiere più forte, o fai volontariato per un piccolo compenso. → Volontariato · {#0}
+990|{@0}, {@1}, Bronzo, richiede {#0} vittoria
+991|{@0}, {@1}, {@2}, richiede Campione cittadino
+992|{@0}. Bloccato
+993|{@0}: dettagli
+994|{@0}: paga {#0}
+995|{@0}: affitto {#0} a {@1}
+996|{@0}{#0}. Bloccato
+997|Tocca a {@0}
+998|· Assegnato una volta a fine partita
+999|· Ultimo
+1000|· Livello {#0} Magnate
+1001|· Secondo su {#0}+
+1002|· azzeramento dom {#0} dic {#1}:{#2} UTC
+1003|: tocca a lui
+1004|← Gioca
+1005|↑ Migliora per {#0}
+1006|⌄ Nascondi navigazione
+1007|▶ Gioca
+1008|▶ Gioca {@0}
+1009|★ Raggiungi l’obiettivo della città. ★ Vinci la partita. ★ Raggiungi l’obiettivo in anticipo. Rigioca una città completata per prendere le stelle mancanti.
+1010|✓ Equipaggiato
+1011|✦ Aiuto
+1012|⟳ Aggiorna
+1013|🏗️ Il Boom edilizio è finito.
+1014|🏗️ Boom edilizio: case e torri costano {#0} in meno in tutte le vie, solo turno {#1}.
+1015|🏷️ {#0} in vendita · 🏠 {#1} · 🏙️ {#2}
+1016|🔒 Bloccato
+1017|🗝️ Chiavi dello Skyline
+1018|🗝️ {@0} ha pescato il piano più alto ({#0}) e apre la partita. {@1} riceve un bonus di partenza tardiva di {#1}.
+1019|🥁 L’Expo mondiale è finita.
+1020|🥁 Expo mondiale: affitto nelle vie del Brasile {#0}, turni {#1}–{#2}
+1021|🪙 Come guadagnare monete
+1022|🪙 Monete Skyline
+1023|🪙 {#0} + {@0} ✈️ + ambiente {@1}
+1024|Tutti
+1025|Lampo
+1026|Potenziamenti
+1027|Città
+1028|Codice
+1029|Notte
+1030|Giorno
+1031|Rullo di tamburi
+1032|Bis
+1033|Finitura
+1034|Intermedio
+1035|Entra
+1036|Monumenti
+1037|Classifica
+1038|Obiettivo
+1039|Tira
+1040|Salta
+1041|Puntata
+1042|Nome utente
+1043|Lingua
+1044|Menu, regole e testi del gioco. I nomi di vie e città restano invariati.
+1045|Sistema
+1046|Fondi
+1047|Separa
+1048|Tienila
+1049|Annulla
+1050|Fantastico!
+1051|Gestisci fusione
+1052|Apri la Forgia delle pedine
+1053|Ascesa
+1054|Cronologia della forgia:
+1055|Nessun messaggio al momento. Notizie, aggiornamenti ed eventi di Skyline Estates compaiono qui.
+1056|Notizie
+1057|Aggiornamento
+1058|Evento
+1059|Manutenzione
+1060|Fissato
+1061|Posta in arrivo, {#0} nuovi
+1062|Prima finisci la partita.
+1063|Scegli due pedine.
+1064|Scegli due pedine diverse.

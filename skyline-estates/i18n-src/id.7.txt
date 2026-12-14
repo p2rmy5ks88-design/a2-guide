@@ -1,0 +1,330 @@
+1725|Sudah berbisnis di setiap negara di peta.
+1726|Sang Kapten
+1727|Mengelola pelabuhan sebelum membelinya.
+1728|Sang Seniman
+1729|Galerinya mengisi setiap menara yang ia bangun.
+1730|Sang Pilot
+1731|Mendarat di setiap pusat transportasi.
+1732|Sang Pembalap
+1733|Token tercepat di kota.
+1734|Portofolionya luar biasa.
+1735|Sang Android
+1736|Menghitung setiap sewa sampai sen terakhir.
+1737|Sang Taipan
+1738|Pemilik cakrawala. Seluruhnya.
+1739|Sang Pelatih
+1740|Tujuh puluh dua tahun, tak terkalahkan, dan meniup peluit untuk sewa yang telat.
+1741|Sang Ikon
+1742|Hanya untuk yang meraih semua piala.
+1743|Karakter awal
+1744|Dapatkan “{@0}”: {#0}
+1745|Karakter baru terbuka
+1746|🛡️ Perisai Sewa! {@0} hanya membayar {#0}
+1747|Kepala
+1748|Populer
+1749|Paling hemat
+1750|Paket awal
+1751|Paket koin
+1752|Pembelian belum tersedia. Kami sedang menghubungkan akun pemain yang aman agar koin yang dibeli bisa ikut ke semua perangkatmu. Kamu tetap bisa mendapat koin dengan bermain.
+1753|Kamu butuh {#0} koin lagi.
+1754|{#0} Koin Skyline
+1755|Permainan kustom
+1756|Memuat portofolio…
+1757|Target tidak tersedia di versi ini.
+1758|Dapatkan lagi
+1759|Cara mendapat lebih banyak
+1760|· Level {#0}
+1761|Koin tidak cukup
+1762|{@0} seharga {#0} Kamu punya {#1}
+1763|Dapatkan koin
+1764|Cara mendapatkan
+1765|? Kamu punya {#0}
+1766|Beli
+1767|Pilih setidaknya dua pemain.
+1768|Ketuk token untuk menggantinya. Peningkatan dan lapisanmu berlaku untuk pemain {#0}
+1769|Mode permainan
+1770|Aturan rumah
+1771|Ketuk untuk menyalakan atau mematikan
+1772|Kecepatan
+1773|{#0} di {@0}. Oper dan main: berikan ponsel di setiap giliran manusia.
+1774|Sulit
+1775|Cepat
+1776|{#0} dtk
+1777|Butuh:
+1778|Sekarang:
+1779|Tokenmu
+1780|Main dengan ini
+1781|Tingkatkan ke {@0} {#0}
+1782|Kaotis: tingkat tertinggi ✨
+1783|Buka {#0}
+1784|{#0} dari {#1} terbuka
+1785|Peningkatan memberi sedikit keberuntungan tambahan: hari gajian lebih besar, lemparan ulang, dan Tiket Keberuntungan yang membebaskanmu dari sel sekali per permainan. Tuan rumah bisa mematikan keunggulan token agar setara.
+1786|Lapisan mewarnai tokenmu. Kamu bisa melihatnya dan, saat online, semua orang di permainanmu juga.
+1787|Ketuk untuk memakai
+1788|Belum:
+1789|Tingkatkan {#0} ke {@0}
+1790|{#0} sekarang {@0}!
+1791|{#0} dari {@0} didapat
+1792|Dapatkan {#0} untuk Perunggu, {#1} untuk Perak, {#2} untuk {@0}
+1793|{#0} · medali memberi {#1} dan {#2}
+1794|Putaran gratismu siap!
+1795|Putar roda
+1796|Level {#0}: {@0}
+1797|Negara baru untuk dimainkan.
+1798|Misi hari ini
+1799|{#0} XP {#1} masing-masing · bonus untuk ketiganya
+1800|Level {#0} · {#1} · setiap naik level memberi koin
+1801|Siapa yang mulai
+1802|Jadilah tuan tanah terakhir yang bertahan. Semua orang lain bangkrut, atau kamu yang terkaya saat permainan berakhir.
+1803|Membeli properti
+1804|Mendarat di jalan, pusat transportasi, atau utilitas yang belum dimiliki untuk membelinya. Kalau kamu lewati, properti dilelang dan siapa pun bisa menawar.
+1805|Miliki grup warna lengkap tanpa gadai untuk membangun rumah secara merata, lalu menara setelah empat rumah. Bank punya {#0} rumah dan {#1} menara.
+1806|Pada giliranmu, tukar jalan, uang, dan Bebas Lewat dengan pemain mana pun. Kamu bisa menerima, menolak, atau mengirim penawaran balik.
+1807|Mendarat di petak ini untuk mengambil kartu: uang, perpindahan, perbaikan, dan sesekali Bebas Lewat.
+1808|Jika tidak bisa membayar, jual bangunan dan gadaikan. Jika masih belum cukup kamu keluar, dan asetmu jadi milik orang yang kamu utangi.
+1809|▶ Tutorial pemula
+1810|Opsional: {#0} detik per giliran. Saat waktu habis, permainan menyelesaikan giliran pemain itu.
+1811|Satu papan klasik dengan jalan terkenal dari Nairobi, Lagos, Mumbai, Brasil, London, Paris, Tokyo, dan New York, ditambah {#0} penghargaan papannya sendiri.
+1812|Dapatkan koin dari kemenangan, naik level, pencapaian, misi, tingkat musim, dan promosi liga. Belanjakan untuk token, peningkatan, lapisan, dadu, latar papan, dan pembukaan awal.
+1813|Peningkatan token
+1814|Setiap {#0} hari musim baru dimulai dengan {#1} tingkat hadiah dan tantangan mingguan. Semua XP dihitung untuk musim.
+1815|Menangkan piala untuk naik dari Perunggu ke Legenda dan dapatkan hadiah promosi. Peringkat global menampilkan pemain terbaik setiap musim.
+1816|Misi harian
+1817|Setiap hari tiga misi baru memberi XP dan koin, dengan bonus jika menyelesaikan ketiganya. Misi di hari berturut-turut membangun rentetan.
+1818|Juara papan dan bingkai
+1819|Dapatkan semua {#0} penghargaan di papan untuk menjadi Juaranya: koin, XP, bingkai avatar animasi, dan Skyline {@0}. Bingkai musim berasal dari jalur premium.
+1820|Koleksi dan kosmetik
+1821|Karakter, token, bingkai, gaya papan, dadu, dan lapisan mengubah tampilanmu, tidak pernah aturannya. Lapisan mewarnai ulang tokenmu, gaya papan mengubah pemandangan di sekitar papan, dan set dadu mengubah dadu yang kamu lempar.
+1822|Pemain baru
+1823|Saat pertama dibuka kamu mendapat hadiah selamat datang {#0} koin, tutorial ini, dan beberapa tips di permainan pertamamu. Ulangi tutorial kapan saja lewat tombol di atas halaman ini.
+1824|Tampilkan karakter tiap pemain menunggangi tokennya. Matikan di ponsel yang lebih lambat.
+1825|Karakter realistis dengan gerakan hasil motion capture. Masing-masing diunduh sekali (sekitar {#0} MB). Matikan untuk menghemat data.
+1826|Dadu, koin, dan gerakan token.
+1827|Satu stasiun di setiap papan yang memutar campuran acak {#0} lagu Kenstylez.
+1828|Diblokir: {@0}
+1829|Kamu belum memblokir siapa pun.
+1830|Buka blokir semua
+1831|web · versi {#0}
+1832|Dukungan:
+1833|Tampilan
+1834|Tema warna
+1835|{@0} berwarna biru tua dan emas. Siang berwarna putih dan emas untuk tempat yang terang.
+1836|Kecepatan permainan
+1837|Kode promo
+1838|Tukarkan
+1839|Kode dibagikan di acara dan oleh tim Skyline Estates.
+1840|Keamanan online
+1841|Nama disaring. Kamu bisa melaporkan atau memblokir pemain dari lobi online atau saat bermain. {@0}
+1842|Tentang
+1843|Skyline Estates {#0} · permainan jual beli properti.
+1844|Musik radio oleh Kenstylez.
+1845|⭐ Beri nilai di App Store
+1846|Kebijakan privasi
+1847|Reset kemajuan
+1848|Reset semua kemajuan?
+1849|Ini menghapus XP, level, koin, barang, peningkatan token, pencapaian, kota dan token yang terbuka, kemajuan musim, piala, rentetan harian, dan permainan tersimpan di perangkat ini. Tidak bisa dibatalkan.
+1850|Simpan kemajuan
+1851|Reset semuanya
+1852|Sakit!
+1853|Serius?
+1854|Dompetku!
+1855|Terima kasih! 😎
+1856|Cring!
+1857|Bayar!
+1858|Selamat datang di Skyline Estates!
+1859|Pilih nama pengguna. Nama ini tampil di profil, permainan online, dan peringkat. Kamu bisa menggantinya kapan saja di Karakter.
+1860|Nanti
+1861|Simpan
+1862|✅ Terbuka
+1863|Ikut bersamamu
+1864|Naik bersama
+1865|Milikmu
+1866|{#0} · {#1} · {#2} · {#3} · Level {#4} · {#5} {@0}
+1867|Karakter menunggangi tokenmu dan bereaksi terhadap permainan: melambai saat gilirannya, bersorak saat membeli, melewati Mulai, atau menagih sewa, cemberut saat membayar, dan menari saat menang. Buka lebih banyak dengan memenangkan permainan, naik level, dan meraih piala.
+1868|Nama pengguna tersimpan
+1869|{#0} koin dan {#1} XP
+1870|Masukkan kode.
+1871|Kode itu tidak valid.
+1872|Profil tersimpanmu tidak bisa dibaca. Coba lagi.
+1873|Hadiah tidak tersimpan. Periksa penyimpanan perangkat lalu coba lagi.
+1874|Kode promo:
+1875|ditambahkan!
+1876|ditambahkan ke saldomu.
+1877|Latar
+1878|Gratis di level {#0}
+1879|Gratis di Liga {@0}
+1880|Jalur musim, tingkat {#0}
+1881|Gratis dengan {@0}
+1882|Mengubah warna dan kilau tokenmu di papan.
+1883|Mengubah tampilan dadumu setiap kali dilempar.
+1884|Mengubah daratan, air, dan alas di sekitar papan.
+1885|Kamu memilikinya dan sedang dipakai.
+1886|Kamu memilikinya. Ketuk Pakai untuk menggantinya.
+1887|Kamu butuh
+1888|Setelah membeli
+1889|Harga
+1890|Hanya kosmetik. Tidak pernah mengubah sewa, dadu, atau siapa yang menang.
+1891|{@0} milikmu dan sekarang dipakai.
+1892|Paket Awal Skyline
+1893|Lapisan token {@0}
+1894|{#0} Cara mendapat koin
+1895|{#0} permainan lagi
+1896|{#0} permainan lagi
+1897|Musim {@0} premium
+1898|Tiket premium musim {@0}
+1899|Membuka hadiah premium di semua {#0} tingkat musim ini, termasuk tingkat yang sudah kamu capai.
+1900|Paket koin
+1901|Pembelian ditangani App Store dan disimpan ke akun Skyline-mu.
+1902|Paket koin dijual di aplikasi Skyline Estates untuk iPhone dan Android.
+1903|{#0} Kamu juga mendapat koin dari kemenangan, naik level, misi, tingkat musim, dan promosi liga.
+1904|{#0} Inti Tempa
+1905|Bingkai Skyline Gala
+1906|Premium terbuka
+1907|{#0} hari
+1908|Klaim
+1909|Klaim tingkat {#0}: {@0}
+1910|Hadiah diklaim!
+1911|Hadiah {#0} diklaim!
+1912|Pilih
+1913|Lempar / akhiri giliran
+1914|Aplikasi desktop
+1915|Kontroler: A pilih · B kembali · X lempar atau akhiri giliran · Y properti · LB/RB tab · stik kanan memutar kamera · pelatuk untuk zoom · View membuka peta · Menu membuka menu.
+1916|Layar penuh
+1917|Keluar dari game
+1918|Ketik
+1919|Aa
+1920|Spasi
+1921|A ketik · X hapus · Y spasi · Menu selesai · B batal
+1922|Jadilah Juara {@0}
+1923|Dapatkan semua {#0} penghargaan di {@0}
+1924|Juara {#0}
+1925|Bingkai {@0}
+1926|Kamu mendapat semua penghargaan di {@0}. {#0} koin dan {#1} XP.
+1927|{#0} koin.
+1928|Pakai
+1929|Tanpa bingkai
+1930|Dipakai
+1931|Bingkai avatar
+1932|Jadilah Juara Kota (semua {#0} penghargaan di satu kota) untuk mendapat bingkainya
+1933|{#0} penghargaan lagi
+1934|{#0} penghargaan lagi
+1935|Pakai
+1936|{#0} koin · {#1} XP · selain medali
+1937|Berikutnya: bingkai {@0} dan {#0} koin di {#1} kota Juara.
+1938|Semua mengambil kunci ke lantai acak di menara tertinggi {#0}. Lantai tertinggi membuka permainan.
+1939|Sekarang kamu tuan rumah permainan ini
+1940|{@0} sekarang tuan rumah
+1941|{@0} sudah pergi. AI bermain untuknya.
+1942|Semua pemain lain keluar dari permainan, jadi {@0} menang.
+1943|Petak lahan
+1944|Menara Skyline
+1945|Pusat transportasi menghasilkan lebih banyak saat dikumpulkan, tapi tidak bisa dibangun.
+1946|Utilitas menghasilkan lebih banyak jika punya keduanya, tapi tidak bisa dibangun.
+1947|Bayar dulu utangmu.
+1948|Miliki semua {#0} jalan di {@0} untuk membangun ({#1}/{#2}).
+1949|Tebus jalan ini sebelum membangun.
+1950|Tebus dulu jalan yang digadaikan di {@0}.
+1951|Sudah terbangun penuh.
+1952|Bangun merata: kembangkan dulu jalan lain di {@0}.
+1953|Bank sudah tidak punya menara.
+1954|Bank sudah tidak punya rumah.
+1955|Kamu butuh {#0} lagi.
+1956|: portofolio
+1957|Portofoliomu
+1958|Aset
+1959|lagi dengan menjual bangunan atau menggadaikan (hingga {#0} total).
+1960|Bisa dibangun
+1961|Grup lengkap
+1962|Milik
+1963|Belum dimiliki
+1964|Uang permainan tidak cukup untuk menebus properti ini.
+1965|Pusat transportasi
+1966|Grup
+1967|tidak ada (digadaikan)
+1968|pada lemparan {#0}
+1969|Pembangunan
+1970|Bangunan berikutnya: {#0}
+1971|Sewa naik menjadi {#0}
+1972|Tidak bisa membangun di sini
+1973|Uang sekarang
+1974|Biaya bangun
+1975|Uang setelahnya
+1976|Sewa sekarang
+1977|Dibeli seharga
+1978|Bangun menara
+1979|Bangun rumah
+1980|Jual bangunan {#0}
+1981|Jual dulu bangunan di distrik ini.
+1982|Tunjukkan di papan
+1983|Papan sudah ditampilkan dalam {#0}D
+1984|Tampilan {#0}D tidak tersedia
+1985|Perangkat ini tidak bisa memulai papan {#0}D (WebGL mati atau tidak didukung). Kamu tetap bisa memainkan seluruh permainan di papan {#1}D.
+1986|Coba lagi
+1987|Pakai tampilan {#0}D
+1988|Tips: di {@0}, pastikan akselerasi perangkat keras aktif di Pengaturan › Sistem.
+1989|Beralih ke papan {#0}D…
+1990|Beralih ke kota {#0}D…
+1991|{#0} detik
+1992|← Kembali
+1993|Aturan rumah lainnya
+1994|Siap membangun
+1995|Aturan rumah aktif
+1996|Pilih setidaknya dua pemain
+1997|Pilih setidaknya dua pemain untuk melanjutkan.
+1998|Tampilan
+1999|Warna pemainmu
+2000|Aura pelangi dan percikan
+2001|Merah tua dengan aura bara
+2002|{@0} dengan alas bercahaya
+2003|Lapisan ungu
+2004|Lapisan biru
+2005|Bonus hari gajian
+2006|Lemparan ulang per permainan
+2007|{#0} per permainan
+2008|Perisai Sewa
+2009|Gelombang Kaos
+2010|Hari gajian pertama tiga kali lipat
+2011|Koin dari permainan
+2012|XP dari permainan
+2013|kamu punya {#0}
+2014|Menangkan {#0} permainan dengan token ini
+2015|Level pemain {#0}
+2016|sekarang level {#0}
+2017|sekarang {@0}
+2018|Tingkat berikutnya menambah: {#0}
+2019|kurang {#0}
+2020|Tingkatkan ke {@0}
+2021|Dapatkan koin untuk meningkatkan
+2022|Kumpulkan koin untuk meningkatkan
+2023|Belum siap
+2024|Peningkatan butuh
+2025|Koin setelah peningkatan
+2026| setelah
+2027|Token ini punya semua keunggulan yang ada.
+2028|Peningkatan memberi sedikit keberuntungan tambahan, tidak pernah kemenangan pasti. Tuan rumah bisa mematikan keunggulan token agar setara.
+2029|Koin setelahnya: {#0}
+2030|Tidak ada token yang cocok.
+2031|✓ Dipakai
+2032|Hadiah
+2033|(hanya kosmetik)
+2034|Buka token
+2035|Saldo setelahnya:
+2036|Belum ada
+2037|ⓘ Keunggulan hanya berlaku jika tuan rumah menyalakan Keunggulan token.
+2038|Saldo setelah peningkatan:
+2039|↑ Tingkatkan ke {@0}
+2040|Kaotis: tingkat tertinggi. Token ini punya semua keunggulan.
+2041|Pakai token ini
+2042|Karakter
+2043|Token
+2044|Semua token
+2045|⟳ Putar
+2046|◎ Reset tampilan
+2047|Kombinasi saat ini
+2048|Pratinjau gerakan
+2049|{@0} adalah tokenmu
+2050|✓ Dipakai
+2051|Dimiliki · ketuk untuk memakai
+2052|Avatar polos
+2053|Jadilah Juara Kota (semua {#0} penghargaan di satu kota) untuk mendapat bingkainya dan Skyline {@0}.
+2054|Lapisan token kosmetik

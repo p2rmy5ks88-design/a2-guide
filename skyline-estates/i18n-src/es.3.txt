@@ -1,0 +1,244 @@
+780|Coste de la mejora
+781|Mejorar por {#0}
+782|Mejoras
+783|Usar
+784|Usar SC en práctica en solitario
+785|Usado en práctica en solitario
+786|Sospechoso habitual
+787|Competición verificada
+788|Verificado · Skyline Duel
+789|Victoria
+790|Ver la ruleta
+791|Imagen
+792|BONUS POR VICTORIA
+793|Monedero e historial
+794|Saludar
+795|Formas de ganar
+796|Copa de fin de semana
+797|Desafíos semanales
+798|Contratos semanales
+799|Desafío semanal de patrimonio
+800|Reinicio semanal: mar, {#0} dic {#1}:{#2}:{#3} GMT · Las recompensas semanales ya conseguidas se abonan automáticamente al completarlas.
+801|Semanal {#0}/{#1}
+802|Bienvenido a Skyline Estates. Gana el primero en llevar a los demás a la bancarrota.
+803|¡Bienvenido a {@0}! Soy Ada. Empezamos donde empieza todo gran skyline: con poco, con cabeza y en Nairobi.
+804|Lo que ganó tu patrimonio
+805|Cuando suena Skyline FM, las ventanas de la ciudad brillan al ritmo.
+806|Dónde
+807|Todo el tablero
+808|¿Quién juega?
+809|¿Por qué no?
+810|Ganar
+811|Gana una partida de Reparto rápido.
+812|Gana una partida con Límite de rondas.
+813|Gana una partida con la construcción libre activada.
+814|Gana una partida sin construir ni una casa.
+815|Gana una partida.
+816|Gana una fase del Gran Ápice en Obras Cívicas.
+817|Gana una partida de {@0} en menos de {#0} rondas.
+818|Gana después de que tu dinero bajara de {#0}.
+819|Gana una subasta
+820|Gana una subasta por menos de la mitad del precio.
+821|Gana una partida online.
+822|Gana en cada tablero para desbloquear el siguiente.
+823|Gana {#0} partidas de Skyline Origins ({#1}/{#2}) → desbloquea City Ventures
+824|Gana {#0} subastas.
+825|Gana {#0} partidas
+826|Gana {#0} partidas ({#1}/{#2})
+827|Gana {#0} partidas.
+828|Gana {#0} partidas válidas de City Ventures
+829|Gana {#0} partidas válidas de Skyline After Hours
+830|Gana {#0} partidas válidas de Skyline Apex
+831|Gana {#0} partidas válidas de Skyline Aurora
+832|Gana {#0} partidas válidas de Skyline Ember Isle
+833|Gana {#0} partidas válidas de Skyline Monsoon
+834|Gana {#0} partidas válidas de Skyline Orbit
+835|Gana {#0} partidas válidas de Skyline Origins
+836|Gana {#0} partidas válidas de Skyline Tramline
+837|Victoria {#0}, segundo puesto {#1}, otros puestos {#2}. La maestría de ficha puede sumar hasta {#3} más.
+838|Mirón de escaparates
+839|Ganando
+840|Zancada ganadora
+841|Con un grupo completo puedes construir. Cada casa sube mucho el alquiler; cuatro casas dejan paso a una torre.
+842|Maravilla
+843|Expo Mundial
+844|XP
+845|ESTÁS AQUÍ
+846|RECUPERAS
+847|INVIERTES
+848|TU LIGA · TEMPORADA {#0}
+849|TU TURNO
+850|¡Sí!
+851|Tú contra la máquina
+852|Eliges los jugadores de la máquina y el modo antes de empezar.
+853|Tú y {#0} amigo
+854|Tú y {#0} amigos
+855|Tus monedas
+856|Tu colección
+857|Tu inversión se convierte en tu presupuesto de partida: cubre cada construcción y compra durante toda la partida, y no se toma nada más de tus monedas guardadas. Al terminar, cada moneda de partida que no gastaste vuelve a ti, y una victoria suma el bonus. Más rivales y un nivel más alto significan un bonus mayor. Si abandonas antes, recuperas tus monedas no gastadas sin bonus. Rivales y amigos juegan con presupuestos iguales solo para la partida. La práctica no cuesta nada y no paga nada.
+858|Tu jugada
+859|Tus próximas {#0} partidas
+860|Tu insignia de jugador brilla en dorado.
+861|Tu perfil y personajes
+862|Tus propiedades
+863|Tu SC guardado
+864|Tu ficha se apoya en un anillo dorado.
+865|Tu ficha, su rareza y una fusión Ascendente se ven completas, pero las ventajas de ficha están desactivadas en los Duelos clasificatorios, así que cada partida es habilidad contra habilidad. Cada victoria clasificatoria también da un Núcleo de Forja (hasta {#0} al día).
+866|Tu turno
+867|¡Tu turno! Toca
+868|Tu nombre de usuario
+869|Ya giraste hoy. Vuelve mañana.
+870|y el acabado de ficha {@0}.
+871|monedas
+872|casas y torres en todas las calles cuestan {#0} menos · última ronda
+873|normal
+874|de {#0}
+875|activado, es el primer evento (ronda {#0}): construir cuesta {#1} menos durante una ronda. Las partidas estándar no cambian.
+876|abre la partida en el piso {#0}. El juego sigue en orden desde ahí. {@0} juega último y recibe un bonus de {#1} por empezar tarde.
+877|jugadas · Nv
+878|alquiler en calles de Brasil {#0} · última ronda
+879|alquiler en calles de Brasil {#0} · quedan {#1} rondas
+880|bonus de grupo
+881|la Ronda de Circunvalación
+882|la Ronda de Circunvalación, {@0}, Plata, requiere {#0} victorias
+883|esta semana (no hace falta ganar). Una partida cuenta una vez, al terminar, para el jugador {#0} en este dispositivo. Cuentan las partidas en solitario y de pasa y juega; las online y las no terminadas no (aún).
+884|tres partidas de {@0}
+885|para tirar los dados y moverte.
+886|victorias ·
+887|{#0} + {@0} ✈️ + entorno {@1}
+888|{#0} / {#1} XP
+889|{#0} / {#1} partidas
+890|{#0} / {#1} puntos de rareza para una ciudad totalmente Mítica
+891|{#0} / {#1} esta semana · {#2} monedas
+892|{#0} / {#1} · En curso
+893|{#0} monedas
+894|{#0} Núcleo de Forja {#1} monedas
+895|{#0} Núcleo de Forja {#1} monedas+{#2}. Bloqueado
+896|{#0} Núcleo de Forja {#1} monedas. Bloqueado
+897|{#0} Pase de la suerte
+898|{#0} Pase de la suerte · primer alquiler a mitad
+899|{#0} Pases de la suerte
+900|{#0} Pases de la suerte · primer alquiler a mitad
+901|{#0} Mítico
+902|{#0} CONTRA {#1} · {#2} RONDAS
+903|{#0} XP
+904|{#0} XP para el nivel {#1} · siguiente: {#2} monedas
+905|{#0} XP · {#1} monedas · {#2}
+906|{#0} avatares
+907|{#0} ciudades en cada partida
+908|{#0} monedas
+909|{#0} monedas y {#1} XP de temporada por cada desafío semanal.
+910|{#0} monedas por cada uno de los tres objetivos de hoy, {#1} de bonus por los tres y un bonus de racha de hasta {#2}
+911|{#0} monedas {#1}× XP doble
+912|{#0} monedas {#1}× XP doble+{#2}. Bloqueado
+913|{#0} monedas {#1}× XP doble. Bloqueado
+914|{#0} monedas. Cómo ganar más
+915|{#0} monedas. Bloqueado
+916|{#0} partidas completadas · {#1} victorias con fichas. La XP registra el juego; las mejoras requieren SC guardado y victorias.
+917|{#0} días
+918|{#0} de {#1} completados · nuevos objetivos a las {#2}:{#3} UTC
+919|{#0} de {#1} conseguidos
+920|{#0} de {#1} monumentos conseguidos
+921|{#0} de {#1} fichas conseguidas
+922|{#0} jugadores
+923|{#0} rival
+924|{#0} rivales
+925|{#0} rondas
+926|{#0} rondas · ~{#1} min
+927|{#0} rondas. Gana la mayor Puntuación de Campeonato; la Campana Final cubre las últimas cinco rondas.
+928|{#0} guardado
+929|{#0} guardado · {#1} monedas · {#2} XP
+930|{#0} guardado · {#1} monedas · {#2} XP · dados {@0}
+931|{#0} guardado · {#1} monedas · {#2} XP · acabado {@0}
+932|{#0} XP de temporada {#1} monedas
+933|{#0} XP de temporada · {#1} monedas
+934|{#0} casillas: {#1} distritos de dos calles reales de {#2} ciudades distintas, {#3} esquinas y {#4} casillas especiales. Las ciudades cambian en cada partida.
+935|{#0} para Nv {#1}
+936|{#0} contra {#1} · {#2} rondas · unos {#3} minutos. {#4} segundos por jugada.
+937|{#0} contra {#1} · nuevo tablero
+938|Racha de {#0} días
+939|{#0}/{#1} Premios de Ciudad
+940|{#0}/{#1} conseguidos
+941|{#0}/{#1} misiones diarias
+942|{#0}/{#1} victoria
+943|{#0}/{#1} victorias
+944|Tablero {#0}D
+945|Ciudad {#0}D
+946|Tablero de juego {#0}D
+947|{#0}× XP doble
+948|{#0}× XP doble
+949|{#0}–{#1} jugadores en este dispositivo
+950|{@0} Cash
+951|Ilustración Caótica de {@0}
+952|Ilustración Común de {@0}
+953|Resistencia de {@0}
+954|Ilustración Épica de {@0}
+955|Ojo de {@0}
+956|Ilustración Legendaria de {@0}
+957|Ilustración Mítica de {@0}
+958|Pabellón de {@0}
+959|Pabellón de {@0}, Maravilla, {@1}, requiere Campeón de {@2}
+960|Ilustración Rara de {@0}
+961|{@0} Estándar
+962|{@0} y {@1} sacan cartas. {@2} te manda al calabozo: paga la fianza o saca dobles para salir.
+963|Estilo de tablero {@0}
+964|{@0} compró {@1}
+965|{@0} compró {@1} por {#0}
+966|{@0} cobró {#0}
+967|Coleccionable {@0}
+968|Trofeo corona {@0}
+969|Dados {@0}
+970|Dados {@0}. Bloqueado
+971|{@0} sacó Patrocinar la Expo Mundial y eligió: Voluntario · {#0}
+972|{@0} sacó: Pase de Fianza: resuelve una Revisión Cívica al instante. Guarda esta carta.
+973|{@0} sacó: Tasa por permiso tardío. Paga {#0}.
+974|Acabado {@0}
+975|Acabado {@0}+{#0}. Bloqueado
+976|Acabado {@0}. Bloqueado
+977|Conjunto de monumentos {@0}
+978|Modo {@0}: sé el último propietario en pie. Límite de rondas: gana el más rico tras las rondas fijadas. Reparto rápido: todos empiezan con dos calles.
+979|{@0} pagó {#0}
+980|{@0} pagó a {@1} {#0}
+981|{@0} pasó por la Salida, {#0}
+982|Insignia escudo {@0}
+983|{@0} · Capítulo {#0} de {#1}
+984|{@0} · Recompensa
+985|{@0} · Ronda {#0} · {@1}
+986|{@0} · {#0} monedas
+987|{@0} · {@1}: Pase de Fianza: resuelve una Revisión Cívica al instante. Guarda esta carta.
+988|{@0} · {@1}: Tasa por permiso tardío. Paga {#0}.
+989|{@0} · {@1}: La Expo Mundial busca patrocinadores. Apóyala para un breve aumento de alquiler en tu mejor distrito, o hazte voluntario por una pequeña ayuda. → Voluntario · {#0}
+990|{@0}, {@1}, Bronce, requiere {#0} victoria
+991|{@0}, {@1}, {@2}, requiere Campeón de Ciudad
+992|{@0}. Bloqueado
+993|{@0}: detalles
+994|{@0}: paga {#0}
+995|{@0}: alquiler {#0} para {@1}
+996|{@0}{#0}. Bloqueado
+997|Turno de {@0}
+998|· Se concede una vez al terminar una partida
+999|· Último
+1000|· Nivel {#0} Magnate
+1001|· Segundo de {#0}+
+1002|· se reinicia el dom, {#0} dic {#1}:{#2} UTC
+1003|: su turno
+1004|← Jugar
+1005|↑ Mejorar por {#0}
+1006|⌄ Ocultar navegación
+1007|▶ Jugar
+1008|▶ Jugar {@0}
+1009|★ Alcanza el objetivo de la ciudad. ★ Gana la partida. ★ Alcanza el objetivo pronto. Repite cualquier ciudad completada para conseguir las estrellas que te falten.
+1010|✓ Equipado
+1011|✦ Ayuda
+1012|⟳ Actualizar
+1013|🏗️ El Auge de la construcción ha terminado.
+1014|🏗️ Auge de la construcción: casas y torres en todas las calles cuestan {#0} menos, solo la ronda {#1}.
+1015|🏷️ {#0} en venta · 🏠 {#1} · 🏙️ {#2}
+1016|🔒 Bloqueado
+1017|🗝️ Llaves del Skyline
+1018|🗝️ {@0} sacó el piso más alto ({#0}) y abre la partida. {@1} recibe un bonus de {#1} por empezar tarde.
+1019|🥁 La Expo Mundial ha terminado.
+1020|🥁 Expo Mundial: alquiler en calles de Brasil {#0}, rondas {#1}–{#2}
+1021|🪙 Cómo ganar monedas
+1022|🪙 Monedas Skyline
+1023|🪙 {#0} + {@0} ✈️ + entorno {@1}

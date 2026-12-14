@@ -1,0 +1,285 @@
+780|Uppgraderingskostnad
+781|Uppgradera för {#0}
+782|Uppgraderingar
+783|Använd
+784|Använd SC i soloträning
+785|Använt i soloträning
+786|Den vanliga misstänkte
+787|Verifierad tävling
+788|Verifierad · Skyline Duel
+789|Vinst
+790|Visa hjulet
+791|Visning
+792|VINSTBONUS
+793|Plånbok och historik
+794|Vinka
+795|Så tjänar du
+796|Helgcupen
+797|Veckoutmaningar
+798|Veckokontrakt
+799|Veckans Godsutmaning
+800|Veckoåterställning: tis {#0} dec {#1}:{#2}:{#3} GMT · Intjänade veckobelöningar sätts in automatiskt när de är klara.
+801|Vecka {#0}/{#1}
+802|Välkommen till Skyline Estates. Den som först sätter alla andra i konkurs vinner.
+803|Välkommen till {@0}! Jag heter Ada. Vi börjar där varje stor skyline börjar: smått, smart och i Nairobi.
+804|Vad ditt Gods har tjänat
+805|När Skyline FM spelar glittrar stadens fönster i takt.
+806|Var
+807|Hela brädet
+808|Vem spelar?
+809|Varför inte!
+810|Vinn
+811|Vinn ett spel med Snabbutdelning.
+812|Vinn ett spel med omgångsgräns.
+813|Vinn ett spel med fritt byggande på.
+814|Vinn ett spel utan att bygga ett enda hus.
+815|Vinn ett spel.
+816|Vinn en etapp av Stora Apex vid Medborgarverken.
+817|Vinn ett {@0}-spel på färre än {#0} omgångar.
+818|Vinn efter att dina pengar sjunkit under {#0}.
+819|Vinn en auktion
+820|Vinn en auktion för under halva priset.
+821|Vinn ett onlinespel.
+822|Vinn på varje bräde för att låsa upp nästa.
+823|Vinn {#0} spel i Skyline Origins ({#1}/{#2}) → låser upp City Ventures
+824|Vinn {#0} auktioner.
+825|Vinn {#0} spel
+826|Vinn {#0} spel ({#1}/{#2})
+827|Vinn {#0} spel.
+828|Vinn {#0} godkända spel i City Ventures
+829|Vinn {#0} godkända spel i Skyline After Hours
+830|Vinn {#0} godkända spel i Skyline Apex
+831|Vinn {#0} godkända spel i Skyline Aurora
+832|Vinn {#0} godkända spel i Skyline Ember Isle
+833|Vinn {#0} godkända spel i Skyline Monsoon
+834|Vinn {#0} godkända spel i Skyline Orbit
+835|Vinn {#0} godkända spel i Skyline Origins
+836|Vinn {#0} godkända spel i Skyline Tramline
+837|Vinst {#0}, andraplats {#1}, övriga placeringar {#2}. Pjäsmästerskap kan lägga till upp till {#3} mer.
+838|Fönstershoppare
+839|Vinst
+840|Vinnarsteg
+841|Med en full grupp kan du bygga. Varje hus höjer hyran rejält; fyra hus ger plats för ett torn.
+842|Underverk
+843|Världsutställning
+844|XP
+845|DU ÄR HÄR
+846|DU FÅR TILLBAKA
+847|DU INVESTERAR
+848|DIN LIGA · SÄSONG {#0}
+849|DIN TUR
+850|Ja!
+851|Du mot datorn
+852|Du väljer datorspelare och läge innan du börjar.
+853|Du och {#0} vän
+854|Du och {#0} vänner
+855|Dina mynt
+856|Din samling
+857|Din investering blir din spelbudget: den täcker varje bygge och köp under hela spelet, och inget annat tas från dina sparade mynt. I slutet går varje oanvänt spelmynt tillbaka till dig, och en vinst lägger till bonusen. Fler motståndare och högre nivå ger större bonus. Avslutar du tidigt får du tillbaka oanvända mynt utan bonus. Motståndare och vänner spelar med lika budgetar som bara gäller i spelet. Träning kostar inget och ger inget.
+858|Ditt drag
+859|Dina nästa {#0} spel
+860|Ditt spelarmärke lyser i guld.
+861|Din profil och dina karaktärer
+862|Dina fastigheter
+863|Dina sparade SC
+864|Din spelpjäs står på en gyllene ring.
+865|Din spelpjäs, dess sällsynthet och en Uppstigen sammanslagning visas fullt ut, men pjäsförmåner är avstängda i rankade Dueller så att varje match är skicklighet mot skicklighet. Varje rankad vinst ger också en Smideskärna (upp till {#0} per dag).
+866|Din tur
+867|Din tur! Tryck på
+868|Ditt användarnamn
+869|Du har redan snurrat i dag. Kom tillbaka i morgon.
+870|och {@0}-pjäsfinishen.
+871|mynt
+872|hus och torn kostar {#0} mindre på alla gator · sista omgången
+873|normal
+874|av {#0}
+875|på, är det den första händelsen (omgång {#0}): att bygga kostar {#1} mindre under en omgång. Standardspel påverkas inte.
+876|öppnar spelet på våning {#0}. Spelet fortsätter i ordning därifrån. {@0} spelar sist och får en sen startbonus på {#1}.
+877|spelade · Nv
+878|hyra på Brasiliens gator {#0} · sista omgången
+879|hyra på Brasiliens gator {#0} · {#1} omgångar till
+880|gruppbonus
+881|Ringleden
+882|Ringleden, {@0}, Silver, kräver {#0} vinster
+883|den här veckan (du behöver inte vinna). Ett spel räknas en gång, när det slutar, för spelare {#0} på den här enheten. Solo- och skicka-och-spela-spel räknas; onlinespel och oavslutade spel räknas inte (än).
+884|tre {@0}-spel
+885|för att slå tärningarna och flytta.
+886|vinster ·
+887|{#0} + {@0} ✈️ + {@1}-miljö
+888|{#0} / {#1} XP
+889|{#0} / {#1} spel
+890|{#0} / {#1} sällsynthetspoäng mot en helt Mytisk stad
+891|{#0} / {#1} den här veckan · {#2} mynt
+892|{#0} / {#1} · Pågår
+893|{#0} mynt
+894|{#0} Smideskärna {#1} mynt
+895|{#0} Smideskärna {#1} mynt+{#2}. Låst
+896|{#0} Smideskärna {#1} mynt. Låst
+897|{#0} Lyckopass
+898|{#0} Lyckopass · första hyran till halva priset
+899|{#0} Lyckopass
+900|{#0} Lyckopass · första hyran till halva priset
+901|{#0} Mytisk
+902|{#0} MOT {#1} · {#2} OMGÅNGAR
+903|{#0} XP
+904|{#0} XP till nivå {#1} · sedan: {#2} mynt
+905|{#0} XP · {#1} mynt · {#2}
+906|{#0} avatarer
+907|{#0} städer i varje spel
+908|{#0} mynt
+909|{#0} mynt och {#1} säsongs-XP för varje veckoutmaning.
+910|{#0} mynt för vart och ett av dagens tre mål, {#1} i bonus för alla tre och en svitbonus på upp till {#2}
+911|{#0} mynt {#1}× dubbel XP
+912|{#0} mynt {#1}× dubbel XP+{#2}. Låst
+913|{#0} mynt {#1}× dubbel XP. Låst
+914|{#0} mynt. Så tjänar du mer
+915|{#0} mynt. Låst
+916|{#0} avslutade spel · {#1} pjäsvinster. XP registrerar spelandet; uppgraderingar kräver sparade SC och vinster.
+917|{#0} dagar
+918|{#0} av {#1} klara · nya mål kl. {#2}:{#3} UTC
+919|{#0} av {#1} intjänade
+920|{#0} av {#1} landmärken insamlade
+921|{#0} av {#1} spelpjäser insamlade
+922|{#0} spelare
+923|{#0} motståndare
+924|{#0} motståndare
+925|{#0} omgångar
+926|{#0} omgångar · ~{#1} min
+927|{#0} omgångar. Högsta Mästerskapspoäng vinner; Slutklockan täcker de sista fem omgångarna.
+928|{#0} sparat
+929|{#0} sparat · {#1} mynt · {#2} XP
+930|{#0} sparat · {#1} mynt · {#2} XP · {@0}-tärningar
+931|{#0} sparat · {#1} mynt · {#2} XP · {@0}-finish
+932|{#0} säsongs-XP {#1} mynt
+933|{#0} säsongs-XP · {#1} mynt
+934|{#0} rutor: {#1} distrikt med två riktiga gator vardera från {#2} olika städer, {#3} hörn och {#4} specialrutor. Städerna byts i varje spel.
+935|{#0} till Nv {#1}
+936|{#0} mot {#1} · {#2} omgångar · cirka {#3} minuter. {#4} sekunder per drag.
+937|{#0} mot {#1} · nytt bräde
+938|{#0} dagars svit
+939|{#0}/{#1} Stadsutmärkelser
+940|{#0}/{#1} insamlade
+941|{#0}/{#1} dagliga uppdrag
+942|{#0}/{#1} vinst
+943|{#0}/{#1} vinster
+944|{#0}D-bräde
+945|{#0}D-stad
+946|{#0}D-spelbräde
+947|{#0}× dubbel XP
+948|{#0}× dubbel XP
+949|{#0}–{#1} spelare på den här enheten
+950|{@0} Cash
+951|Kaotisk illustration av {@0}
+952|Vanlig illustration av {@0}
+953|{@0}-uthållighet
+954|Episk illustration av {@0}
+955|{@0}-öga
+956|Legendarisk illustration av {@0}
+957|Mytisk illustration av {@0}
+958|{@0}-paviljong
+959|{@0}-paviljong, Underverk, {@1}, kräver mästare i {@2}
+960|Sällsynt illustration av {@0}
+961|{@0} Standard
+962|{@0} och {@1} ger kort att dra. {@2} skickar dig i arresten: betala borgen eller slå dubbelslag för att komma ut.
+963|Brädstil {@0}
+964|{@0} köpte {@1}
+965|{@0} köpte {@1} för {#0}
+966|{@0} tog in {#0}
+967|{@0}-samlarobjekt
+968|{@0}-kronpokal
+969|{@0}-tärningar
+970|{@0}-tärningar. Låst
+971|{@0} drog Sponsra Världsutställningen och valde: Volontär · {#0}
+972|{@0} drog: Fripass: avgör en Medborgargranskning direkt. Behåll kortet.
+973|{@0} drog: Förseningsavgift för bygglov. Betala {#0}.
+974|{@0}-finish
+975|{@0}-finish+{#0}. Låst
+976|{@0}-finish. Låst
+977|{@0}-landmärkesset
+978|{@0}-läge: bli den sista hyresvärden kvar. Omgångsgräns: den rikaste efter de bestämda omgångarna vinner. Snabbutdelning: alla börjar med två gator.
+979|{@0} betalade {#0}
+980|{@0} betalade {#0} till {@1}
+981|{@0} passerade Start, {#0}
+982|{@0}-vapenmärke
+983|{@0} · Kapitel {#0} av {#1}
+984|{@0} · Belöning
+985|{@0} · Omgång {#0} · {@1}
+986|{@0} · {#0} mynt
+987|{@0} · {@1}: Fripass: avgör en Medborgargranskning direkt. Behåll kortet.
+988|{@0} · {@1}: Förseningsavgift för bygglov. Betala {#0}.
+989|{@0} · {@1}: Världsutställningen söker sponsorer. Stöd den för en kort hyreshöjning i ditt starkaste distrikt, eller ställ upp som volontär för en liten ersättning. → Volontär · {#0}
+990|{@0}, {@1}, Brons, kräver {#0} vinst
+991|{@0}, {@1}, {@2}, kräver Stadsmästare
+992|{@0}. Låst
+993|{@0}: detaljer
+994|{@0}: betala {#0}
+995|{@0}: hyra {#0} till {@1}
+996|{@0}{#0}. Låst
+997|{@0}s tur
+998|· Delas ut en gång vid spelets slut
+999|· Sist
+1000|· Nivå {#0} Mogul
+1001|· Tvåa av {#0}+
+1002|· återställs sön {#0} dec {#1}:{#2} UTC
+1003|s tur
+1004|← Spela
+1005|↑ Uppgradera för {#0}
+1006|⌄ Dölj navigering
+1007|▶ Spela
+1008|▶ Spela {@0}
+1009|★ Nå stadens mål. ★ Vinn spelet. ★ Nå målet tidigt. Spela om en klar stad för att ta stjärnor du missat.
+1010|✓ Utrustad
+1011|✦ Hjälp
+1012|⟳ Uppdatera
+1013|🏗️ Byggboomen är över.
+1014|🏗️ Byggboom: hus och torn kostar {#0} mindre på alla gator, endast omgång {#1}.
+1015|🏷️ {#0} till salu · 🏠 {#1} · 🏙️ {#2}
+1016|🔒 Låst
+1017|🗝️ Skylinenycklar
+1018|🗝️ {@0} drog översta våningen ({#0}) och öppnar spelet. {@1} får en sen startbonus på {#1}.
+1019|🥁 Världsutställningen är över.
+1020|🥁 Världsutställning: hyra på Brasiliens gator {#0}, omgång {#1}–{#2}
+1021|🪙 Så tjänar du mynt
+1022|🪙 Skyline-mynt
+1023|🪙 {#0} + {@0} ✈️ + {@1}-miljö
+1024|Alla
+1025|Blixt
+1026|Boostar
+1027|Stad
+1028|Kod
+1029|Midnatt
+1030|Dagsljus
+1031|Trumslag
+1032|Extranummer
+1033|Finish
+1034|Medel
+1035|Gå med
+1036|Landmärken
+1037|Topplista
+1038|Mål
+1039|Slå
+1040|Hoppa över
+1041|Insats
+1042|Användarnamn
+1043|Språk
+1044|Menyer, regler och speltext. Gatu- och stadsnamn förblir som de är.
+1045|System
+1046|Smält samman
+1047|Separera
+1048|Behåll
+1049|Avbryt
+1050|Strålande!
+1051|Hantera sammanslagning
+1052|Öppna Pjässmedjan
+1053|Uppstigen
+1054|Smideshistorik:
+1055|Inga meddelanden just nu. Nyheter, uppdateringar och evenemang från Skyline Estates visas här.
+1056|Nyheter
+1057|Uppdatering
+1058|Evenemang
+1059|Underhåll
+1060|Fäst
+1061|Inkorg, {#0} nya
+1062|Avsluta matchen först.
+1063|Välj två spelpjäser.
+1064|Välj två olika spelpjäser.

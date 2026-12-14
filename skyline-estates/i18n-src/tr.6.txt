@@ -1,0 +1,330 @@
+1395|Oyun sesleri
+1396|Zarlar, jetonlar, tahtadaki ayak sesleri.
+1397|Sokak ambiyansı
+1398|Şehre uygun kalabalık uğultusu, trafik, kuşlar ya da yağmur.
+1399|Skyline FM
+1400|Her tahtada tek bir istasyon: {#0} Kenstylez parçasının DJ’in karıştırdığı rastgele bir miksi.
+1401|Titreşim
+1402|iPhone’da zar, satın alma, inşaat, kira ve galibiyette hafif titreşim.
+1403|Ses düzeyi
+1404|Sonraki parça
+1405|iPhone’da sessiz anahtarını kapatıp sesi aç.
+1406|Süre doldu! {@0} adlı oyuncunun turu bitiriliyor
+1407|Yıldız
+1408|★ Şans yıldızı! {@0} bir {@1} çekiyor
+1409|🚕 Turbo taksi! {@0}, {@1} konumuna gidiyor
+1410|Tek tahta, dünyanın en iyi sokakları
+1411|Paris
+1412|Brezilya
+1413|Terminal {#0}
+1414|Trafik polisi
+1415|şehir hastanesi
+1416|Bozuk yolda bir üç tekerlekli gibi iki yana sallanır.
+1417|Kareden kareye zıplar, inerken tok bir ses çıkarır.
+1418|Kapağı tıngırdarken paytak paytak ilerler.
+1419|Havalanır, tahtanın üstünden uçar ve süzülerek iner.
+1420|Kornasını öttürerek virajları hızla döner.
+1421|Kürekçi kürek çekerken sallanarak ilerler.
+1422|Duman püskürterek ilerler.
+1423|Bir karnaval dansçısı gibi döner ve zıplar.
+1424|Havalanır ve bir sonraki kareye uçar.
+1425|Fırlar ve inerken süzülür.
+1426|Bir hükümdar gibi süzülüp döner.
+1427|Yan yatmış hâlde yuvarlanır.
+1428|Henüz avantaj yok. Oyuncu renginde oynar.
+1429|Mavi kaplama · Maaş günü {#0} · oyun başına {#1} tekrar atış
+1430|Mor kaplama · Maaş günü {#0} · {#1} tekrar atış · Şans Kartı
+1431|Parlayan kaideli {@0} kaplama · Maaş günü {#0} · {#1} tekrar atış · Şans Kartı
+1432|Atan köz aurasıyla koyu kızıl kaplama · Maaş günü {#0} · {#1} tekrar atış · Şans Kartı · Kira Kalkanı (her oyunda ilk kira faturan yarıya iner) · bu piyonla her oyundan {#2} jeton · Mitik unvanı
+1433|Yörüngede kıvılcımlarla değişen gökkuşağı aurası · Maaş günü {#0} · {#1} tekrar atış · {#2} Şans Kartı · Kira Kalkanı · Kaos Dalgası (her oyunda Başlangıç’tan ilk geçişin üç kat öder) · bu piyonla her oyundan {#3} jeton ve {#4} XP · Kaotik unvanı
+1434|Maaş günü +
+1435|Şans Kartı
+1436|ilk kira faturası yarıya iner
+1437|Başlangıç’taki ilk maaş günü üç katı
+1438|oyun jetonu +
+1439|oyuncu XP’si +
+1440|Güç yok
+1441|Sıradan’da güç yok. Açmak için geliştir.
+1442|Deniz ve Gökyüzü
+1443|Kültür ve Talih
+1444|kira faturaları yarıya iner
+1445|Bu piyonla {#0} oyun kazan ({#1}/{#2})
+1446|{#0}. oyuncu seviyesine ulaş (şu an {#1})
+1447|Piyon ilerlemesi kaydedilemedi. Cihaz depolamasını kontrol et.
+1448|Ulaşım merkezleri
+1449|Banka
+1450|Piyonun için cilalı altın kaplama.
+1451|Ayna krom. Sezon yolunda {#0}. seviyede ücretsiz
+1452|Koyu mücevher kırmızısı.
+1453|Parlak volkanik siyah.
+1454|Parlayan camgöbeği. Premium sezon kartı, seviye {#0}
+1455|Buz berraklığında kristal. Premium sezon kartı, seviye {#0}
+1456|{#0}. seviyeye ulaş ya da {@0} öğesini {@1} karşılığında aç
+1457|{@0}’da {#0} oyun bitir ({#1}/{#2}) ya da {@1} karşılığında aç
+1458|{@0}’da {#0} oyun bitir ({#1}/{#2}) ya da {@1} karşılığında aç
+1459|Rozet
+1460|Seviye atladın
+1461|Şehir madalyası
+1462|Başarım açıldı
+1463|Altın kakmalı ve yaldızlı kaideli cilalı beyaz mermer.
+1464|Gece yarısı parlayan ızgara bir şehir. Ufka kadar uzanan ışık çizgileri.
+1465|Tahtan bulutların üstünde cam bir terasta süzülüyor.
+1466|Parlayan lav nehirleriyle çatlamış kara bazalt.
+1467|Işıldayan buz kaideli donmuş kristal ovalar.
+1468|Turkuaz sığlıklar, beyaz kum adacıkları ve mercan bahçeleri.
+1469|Tam bir tahta görünümü: lacivert ve gümüş kenar, buz mavisi sokaklar ve ortada deniz feneri ile yelkenlileri olan bir marina.
+1470|Tam bir tahta görünümü: zümrüt ve altın kenar, nane yeşili sokaklar ve ortada altın kubbeli bir köşkün çevresinde düzenli bahçeler.
+1471|Konfetiyle kaplı parlak parti karoları.
+1472|{@0}’e hoş geldin
+1473|{@0} galibi
+1474|{@0} şampiyonu
+1475|{@0} acemisi
+1476|{@0} mülk sahibi
+1477|Gözde sokak
+1478|{@0} kulesi
+1479|Ulaşım ustası
+1480|Kira günü
+1481|{#0} koşucusu
+1482|Hücrenin müdavimi
+1483|{@0} tüccarı
+1484|Müzayede kurdu
+1485|{@0} kodamanı
+1486|Altın rozet
+1487|{@0} piyonu
+1488|Altın kaide
+1489|{@0} çevresi
+1490|Seviye {#0}: {#1}
+1491|Açıldı: {#0}
+1492|Yeni:
+1493|Skyline Gala
+1494|{@0} geceleri
+1495|Altın saat
+1496|Festival ateşi
+1497|Sezon seviyesi {#0}
+1498|{@0} (zaten sende)
+1499|{#0} ev inşa et
+1500|{#0} takas tamamla
+1501|{#0} müzayede kazan
+1502|{#0} kule inşa et
+1503|{#0} çevrimiçi oyun bitir
+1504|Haftalık:
+1505|Haftalık meydan okuma
+1506|{@0} Ligi!
+1507|{@0} Ligi
+1508|{#0} {@0} madalyası
+1509|{#0} madalya
+1510|Mülk günü
+1511|Biten bir oyunda {#0} mülk satın al
+1512|Kira rallisi
+1513|✓ Ödül kaydedildi
+1514|Oyun bitince bir kez verilir
+1515|Günlük etkinlik · {@0}
+1516|Bir oyunda {#0} mülk satın al
+1517|Bir oyunda {#0} ev inşa et
+1518|Bir oyun bitir
+1519|Bir oyun kazan
+1520|Bir oyunda Başlangıç’tan {#0} kez geç
+1521|Bir kule inşa et
+1522|Günlük görev:
+1523|Günlük:
+1524|Tüm günlük görevler tamam!
+1525|Günlük bonus
+1526|{#0} günlük seri 🔥
+1527|Yarın tekrar gel
+1528|Her gün bir ücretsiz çevirme. Her ödülün şansı aynı: {#1}’de {#0}.
+1529|Bitireceğin bir sonraki oyun çift XP kazandırır.
+1530|{#0} kazandın!
+1531|Kamu hizmetleri bu tur kira toplamaz.
+1532|🎉 Parti hafta sonu!
+1533|Tüm sokak kiraları bu tur {#0} artar.
+1534|⛽ Yakıt sıkıntısı!
+1535|Ulaşım kirası bu tur iki katına çıkar.
+1536|🧾 Vergi tatili!
+1537|Bu tur ödenecek vergi ya da ücret yok.
+1538|💰 {@0} bonusu!
+1539|🌧️ Fırtına mevsimi!
+1540|Kötü hava: en ucuz iki renk grubunun kirası bu tur yarıya iner.
+1541|🏗️ İnşaat patlaması!
+1542|Evler ve kuleler bu tur yarı fiyatına.
+1543|🎁 Girişim hibesi!
+1544|🎟️ Çekiliş!
+1545|🎟️ Çekilişi {@0} kazandı!
+1546|🏖️ Resmî tatil!
+1547|Başlangıç’tan geçmek bu tur iki kat öder.
+1548|Ulaşım merkezleri bu tur kira toplamaz.
+1549|🛒 Pazar günü!
+1550|{@0} ve {@1} sokaklarının kirası bu tur {#0} artar.
+1551|🚆 Tren grevi!
+1552|Trenler durdu: ulaşım merkezleri bu tur kira toplamaz.
+1553|{@0} sokaklarının kirası bu tur iki katına çıkar ve herkes kutlamak için {#0} alır.
+1554|Güzel!
+1555|Ah!
+1556|Vay!
+1557|Haydi!
+1558|Eyvah!
+1559|Japonya’nın başkenti neresidir?
+1560|Avustralya’nın başkenti neresidir?
+1561|Canberra
+1562|Kanada’nın başkenti neresidir?
+1563|Ottawa
+1564|Nijerya’nın başkenti neresidir?
+1565|Brezilya’nın başkenti neresidir?
+1566|Kenya’nın başkenti neresidir?
+1567|Gana’nın başkenti neresidir?
+1568|Tamale
+1569|Cape Coast
+1570|Japonya’nın para birimi nedir?
+1571|Yen
+1572|Won
+1573|Yuan
+1574|Rupi
+1575|Birleşik Krallık’ın para birimi nedir?
+1576|Sterlin
+1577|Dolar
+1578|Kron
+1579|İsveç’in para birimi nedir?
+1580|Frank
+1581|Peso
+1582|Güney Afrika’nın para birimi nedir?
+1583|Rand
+1584|Şilin
+1585|Birleşik Arap Emirlikleri’nin para birimi nedir?
+1586|Riyal
+1587|Dinar
+1588|Paris’ten hangi nehir geçer?
+1589|Sen
+1590|Ren
+1591|Tuna
+1592|Spree
+1593|Roma’dan hangi nehir geçer?
+1594|Po
+1595|Yüzölçümü en büyük ülke hangisidir?
+1596|Rusya
+1597|Kanada
+1598|Çin
+1599|En büyük okyanus hangisidir?
+1600|Pasifik
+1601|Atlantik
+1602|Hint
+1603|Arktik
+1604|Fuji Dağı hangi ülkededir?
+1605|Japonya
+1606|Nepal
+1607|Masa Dağı hangi şehrin üzerinde yükselir?
+1608|Cape Town
+1609|Durban
+1610|Şeker Somunu Dağı hangi şehrin üzerinde yükselir?
+1611|Lizbon
+1612|Lima
+1613|Kolezyum hangi şehirdedir?
+1614|Roma
+1615|Atina
+1616|Milano
+1617|Brandenburg Kapısı hangi şehirdedir?
+1618|Berlin
+1619|Münih
+1620|Viyana
+1621|Hangi ülkeye Doğan Güneş Ülkesi denir?
+1622|Mumbai’nin Hintçe film endüstrisinin lakabı…
+1623|Hollywood
+1624|Nijerya’nın film endüstrisinin lakabı…
+1625|Meksiko şehri hangi Aztek şehrinin üzerine kuruldu?
+1626|Tenochtitlan
+1627|Afrika’nın en uzun nehri hangisidir?
+1628|Nil
+1629|Kongo
+1630|Kuzey Afrika’nın büyük kısmını hangi çöl kaplar?
+1631|Sahra
+1632|Gobi
+1633|Kilimanjaro Dağı hangi ülkededir?
+1634|Etiyopya
+1635|Brezilya’nın ana dili nedir?
+1636|Portekizce
+1637|İspanyolca
+1638|Fransızca
+1639|İtalyanca
+1640|Hangi ülkenin bayrağında kırmızı bir akçaağaç yaprağı vardır?
+1641|Avusturya
+1642|Danimarka
+1643|Hangi şehrin lakabı “Büyük Elma”dır?
+1644|Boston
+1645|Hindistan Kapısı hangi şehirdedir?
+1646|Delhi
+1647|Hangi şehrin liman köprüsünün lakabı “Elbise Askısı”dır?
+1648|Kanada’nın en büyük şehri hangisidir?
+1649|Stockholm kaç ana adaya yayılır?
+1650|Eyfel Kulesi hangi şehirdedir?
+1651|Lyon
+1652|Brüksel
+1653|Cenevre
+1654|Samba okullarıyla ünlü karnaval hangi şehirde yapılır?
+1655|Madrid
+1656|Havana
+1657|Bir Skyline Estates tahtasında kaç kare vardır?
+1658|Kiracılar ev sahibine ne öder?
+1659|Vergi
+1660|Faiz
+1661|Gana hangi kıtadadır?
+1662|Güney Amerika
+1663|Barselona hangi ülkededir?
+1664|Portekiz
+1665|Manchester hangi ülkededir?
+1666|Uppsala hangi ülkededir?
+1667|Norveç
+1668|Finlandiya
+1669|Akdeniz
+1670|Kızıldeniz
+1671|Baltık Denizi
+1672|Kuzey Denizi
+1673|{@0} tahtasında {#0} nerede?
+1674|🧠 {@0} Bilgi Yarışması
+1675|Kazanmak için doğru yanıtla
+1676|Doğru! {#0} 🎉
+1677|Tam değil. Doğru yanıt: {#0}
+1678|💸 Parayı Yakala!
+1679|Banknotlar uçup gitmeden dokun. Her biri {#0}, {#1} saniye.
+1680|{#0} banknot yakaladın: {#1}!
+1681|Bu sefer hiç banknot yakalanmadı!
+1682|🍀 {@0} için Şans Kartı! Bu sefer hücre yok.
+1683|🌀 Kaos Dalgası! {@0} üç kat maaş günü alıyor
+1684|Vergi tatili! Ödenecek bir şey yok.
+1685|{#0} {#1}{@0} attı.
+1686|Piyon avantajın bu oyunda {#0} kez daha tekrar atmanı sağlar.
+1687|Piyon avantajın bu oyunda {#0} kez daha tekrar atmanı sağlar.
+1688|Bu atışı tut
+1689|🎲 Tekrar at ({#0} kaldı)
+1690|Çift XP güçlendiricisi
+1691|Galibiyet + oyun XP’si
+1692|Oyun XP’si
+1693|Oyun
+1694|En büyük kira
+1695|{@0} tek seferde {#0} topladı
+1696|En çok alan
+1697|Usta inşaatçı
+1698|ve {#0} gökdelen tamamladı
+1699|ve {#0} gökdelen tamamladı
+1700|{@0}, {#0} bina geliştirmesi yaptı
+1701|{@0}, {#0} bina geliştirmesi yaptı
+1702|Hücrenin müdavimi
+1703|{@0} hücreye {#0} kez girdi
+1704|{@0} hücreye {#0} kez girdi
+1705|Anlaşma ustası
+1706|{@0}, {#0} takas yaptı
+1707|{@0}, {#0} takas yaptı
+1708|Oyun bitti.
+1709|Son Şampiyonluk Puanı
+1710|Son sıralama
+1711|· iflas etti
+1712|· {@0} seviyesine evrildi!
+1713|· alınacak ödüller var!
+1714|🏆 kupa
+1715|Seviye {#0} · {#1}
+1716|{@1} mülkünün sahibi {@0}!
+1717|Ana sayfa
+1718|Yeni oyun
+1719|Tekrar oyna
+1720|· {#1} oyun için {#0}× XP
+1721|Çevir!
+1722|Restoran Sahibi
+1723|Şehirdeki tüm köşe kafelerin sahibi.
+1724|Kâşif

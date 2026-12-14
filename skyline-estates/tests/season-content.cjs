@@ -26,4 +26,9 @@ ok('The next Season is sent ahead so the app can switch the moment the clock rol
 assert.equal(SC.sanitize(2,{name:'Hidden',enabled:false}),null);assert.equal(SC.sanitize(2,{name:'<b>x</b>'}),null);assert.equal(SC.sanitize(2,null),null);
 assert.deepEqual(SC.content(null,dec14).seasons,[]);
 ok('Disabled, missing or unsafe content falls back to the built-in Season');
+const IB=require('../competition/inbox.cjs');
+const box={b:{title:'Older',body:'Hi',at:dec14-1000},a:{title:'Newest',body:'Line one\nLine two',kind:'event',at:dec14},p:{title:'Pinned',body:'Read me',pinned:true,at:dec14-5000},
+  late:{title:'Future',body:'Not yet',at:dec14+1e6},old:{title:'Gone',body:'Expired',until:dec14-1},bad:{title:'<b>x</b>',body:'x'},off:{title:'Off',body:'x',enabled:false},'bad id!':{title:'x',body:'y'}};
+const ib=IB.messages(box,dec14);assert.deepEqual(ib.messages.map(m=>m.id),['p','a','b']);assert.equal(ib.messages[1].kind,'event');assert.equal(ib.messages[2].kind,'news');
+ok('inbox: pinned first, newest next; future, expired, disabled and unsafe messages are left out');
 console.log('season-content: '+n+' checks passed');

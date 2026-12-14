@@ -1,0 +1,330 @@
+1725|A fait des affaires dans tous les pays de la carte.
+1726|Le Capitaine
+1727|Dirigeait le port avant de l’acheter.
+1728|L’Artiste
+1729|Sa galerie remplit chaque tour qu’elle construit.
+1730|La Pilote
+1731|Atterrit sur chaque pôle de transport.
+1732|La Pilote de course
+1733|Le pion le plus rapide de la ville.
+1734|Son portefeuille est hors de ce monde.
+1735|L’Androïde
+1736|Calcule chaque loyer au centime près.
+1737|Le Magnat
+1738|Possède la skyline. Toute entière.
+1739|Le Coach
+1740|Soixante-douze ans, invaincu, et siffle les loyers en retard.
+1741|L’Icône
+1742|Réservée à ceux qui gagnent tous les trophées.
+1743|Personnage de départ
+1744|Obtiens « {@0} » : {#0}
+1745|Nouveau personnage débloqué
+1746|🛡️ Bouclier de loyer ! {@0} ne paie que {#0}
+1747|Tête
+1748|Populaire
+1749|Meilleure affaire
+1750|Pack de démarrage
+1751|Packs de pièces
+1752|Les achats ne sont pas encore disponibles. Nous connectons des comptes joueur sécurisés pour que les pièces achetées te suivent d’un appareil à l’autre. Tu peux toujours gagner des pièces en jouant.
+1753|Il te manque {#0} pièces.
+1754|{#0} pièces Skyline
+1755|Partie personnalisée
+1756|Chargement du portefeuille…
+1757|Les objectifs ne sont pas disponibles dans cette version.
+1758|En obtenir plus
+1759|Comment en gagner plus
+1760|· Niveau {#0}
+1761|Pas assez de pièces
+1762|{@0} coûte {#0} Tu as {#1}
+1763|Obtenir des pièces
+1764|Comment gagner
+1765|? Tu as {#0}
+1766|Acheter
+1767|Choisis au moins deux joueurs.
+1768|Touche un pion pour le changer. Tes améliorations et finitions s’appliquent au joueur {#0}
+1769|Mode de jeu
+1770|Règles maison
+1771|Touche pour activer ou désactiver
+1772|Vitesse
+1773|{#0} à {@0}. Passe et joue : fais passer le téléphone à chaque tour humain.
+1774|Difficile
+1775|Rapide
+1776|{#0} s
+1777|Requis :
+1778|Actuel :
+1779|Ton pion
+1780|Jouer avec
+1781|Améliorer en {@0} {#0}
+1782|Chaotique : le palier ultime ✨
+1783|Débloquer {#0}
+1784|{#0} sur {#1} débloqués
+1785|Les améliorations donnent un peu plus de chance : un jour de paie plus gros, des relances et un Passe chance qui t’évite la cellule une fois par partie. L’hôte peut désactiver les avantages des pions pour jouer à armes égales.
+1786|Une finition peint ton pion. Tu la vois et, en ligne, tous les joueurs de ta partie aussi.
+1787|Touche pour utiliser
+1788|Pas encore :
+1789|Améliorer {#0} en {@0}
+1790|{#0} est maintenant {@0} !
+1791|{#0} sur {@0} obtenus
+1792|Obtiens {#0} pour le Bronze, {#1} pour l’Argent, {#2} pour {@0}
+1793|{#0} · les médailles rapportent {#1} et {#2}
+1794|Ton tour de roue gratuit est prêt !
+1795|Tourner la roue
+1796|Niveau {#0} : {@0}
+1797|De nouveaux pays où jouer.
+1798|Missions du jour
+1799|{#0} XP {#1} chacune · bonus pour les trois
+1800|Niveau {#0} · {#1} · chaque niveau rapporte des pièces
+1801|Qui commence
+1802|Sois le dernier propriétaire debout. Tous les autres font faillite, ou tu es le plus riche à la fin de la partie.
+1803|Acheter des propriétés
+1804|Arrête-toi sur une rue, un pôle de transport ou un service public sans propriétaire pour l’acheter. Si tu passes, il part aux enchères et tout le monde peut enchérir.
+1805|Possède un groupe de couleur complet sans hypothèque pour construire des maisons de façon égale, puis une tour après quatre maisons. La banque a {#0} maisons et {#1} tours.
+1806|Pendant ton tour, échange des rues, de l’argent et des Laissez-passer avec n’importe quel joueur. Tu peux accepter, refuser ou faire une contre-offre.
+1807|Arrête-toi sur ces cases pour tirer une carte : argent, déplacements, réparations et parfois un Laissez-passer.
+1808|Si tu ne peux pas payer, vends des bâtiments et hypothèque. Si ça ne suffit toujours pas, tu es éliminé et tes biens vont à ton créancier.
+1809|▶ Tutoriel débutant
+1810|Facultatif : {#0} secondes par tour. Quand le temps est écoulé, le jeu termine le tour de ce joueur.
+1811|Un plateau classique avec des rues célèbres de Nairobi, Lagos, Mumbai, du Brésil, de Londres, Paris, Tokyo et New York, avec ses propres {#0} récompenses de plateau.
+1812|Gagne des pièces grâce aux victoires, niveaux, succès, missions, paliers de saison et promotions de ligue. Dépense-les en pions, améliorations, finitions, dés, décors de plateau et déblocages anticipés.
+1813|Améliorations des pions
+1814|Tous les {#0} jours, une nouvelle saison commence avec {#1} paliers de récompenses et des défis hebdomadaires. Toute l’XP compte pour la saison.
+1815|Gagne des trophées pour monter du Bronze à Légende et obtenir des récompenses de promotion. Le classement mondial montre les meilleurs joueurs de chaque saison.
+1816|Missions du jour
+1817|Chaque jour, trois nouvelles missions rapportent XP et pièces, avec un bonus si tu les termines toutes. Des missions plusieurs jours d’affilée créent une série.
+1818|Champion du plateau et cadres
+1819|Obtiens les {#0} récompenses du plateau pour en devenir Champion : pièces, XP, un cadre d’avatar animé et le Skyline {@0}. Les cadres de saison viennent du parcours premium.
+1820|Collection et cosmétiques
+1821|Personnages, pions, cadres, styles de plateau, dés et finitions changent ton look, jamais les règles. Les finitions recolorent ton pion, les styles de plateau changent le décor autour et les jeux de dés changent les dés que tu lances.
+1822|Nouveaux joueurs
+1823|Ton premier lancement comprend un cadeau de bienvenue de {#0} pièces, ce tutoriel et quelques conseils pendant ta première partie. Revois le tutoriel quand tu veux avec le bouton en haut de cette page.
+1824|Affiche le personnage de chaque joueur sur son pion. Désactive sur les téléphones plus lents.
+1825|Personnages réalistes aux gestes en capture de mouvement. Chacun se télécharge une fois (environ {#0} Mo). Désactive pour économiser des données.
+1826|Dés, pièces et déplacements des pions.
+1827|Une station sur chaque plateau avec un mélange aléatoire de {#0} morceaux de Kenstylez.
+1828|Bloqué : {@0}
+1829|Tu n’as bloqué personne.
+1830|Débloquer tout le monde
+1831|web · version {#0}
+1832|Assistance :
+1833|Apparence
+1834|Thème de couleur
+1835|{@0} est bleu marine foncé et or. Jour est blanc et or pour les endroits lumineux.
+1836|Vitesse de jeu
+1837|Code promo
+1838|Utiliser
+1839|Les codes sont distribués lors d’événements et par l’équipe Skyline Estates.
+1840|Sécurité en ligne
+1841|Les noms sont filtrés. Tu peux signaler ou bloquer un joueur depuis le salon en ligne ou pendant une partie. {@0}
+1842|À propos
+1843|Skyline Estates {#0} · un jeu d’échanges immobiliers.
+1844|Musique de la radio par Kenstylez.
+1845|⭐ Noter sur l’App Store
+1846|Politique de confidentialité
+1847|Réinitialiser la progression
+1848|Réinitialiser toute la progression ?
+1849|Cela supprime ton XP, tes niveaux, pièces, objets, améliorations de pions, succès, villes et pions débloqués, ta progression de saison, tes trophées, ta série quotidienne et la partie enregistrée sur cet appareil. C’est irréversible.
+1850|Garder la progression
+1851|Tout réinitialiser
+1852|Ça fait mal !
+1853|Sérieusement ?
+1854|Mon portefeuille !
+1855|Merci ! 😎
+1856|Ka-tching !
+1857|Passe à la caisse !
+1858|Bienvenue dans Skyline Estates !
+1859|Choisis un pseudo. Il apparaît sur ton profil, dans les parties en ligne et au classement. Tu peux le changer quand tu veux dans Personnages.
+1860|Plus tard
+1861|Enregistrer
+1862|✅ Débloqué
+1863|Voyage avec toi
+1864|Voyager avec
+1865|À toi
+1866|{#0} · {#1} · {#2} · {#3} · Niveau {#4} · {#5} {@0}
+1867|Les personnages montent sur ton pion et réagissent au jeu : ils saluent à leur tour, se réjouissent quand ils achètent, passent par le Départ ou touchent un loyer, boudent quand ils paient et dansent quand ils gagnent. Débloques-en d’autres en gagnant des parties, en montant de niveau et en remportant des trophées.
+1868|Pseudo enregistré
+1869|{#0} pièces et {#1} XP
+1870|Entre un code.
+1871|Ce code n’est pas valide.
+1872|Impossible de lire ton profil enregistré. Réessaie.
+1873|Récompense non enregistrée. Vérifie le stockage de l’appareil et réessaie.
+1874|Code promo :
+1875|ajouté !
+1876|ajouté à ton solde.
+1877|Décor
+1878|Gratuit au niveau {#0}
+1879|Gratuit en ligue {@0}
+1880|Parcours de saison, palier {#0}
+1881|Gratuit avec {@0}
+1882|Change la couleur et l’éclat de ton pion sur le plateau.
+1883|Change l’apparence de tes dés à chaque lancer.
+1884|Change le terrain, l’eau et le socle autour du plateau.
+1885|Tu le possèdes et il est utilisé.
+1886|Tu le possèdes. Touche Utiliser pour en changer.
+1887|Il te faut
+1888|Après l’achat
+1889|Prix
+1890|Purement cosmétique. Ne change jamais les loyers, les dés ni le gagnant.
+1891|{@0} est à toi et désormais utilisé.
+1892|Pack de démarrage Skyline
+1893|Finition de pion {@0}
+1894|{#0} Comment gagner des pièces
+1895|Encore {#0} partie
+1896|Encore {#0} parties
+1897|Saison {@0} premium
+1898|Passe premium de la saison {@0}
+1899|Débloque la récompense premium des {#0} paliers de cette saison, y compris ceux que tu as déjà atteints.
+1900|Pack de pièces
+1901|Les achats passent par l’App Store et sont enregistrés sur ton compte Skyline.
+1902|Les packs de pièces sont vendus dans l’app Skyline Estates pour iPhone et Android.
+1903|{#0} Tu gagnes aussi des pièces avec les victoires, les niveaux, les missions, les paliers de saison et les promotions de ligue.
+1904|{#0} Noyau de forge
+1905|Cadre Gala Skyline
+1906|Premium débloqué
+1907|{#0} jour
+1908|Récupérer
+1909|Récupérer le palier {#0} : {@0}
+1910|Récompense récupérée !
+1911|Récompense de {#0} récupérée !
+1912|Sélectionner
+1913|Lancer / finir le tour
+1914|App de bureau
+1915|Manette : A sélectionner · B retour · X lancer ou finir le tour · Y propriétés · LB/RB onglets · stick droit pour tourner la caméra · gâchettes pour zoomer · Affichage ouvre la carte · Menu ouvre le menu.
+1916|Plein écran
+1917|Quitter le jeu
+1918|Saisir
+1919|Aa
+1920|Espace
+1921|A saisir · X effacer · Y espace · Menu terminer · B annuler
+1922|Deviens Champion de {@0}
+1923|Obtiens les {#0} récompenses de {@0}
+1924|Champion {#0}
+1925|Cadre {@0}
+1926|Tu as obtenu toutes les récompenses de {@0}. {#0} pièces et {#1} XP.
+1927|{#0} pièces.
+1928|Le porter
+1929|Aucun cadre
+1930|Porté
+1931|Cadre d’avatar
+1932|Deviens Champion d’une ville (les {#0} récompenses d’une ville) pour gagner son cadre
+1933|Encore {#0} récompense
+1934|Encore {#0} récompenses
+1935|Porter
+1936|{#0} pièces · {#1} XP · en plus des médailles
+1937|Ensuite : le cadre {@0} et {#0} pièces avec {#1} villes de Champion.
+1938|Chacun tire la clé d’un étage au hasard de la plus haute tour de {#0}. L’étage le plus haut ouvre la partie.
+1939|Tu es maintenant l’hôte de cette partie
+1940|{@0} est maintenant l’hôte
+1941|{@0} est parti. L’IA joue à sa place.
+1942|Tous les autres ont quitté la partie, donc {@0} gagne.
+1943|Parcelle
+1944|Tour Skyline
+1945|Les pôles de transport rapportent plus à mesure que tu les collectionnes, mais on ne peut pas y construire.
+1946|Les services publics rapportent plus avec les deux, mais on ne peut pas y construire.
+1947|Paie d’abord ce que tu dois.
+1948|Possède les {#0} rues de {@0} pour construire ({#1}/{#2}).
+1949|Lève l’hypothèque de cette rue avant de construire.
+1950|Lève d’abord les hypothèques des rues de {@0}.
+1951|Entièrement construite.
+1952|Construis de façon égale : développe d’abord les autres rues de {@0}.
+1953|La banque n’a plus de tours.
+1954|La banque n’a plus de maisons.
+1955|Il te manque {#0}.
+1956| : portefeuille
+1957|Ton portefeuille
+1958|Biens
+1959|de plus en vendant des bâtiments ou en hypothéquant (jusqu’à {#0} au total).
+1960|Constructible
+1961|Groupe complet
+1962|Propriétaire
+1963|Pas encore de propriétaire
+1964|Pas assez d’argent de partie pour lever l’hypothèque de cette propriété.
+1965|Pôle de transport
+1966|Groupe
+1967|aucun (hypothéquée)
+1968|avec un lancer de {#0}
+1969|Développement
+1970|Prochaine construction : {#0}
+1971|Le loyer passe à {#0}
+1972|Construction impossible ici
+1973|Argent actuel
+1974|Coût de construction
+1975|Argent après
+1976|Loyer actuel
+1977|Achetée pour
+1978|Construire une tour
+1979|Construire une maison
+1980|Vendre un bâtiment {#0}
+1981|Vends d’abord les bâtiments de ce quartier.
+1982|Situer sur le plateau
+1983|Le plateau est déjà affiché en {#0}D
+1984|Vue {#0}D indisponible
+1985|Cet appareil n’a pas pu lancer le plateau {#0}D (WebGL désactivé ou non pris en charge). Tu peux quand même jouer toute la partie sur un plateau {#1}D.
+1986|Réessayer
+1987|Utiliser la vue {#0}D
+1988|Astuce : dans {@0}, vérifie que l’accélération matérielle est activée dans Paramètres › Système.
+1989|Passage au plateau {#0}D…
+1990|Passage à la ville {#0}D…
+1991|{#0} secondes
+1992|← Retour
+1993|Plus de règles maison
+1994|Prêt à construire
+1995|Règles maison actives
+1996|Choisis au moins deux joueurs
+1997|Choisis au moins deux joueurs pour continuer.
+1998|Apparence
+1999|Ta couleur de joueur
+2000|Aura arc-en-ciel et étincelles
+2001|Cramoisi avec aura de braises
+2002|{@0} avec socle lumineux
+2003|Finition violette
+2004|Finition bleue
+2005|Bonus de jour de paie
+2006|Relances par partie
+2007|{#0} par partie
+2008|Bouclier de loyer
+2009|Déferlante du chaos
+2010|Premier jour de paie triplé
+2011|Pièces par partie
+2012|XP par partie
+2013|tu as {#0}
+2014|Gagne {#0} parties avec ce pion
+2015|Niveau de joueur {#0}
+2016|niveau {#0} maintenant
+2017|{@0} maintenant
+2018|Les paliers suivants ajoutent : {#0}
+2019|il manque {#0}
+2020|Améliorer en {@0}
+2021|Obtiens des pièces pour améliorer
+2022|Gagne des pièces pour améliorer
+2023|Pas encore prêt
+2024|L’amélioration demande
+2025|Pièces après l’amélioration
+2026| après
+2027|Ce pion a tous les avantages qui existent.
+2028|Les améliorations donnent un peu plus de chance, jamais une victoire assurée. L’hôte peut désactiver les avantages des pions pour jouer à armes égales.
+2029|Pièces après : {#0}
+2030|Aucun pion ne correspond.
+2031|✓ Utilisé
+2032|Récompense
+2033|(cosmétique uniquement)
+2034|Débloquer le pion
+2035|Solde après :
+2036|Aucun pour l’instant
+2037|ⓘ Les avantages ne s’appliquent que si l’hôte active Avantages des pions.
+2038|Solde après l’amélioration :
+2039|↑ Améliorer en {@0}
+2040|Chaotique : le palier ultime. Ce pion a tous les avantages.
+2041|Utiliser ce pion
+2042|Personnage
+2043|Pion
+2044|Tous les pions
+2045|⟳ Tourner
+2046|◎ Réinitialiser la vue
+2047|Combinaison actuelle
+2048|Aperçu du geste
+2049|{@0} est ton pion
+2050|✓ Porté
+2051|À toi · touche pour le porter
+2052|Avatar simple
+2053|Deviens Champion d’une ville (les {#0} récompenses d’une ville) pour gagner son cadre et le Skyline {@0}.
+2054|Finition cosmétique de pion

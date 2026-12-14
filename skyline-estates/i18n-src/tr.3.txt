@@ -1,0 +1,285 @@
+780|Geliştirme maliyeti
+781|{#0} karşılığında geliştir
+782|Geliştirmeler
+783|Kullan
+784|Tek kişilik antrenmanda SC kullan
+785|Tek kişilik antrenmanda kullanıldı
+786|Her zamanki şüpheli
+787|Doğrulanmış yarışma
+788|Doğrulandı · Skyline Duel
+789|Galibiyet
+790|Çarkı gör
+791|Görüntü
+792|GALİBİYET BONUSU
+793|Cüzdan ve geçmiş
+794|El salla
+795|Nasıl kazanılır
+796|Hafta sonu kupası
+797|Haftalık meydan okumalar
+798|Haftalık sözleşmeler
+799|Haftalık mülk meydan okuması
+800|Haftalık sıfırlama: Sal {#0} Ara {#1}:{#2}:{#3} GMT · Kazanılan haftalık ödüller tamamlanınca otomatik yatırılır.
+801|Hafta {#0}/{#1}
+802|Skyline Estates’e hoş geldin. Diğer herkesi ilk iflas ettiren kazanır.
+803|{@0}’e hoş geldin! Ben Ada. Her büyük siluetin başladığı yerden başlayalım: küçük, akıllı ve Nairobi’de.
+804|Mülkünün kazandırdıkları
+805|Skyline FM çalarken şehrin pencereleri ritimle parlar.
+806|Nerede
+807|Tüm tahta
+808|Kim oynuyor?
+809|Neden olmasın!
+810|Kazan
+811|Hızlı Dağıtım ile bir oyun kazan.
+812|Tur sınırlı bir oyun kazan.
+813|Serbest inşaat açıkken bir oyun kazan.
+814|Tek bir ev bile inşa etmeden bir oyun kazan.
+815|Bir oyun kazan.
+816|Belediye Yapıları’nda Büyük Apex’in bir etabını kazan.
+817|Bir {@0} oyununu {#0} turdan az sürede kazan.
+818|Paran {#0}’in altına düştükten sonra kazan.
+819|Bir müzayede kazan
+820|Bir müzayedeyi yarı fiyatın altında kazan.
+821|Bir çevrimiçi oyun kazan.
+822|Sonrakini açmak için her tahtada kazan.
+823|Skyline Origins’te {#0} oyun kazan ({#1}/{#2}) → City Ventures açılır
+824|{#0} müzayede kazan.
+825|{#0} oyun kazan
+826|{#0} oyun kazan ({#1}/{#2})
+827|{#0} oyun kazan.
+828|City Ventures’ta {#0} geçerli oyun kazan
+829|Skyline After Hours’ta {#0} geçerli oyun kazan
+830|Skyline Apex’te {#0} geçerli oyun kazan
+831|Skyline Aurora’da {#0} geçerli oyun kazan
+832|Skyline Ember Isle’da {#0} geçerli oyun kazan
+833|Skyline Monsoon’da {#0} geçerli oyun kazan
+834|Skyline Orbit’te {#0} geçerli oyun kazan
+835|Skyline Origins’te {#0} geçerli oyun kazan
+836|Skyline Tramline’da {#0} geçerli oyun kazan
+837|Galibiyet {#0}, ikincilik {#1}, diğer sıralar {#2}. Piyon ustalığı {#3}’e kadar fazlasını ekleyebilir.
+838|Vitrin gezgini
+839|Galibiyet
+840|Kazanma adımı
+841|Tam bir grupla inşa edebilirsin. Her ev kirayı çok artırır; dört ev bir kuleye yer açar.
+842|Harika
+843|Dünya Fuarı
+844|XP
+845|BURADASIN
+846|GERİ ALIRSIN
+847|YATIRIRSIN
+848|LİGİN · SEZON {#0}
+849|SIRA SENDE
+850|Evet!
+851|Sen ve bilgisayar
+852|Başlamadan önce bilgisayar oyuncularını ve modu seçersin.
+853|Sen ve {#0} arkadaş
+854|Sen ve {#0} arkadaş
+855|Jetonların
+856|Koleksiyonun
+857|Yatırımın oyun bütçen olur: tüm oyun boyunca her inşaatı ve satın almayı karşılar, kayıtlı jetonlarından başka hiçbir şey alınmaz. Sonunda harcanmayan her oyun jetonu sana geri döner, galibiyet de bonusu ekler. Daha çok rakip ve daha yüksek seviye daha büyük bonus demektir. Erken çıkarsan harcanmayan jetonların bonussuz döner. Rakipler ve arkadaşlar yalnızca oyun için geçerli eşit bütçelerle oynar. Antrenman hiçbir şeye mal olmaz, hiçbir şey kazandırmaz.
+858|Hamlen
+859|Sonraki {#0} oyunun
+860|Oyuncu rozetin altın gibi parlar.
+861|Profilin ve karakterlerin
+862|Mülklerin
+863|Kayıtlı SC’n
+864|Piyonun altın bir halkanın üstünde durur.
+865|Piyonun, nadirliği ve bir Yükselmiş birleşim tam görünür, ama dereceli Düellolarda piyon avantajları kapalıdır; her maç beceriye karşı beceridir. Her dereceli galibiyet ayrıca bir Ocak Çekirdeği verir (günde en fazla {#0}).
+866|Sıra sende
+867|Sıra sende! Dokun
+868|Kullanıcı adın
+869|Bugün çarkı zaten çevirdin. Yarın gel.
+870|ve {@0} piyon kaplaması.
+871|jeton
+872|evler ve kuleler tüm sokaklarda {#0} daha ucuz · son tur
+873|normal
+874|/ {#0}
+875|açıkken ilk etkinliktir ({#0}. tur): inşaat bir tur boyunca {#1} daha ucuzdur. Standart oyunlar değişmez.
+876|oyunu {#0}. katta açar. Oyun oradan sırayla devam eder. {@0} en son oynar ve {#1} geç başlama bonusu alır.
+877|oynandı · Sv
+878|Brezilya sokaklarında kira {#0} · son tur
+879|Brezilya sokaklarında kira {#0} · {#1} tur daha
+880|grup bonusu
+881|Çevre Yolu
+882|Çevre Yolu, {@0}, Gümüş, {#0} galibiyet gerekir
+883|bu hafta (kazanman gerekmez). Bir oyun, bittiğinde bu cihazdaki {#0}. oyuncu için bir kez sayılır. Tek başına ve elden ele oyunlar sayılır; çevrimiçi ve bitmemiş oyunlar (henüz) sayılmaz.
+884|üç {@0} oyunu
+885|zar atıp ilerlemek için.
+886|galibiyet ·
+887|{#0} + {@0} ✈️ + {@1} ortamı
+888|{#0} / {#1} XP
+889|{#0} / {#1} oyun
+890|Tamamen Mitik bir şehre doğru {#0} / {#1} nadirlik puanı
+891|Bu hafta {#0} / {#1} · {#2} jeton
+892|{#0} / {#1} · Sürüyor
+893|{#0} jeton
+894|{#0} Ocak Çekirdeği {#1} jeton
+895|{#0} Ocak Çekirdeği {#1} jeton+{#2}. Kilitli
+896|{#0} Ocak Çekirdeği {#1} jeton. Kilitli
+897|{#0} Şans Kartı
+898|{#0} Şans Kartı · ilk kira yarı fiyatına
+899|{#0} Şans Kartı
+900|{#0} Şans Kartı · ilk kira yarı fiyatına
+901|{#0} Mitik
+902|{#0}’A KARŞI {#1} · {#2} TUR
+903|{#0} XP
+904|{#1}. seviyeye {#0} XP · sonra: {#2} jeton
+905|{#0} XP · {#1} jeton · {#2}
+906|{#0} avatar
+907|Her oyunda {#0} şehir
+908|{#0} jeton
+909|Her haftalık meydan okuma için {#0} jeton ve {#1} sezon XP’si.
+910|Bugünkü üç hedefin her biri için {#0} jeton, üçü için {#1} bonus ve {#2}’e kadar seri bonusu
+911|{#0} jeton {#1}× çift XP
+912|{#0} jeton {#1}× çift XP+{#2}. Kilitli
+913|{#0} jeton {#1}× çift XP. Kilitli
+914|{#0} jeton. Daha fazlası nasıl kazanılır
+915|{#0} jeton. Kilitli
+916|{#0} bitmiş oyun · {#1} piyon galibiyeti. XP oyunu kaydeder; geliştirmeler kayıtlı SC ve galibiyet gerektirir.
+917|{#0} gün
+918|{#1} içinden {#0} tamam · yeni hedefler {#2}:{#3} UTC’de
+919|{#1} içinden {#0} kazanıldı
+920|{#1} simge yapıdan {#0} toplandı
+921|{#1} piyondan {#0} toplandı
+922|{#0} oyuncu
+923|{#0} rakip
+924|{#0} rakip
+925|{#0} tur
+926|{#0} tur · ~{#1} dk
+927|{#0} tur. En yüksek Şampiyonluk Puanı kazanır; Son Zil son beş turu kapsar.
+928|{#0} tasarruf
+929|{#0} tasarruf · {#1} jeton · {#2} XP
+930|{#0} tasarruf · {#1} jeton · {#2} XP · {@0} zarları
+931|{#0} tasarruf · {#1} jeton · {#2} XP · {@0} kaplaması
+932|{#0} sezon XP’si {#1} jeton
+933|{#0} sezon XP’si · {#1} jeton
+934|{#0} kare: {#2} farklı şehrin ikişer gerçek sokağından {#1} bölge, {#3} köşe ve {#4} özel kare. Şehirler her oyunda değişir.
+935|Sv {#1}’e {#0}
+936|{#0}’a karşı {#1} · {#2} tur · yaklaşık {#3} dakika. Hamle başına {#4} saniye.
+937|{#0}’a karşı {#1} · yeni tahta
+938|{#0} günlük seri
+939|{#0}/{#1} Şehir Ödülü
+940|{#0}/{#1} toplandı
+941|{#0}/{#1} günlük görev
+942|{#0}/{#1} galibiyet
+943|{#0}/{#1} galibiyet
+944|{#0}B tahta
+945|{#0}B şehir
+946|{#0}B oyun tahtası
+947|{#0}× çift XP
+948|{#0}× çift XP
+949|Bu cihazda {#0}–{#1} oyuncu
+950|{@0} Cash
+951|{@0} Kaotik çizimi
+952|{@0} Sıradan çizimi
+953|{@0} dayanıklılığı
+954|{@0} Destansı çizimi
+955|{@0} gözü
+956|{@0} Efsanevi çizimi
+957|{@0} Mitik çizimi
+958|{@0} köşkü
+959|{@0} köşkü, Harika, {@1}, {@2} şampiyonu gerekir
+960|{@0} Nadir çizimi
+961|{@0} Standart
+962|{@0} ve {@1} kart çektirir. {@2} seni hücreye gönderir: kefalet öde ya da çıkmak için çift at.
+963|{@0} tahta stili
+964|{@0}, {@1} satın aldı
+965|{@0}, {@1} için {#0} ödedi
+966|{@0}, {#0} topladı
+967|{@0} koleksiyon parçası
+968|{@0} taç kupası
+969|{@0} zarları
+970|{@0} zarları. Kilitli
+971|{@0}, Dünya Fuarı’na Sponsor Ol kartını çekti ve seçti: Gönüllü · {#0}
+972|{@0} çekti: Serbest Geçiş: bir Belediye Denetimini hemen çöz. Bu kartı sakla.
+973|{@0} çekti: Geç izin cezası. {#0} öde.
+974|{@0} kaplaması
+975|{@0} kaplaması+{#0}. Kilitli
+976|{@0} kaplaması. Kilitli
+977|{@0} simge yapı seti
+978|{@0} modu: ayakta kalan son ev sahibi ol. Tur sınırı: belirlenen turlardan sonra en zengin kazanır. Hızlı Dağıtım: herkes iki sokakla başlar.
+979|{@0}, {#0} ödedi
+980|{@0}, {@1}’e {#0} ödedi
+981|{@0} Başlangıç’tan geçti, {#0}
+982|{@0} arma rozeti
+983|{@0} · Bölüm {#0} / {#1}
+984|{@0} · Ödül
+985|{@0} · Tur {#0} · {@1}
+986|{@0} · {#0} jeton
+987|{@0} · {@1}: Serbest Geçiş: bir Belediye Denetimini hemen çöz. Bu kartı sakla.
+988|{@0} · {@1}: Geç izin cezası. {#0} öde.
+989|{@0} · {@1}: Dünya Fuarı sponsor arıyor. En güçlü bölgende kısa bir kira artışı için destekle ya da küçük bir harçlık karşılığı gönüllü ol. → Gönüllü · {#0}
+990|{@0}, {@1}, Bronz, {#0} galibiyet gerekir
+991|{@0}, {@1}, {@2}, Şehir Şampiyonu gerekir
+992|{@0}. Kilitli
+993|{@0}: ayrıntılar
+994|{@0}: {#0} öde
+995|{@0}: {@1}’e kira {#0}
+996|{@0}{#0}. Kilitli
+997|Sıra {@0}’da
+998|· Oyun sonunda bir kez verilir
+999|· Son
+1000|· Seviye {#0} Kodaman
+1001|· {#0}+ içinde ikinci
+1002|· sıfırlama Paz {#0} Ara {#1}:{#2} UTC
+1003|: sırası
+1004|← Oyna
+1005|↑ {#0} karşılığında geliştir
+1006|⌄ Gezinmeyi gizle
+1007|▶ Oyna
+1008|▶ {@0} oyna
+1009|★ Şehrin hedefine ulaş. ★ Oyunu kazan. ★ Hedefe erken ulaş. Eksik yıldızları almak için tamamlanmış bir şehri tekrar oyna.
+1010|✓ Kuşanıldı
+1011|✦ Yardım
+1012|⟳ Yenile
+1013|🏗️ İnşaat patlaması sona erdi.
+1014|🏗️ İnşaat patlaması: evler ve kuleler tüm sokaklarda {#0} daha ucuz, yalnızca {#1}. tur.
+1015|🏷️ {#0} satılık · 🏠 {#1} · 🏙️ {#2}
+1016|🔒 Kilitli
+1017|🗝️ Skyline Anahtarları
+1018|🗝️ {@0} en üst katı ({#0}) çekti ve oyunu açıyor. {@1}, {#1} geç başlama bonusu alır.
+1019|🥁 Dünya Fuarı sona erdi.
+1020|🥁 Dünya Fuarı: Brezilya sokaklarında kira {#0}, {#1}–{#2}. turlar
+1021|🪙 Jeton nasıl kazanılır
+1022|🪙 Skyline jetonları
+1023|🪙 {#0} + {@0} ✈️ + {@1} ortamı
+1024|Tümü
+1025|Yıldırım
+1026|Güçlendirmeler
+1027|Şehir
+1028|Kod
+1029|Gece
+1030|Gündüz
+1031|Davul sesi
+1032|Bis
+1033|Kaplama
+1034|Orta seviye
+1035|Katıl
+1036|Simge yapılar
+1037|Sıralama
+1038|Hedef
+1039|Zar at
+1040|Geç
+1041|Bahis
+1042|Kullanıcı adı
+1043|Dil
+1044|Menüler, kurallar ve oyun metinleri. Sokak ve şehir adları olduğu gibi kalır.
+1045|Sistem
+1046|Birleştir
+1047|Ayır
+1048|Kalsın
+1049|İptal
+1050|Harika!
+1051|Birleşimi yönet
+1052|Piyon Ocağı’nı aç
+1053|Yükselmiş
+1054|Ocak geçmişi:
+1055|Şu an mesaj yok. Skyline Estates haberleri, güncellemeleri ve etkinlikleri burada görünür.
+1056|Haberler
+1057|Güncelleme
+1058|Etkinlik
+1059|Bakım
+1060|Sabitlendi
+1061|Gelen kutusu, {#0} yeni
+1062|Önce maçını bitir.
+1063|İki piyon seç.
+1064|İki farklı piyon seç.

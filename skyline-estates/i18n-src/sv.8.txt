@@ -1,0 +1,330 @@
+2055|Ändrar färg och glans på din pjäs.
+2056|Kosmetiska tärningar
+2057|Kosmetisk miljö
+2058|Tillbaka till pjäser
+2059|Tillbaka till {#0}
+2060|Använd den
+2061|Skaffa
+2062|Tjäna
+2063|{#0} mynt till
+2064|👁 Förhandsvisa på brädet
+2065|Används
+2066|Förhandsvisa stad
+2067|Förhandsvisa pjäs
+2068|Mynt som saknas
+2069|Saldo efter köp
+2070|Nuvarande saldo
+2071|Endast utseende
+2072|Ingen spelfördel.
+2073|{@0} används nu.
+2074|Säsongspoäng
+2075|Tvåa av {#0}+
+2076|Sist
+2077|Så fungerar poängen
+2078|Multiplikatorer och säsongsnollställning
+2079|· högsta ligan
+2080|Belöning för {@0}
+2081|✓ Redan intjänad
+2082|Belöning vid {@0}
+2083|Rankning säsong {@0}
+2084|(du)
+2085|Rankningen kräver internetanslutning. Dina troféer den här säsongen: {#0} 🏆.
+2086| x.rank
+2087|{#0} · {#1} vinst
+2088|{#0} · {#1} vinster
+2089|Du: {@0} placeringsduell kvar innan du syns här.
+2090|Du: {@0} placeringsdueller kvar innan du syns här.
+2091|Du: {#0} · {#1}–{#2}
+2092|Spela {#0} rankade dueller (Hem › Skyline Duel › Hitta en onlinematch) för att synas här.
+2093|Inga rankade spelare än den här säsongen. Bli först!
+2094|{#0} spelare i rankade dueller den här säsongen.
+2095|{#0} spelare i rankade dueller den här säsongen.
+2096|{#0} Bara serverkontrollerade onlinedueller räknas här.
+2097|Vinn ett spel:
+2098|troféer. Tvåa i ett spel med {#0} eller fler:
+2099|Spel mot svår AI räknas
+2100|, lätt AI
+2101|och onlinespel
+2102|Vid varje ny säsong halveras troféer över {#0}. Att nå en ny liga ger dess belöning en gång.
+2103|Den offentliga rankningen använder rankade Skyline Duel-resultat som vår server har kontrollerat, så varje poäng där är äkta.
+2104|Modell
+2105|Trädgårdstomt
+2106|Ägd, inget byggt än. En planterad tomt med träd.
+2107|{#0} hus
+2108|Gårdshus
+2109|Ett kalkstenshus med grönt tak, pergola och spaljéskärm.
+2110|{#0} hus
+2111|Terrakottafenor, träjalusier och en glasbalkong.
+2112|Boutiquehotell
+2113|Terrakottapilastrar, en trädgårdsterrass och en träpaviljong på taket.
+2114|Ett glastorn med stenfenor, mässingskrona och palmer vid entrén.
+2115|Det som växer på dina gator när du bygger
+2116|Lås upp · {#0}
+2117|Nästa: {@0}{#0}
+2118|Uppgradera · {#0}
+2119|Kaotisk: alla fördelar upplåsta
+2120|✓ Din pjäs
+2121|{#0} är din pjäs
+2122|Uppgraderingen kostar {#0}
+2123|· saldo efter
+2124|Fördelar gäller bara när värden slår på Pjäsfördelar.
+2125|✓ Åker med dig
+2126|Profil
+2127|Nivå {#0} · {@0}-ligan · {#1} av {#2} karaktärer
+2128|{#0} platina · {#1} guld · {#2} silver · {#3} brons
+2129|Karaktärer rider på din pjäs och reagerar på spelet: de vinkar på sin tur, jublar när de köper, surar när de betalar och dansar när de vinner.
+2130|Stadstrafik, fåglar och väder.
+2131|Musik av Kenstylez medan du bygger.
+2132|Spelstandard
+2133|Snabba turer
+2134|Rutinkort och andra spelares kort visas som korta notiser i stället för popup-fönster.
+2135|Fler språk är på väg.
+2136|English
+2137|Reglerna för en enskild match väljs när du förbereder spelet.
+2138|Textstorlek
+2139|Färgblindanpassade gator
+2140|Gatufärger som går att skilja åt vid alla typer av färgblindhet, med en form på varje färgband.
+2141|Minska rörelse
+2142|Stänger av animationer, konfetti och fyrverkerier. Följer även telefonens inställning Minska rörelse.
+2143|Tangentbord och handkontroll
+2144|Piltangenter, Tab och Enter fungerar överallt, och handkontroller stöds.
+2145|Alltid på
+2146|Ägarsymboler
+2147|{#0}D-brädet visar pjäsikoner bredvid spelarfärgerna.
+2148|Stor
+2149|Extra stor
+2150|Hjälp
+2151|Öppna
+2152|Dina data
+2153|Fotokrediter
+2154|Stadsutmärkelser {#0} / {#1}
+2155|▶ Spela solo
+2156|Säsongen klar
+2157|Nivå {#0} av {#1}
+2158|{#0} · Visa belöningar →
+2159|Vinkar på sin tur.
+2160|Jublar vid köp, när Start passeras eller hyra tas in.
+2161|Dansar vid vinst.
+2162|Laddar pjässamlingen…
+2163|Saknas fortfarande
+2164|Redo att betala
+2165|Du är skyldig
+2166|Tillgängliga kontanter
+2167|Inteckna fastigheter eller sälj byggnader nedan. Du kan samla in upp till
+2168|Även efter att ha intecknat och sålt allt skulle du ha
+2169|, och sakna
+2170|Du har tillräckligt med kontanter. Tryck på
+2171|nedan.
+2172|nedan.'
+2173|Du äger inga fastigheter att inteckna.
+2174|Redan intecknad
+2175|Sälj jämnt: börja med den mest bebyggda gatan
+2176|Sälj det här områdets byggnader först
+2177|Byggnader måste säljas jämnt i området.
+2178|Skaffa kontanter med fastighetsåtgärderna nedan.
+2179|: saknas
+2180|Gå igenom områdena för att planera ditt nästa köp eller byte.
+2181|Köp en fastighet utan ägare eller vinn en auktion för att börja bygga din förmögenhet.
+2182|Översikt över förmögenheten
+2183|Nästa drag
+2184|Kompletta områden
+2185|Snabbygge av hus och torn
+2186|{#0} hus → torn
+2187|/ {#0} hus
+2188|· nästa hyra
+2189|+ Torn
+2190|+ Hus
+2191|🏗 Bygg nu (
+2192|Bygg ut ägda gator direkt
+2193|Äg en hel grupp och uppfyll byggvillkoren
+2194|Visa alla →
+2195|Går inte att bygga nu
+2196|Saknas
+2197|Hel grupp ({#0} / {#1})
+2198|Utan ägare · till salu
+2199|Inga fastigheter matchar filtret.
+2200|Välj en fastighet för att se den här.
+2201|Hel grupp ägd
+2202|Alla fastigheter i gruppen måste byggas ut jämnt.
+2203|Du kan bygga på den här fastigheten.
+2204|Äg hela området för att börja bygga.
+2205|Lägg till hus {#0}
+2206|Fullt utbyggd
+2207|Utbyggnadsnivå
+2208|Inteckna
+2209|Inteckna för {#0}
+2210|Föreslå byte
+2211|Byten är inte tillgängliga just nu
+2212|Välkommen till Skyline Estates
+2213|Köp världens mest kända gator, bygg torn och tjäna mer än dina rivaler. Först: vem är du?
+2214|Välj din pjäs
+2215|Det här är du på brädet. Du kan låsa upp och uppgradera fler senare.
+2216|Välkomstgåva
+2217|En välkomstgåva
+2218|{#0} mynt att lägga på brädstilar, tärningar och ytbehandlingar i butiken. Ny här? Snabbguiden visar hur man spelar på ungefär en minut.
+2219|Titta runt
+2220|Hoppa över, bara spela
+2221|Visa hur man spelar
+2222|Landa på en gata som ingen äger för att
+2223|den. Alla som landar där senare betalar hyra till dig.
+2224|Du äger en hel färggrupp! Öppna
+2225|för att bygga hus, så stiger hyran snabbt.
+2226|Klar med turen? Tryck på
+2227|Gratissnurr redo
+2228|Ny säsong: {@0}
+2229|{#0} säsongsbelöning att hämta
+2230|{#0} säsongsbelöningar att hämta
+2231|Nya dagliga uppdrag
+2232|Kul att se dig igen.
+2233|Market Road
+2234|Köp gator, ta in hyra och bygg. Bli den sista hyresvärden kvar när alla andra har gått i konkurs.
+2235|Slå och flytta
+2236|Tryck på
+2237|för att slå två tärningar och flytta runt brädet. Varje gång du passerar
+2238|Köp gator
+2239|Landar du på en gata som ingen äger kan du köpa den. Avstår du går den på auktion och vem som helst kan bjuda, ibland billigt.
+2240|Hyra att betala
+2241|Ta in hyra
+2242|När andra spelare landar på din gata betalar de hyra till dig. Äg alla gator i en färg (en hel grupp) så fördubblas hyran.
+2243|Bygg för att vinna
+2244|Med en hel färggrupp bygger du hus jämnt och sedan ett torn efter fyra hus. Varje byggnad höjer hyran rejält. Det är så man vinner.
+2245|Ont om kontanter?
+2246|Byt med andra spelare på din tur, inteckna en gata för halva priset eller sälj byggnader. Kan du ändå inte betala är du ute.
+2247|Väx ditt imperium
+2248|Varje spel ger XP och mynt. Lås upp nya städer och pjäser, klättra i säsongen och ligorna och samla brädstilar, tärningar och ytbehandlingar. De är kosmetiska och ändrar aldrig reglerna.
+2249|Spela mitt första spel
+2250|Ägd, inget byggt än. En muromgärdad trädgård med gräsmatta, stenväg och en bänk.
+2251|En kalkstensvilla med grönt tak, vinrankad pergola och spaljéskärm.
+2252|Två radhus med terrakottafenor, träjalusier och glasbalkonger.
+2253|Tre våningar med glasbalkonger och planteringar, solpaneler på taket.
+2254|Terrakottapilastrar, balkonger med blomlådor och en tegelpaviljong på taket med trädgårdsterrass.
+2255|Ett trappstegsformat art déco-torn med tända fönster, takträdgårdar, guldkrona och palmer vid entrén.
+2256|Äg en hel färggrupp för att börja bygga. Varje hus du lägger till får gatan att växa till nästa byggnad, och efter fyra hus kan du bygga Skyline Tower. Ju mer du bygger, desto högre hyra.
+2257|Anmäl den här spelaren för ett stötande namn eller beteende, eller blockera hen. Blockerade spelares spel döljs i din lista och deras namn döljs för dig.
+2258|Avblockera
+2259|Blockera
+2260|Anmäl
+2261|{#0} är avblockerad
+2262|{#0} är blockerad
+2263|Vad är fel?
+2264|Stötande namn
+2265|Fusk eller sabotage
+2266|Något annat
+2267|Tack. Anmälan har skickats.
+2268|Anmälan kunde inte skickas. Försök igen senare.
+2269|Inga andra personer i det här spelet
+2270|Välj vem du vill anmäla eller blockera.
+2271|{@0} är ute ur spelet
+2272|Spelet är slut
+2273|🏷️ {#0} till salu
+2274|🏠 {#0} hus kvar
+2275|🏙️ {#0} torn kvar
+2276|Tryck på en ruta för detaljer. Dubbeltryck på en spelare till vänster för att se var pjäsen står.
+2277|🔍 Zooma ut
+2278|🔍 Zooma in
+2279|Planteringar, gräsmatta och ett skuggträd på varje tak.
+2280|Soltak
+2281|Lutande solpaneler på mässingsskenor.
+2282|En turkos pool med solstolar och parasoll.
+2283|En upplyst art déco-krona med spira.
+2284|Planteringar från {@0} och förgylld formklippning. City Spotlight-belöning.
+2285|Var tredje runda ändrar en namngiven stadshändelse ett område under en viss tid: en festival höjer hyran där i två rundor, en infrastrukturuppgradering halverar byggkostnaden i ett område under en viss spelares tur, eller en byggboom gör allt byggande {#0} billigare i en runda. Endast lokala spel. Ersätter Stadshändelser.
+2286|Snabba bygglov och billig kredit i hela staden.
+2287|Festivalfolk fyller ett område.
+2288|Infrastrukturuppgradering
+2289|Nya vägar och ledningar snabbar upp byggandet i ett område.
+2290|hyra på {#0} gator {#1}
+2291|på alla gator
+2292|under {@0}s tur i runda {#0}
+2293|endast runda {#0}
+2294|rundor {#0}–{#1}
+2295|endast den här turen
+2296|på {@0}s tur
+2297|{#0} rundor kvar
+2298|🏙️ Strategiska händelser
+2299|hyra nu {#0}
+2300|bygge nu {#0} (var {#1})
+2301|Utan ägare
+2302|Försäljning ger fortfarande tillbaka halva fullpriset.
+2303|Gäller alla {#0} gator på brädet.
+2304|Effekt:
+2305|När:
+2306|Kostnader och hyror i din portfölj och på fastighetskorten inkluderar redan den här händelsen. AI-spelare följer samma regel.
+2307|🏙️ Strategiska stadshändelser
+2308|Nästa händelse börjar i runda {#0}
+2309|Investerare
+2310|Den här matchen slutade efter att City Spotlight stängt, så den räknas inte.
+2311|City Spotlight: {#0} / {#1} matcher i {@0}
+2312|Belöning redo att hämta
+2313|Kontraktsframsteg
+2314|hyra i ett område {#0}
+2315|bygge kostar {#0} mindre
+2316|City Spotlight · {@0}
+2317|Varje avslutad match i {@0} räknas, oavsett regler.
+2318|Strategisk stadshändelse
+2319|: {#0} Det är valfritt och gäller bara den här matchen. Dina sparade spelinställningar ändras inte.
+2320|Spela med strategiska händelser
+2321|Spela med standardregler
+2322|Ingen City Spotlight just nu.
+2323|✓ {@0} hämtad
+2324|Hämta {@0}
+2325|Hämta förra veckans {@0}
+2326|hyra i {#0} {#1} i {#2} rundor
+2327|bygge i {#0} kostar {#1} mindre under en spelares tur
+2328|bygge kostar {#0} mindre i en runda
+2329|Kontrakt · {@0}
+2330|Stadshändelse · {@0}
+2331|{#0} I matcher i {@0} med
+2332|påslaget är det den första händelsen (runda {#0}): {#1} Standardmatcher är oförändrade.
+2333|Du äger den redan, så du får {#0} i stället.
+2334|Den är din för alltid. Den syns på dina byggnader i nya matcher.
+2335|Använd nu
+2336|🔒 City Spotlight-belöning
+2337|Standardtak
+2338|Varje byggnads ursprungliga tak.
+2339|Endast utseende: påverkar inte hyra, priser eller tärningar. Syns på dina byggnader i nya matcher.
+2340|Endast utseende. Syns på dina byggnader i nya matcher.
+2341|Belöning redo:
+2342|{#0} / {#1} matcher → {@0}
+2343|Den här enheten kunde inte starta {#0}D-brädet eftersom WebGL är avstängt eller inte stöds. Prova en ny version av {@0} eller Safari.
+2344|(prefers-reduced-motion: reduce)
+2345|Apple
+2346|E-post
+2347|Logga ut innan du väljer ett annat spelarkonto.
+2348|Vänta på den pågående kontoåtgärden.
+2349|Återbetalningsbegäran stängd. Inget ändrades.
+2350|App Store kunde inte öppna återbetalningsbegäran. Försök igen senare.
+2351|Välj ett köp att begära återbetalning för.
+2352|Inloggningstjänsten laddades inte (ACCOUNT-SDK). Kontrollera anslutningen och öppna panelen igen. Enhetens framsteg är oförändrade.
+2353|Inloggningen startade inte (ACCOUNT-INIT). Stäng och öppna panelen igen. Enhetens framsteg är oförändrade.
+2354|Appen kunde inte läsa sin installerade identitet (APPLE-APPINFO). Inget onlinekonto skapades.
+2355|Apple svarade utan användbar inloggningstoken (APPLE-TOKEN). Inget onlinekonto skapades.
+2356|Apple svarade, men inloggningsbryggan returnerade inte det nödvändiga säkerhetsvärdet (APPLE-NONCE). Inget onlinekonto skapades.
+2357|Apple kunde inte slutföra auktoriseringen (APPLE-{#0}). Appens signering eller Apple-kontots inställningar kan behöva kontrolleras. Dina lokala framsteg är oförändrade.
+2358|Inloggning med Apple avbröts (APPLE-{#0}). Inget onlinekonto skapades.
+2359|Apple returnerade ett ogiltigt auktoriseringssvar (APPLE-{#0}). Dina lokala framsteg är oförändrade.
+2360|Apple hanterade inte auktoriseringsbegäran (APPLE-{#0}). Dina lokala framsteg är oförändrade.
+2361|Apple-auktoriseringen misslyckades (APPLE-{#0}). Appens signering och Apple-kontots inställningar behöver kontrolleras. Dina lokala framsteg är oförändrade.
+2362|Apple kräver en interaktiv inloggning (APPLE-{#0}). Stäng panelen och försök igen.
+2363|Apple kunde inte använda den här inloggningen (APPLE-{#0}). Dina lokala framsteg är oförändrade.
+2364|Apple-auktoriseringen slutfördes inte (APPLE-UNKNOWN). Dina lokala framsteg är oförändrade.
+2365|Den inbyggda Apple-inloggningen är inte tillgänglig i den här installerade versionen (APPLE-BRIDGE). Dina lokala framsteg är oförändrade.
+2366|Inloggningens säkerhetskontroll slutfördes inte (APPLE-NONCE). Dina lokala framsteg är oförändrade.
+2367|Den här installerade kopian använder en annan app-identifierare. Apple-inloggning kräver testversionen som är signerad för com.kenstylez.skylineestates med behörighet för Apple-inloggning. Behåll ditt befintliga spel installerat för att bevara enhetens framsteg.
+2368|Inloggning med Apple och Google kopplas in för den här appen. E-postinloggning blir tillgänglig när kontona lanseras.
+2369|Kontoborttagning är inte klar än. Kontona lanseras när säker borttagning finns.
+2370|Logga först in med din befintliga metod och koppla sedan den här inloggningsmetoden.
+2371|Den e-postadressen har redan ett konto. Logga in eller återställ lösenordet.
+2372|Kontrollera e-post och lösenord och försök igen.
+2373|Ange en giltig e-postadress.
+2374|Välj ett starkare lösenord med minst sex tecken.
+2375|Inloggningen avbröts. Ditt spel har inte ändrats.
+2376|Tillåt inloggningsfönstret i webbläsaren och försök igen.
+2377|För många försök. Vänta innan du försöker igen.
+2378|Den här inloggningsmetoden är inte aktiverad än. Enhetens framsteg är säkra.
+2379|Den här spel-adressen är inte aktiverad för inloggning än.
+2380|Logga in igen innan du ändrar ditt konto.
+2381|Kontoåtgärden kunde inte slutföras. Dina lokala spelframsteg har inte ändrats.
+2382|Kontot uppdaterat.
+2383|Skydda ditt spelarkonto
+2384|Onlinekonton kopplas in. Dina mynt, din samling och ditt sparade spel finns kvar på den här enheten. Betalda köp är pausade.

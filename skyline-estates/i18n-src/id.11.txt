@@ -1,0 +1,330 @@
+3045|Jumlah penyelesaian tidak valid.
+3046|Lempar dadu
+3047|Bangun di grup warna lengkapmu dari Properti, lalu akhiri giliranmu
+3048|Grup {@0} lengkap!
+3049|{@0} sekarang bisa membangun di sini
+3050|{@0} bangkrut
+3051|Semuanya jatuh ke {@0}
+3052|Bank mengambil jalan-jalannya
+3053|skylinePrefs.backup.
+3054|Cadangan perangkat tidak bisa disimpan. Periksa penyimpanan perangkat.
+3055|Simpanan perangkat tidak bisa dipulihkan. Tidak ada kemajuan yang diganti.
+3056|Keluar dari akun uji. Kemajuanmu sendiri sudah kembali.
+3057|Simpanan Skyline Estates
+3058|Salinan simpanan dibagikan.
+3059|Simpanan disalin. Tempel di Catatan atau File untuk menyimpannya.
+3060|Simpanan tidak bisa disalin.
+3061|Berbagi tidak tersedia di sini.
+3062|Bearer
+3063|Simpan kemajuanmu ke akunmu?
+3064|Koin (hingga {#0}), XP, dan koleksimu di perangkat ini pindah ke akunmu, jadi tetap aman dan ikut ke perangkat lainmu. Salinan lengkap simpanan perangkat ini tetap disimpan di sini.
+3065|Pindahkan kemajuanku
+3066|Nanti saja
+3067|Akunmu sudah punya kemajuan
+3068|Akun:
+3069|koin,
+3070|Perangkat ini:
+3071|ditambahkan, karena saldo hanya bisa ada di satu tempat. Koin itu tetap di cadangan perangkat ini.
+3072|Tambahkan koleksi perangkat ini
+3073|Pakai kemajuan akunku saja
+3074|Akun uji
+3075|Ini akun uji untuk memeriksa pembelian dan simpanan cloud. Kemajuanmu sendiri di perangkat ini
+3076|ditambahkan ke sini. Kemajuan itu tersimpan di perangkat ini dan kembali otomatis saat kamu keluar dari akun uji.
+3077|Pakai akun uji
+3078|Perangkat ini terhubung ke akun lain
+3079|Kemajuan perangkat ini milik akun yang kamu pakai sebelumnya, jadi tidak bisa ditambahkan ke akun ini. Pakai kemajuan akun ini di sini? Simpanan saat ini disimpan sebagai cadangan di perangkat ini dan akun lainmu tidak berubah.
+3080|Pakai akun ini
+3081|Batas harian penghasilan cloud tercapai. Koin tambahan hari ini tidak ditambahkan ke akunmu.
+3082|Batas harian XP cloud tercapai.
+3083|Kode promo itu sudah dipakai di akunmu.
+3084|Kode promo itu tidak bisa dikonfirmasi server.
+3085|Saldo akunmu lebih rendah dari yang ditampilkan perangkat ini. Saldomu sudah dikoreksi.
+3086|Pembelian yang di-refund membuat akunmu minus. Koin baru membayarnya lebih dulu.
+3087|Koin perangkat ini tetap di cadangannya.
+3088|Koin di atas {#0} tetap di cadangan perangkat ini.
+3089|Koleksimu sudah penuh.
+3090|Kemajuanmu sekarang tersimpan di akunmu.
+3091|Kemajuan akunmu sekarang ada di perangkat ini.
+3092|Akun ini sudah dihapus. Kemajuanmu tetap di perangkat ini.
+3093|Satu perubahan tidak bisa disimpan ke akunmu.
+3094|Verifikasi alamat emailmu untuk memakai simpanan cloud.
+3095|Ini akun uji tertutup. Koin ujinya tidak bisa dipakai. Masuk dengan akunmu sendiri.
+3096|/v1/store/purchase
+3097|/v1/wallet/history
+3098|/v1/store/binding
+3099|Pembelian koin dijeda sebentar. Tidak ada yang ditagih. Coba lagi nanti.
+3100|Masuk ke akun Skyline sebelum membeli koin.
+3101|Pembelian dimatikan di perangkat ini (Durasi Layar atau batasan perangkat).
+3102|App Store tidak bisa dijangkau sekarang. Coba lagi saat terhubung.
+3103|Paket koin ini sedang tidak tersedia.
+3104|Pembelian sedang berlangsung.
+3105|Layanan Skyline tidak bisa dijangkau. Periksa koneksi lalu coba lagi. Tidak ada yang ditagih.
+3106|Pembelian belum bisa diselesaikan. Jika kamu sudah ditagih, koin akan dikirim otomatis saat aplikasi terhubung lagi.
+3107|Cadangan lokalmu aktif. Pembelian tertunda milik dompet akunmu dan akan diperiksa saat kamu memilih kemajuan akun. Sumber daya lokalmu tidak berubah.
+3108|Siapkan dompet akun yang sedang masuk untuk memeriksa pembeliannya. Simpanan lokalmu tidak berubah.
+3109|Uji pembelian pribadi gratis butuh akun uji game Skyline khusus. Akun Apple biasamu tetap bisa di iPhone.
+3110|Akun game yang masuk berubah. Masuk lagi ke akun yang melakukan pembelian untuk memulihkan koinnya.
+3111|Status pembelian
+3112|Status pembelianmu tersimpan, tetapi saldo akun tidak bisa diperbarui. Coba Sinkronkan sekarang di Akun & pemulihan saat terhubung. Jangan membeli lagi hanya untuk mengulang pengiriman.
+3113|Verifikasi emailmu dulu
+3114|Pembelian dan simpanan cloud butuh email terverifikasi. Buka Akun & pemulihan, ketuk
+3115|, buka tautannya, lalu ketuk
+3116|Buka akun
+3117|Lihat harga
+3118|Membuka App Store…
+3119|Masuk untuk membeli koin
+3120|Koin yang kamu beli disimpan ke akun Skyline-mu. Masuk atau buat akun dulu.
+3121|Paket koin tidak tersedia
+3122|App Store tidak mengembalikan paket koin ini. Periksa koneksi dan coba lagi beberapa menit lagi. Tidak ada yang ditagih.
+3123|Pengiriman pembelian tertunda
+3124|Pembelian menunggu persetujuan
+3125|Pembelian masih diverifikasi. Aplikasi akan mencoba mengirim lagi otomatis. Jangan membeli lagi untuk mencoba ulang.
+3126|Koin datang otomatis setelah pembelian disetujui.
+3127|Pembelian tersimpan
+3128|Pembelianmu sudah diverifikasi, tetapi saldo akun tidak bisa diperbarui. Coba Sinkronkan sekarang di Akun & pemulihan saat terhubung. Jangan membeli lagi hanya untuk mengulang pengiriman.
+3129|Koin ditambahkan
+3130|Koinmu sudah ditambahkan ke akun Skyline-mu.
+3131|Pembelian di-refund
+3132|Transaksi ini sudah di-refund. Tidak ada koin yang ditambahkan untuknya.
+3133|Memeriksa status pembelian
+3134|Simpanan lokal yang dipulihkan aktif. Koin yang dibeli milik dompet akun. Simpan simpanan lokal ini sebagai cadangan dan pilih kemajuan akun sebelum membeli. Tidak ada yang ditagih.
+3135|Siapkan simpanan cloud untuk akun Skyline yang sedang masuk sebelum membeli koin. Tidak ada yang ditagih.
+3136|Perlu dompet akun
+3137|Pembelian tidak selesai
+3138|/v1/account
+3139|Simpanan perangkat ini
+3140|Simpan salinanmu sendiri dari kemajuan perangkat ini (koin, koleksi, dan pengaturan) sebelum menguji.
+3141|Simpan salinan kemajuanku
+3142|Simpanan cloud
+3143|Pakai kemajuan akun
+3144|Pilihan kemajuan tersimpan.
+3145|{#0} perubahan menunggu sinkronisasi. Sementara itu, kemajuanmu aman di perangkat ini.
+3146|{#0} perubahan menunggu sinkronisasi. Sementara itu, kemajuanmu aman di perangkat ini.
+3147|Koin, XP, dan koleksimu tersimpan di akun ini.
+3148|Pembelian yang di-refund menyisakan {#0} koin yang harus dibayar. Koin baru membayar ini lebih dulu.
+3149|Sinkronkan sekarang
+3150|Perangkat ini belum menyimpan ke akunmu.
+3151|Siapkan simpanan cloud
+3152|Simpanan cloud diperbarui.
+3153|Cadangan perangkat (hanya di perangkat ini):
+3154|{#0} · {#1} koin
+3155|Pulihkan
+3156|Belum ada pembelian App Store di perangkat ini.
+3157|Ada masalah dengan pembelian? Apple meninjau permintaan refund. Jika refund disetujui, koin itu dihapus dari akunmu.
+3158|Minta refund
+3159|Permintaan refund dikirim ke Apple. Koin hanya berubah jika Apple menyetujuinya.
+3160|Riwayat pembelian sedang tidak tersedia.
+3161|Pulihkan cadangan ini?
+3162|Perangkat ini kembali ke salinan tersimpan dan berhenti menyimpan ke akunmu sampai kamu menyiapkan simpanan cloud lagi. Akunmu sendiri tidak berubah.
+3163|Pulihkan cadangan
+3164|Cadangan itu tidak bisa dipulihkan. Kemajuan saat ini dan cadanganmu tidak berubah.
+3165|skylineCloud.v1.
+3166|/v1/profile/sync
+3167|/v1/profile
+3168|/v1/profile/migrate
+3169|Buka dulu
+3170|Pakai
+3171|Kelangkaan tertinggi tercapai ✨
+3172|{@0} Kerajaan
+3173|👑 {@0} merebut Brankas {@1}! {#0}
+3174|Aurora: {#0}{@0} ×{#1}
+3175|Monsun: sisi {#0} {#1}
+3176|· kamu {#0}/{#1}
+3177|👑 Brankas {#0}
+3178|📜 Dekret · {#0}
+3179|{@0} Bara
+3180|, {#0} dilindungi stasiun
+3181|🌋 Letusan! Lava menghantam sisi {#0}
+3182|· milikmu {#0}
+3183|🌋 Letusan dalam {#0} ronde ·
+3184|🌋 Letusan dalam {#0} ronde ·
+3185|sisi {#0}
+3186|🚉 Miliki stasiun di sisi itu untuk melindunginya
+3187|💎 Permata di papan {#0}
+3188|💎 Permata bara! {#0}
+3189|Lempar ulang ekstra
+3190|{#0} lempar ulang dadu per pertandingan (maksimal {#1} total)
+3191|Hindari sel sekali lagi (maksimal {#0})
+3192|Hari gajian {#0}
+3193|{#0} di setiap hari gajian di Mulai (maksimal {#1} dari akta)
+3194|Baron Skyline
+3195|Estat lengkap
+3196|jalan sudah Mitis. Setiap pertandingan dimulai dengan bonus estat penuh.
+3197|Setiap jalan yang dikoleksi sudah Mitis
+3198|Miliki
+3199|jalan lainnya dalam pertandingan untuk mengoleksi dan meningkatkannya.
+3200|Berikutnya:
+3201|Belum siap.
+3202|Estatku {@0}
+3203|Peningkatan terbaik berikutnya
+3204|{#0} → {#1} · Sewa {#2} →
+3205|· Sewa menara {#0} →
+3206|{#0} peningkatan siap
+3207|{#0} peningkatan siap
+3208|Estat
+3209|Lihat {@0}
+3210|Maksimalkan setiap jalan yang dikoleksi:
+3211|· butuh {#0} kemenangan karier (kamu punya {#1}) · memberi hingga
+3212|di masing-masing.
+3213|{@0} · {#0} koin
+3214|Bonus grup ✓
+3215|Bonus grup di Epik
+3216|Peningkatan siap
+3217|Belum dikoleksi
+3218|Sewa {#0} · menara {#1}
+3219|Pertandingan saat ini · ronde {#0}
+3220|{#0} uang · {#1} kekayaan bersih · {#2} properti
+3221|Kelola bangunan pertandingan ↗
+3222|Detail pertandingan
+3223|Sewa yang ditagih
+3224|Bonus kelangkaan & penguasaan
+3225|Penghasil teratas
+3226|Klaim hadiah
+3227|✓ Diklaim — tantangan baru minggu depan
+3228|Tagih sewa di {@0} {#0} kali
+3229|Belum siap
+3230|, dan memilikinya membuka ekstra Mitis dan pilihan keunggulan Mitismu
+3231|Tingkatkan {@0} ke {@1}?
+3232|Skyline Cash tersimpan (kamu punya {#0}). Sewa jalan ini menjadi
+3233|{@0} sekarang {@1}!
+3234|Tonggak estat:
+3235|{@0}! {#0} koin
+3236|Tantangan estat mingguan selesai! {#0} koin
+3237|dipilih. Berlaku mulai pertandingan berikutnya.
+3238|ep2Sheet
+3239|Level awal
+3240|% sewa
+3241|Sewa dasar
+3242|{#0} lempar ulang · Perisai Sewa · keunggulan Mitis
+3243|Menara {#0}
+3244|Keunggulan Mitis untuk jalan ini
+3245|Pilih satu. Berlaku di pertandingan selama kamu memiliki jalan ini tanpa gadai, dan bertumpuk dengan jalan Mitis lainnya.
+3246|Hapus dari
+3247|Tambahkan ke
+3248|Miliki jalan ini dalam pertandingan untuk mengoleksinya. Lalu kamu bisa meningkatkannya di sini.
+3249|Siap ditingkatkan
+3250|· sewa +
+3251|% di setiap pertandingan mendatang
+3252|Kelangkaan maksimum ♛
+3253|{#0} sewa, {#1} lempar ulang, dan Perisai Sewa di setiap pertandingan saat kamu memilikinya
+3254|Penguasaan tertinggi tercapai.
+3255|Penguasaan {@0} {#0}
+3256|Dimiliki di akhir
+3257|pertandingan. Perak {@0} menambah {#0} sewa, {@1} {#1}, di atas kelangkaan.
+3258|pertandingan. Perak {@0} menambah {#0} sewa, {@1} {#1}, di atas kelangkaan.
+3259|Kelangkaan, penguasaan, dan keunggulan berlaku di pertandingan baru dengan Keunggulan koleksi aktif (aturan rumah bawaan).
+3260|Peningkatan bersifat permanen. Bangunan di dalam pertandingan tetap memakai uang pertandingan.
+3261|Detail properti lengkap →
+3262|Gambar tidak bisa dibuat.
+3263|Estat Skyline-ku di Skyline Estates.
+3264|Gambar estat tersimpan.
+3265|Berbagi sedang tidak tersedia.
+3266|← Kembali ke Estatku
+3267|% rata-rata sewa di
+3268|jalan yang kamu koleksi
+3269|bonus grup distrik
+3270|Ekstra Mitis ({#0} lempar ulang, Perisai Sewa)
+3271|Keunggulan Mitis
+3272|Estatmu
+3273|Keunggulan koleksi mati, jadi bonus estatmu beristirahat di pertandingan ini.
+3274|Tagihan sewa pertama setengah harga
+3275|Hari gajian pertama di Mulai tiga kali lipat
+3276|Koin permainan +
+3277|XP pemain +
+3278|(sekarang
+3279|lapisan dan lencana kelangkaan
+3280|Buka token ini dulu
+3281|Kelangkaan tertinggi tercapai
+3282|Butuh {#0} kemenangan dengan token ini (kamu punya {#1})
+3283|Butuh {#0} SC tersimpan lagi
+3284|Sewa {#0} di pertandingan mendatang dengan Keunggulan koleksi (sekarang {#1})
+3285|Miliki properti ini di pertandingan yang selesai dulu
+3286|Butuh {#0} kemenangan karier (kamu punya {#1}). Latihan berbantuan tidak dihitung
+3287|Butuh {#0} kemenangan karier (kamu punya {#1}). Latihan berbantuan tidak dihitung
+3288|token-upgrade:
+3289|estate-upgrade:
+3290|Peningkatan kelangkaan token
+3291|Peningkatan kelangkaan bangunan
+3292|Pemulihan peningkatan koleksi:
+3293|Tips singkat akan muncul di permainan pertamamu saat kartu, uang, atau sel muncul.
+3294|untuk membangun rumah, dan sewa naik cepat.
+3295|di papan adalah uang pertandingan untuk permainan ini saja. Menyelesaikan permainan juga memberi
+3296|SC tersimpan
+3297|untuk peningkatan koleksi dan
+3298|untuk Toko.
+3299|kartu bisa membayarmu, memindahkanmu, atau menagih perbaikan bangunanmu.
+3300|Petak pajak memakan biaya sesuai tertera. Sisihkan sedikit uang untuknya.
+3301|Di
+3302|: bayar jaminan untuk keluar sekarang, atau coba lempar dobel. Kamu tetap menagih sewa selama menunggu.
+3303|Kekurangan uang? Buka
+3304|untuk menggadaikan jalan seharga setengah harganya atau menjual bangunan. Kamu juga bisa bertukar.
+3305|Tips mati. Nyalakan lagi di Menu › Cara bermain.
+3306|Hari gajian
+3307|Peristiwa kota
+3308|Kantor Izin
+3309|Feri
+3310|Jam Sibuk
+3311|Pajak Pelabuhan
+3312|Syuting film di jalanmu
+3313|Hibah pusat teknologi
+3314|Kerumunan festival
+3315|Perbaikan jalan
+3316|Perbaikan banjir
+3317|Denda parkir
+3318|Jalan
+3319|Rival
+3320|{@0} menjual {@1} ke bank
+3321|{@0} menyelesaikan satu putaran: gaji {#0}
+3322|{@0} membayar sewa {#0} di {@1}
+3323|{@0} mendarat di Hari gajian {#0}
+3324|{@0}: tidak ada distrik untuk dibangun
+3325|Jam Sibuk: sewa {@0} {#0} sampai gilirannya berikutnya
+3326|{@0} membayar Pajak Pelabuhan {#0}
+3327|Peristiwa kota · {#0}: {#1}
+3328|{@0} masuk lelang tertutup
+3329|(tawaran seri)
+3330|{@0} tidak terjual{#0}
+3331|{@0} memenangkan {@1} lewat lelang tertutup: {#0} lawan {#1}
+3332|{@0} membeli {@1} seharga {#0}{@2}
+3333|sebuah menara
+3334|{@0} membangun {#0} di {@1}
+3335|{@0} mengambil alih {@1}: {@2} menerima {#0}
+3336|Kantor Izin: {#0} gratis di {@0}
+3337|{@0} naik feri ke {@1}
+3338|Lars
+3339|Kemenangan Harbour Ring
+3340|Pertandingan Harbour Ring
+3341|Lelang tertutup
+3342|Bangun {#0}
+3343|Jalanmu
+3344|Sewa {#0}
+3345|Bangun gratis
+3346|Tukar jalan
+3347|Berlayar ke sudut
+3348|Gaji ·
+3349|Pertandingan selesai
+3350|sedang mengajukan tawaran rahasia…
+3351|sedang berpikir…
+3352|Gerak {#0}
+3353|Tawaran rahasia untuk
+3354|· harga {#0}
+3355|Tawarkan
+3356|untuk mengambil alih
+3357|? {@0} bisa menghalanginya dengan {#0}
+3358|Ajukan tawaran
+3359|Tidak
+3360|Ambil {#0}
+3361|Bayar {#0} · kunci {#1} ronde
+3362|Kantor Izin:
+3363|satu bangunan gratis.
+3364|Rumah
+3365|Tukar:
+3366|tukar salah satu jalanmu.
+3367|Pilih tukar
+3368|{#0} opsi
+3369|{#0} opsi
+3370|Feri:
+3371|berlayar ke sudut.
+3372|Final
+3373|Bel Akhir
+3374|Bel Akhir dalam {#0}

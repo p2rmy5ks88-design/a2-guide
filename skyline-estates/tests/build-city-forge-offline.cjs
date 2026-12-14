@@ -8,7 +8,7 @@ three='(function(){'+three.slice(0,at)+';window.CityForgeThree={'+exportedNames+
 const renderer='(function(){'+read('lib/city-forge-renderer.js').replace("import * as T from './three.module.min.js';",'const T=window.CityForgeThree;').replace('export function createRenderer','function createRenderer')+';window.CityForgeRender={createRenderer};})();';
 const app='(async function(){'+read('lib/city-forge-app.js').replace("await import('./city-forge-renderer.js')",'window.CityForgeRender')+'})();';
 const script=s=>'<script>'+s.replace(/<\/script/gi,'<\\/script')+'</script>';
-let html=read('city-forge.html').replace('<script src="lib/board-radio.js"></script>',script(read('lib/board-radio.js'))).replace('<link rel="stylesheet" href="lib/city-forge.css">','<style>'+read('lib/city-forge.css')+'</style>');
+let html=read('city-forge.html').replace('<script src="lib/i18n.js"></script>',()=>script(read('lib/i18n.js'))).replace('<script src="lib/board-radio.js"></script>',()=>script(read('lib/board-radio.js'))).replace('<link rel="stylesheet" href="lib/city-forge.css">','<style>'+read('lib/city-forge.css')+'</style>');
 html=html.replace('<script src="lib/city-forge-rules.js"></script><script type="module" src="lib/city-forge-app.js"></script>',()=>script(three)+script(read('lib/city-forge-rules.js'))+script(renderer)+script(app));
 // Standalone review stays self-contained; Home still works in the repository's actual mode page.
 html=html.replaceAll('href="index.html?return=1"','href="#"').replace('← Back to Skyline Estates','Skyline Estates · local standalone edition');

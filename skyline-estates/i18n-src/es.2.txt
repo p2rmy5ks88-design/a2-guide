@@ -1,0 +1,261 @@
+520|Vista previa de {@0}
+521|Vista previa.
+522|Ficha anterior
+523|Menú del perfil
+524|Progreso
+525|El progreso cuenta dentro de una partida.
+526|Progreso, novedades
+527|Propiedades
+528|Magnate inmobiliario
+529|Publicar puntuaciones de temporada antiguas del dispositivo (no verificadas)
+530|Partida local válida: {#0} {#1} por victoria; hasta tres al día. Mínimo {#2} rondas, {#3} minutos y {#4} acciones registradas. Los resultados online no se verifican para esta recompensa.
+531|Rápida
+532|Dedos rápidos
+533|TIRAR
+534|Radio apagada
+535|Rangos
+536|Raro
+537|Rareza
+538|Rareza y maestría
+539|Llega a Caótico para fusionar esta ficha con otra ficha Caótica de Carretera y Raíl.
+540|Consigue una racha diaria de {#0} días
+541|Consigue una racha diaria de {#0} días.
+542|Alcanza el nivel {#0}
+543|Llega a la liga {@0}
+544|Llega a la liga {@0}.
+545|Alcanza el nivel {#0} en una temporada.
+546|Alcanza un patrimonio de {#0} en una partida.
+547|Reacciones
+548|Listo para jugar sin conexión
+549|Jinetes realistas
+550|Movimientos recientes
+551|Error al actualizar · inténtalo de nuevo
+552|Normal
+553|Ruta fiable
+554|Borrar mi fila antigua de la temporada
+555|Alquiler en calles de Brasil {#0} · rondas {#1}–{#2}
+556|Aquí se registra el alquiler que cobras a partir de ahora y cuánto vino del bonus de tu patrimonio.
+557|Repetir el recorrido
+558|Repite el recorrido de {#0} diapositivas con el botón de abajo.
+559|Repetir consejos
+560|XP necesaria
+561|Fondo de reserva
+562|Se reinicia el dom, {#0} dic {#1}:{#2} UTC
+563|Se reinicia en {#0} h {#1} min · {#2}:{#3} UTC
+564|Revisar
+565|Recompensa en Plata
+566|Recompensa:
+567|Recompensas
+568|Las recompensas son una propuesta y aún no se entregan. Cuando estén activas, solo contarán los resultados clasificatorios verificados (nunca la práctica ni las puntuaciones del dispositivo), y cada jugador las reclamará una vez cuando termine la temporada el {#0}/{#1}/{#2}
+569|Déjate llevar: las tormentas te empujan hacia delante.
+570|Sube al tranvía para llegar a la calle que quieres.
+571|Montar con {@0}
+572|Jinetes en las fichas
+573|Río y São Paulo
+574|Estrella en ascenso
+575|Guía del río
+576|Carretera y Raíl
+577|Tirar los dados
+578|Saca la estrella en el dado turbo.
+579|Saca tres dobles seguidos.
+580|Tira dos dados y muévete con cualquiera de los dados o con el total. El salario se cobra por cada vuelta completa desde tu propia salida.
+581|Tira dos dados y muévete. Pasar por {@0} te paga el salario. Compra una calle libre o sácala a subasta.
+581|Tira dos dados y muévete. Pasar por {@0} te paga el salario. Compra una calle libre o sácala a subasta.
+582|Tira dos dados y muévete con cualquiera de los dados o con el total. Las casillas a las que puedes llegar se iluminan.
+583|Jardín en la azotea
+584|Código de sala
+585|Límite de rondas: gana el más rico tras {#0} rondas.
+586|Ronda {#0}
+587|Ronda {#0} · turno de {@0}
+588|Ronda {#0} · 🏠 {#1} · 🏙️ {#2} · 🏷️ {#3}
+589|Ronda {#0}/{#1} · 🏠 {#2} · 🏙️ {#3} · 🏷️ {#4}
+590|Dividendo real
+591|Reglas
+592|Manda en la sala de juntas y en el tablero.
+593|SC
+594|TEMPORADA {#0}
+595|SKYLINE ESTATES
+596|SKYLINE FM {#0}
+597|Paso seguro
+598|El mismo Skyline Cash, una nueva forma de construir. Juega gratis o apuesta monedas: las no gastadas vuelven y una victoria suma un bonus.
+599|Guardar nombre
+600|Guardar {#0}
+601|Hitos de SC guardado: primera torre {#0} · tres torres {#1} · todos los Premios de Ciudad {#2}. Solo logros locales nuevos y válidos; una vez cada uno.
+602|Skyline Cash ganado y guardado · separado del dinero de la partida
+603|Temporada
+604|Objetivos de temporada y ciudad
+605|Objetivos de temporada y ciudad · {#0} listos · Ver objetivos
+606|Temporada / semanal
+607|Escalador de temporada
+608|Promotor de temporada
+609|Progreso de Promotor de temporada
+610|Inversor de temporada
+611|Progreso de Inversor de temporada
+612|XP de temporada hacia el siguiente nivel
+613|Objetivos de temporada y ciudad
+614|Recompensas de temporada
+615|Recorrido de temporada
+616|Recorrido de temporada, nivel {#0} (gratis)
+617|Temporada {#0} premium
+618|Clasificación de la temporada {#0}
+619|Temporada {#0} · Recompensas de clasificación de Luces del Puerto
+620|Segunda oportunidad
+621|Verlo en movimiento
+622|Las partidas controladas por el servidor usan {#0}, {#1} rondas, dos jugadores humanos, fichas de nivel uno y sin ventajas, eventos, ayudas ni minijuegos. Solo cuentan las partidas completadas de al menos cinco rondas y dos minutos. Cuentan hasta tres resultados por jugador y día UTC. Las puntuaciones locales o informales nunca entran en esta clasificación. Sin transferencias de monedero, monedas ni ventajas de compra.
+623|Coleccionista de grupos
+624|Pon a cada amigo como Humano y toca Empezar partida
+625|Prepara tu partida
+626|Elige tu nombre de usuario.
+627|Ajustes
+628|Categorías de ajustes
+629|Ajustes → Accesibilidad: tamaño del texto (Normal, Grande, Extra grande), calles para daltónicos (colores seguros con una forma en cada banda) y reducir movimiento.
+630|Racha de siete días
+631|Compartir mi patrimonio
+632|Compartir ↗
+633|Tienda
+634|Sin liquidez
+635|Los consejos breves aparecen la primera vez que pasa algo en tus primeras partidas. Sáltalos cuando quieras o vuelve a verlos aquí.
+636|Constructor de atajos
+637|Mostrar el mapa del tablero
+638|Muestra las imágenes de las fichas en el tablero. Desactívalo para usar modelos {#0}D con jinetes. Se aplica en la próxima partida.
+639|Inicia sesión o conéctate a internet para jugar online.
+640|Plata
+641|Trofeo corona de plata
+642|Insignia escudo de plata
+643|Se reparten seis calles al empezar, tres para cada uno, de modo que ambos lados valgan más o menos lo mismo. Los dos empiezan con el mismo dinero.
+644|Seis calles repartidas
+645|Saltar consejos
+646|Skyline After Hours
+647|Skyline Apex
+648|Skyline Aurora
+649|Barón del Skyline · {#0} monedas
+650|Skyline Career
+651|Skyline Cash
+652|El Skyline Cash se usa para las operaciones inmobiliarias durante las partidas. Las recompensas de SC ganadas se guardan aparte. Gástalas en mejoras permanentes de rareza de edificios en Cartera o en bonus opcionales de práctica en solitario.
+653|Monedero de Skyline Cash: {#0}. Ver ganancias, historial y usos.
+654|Skyline Coach
+655|Monedas Skyline
+656|Monedas Skyline · tienda, cosméticos y desbloqueos premium
+657|Skyline Duel
+658|Skyline Ember Isle
+659|Skyline Estates
+660|Marco Skyline Gala + {@0} {#0} monedas
+661|Marco Skyline Gala + {@0} {#0} monedas. Bloqueado
+662|Sede Skyline
+663|Icono del Skyline
+664|Skyline International
+665|Leyenda del Skyline
+666|Leyenda del Skyline · {#0} monedas
+667|Creador del Skyline
+668|Skyline Monsoon
+669|Skyline Orbit
+670|Skyline Origins
+671|Skyline Platino
+672|Skyline Tramline
+673|Skyline {@0}
+674|Escurridizo
+675|Privacidad social
+676|¡Vendido!
+677|La práctica en solitario es opcional: hasta {#0} y {#1} del dinero inicial. Las partidas asistidas no dan progreso normal de perfil.
+678|Solo contra la IA
+679|Ordenar
+680|Ordenar fichas
+681|Negociante veloz
+682|Gasta el SC guardado en mejoras permanentes de edificios en Cartera. El dinero de la partida va aparte; los bonus de práctica no dan progreso.
+683|Girar
+684|Destacado
+685|Destacado: Pedestal jardín, {#0} de {#1} partidas, recompensa Pedestal jardín
+686|Destacado: Jardín en la azotea, {#0} de {#1} partidas, recompensa Jardín en la azotea
+687|Estándar
+688|Partida estándar
+689|Estrellas
+690|Empieza tu colección
+691|Principiante
+692|Dinero inicial
+693|Olla constante
+694|Pegatinas
+695|Piedra
+696|Historia · {#0} / {#1} ciudades
+697|Eventos estratégicos de ciudad
+698|Racha
+699|Entorno · Épico
+700|Entorno · Legendario
+701|Entorno · Raro
+702|Entornos
+703|Adquisición
+704|Adquisiciones
+705|Toca Skyline Duel y luego Buscar partida online. Te emparejamos con alguien de tu nivel; la búsqueda se amplía cuanto más esperas. Práctica contra la IA usa las mismas reglas sin conexión.
+706|Toca un distrito para ver sus calles. Épico o más en todas las calles =
+707|Toca cualquier casilla del tablero para ver su escritura.
+708|Toca para tirar o mantén pulsado para agitar
+709|Toca para cambiar: Pistas → Auto (juega cada turno) → Desactivado
+710|Toca 💬 (arriba a la derecha) para enviar una pegatina: un mensaje predefinido corto que aparece sobre tu ficha. No hay que escribir, y puedes silenciar las pegatinas de los demás.
+711|Inquilino
+712|La Astronauta
+713|La Constructora · Guarda un colchón de dinero, completa distritos y construye en ellos. Rara vez intercambia.
+714|La Constructora, IA · Constructora
+715|El Promotor
+716|La Ejecutiva
+717|El Gran Apostador · Gasta con audacia para crecer rápido y compra casi todas las calles en las que cae.
+718|El Gran Apostador, IA · Inversor
+719|La prueba de Londres
+720|La Productora
+721|El Tiburón · Bloquea distritos rivales, colecciona nudos de transporte y servicios, y busca intercambios.
+722|El Tiburón, IA · Negociante
+723|El tablero
+724|El reparto
+725|El final: llena la cámara acorazada y reclama la corona.
+726|El objetivo
+727|El anfitrión elige el tablero, {@0} o City Ventures (cada color repartido por distintos lados, con calles cargadas), y la regla de construcción: grupos de color o construcción libre (construye en cualquier calle cuando tengas {#0} calles cualesquiera).
+728|El viaje
+729|El recorrido
+730|El tablero {#0}D gasta mucha menos batería y funciona en todos los dispositivos. Cambiarlo reinicia la pantalla de juego; tu progreso se conserva.
+731|El entorno de tablero {@0}.
+732|Tema
+733|Pensar
+734|Esta semana
+735|Nivel
+736|Nivel {#0}
+737|Consejos
+738|Objetivos de hoy
+739|Forja de Fichas
+740|Progreso de fichas
+741|Colección de fichas
+742|Fases de evolución de fichas
+743|Ventajas de ficha
+744|Ventajas de ficha online
+745|Victorias con la ficha
+746|Taller de fichas →
+747|Fichas
+748|Las fichas hacen gestos y los avatares aparecen y reaccionan en el tablero: compras, alquiler, día de cobro, dobles, calabozo y victoria. También en la barra del tablero.
+749|Fichas en un Duelo
+750|Luces de Tokio
+751|Demasiado rápido
+752|En lo alto del Skyline
+753|XP total de temporada: {#0}
+754|Constructor de torres
+755|Intercambiar
+756|Intercambia, hipoteca una calle por la mitad de su precio o vende edificios recuperando la mitad. Si aun así no puedes pagar, quedas fuera.
+757|Los intercambios están desactivados. Las calles se consiguen del tablero, en subastas y construyendo.
+758|Intercambiador de transporte
+759|Magnate del transporte
+760|Recorre el mundo ciudad a ciudad. Cumple el objetivo de una ciudad para desbloquear la siguiente. {#0} / {#1} ★
+761|Trofeos y clasificación
+762|Puntos de trofeo
+763|Afinado
+764|Encender o apagar la radio
+765|Temporizador de turno
+766|Gira el móvil para verlo mejor.
+767|Dos o más calles en un distrito: alquiler {#0}. Todo el distrito: construye Edificio bajo, Medio y Alto, y elige un Monumento, la única calle que puede ser un Rascacielos.
+768|Magnate
+769|Desbloquear Premium
+770|Desbloquea todos los personajes excepto la Leyenda.
+771|Desbloquea la ficha {@0}.
+772|Desbloquea {#0} personajes.
+773|Desbloqueado
+774|Monedas no gastadas + bonus si ganas
+775|Mejora una calle en Cartera para subir su alquiler en todas las partidas: hasta {#0} en Mítico, más hasta {#1} por maestría.
+776|Mejora una ficha a Caótica.
+777|Mejora una ficha a Épica.
+778|Mejora una ficha a Legendaria.
+779|Mejora una ficha a Mítica.

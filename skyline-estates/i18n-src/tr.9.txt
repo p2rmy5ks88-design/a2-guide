@@ -1,0 +1,330 @@
+2385|Bu iPhone’da Apple giriş ekranını dene. Bu kontrol Firebase oyuncu hesabı oluşturmaz ve jetonlarını taşımaz.
+2386|Apple bir giriş kimlik bilgisi döndürdü. Çevrimiçi oyuncu hesapları hâlâ duraklatılmış durumda.
+2387|Hesabına bağlanılıyor…
+2388|Oyuncu hesabın
+2389|Skyline Estates’e giriş yap
+2390|Giriş yapıldı
+2391|Bağlı yöntemler:
+2392|Diğer
+2393|Ücretli bir cüzdan kullanmadan önce e-postanı doğrula.
+2394|Doğrulama e-postası gönder
+2395|Doğrulama e-postası gönderildi.
+2396|E-postamı doğruladım
+2397|Hesap durumu yenilendi.
+2398|Bağla
+2399|Giriş yöntemi aynı oyuncu hesabına bağlandı.
+2400|E-posta bağla
+2401|Çıkış yap
+2402|Çıkış yapıldı. Cihaz ilerlemen değişmedi.
+2403|Hesabı kaldır
+2404|Şununla devam et:
+2405|Giriş yapıldı. Cihaz ilerlemen değişmedi.
+2406|E-posta adresi
+2407|Şifre
+2408|Çevrimiçi hesabını ve ilişkili bulut ilerlemesini kaldır. Cihaz ilerlemen burada kalır. Bu işlem geri alınamaz.
+2409|Hesabındaki jetonlar, gerçek parayla alınanlar dahil, ve hesabına kaydedilen koleksiyon öğeleri de silinir. Apple ile giriş erişimi iptal edilir. İade dolandırıcılığını önlemek için gereken kayıtlar adın veya hesap kimliğin olmadan saklanır.
+2410|Hesap kaldırmanın kalıcı olduğunu anlıyorum.
+2411|E-posta hesabı oluştur
+2412|Hesabı kalıcı olarak kaldır
+2413|E-postayla giriş yap
+2414|Hesap oluşturuldu. Güvence altına almak için doğrulama e-postası gönder.
+2415|Hesap güncellendi. Cihaz ilerlemen değişmedi.
+2416|Zaten bir hesabım var
+2417|Bir e-posta hesabı oluştur
+2418|Şifreni mi unuttun?
+2419|Bu e-postayı kullanan bir hesap varsa kurtarma talimatları gönderildi.
+2420|Hesaba dön
+2421|Bulut kaydı, giriş yapıp ilerlemeni nasıl bağlayacağını seçtikten sonra kullanılabilir. Cihazda bir yedek tutulur.
+2422|Bulut eşitleme hazır olana kadar ilerleme bu cihazda kalır. Giriş yapmak yerel kaydının yerini asla almaz.
+2423|🌙 Gece Pazarı! {@0}, şehirden {#0}
+2424|🌙 {@0} bir Gece Pazarı açtı!
+2425|İnşaatçı
+2426|Nakit yastığı tutar, bölgeleri tamamlar ve üzerlerine inşa eder. Nadiren takas yapar.
+2427|Tüccar
+2428|Hızlı büyümek için cesurca harcar, geldiği sokakların çoğunu satın alır.
+2429|{#0} bölgesinde {@0} engelleniyor
+2430|İstikrarlı gelir
+2431|{#0} için inşa ediyor
+2432|{#0} bölgesinde bir dayanak
+2433|Nakit yastığı tutuyor
+2434|Bu fiyata değmez
+2435|Kaide
+2436|Buraya sen geldin, bu yüzden beraberlikleri sen kazanırsın.
+2437|🏗️ Kamu İşleri · {@0}
+2438|{@0}, Grand Apex’in
+2439|aşaması için gizli teklif.
+2440|Taban fiyat
+2441|teklifin {#0}
+2442|Teklifler gizlidir. Oyuncu başına bir aşama. {#0}
+2443|Teklifin:
+2444|🔒 Teklifi mühürle
+2445|Pas
+2446|🏗️ Kamu İşleri: Grand Apex tamamlandı
+2447|🏗️ Kamu İşleri: {@0} için henüz kimse teklif veremez (iki tarafta sokak gerekli)
+2448|🏗️ {@0} için gizli müzayede
+2449|{@0} için teklif yok
+2450|🏗️ {@0}, {@1} inşa ediyor!
+2451|🌗 Apex gölgesi! {@0} kişisine {#0}
+2452|Sonda Apex ödemesi:
+2453|👑 Grand Apex tamamlandı!
+2454|Kutup Gecesi
+2455|×{#0} kira
+2456|🧊 Donmuş taraf ×{#0} kira
+2457|🌌 Aurora {@0} bölgesine geçti — orada kira ×{#0}
+2458|🧊 Donmuş sokak: yarım kira
+2459|{@0} ışıklı bir sokakta kira ödedi
+2460|🌌 Kuzey Dileği
+2461|{#0} parçan gökyüzünü aydınlatıyor. Dileğini seç:
+2462|🏠 {@0} üzerinde ücretsiz ev
+2463|🌌 Kuzey Dileği! {@0} üzerinde ücretsiz ev
+2464|🌌 Kuzey Dileği! {#0}
+2465|❄️ {@0} için aurora parçası! {#0}/{#1}
+2466|ışıklı bir sokağa geldi
+2467|ışıklı bir sokak satın aldı
+2468|Ad kaydedildi
+2469|■ Asistanı durdur
+2470|Asistanı durdur
+2471|İpuçları kapalı
+2472|Oto ⟳
+2473|Otomatik asistan modu:
+2474|her turu oynar
+2475|Köpekbalığı
+2476|Beni engelledin. Tabii ki.
+2477|Öde bakalım. İş bu.
+2478|Şıkır şıkır. Teşekkürler.
+2479|Pişman olacaksın.
+2480|Hesabıma yaz.
+2481|Avukatlarım bunu duyacak.
+2482|Bir dakikaya dönerim.
+2483|Seninle iş yapmak bir zevkti.
+2484|Fiyatlar az önce arttı.
+2485|Yine mi. Tabii ki.
+2486|Seri yakaladım.
+2487|Bu bir tuzak!
+2488|Tahmin edilebilir.
+2489|Şehir benim.
+2490|Fena değil… bir amatör için.
+2491|İnşaatçı
+2492|Sağlıklı bir getiri.
+2493|Bütçe dahilinde.
+2494|Küçük bir masraf.
+2495|Zarar olarak kaydedildi.
+2496|Çok usulsüz!
+2497|Denetim talep ediyorum.
+2498|İstikrarlı büyüme.
+2499|Temeller atılıyor.
+2500|Bir kat daha!
+2501|Bileşik faiz!
+2502|Bir kayıt hatası!
+2503|Kalıcı olsun diye yapıldı.
+2504|İyi yönetilmiş bir oyun.
+2505|Kumarbaz
+2506|Kazandık, kazandık!
+2507|Haydan gelen huya gider!
+2508|Riske değdi!
+2509|Kötü şans!
+2510|Devam, bırakma!
+2511|Daha büyük bahisler!
+2512|ÇİFT! Devam, bırakma!
+2513|Bir daha at!
+2514|Şansımı fazla zorladım…
+2515|Büyük ikramiye!
+2516|Bir dahaki sefere kasa kazanır.
+2517|Jestler: kapalı
+2518|Dikkat: üst üste üçüncü çift, hız ihlali ve doğruca hücre demek!
+2519|Üst üste üç çift
+2520|En büyük kira darbesi
+2521|{@0}, {#1} üzerinde {@1} kişisine {#0} ödedi
+2522|Nakavt
+2523|{@0}, {#0}. turda iflas etti
+2524|Geri dönüş
+2525|{@0} son sıradan zafere yükseldi.
+2526|Hız ihlali!
+2527|{@0} üç çift attı ve doğruca hücreye gitti.
+2528|İlk kule
+2529|{@0}, {#0} üzerine ilk kuleyi dikti
+2530|An
+2531|Maçın öne çıkanları
+2532|Sonuçları gör
+2533|Maçın öne çıkanları · {#0}/{#1}
+2534|Maçın öne çıkanları…
+2535|Alt
+2536|Sol
+2537|Üst
+2538|Sağ
+2539|Kanal ayarlanıyor…
+2540|Skyline FM çalıyor
+2541|Skyline FM radyosunu aç
+2542|Başlıyoruz!
+2543|Hadi inşa edelim!
+2544|Benim!
+2545|Bana satıldı!
+2546|Harika alım!
+2547|Portföye!
+2548|Maaş günü!
+2549|Teşekkürler!
+2550|Para!
+2551|İnşa ettim!
+2552|Güzel anlaşma!
+2553|İyi görünüyor!
+2554|Yine mi…
+2555|Bozuk para.
+2556|Yakalandın!
+2557|Hücre olmaz!
+2558|Ben masumum!
+2559|Şampiyon!
+2560|Kazandım!
+2561|Skyline kodamanı!
+2562|İyi oynadın!
+2563|İyi oyundu!
+2564|Zarlar ateşli!
+2565|Yine!
+2566|Üç çift mi?!
+2567|Kenara çekildim!
+2568|Sahiplik ve gelişim
+2569|{#0} kareli kare çevre
+2570|Çevre boyunca zar
+2571|Tur sınırında en yüksek Şampiyona puanı ya da borcunu ödeyebilen son oyuncu.
+2572|Altı güç köşesi
+2573|Her rengin farklı taraflara dağıldığı {#0} kareli {@0} tahtası
+2574|İki zar at ve saat yönünde ilerle
+2575|İnşa etmek için klasik tahtadaki gibi bir rengin tamamına sahip ol.
+2576|Her tarafta karışık renkli bir pazar çifti olan {#0} kareli {@0} tahtası
+2577|Tramvay yolculukları
+2578|Tramvay hattı ve dört durağı olan {#0} kareli {@0} tahtası
+2579|Grand Apex’i inşa et
+2580|Aurorayı takip et
+2581|Kutup Gecesi görünümünde, donmuş gölde Aurora Prizması olan {#0} kareli {@0} tahtası
+2582|Akıntıya kapıl
+2583|Muson Yeşimi görünümünde, Nilüfer Girdabı olan {#0} kareli {@0} tahtası
+2584|Patlamalara meydan oku
+2585|{@1} Köz görünümünde, ortasında Köz Zirvesi olan {#0} kareli {@0} tahtası
+2586|Ayın çekiminden yararlan
+2587|Derin Uzay görünümünde, ortasında halkalı bir gezegen olan {#0} kareli {@0} tahtası
+2588|{@0} Kasası’nı al
+2589|Kraliyet {@1} görünümünde, ortasında {@2} Kasası olan {#0} kareli {@0} tahtası
+2590|{@0} eğitimini tamamla
+2591|{@0} içinde {#0} görev tamamla
+2592|{@0} içinde {#0} görev tamamla
+2593|Crossroads Capital
+2594|galibiyet ×
+2595|Galibiyetin
+2596|Maçın
+2597|{#0} ödendi
+2598|{@0} bu sonuç için olağan ödüllerin {#0} katını öder.
+2599|Harika
+2600|skylineCareerInbox:
+2601|bir Kariyer maçı değildi
+2602|simüle edildi veya hızlandırıldı
+2603|çevrimiçi maçlar sayılmaz
+2604|kayıtlı Skyline Cash ile başlatıldı
+2605|bitirilmedi
+2606|bu cihazda bitirilmedi
+2607|hiçbir oyuncu profiline ait değildi
+2608|{#0}. turdan önce bitti
+2609|zaten kaydedilmişti
+2610|kaydedilemedi
+2611|Kariyer için sayılmadı
+2612|Bu maç sayılmadı çünkü
+2613|Galibiyetler yalnızca Normal veya Zor bilgisayar oyunculara karşı sayılır.
+2614|açıldı!
+2615|Kariyer galibiyeti sayıldı
+2616|Kariyer maçı sayıldı
+2617|{@0} kilidini açmak için:
+2618|Tüm Kariyer tahtaları açık.
+2619|Tüm Kariyer tahtaları açık.'
+2620|Eğitimi aç
+2621|{#0} tur · yalnızca ustalık XP’si
+2622|{#0} tur · yaklaşık {#1} dk
+2623|Uzatılmış
+2624|Sınırsız
+2625|Tek oyuncu kalana kadar oyna
+2626|Kısa antrenman · yalnızca ustalık XP’si
+2627|Galibiyet ödülleri:
+2628|Geçerli bir Standart veya Uzatılmış Kariyer galibiyeti
+2629|Skyline Coins ve Skyline Cash (SC) olarak öder. Toplamak için maçtan sonra Skyline Estates’e dön. Hızlı maçlar yalnızca Kariyer ustalık XP’si kazandırır.
+2630|Hedef:
+2631|{#0} tur sonunda (Hızlı: {#1}) en zengin oyuncu ya da ayakta kalan son kişi olmak.
+2632|Her tur bir fırtına bulutu tahtanın bir tarafının üstünde durur. O tarafa gelirsen (köşeler hariç) akıntı seni durmadan önce
+2633|{#0} kare ileri
+2634|sürükler.
+2635|Fırtınanın az önce bıraktığı taraf
+2636|: sokakları
+2637|{#0} kira alır
+2638|Üstteki gösterge fırtına tarafını, verimli tarafı ve fırtınanın sonra nereye gideceğini gösterir.
+2639|klasik tahtadaki gibi zar at, ilerle, satın al, kira al, inşa et ve takas yap.
+2640|Skyline Monsoon şunu öder:
+2641|olağan maç jetonlarının ve SC’nin {#0} katı
+2642|Her
+2643|Köz Zirvesi tahtanın bir tarafına patlar (gösterge hangisi olduğunu önceden gösterir).
+2644|Lav, oradaki her inşa edilmiş sokaktan
+2645|yıkar (otel {#0} eve düşer), sahibi o tarafın
+2646|sahibi değilse: istasyon senin lav kalkanındır.
+2647|Her patlama o tarafta
+2648|{#0} köz taşı
+2649|bırakır. Birine gelip topla:
+2650|Skyline Ember Isle şunu öder:
+2651|Büyük bir ay tahtanın
+2652|{#0} karesi
+2653|üzerinde süzülür ve her tur yer değiştirir.
+2654|Altına gelirsen yerçekimi seni
+2655|bir kare ileri ya da geri
+2656|çeker: sen seçersin (bilgisayar oyuncular daha iyi kareyi seçer).
+2657|Her üç turda bir
+2658|olur: altındaki sokaklar şunu öder:
+2659|Skyline Orbit şunu öder:
+2660|Bankaya ödenen her vergi ve ücret
+2661|{@0} Kasası’na
+2662|gider; kasa {#0} ile açılır.
+2663|Turunun başında,
+2664|iki farklı tarafta tam renklere
+2665|sahipsen ve kasada en az {#0} varsa
+2666|hepsini alırsın
+2667|Her tur bir
+2668|Kraliyet Fermanı
+2669|Aurora
+2670|Muson
+2671|(bir taraf {#0}) veya
+2672|(sahibinin {#0} veya daha fazlasına sahip olduğu bir rengin sokakları, {#1}).
+2673|Skyline {@0} şunu öder:
+2674|Aurora Prizması:
+2675|ortadaki donmuş gölün üzerinde bir kristal süzülür. Her tur döner ve
+2676|bir renk grubunu
+2677|aydınlatır; orada ödeme yapılınca aurora şimşeği çakar. Üstteki gösterge aydınlanan rengi ve sıradakini gösterir, böylece plan yapabilirsin.
+2678|🧊 Ayaz:
+2679|tahtanın auroranın karşısındaki tarafı donar. O turda sokaklarındaki kira
+2680|olur; geçmek için ucuz bir taraftır.
+2681|kendi ışıklı sokağına geldiğinde, ışıklı bir sokak satın aldığında ve bir rakip sana ışıklı sokağında kira ödediğinde bir parça toplarsın.
+2682|{#0} parça
+2683|ile bir
+2684|Kuzey Dileği
+2685|tutarsın: tamamına sahip olduğun bir renkte ücretsiz ev ya da
+2686|Skyline Aurora şunu öder:
+2687|Farkı:
+2688|bir tramvay her tarafta bir durağı olan iç halkada döner (dört ulaşım karesi). Bir durağa geldiğinde
+2689|{#0} bilet
+2690|ödeyip sonraki durağa gidebilirsin. Seçmeden önce ineceğin sokağı, satılık olup olmadığını ve orada ödenecek kirayı görürsün.
+2691|tur başına bir yolculuk; Başlangıç’tan geçse bile yolculuk için maaş günü yok. Gerisi klasik tahta: satın al, kira, inşa et ve takas yap.
+2692|Tramline şunu öder:
+2693|{#0} tur sonunda (Hızlı: {#1}) en zengin oyuncu ya da ayakta kalan son kişi olmak. Apex ödemeleri sayılır.
+2694|Grand Apex:
+2695|oyuncular marina adasındaki merkez yapıyı üç aşamada inşa eder: Kaide → Kule → {@0}.
+2696|Kamu İşleri:
+2697|iki vergi karesi Kamu İşleri’dir (vergi yok). Oraya gelmek bir
+2698|sonunda, hâlâ borcunu ödeyebilen aşama sahibi teklifini ve bir bonusu geri alır: Kaide {#0}, Kule {#1}, {@0} {#2}. Nakdi kuleye bağla ya da sokaklar ve kira için sakla.
+2699|Tepe töreni:
+2700|{@0} yerine oturunca havai fişekler patlar ve her aşama sahibi {#0} alır.
+2701|Apex gölgesi:
+2702|{@0} inşa edildikten sonra gölgesi tahtanın bir tarafına düşer ve her tur yer değiştirir. Gölgedeki bir sokakta kira ödeyen rakip, {@1} sahibine o kiranın {#0} kadarını ek olarak öder.
+2703|Skyline Apex şunu öder:
+2704|tahtanın her tarafında iki farklı renkte işaretli bir komşu sokak çifti vardır. İkisine de sahip ol, arkalarında bir
+2705|🌙 Gece Pazarı
+2706|açılır: tenteler açılır ve ip ışıklar yanar.
+2707|Gece Pazarı bonusu:
+2708|her turda bir rakip pazarlarından birinde ilk kez kira ödediğinde şehir sana bir bonus öder:
+2709|o kiranın {#0} kadarı
+2710|bu klasik tahtadır, ama her rengin üç sokağı tahtanın farklı taraflarına dağılmıştır ve aralarında hep başka sokaklar vardır. Bir rengi tamamlamak için tüm tahtayı dolaşmalısın.
+2711|⚡ Zincir:
+2712|bir rengin iki sokağına sahip ol, ikisi de yüklenir: üzerlerinde şimşekler çatırdar ve
+2713|alırlar; oraya gelen rakip çarpılır. Rengin tamamına sahip ol, klasik tahtadaki gibi işler: iki kat kira, inşa edebilirsin ve şimşek daha sert çarpar.
+2714|klasik tahtadaki gibi zar at, ilerle, satın al ya da müzayedeye çıkar, kira öde, inşa et ve takas yap.

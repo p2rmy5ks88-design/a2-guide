@@ -1,0 +1,260 @@
+260|Avsluta {#0} godkända spel med Strategihändelse
+261|Finish · Vanlig
+262|Finish · Episk
+263|Finish · Legendarisk
+264|Finish · Sällsynt
+265|Finisher
+266|Första nycklarna
+267|Första vinsten
+268|Första hyran till halva priset
+269|Första tornet {#0}; tre torn {#1}; fyll en samling Stadsutmärkelser {#2}, en gång vardera.
+270|Färdplan
+271|Följ norrskenet: upplysta gator betalar ×{#0} hyra.
+272|Följ spelpjäsen
+273|Ramar
+274|Gratis
+275|Gratis säsongsnivåer
+276|Gratis säsongsnivåer {#0}…{#1}: {#2} vardera.
+277|Gratis- och premiumbelöningar för säsongen. Svep eller använd piltangenterna för att bläddra bland nivåerna.
+278|Gratis i Platinaligan
+279|Gratisnivå {#0} {#1}: Låst
+280|Gratis · inga belöningar
+281|Mästare i fritt byggande
+282|Flitig resenär
+283|Vänner och gäng
+284|Vänner på egna enheter
+285|Vänner på den här enheten
+286|Från omgång {#0} ändrar en Stadshändelse ett distrikt var {#1}:e omgång. Medborgargranskningen ersätter arresten: betala ett Snabblov, använd ett Fripass eller stå över en tur. Hörnen ger bonusar, bidrag och genvägar.
+287|Hela ensemblen
+288|Full grupp
+289|Fulla färggrupper
+290|Alla regler
+291|Fullutrustad
+292|Smält samman två Kaotiska spelpjäser från samma familj (Väg & Räls, Hav & Himmel, Kultur & Lycka) till en Uppstigen pjäs: basen behåller sin form, båda krafterna förblir aktiva och lika förmåner läggs ihop, upp till {#0} av varje. Det kostar {#1} mynt och {#2} Smideskärnor; båda pjäserna förblir dina och var och en kan bara ingå i en sammanslagning åt gången. Separera när som helst utanför ett spel för att få tillbaka {#3} Kärnor och halva mynten. Finns under Samling › Spelpjäser.
+293|Smält samman två Kaotiska spelpjäser från samma familj (Väg & Räls, Hav & Himmel, Kultur & Lycka) till en Uppstigen pjäs: basen behåller sin form, båda krafterna förblir aktiva och lika förmåner läggs ihop, upp till {#0} av varje. Det kostar {#1} mynt och {#2} Smideskärnor; båda pjäserna förblir dina och var och en kan bara ingå i en sammanslagning åt gången. Du kan ångra en sammanslagning inom en timme; därefter ligger den kvar i minst {#3} dagar, sedan ger Separera (utanför ett spel) tillbaka {#4} Kärnor och halva mynten. Finns under Samling › Spelpjäser.
+294|Galatornet
+295|Galatornet, Underverk, {@0}, kräver Premium-säsongspass, nivå {#0}
+296|Spellägen
+297|Spellägen → {@0}.
+298|Spellogg
+299|Spelande
+300|Trädgårdssockel
+301|Gester och reaktioner
+302|Gester och reaktioner
+303|Gester på. Stäng av gester och reaktioner
+304|Gester: på
+305|Höj varje gata i ett distrikt till Episk eller bättre i Portföljen: i varje spel får du tillbaka halva priset för första huset där.
+306|Hamna i arresten {#0} gånger i ett spel.
+307|Global hjärna
+308|Guldligan
+309|Gyllene tärningar.
+310|Uppfattat
+311|Toppaffär!
+312|Väx portföljen
+313|Hamnljus
+314|Hamnmagnat · {#0} mynt
+315|Harbour Ring
+316|Skörd
+317|Häckringar, rosenrabatter och fontäner.
+318|Hjälp och data
+319|Hjälp medan du spelar
+320|Storspelare
+321|Största förmögenhet
+322|Tips
+323|Husägare
+324|Öppna ett rum
+325|Fientligt uppköp
+326|Husregelfan
+327|Hus och torn kostar {#0} mindre på alla gator · endast omgång {#1}
+328|Först hus, sedan ett torn
+329|Så fungerar en insats
+330|Så räknas målen
+331|Så räknas poängen ›
+332|Så tjänar och använder du belöningar
+333|Så tjänar du mynt
+334|Så spelar du
+335|Människa
+336|Mänskliga spelare delar den här enheten. Tryck på en spelpjäs för att byta.
+337|Illustrerade spelpjäser
+338|Inkorg
+339|Visa mitt visningsnamn när jag delar
+340|Ränta inkasserad.
+341|Internationell exploatör
+342|Framsteg Internationell exploatör
+343|Internationell tornbyggare
+344|Framsteg Internationell tornbyggare
+345|Investera {#0} och spela
+346|Investerarforum
+347|Inbjudningslänk eller resultatkod
+348|Gå med i rum
+349|Bara en liten satsning.
+350|Fortsätt spela
+351|Besserwisser
+352|NIVÅ
+353|Fortuna älskar mig!
+354|Rusning till Lagos
+355|Landkupp
+356|Landa på en motståndares ensamma gata för att bjuda {#0}× dess pris. Ägaren tar pengarna eller betalar halva priset för att låsa den i {#1} omgångar. Fulla distrikt är skyddade.
+357|Landa under månen så drar dess gravitation dig närmare.
+358|Hyresvärd
+359|Uppskjutningsboost
+360|Ligor
+361|Legend
+362|Legendarisk
+363|Längd
+364|Låt AI:n spela det här draget åt dig
+365|Nu kör vi
+366|Nivå
+367|Nivåbelöningar
+368|Nivåhöjningar, ligauppflyttningar, prestationer, stadsmedaljer och Stadsmästarramar ger alla mynt.
+369|Nivå {#0}
+370|Nivå {#0} · Mogul · varje nivå ger mynt
+371|Nivå {#0}: guldmärke
+372|Nivå {#0}: guldsockel
+373|Nivå {#0}: {@0}-tärningar
+374|Nivå {#0}: {@0}-miljö
+375|Nivå {#0}: {@0}-pjäs
+376|Nivåer, ligor och utmärkelser
+377|Verklighetstrogna karaktärer, cirka {#0} MB vardera. Stäng av för att spara data och batteri.
+378|Ljusen pulserar till radion
+379|Living City online
+380|Levande stad
+381|Laddar…
+382|Låst
+383|Låsta ({#0})
+384|Låst · Nv {#0} / {#1}
+385|Inneboende
+386|Lång
+387|Lyckohjul
+388|Lyckostjärna
+389|Nv {#0}
+390|Nv {#0} / {#1}
+391|Nv {#0} · Vanlig
+392|Nv {#0} · Sällsynt
+393|Nv {#0}
+394|Storfräsare
+395|Huvudmeny
+396|Huvudavsnitt
+397|Stora milstolpar
+398|Gör spelet bekvämt på din enhet.
+399|Karta
+400|Mästare
+401|Match- och detaljvyer →
+402|Match {#0}
+403|Medaljör
+404|Meny
+405|Taxameterbonus
+406|Nu är den min!
+407|Nu är den min. Lev med det.
+408|Minimalist
+409|Läge
+410|Mogul
+411|Belåna {#0} fastigheter i ett spel.
+412|Mycket vänligt.
+413|Mest värdefulla portfölj
+414|Inflyttning
+415|Mitt Gods
+416|Mitt Gods · {@0}
+417|Min gata, mina regler.
+418|Min tur!
+419|Myt som blev verklighet
+420|Mytisk
+421|Mytisk investerare · {#0} mynt
+422|NYTT BRÄDE · {#0} MOT {#1} · {#2} OMGÅNGAR
+423|Nairobi, Lagos, Mumbai, Rio & São Paulo, London, Paris, Tokyo och New York. Ada, din guide i Skyline Estates, möter dig i varje stad med en ny rival.
+424|Namn
+425|Ditt namn i neon
+426|Kräver {#0} vinst med den här pjäsen (du har {#1})
+427|Försumbart.
+428|Förhandlare
+429|Nytt solospel
+430|New York
+431|Nytt bräde · {#0} mot datorn · förhandsvisning
+432|Nytt i
+433|Endast nya godkända lokala spel: {#0} omgångar, {#1} minuter, {#2} handlingar. Endast profilens ägare; inga onlinespel, simuleringar eller assisterad träning. Datum och framsteg sparas på enheten. Stadsmål förnyas varje säsong; distriktsmål måste ägas samtidigt i slutet. Kosmetika du redan äger ger vanlig myntkompensation. Slutar fre {#3} dec {#4}:{#5}:{#6} GMT.
+434|Nästa
+435|Nästa händelse i omgång {#0}
+436|Nästa mål
+437|Nästa spelpjäs
+438|Förmåner i nästa steg
+439|Härnäst: Skyline {@0}-ramen och {#0} mynt vid {#1} mästarstäder.
+440|Inga förmåner på Vanlig
+441|Inga förmåner än
+442|Inga krafter på Vanlig. Välj ett steg ovan för att se den här pjäsens väg.
+443|Inga belöningar redo · fortsätt spela för att avancera · säsongen slutar om {#0} d {#1} h
+444|Inga byten
+445|Inga transaktioner än. Klara utmaningar för att tjäna sparade SC.
+446|Ingen · spelhistorik
+447|Normal
+448|Vanliga regler i ett spel med omgångsgräns. Du kan bygga så snart du äger {#0} valfria gator, som i Karriär.
+449|Uppfattat.
+450|Inget i butiken är slumpmässigt: du ser alltid exakt vad du får.
+451|OK
+452|Mål
+453|Av
+454|På
+455|I farten
+456|Ett steg närmare full grupp.
+457|Onlinemästare
+458|Onlinedebut
+459|Onlinedueller använder skicklighetsrankning och säsonger. Vinster ger pokaler (visas på Hem) och placeringar på Duell-topplistan; förluster kan kosta några.
+460|Online- och klassiska regler
+461|Onlinerum
+462|Onlinerum och offlinespel med Levande stad avstängd
+463|Online {#0} mot {#1} mot riktiga spelare · träning mot datorn
+464|Online {#0} mot {#1} · power-ups
+465|Öppna profilmenyn
+466|Startreserv: {#0}. Summorna per källa omfattar belöningar som registrerats sedan den här plånboksuppdateringen; äldre reservhistorik kan vara ofullständig. Det här är framsteg sparade på enheten, inte en manipulationssäker onlineplånbok. Det synkas inte mellan enheter och köper inga mynt, butiksföremål eller rättigheter. Hyra och lönedag stannar i spelet.
+467|Att avstå stoppar framtida inskick till det gamla systemet. Redan publicerade rader finns kvar tills du väljer att ta bort dem.
+468|Valfritt
+469|Äg en full färggrupp.
+470|Äg ett torn i slutet
+471|Äg alla fyra trafiknav.
+472|Äg båda verken.
+473|Äg alla gator i en färg så dubblas hyran. Bygg hus jämnt och sedan ett torn efter fyra hus.
+474|Äg gatan bredvid och öppna en Nattmarknad.
+475|Äg hela färggruppen
+476|Äg {#0} fulla färggrupper samtidigt.
+477|Äg {#0} fastigheter samtidigt.
+478|Äg {#0} torn i ett spel.
+479|Ägda
+480|Ägda ({#0})
+481|Ägande
+482|Att äga alla gator i en färg dubblar hyran, redan innan du bygger.
+483|FÖRMÅNSSTEGE
+484|Rik på papperet
+485|Deltagarrosett
+486|Skicka och spela
+487|Passa på en gata så lägger ni båda hemliga bud. Landa på en motståndares ensamma gata för att bjuda {#0}× priset; motståndaren tackar ja eller betalar för att låsa den.
+488|Passtämplar
+489|Lönedag, Byggnadslovskontoret (bygg gratis), Byt (byt en gata mot mellanskillnad), Rusningstid (dina hyror {#0} till din nästa tur). Specialrutor: Färja, Hamnavgift, Stadshändelser.
+490|Permanent tak · endast utseende
+491|Fysiktärningar
+492|Stadsbyggnadskontoret
+493|Platina
+494|Spela
+495|Spela online
+496|Spela solo
+497|Solospel är ett Mästerskap på {#0} omgångar: efter sista omgången vinner högsta Mästerskapspoäng (pengar, gator, byggnader, bonusar för fulla distrikt och Landmärken). Slutklockan markerar de sista fem omgångarna. Sätt alla andra i konkurs för att vinna tidigare.
+498|Solo, Skicka och spela och Anpassat · regler för Levande stad
+499|Spela turvis på samma villkor. Avslappnade resultat rapporteras av enheten och är aldrig verifierade topplistepoäng. Inga tävlings- eller profilbelöningar.
+500|Spela online
+501|Spela mot datorn
+502|Spela de nya reglerna med vänner. Servern kör spelet, så varje drag kontrolleras. Vänrum är avslappnade; matchade Dueller har en egen topplista när det är påslaget.
+503|Spela under en stadsfestival.
+504|Spelarfärg
+505|Finish i spelarfärg
+506|Spelare {#0}s namn
+507|Spelare
+508|Spelare, regler och längd
+509|Småpengar.
+510|Portfölj
+511|El och vatten
+512|Power-ups
+513|Kraft:
+514|Träning
+515|Träningsboost (inga belöningar)
+516|Premium
+517|Premium-säsongspass, nivå {#0}
+518|Premiumsäsong, nivå {#0}
+519|Förhandsvisa

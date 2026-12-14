@@ -1,0 +1,260 @@
+260|Selesaikan {#0} permainan Acara Strategi yang memenuhi syarat
+261|Lapisan · Biasa
+262|Lapisan · Epik
+263|Lapisan · Legendaris
+264|Lapisan · Langka
+265|Lapisan
+266|Kunci pertama
+267|Kemenangan pertama
+268|Sewa pertama setengah harga
+269|Menara pertama {#0}; tiga menara {#1}; lengkapi koleksi Penghargaan Kota {#2}, masing-masing sekali.
+270|Rencana penerbangan
+271|Ikuti aurora: jalan yang menyala membayar sewa ×{#0}.
+272|Ikuti token
+273|Bingkai
+274|Gratis
+275|Tingkat musim gratis
+276|Tingkat musim gratis {#0}…{#1}: masing-masing {#2}.
+277|Hadiah musim gratis dan premium. Geser atau pakai tombol panah untuk menelusuri tingkat.
+278|Gratis di Liga Platinum
+279|Tingkat gratis {#0} {#1}: Terkunci
+280|Gratis · tanpa hadiah
+281|Juara bangun bebas
+282|Penumpang Setia
+283|Teman dan kru
+284|Teman di perangkat mereka sendiri
+285|Teman di perangkat ini
+286|Mulai ronde {#0}, setiap {#1} ronde sebuah Acara Kota mengubah satu distrik. Tinjauan Sipil menggantikan sel: bayar Izin Kilat, pakai Bebas Lewat, atau lewati satu giliran. Sudut memberi bonus, hibah, dan jalan pintas.
+287|Rombongan lengkap
+288|Grup lengkap
+289|Grup warna lengkap
+290|Aturan lengkap
+291|Perlengkapan penuh
+292|Gabungkan dua token Kaotis dari keluarga yang sama (Jalan & Rel, Laut & Langit, Budaya & Keberuntungan) menjadi satu token Ascendant: dasarnya tetap berbentuk sama, kedua kekuatan tetap aktif, dan keunggulan yang sama dijumlahkan, hingga {#0} untuk masing-masing. Biayanya {#1} koin dan {#2} Inti Tempa; kedua token tetap milikmu dan masing-masing hanya bisa ada di satu fusi sekaligus. Pisahkan kapan saja di luar permainan untuk mendapat kembali {#3} Inti dan setengah koin. Ada di Koleksi › Token.
+293|Gabungkan dua token Kaotis dari keluarga yang sama (Jalan & Rel, Laut & Langit, Budaya & Keberuntungan) menjadi satu token Ascendant: dasarnya tetap berbentuk sama, kedua kekuatan tetap aktif, dan keunggulan yang sama dijumlahkan, hingga {#0} untuk masing-masing. Biayanya {#1} koin dan {#2} Inti Tempa; kedua token tetap milikmu dan masing-masing hanya bisa ada di satu fusi sekaligus. Kamu bisa membatalkan fusi dalam satu jam; setelah itu fusi bertahan setidaknya {#3} hari, lalu Pisahkan (di luar permainan) mengembalikan {#4} Inti dan setengah koin. Ada di Koleksi › Token.
+294|Menara Gala
+295|Menara Gala, Keajaiban, {@0}, butuh Tiket Musim Premium, tingkat {#0}
+296|Mode permainan
+297|Mode permainan → {@0}.
+298|Log permainan
+299|Permainan
+300|Alas taman
+301|Gerakan dan reaksi
+302|Gerakan dan reaksi
+303|Gerakan aktif. Matikan gerakan dan reaksi
+304|Gerakan: aktif
+305|Naikkan setiap jalan di satu distrik ke Epik atau lebih di Portofolio: di setiap permainan, rumah pertama di sana mengembalikan setengah harganya.
+306|Masuk sel {#0} kali dalam satu permainan.
+307|Otak dunia
+308|Liga Emas
+309|Dadu emas.
+310|Mengerti
+311|Kesepakatan hebat!
+312|Kembangkan portofolio
+313|Lampu pelabuhan
+314|Raja pelabuhan · {#0} koin
+315|Harbour Ring
+316|Panen
+317|Cincin pagar tanaman, petak mawar, dan air mancur.
+318|Bantuan dan data
+319|Bantuan saat bermain
+320|Penjudi besar
+321|Kekayaan tertinggi
+322|Petunjuk
+323|Pemilik rumah
+324|Buka ruang
+325|Pengambilalihan paksa
+326|Penggemar aturan rumah
+327|Rumah dan menara {#0} lebih murah di semua jalan · hanya ronde {#1}
+328|Rumah dulu, lalu menara
+329|Cara kerja taruhan
+330|Cara target dihitung
+331|Cara penilaian ›
+332|Cara mendapat dan memakai hadiah
+333|Cara mendapat koin
+334|Cara bermain
+335|Manusia
+336|Pemain manusia berbagi perangkat ini. Ketuk token untuk menggantinya.
+337|Token bergambar
+338|Kotak masuk
+339|Sertakan nama tampilanku saat berbagi
+340|Bunga ditagih.
+341|Pengembang internasional
+342|Kemajuan Pengembang internasional
+343|Pembangun menara internasional
+344|Kemajuan Pembangun menara internasional
+345|Investasikan {#0} dan main
+346|Forum investor
+347|Tautan undangan atau kode hasil
+348|Gabung ruang
+349|Cuma taruhan kecil.
+350|Terus main
+351|Sok tahu
+352|LEVEL
+353|Dewi Fortuna sayang aku!
+354|Serbu Lagos
+355|Rebut lahan
+356|Mendarat di jalan lawan yang berdiri sendiri untuk menawar {#0}× harganya. Pemilik mengambil uangnya, atau membayar setengah harga untuk menguncinya selama {#1} ronde. Distrik lengkap terlindungi.
+357|Mendaratlah di bawah bulan dan gravitasinya menarikmu.
+358|Tuan tanah
+359|Dorongan peluncuran
+360|Liga
+361|Legenda
+362|Legendaris
+363|Durasi
+364|Biarkan AI memainkan giliran ini untukmu
+365|Ayo mulai
+366|Level
+367|Hadiah level
+368|Naik level, promosi liga, pencapaian, medali kota, dan bingkai Juara Kota semuanya memberi koin.
+369|Level {#0}
+370|Level {#0} · Taipan · setiap level memberi koin
+371|Level {#0}: lencana emas
+372|Level {#0}: alas emas
+373|Level {#0}: dadu {@0}
+374|Level {#0}: latar {@0}
+375|Level {#0}: token {@0}
+376|Level, liga, dan penghargaan
+377|Karakter realistis, masing-masing sekitar {#0} MB. Matikan untuk menghemat data dan baterai.
+378|Lampu berdenyut mengikuti radio
+379|Living City online
+380|Kota Hidup
+381|Memuat…
+382|Terkunci
+383|Terkunci ({#0})
+384|Terkunci · Lv {#0} / {#1}
+385|Anak kos
+386|Panjang
+387|Putaran roda
+388|Bintang keberuntungan
+389|Lv {#0}
+390|Lv {#0} / {#1}
+391|Lv {#0} · Biasa
+392|Lv {#0} · Langka
+393|Lv {#0}
+394|Bos besar
+395|Utama
+396|Bagian utama
+397|Pencapaian besar
+398|Buat permainan nyaman di perangkatmu.
+399|Peta
+400|Master
+401|Tampilan pertandingan dan detail →
+402|Pertandingan {#0}
+403|Peraih medali
+404|Menu
+405|Bonus argo
+406|Sekarang milikku!
+407|Sekarang milikku. Terima saja.
+408|Minimalis
+409|Mode
+410|Taipan
+411|Gadaikan {#0} properti dalam satu permainan.
+412|Baik sekali.
+413|Portofolio paling berharga
+414|Pindahan
+415|Estatku
+416|Estatku · {@0}
+417|Jalanku, aturanku.
+418|Giliranku!
+419|Mitos jadi nyata
+420|Mitis
+421|Investor mitis · {#0} koin
+422|PAPAN BARU · {#0} LAWAN {#1} · {#2} RONDE
+423|Nairobi, Lagos, Mumbai, Rio & São Paulo, London, Paris, Tokyo, dan New York. Ada, pemandu Skyline Estates-mu, menyambutmu di setiap kota dengan rival baru.
+424|Nama
+425|Namamu dalam huruf bercahaya
+426|Butuh {#0} kemenangan dengan token ini (kamu punya {#1})
+427|Tidak berarti.
+428|Negosiator
+429|Permainan solo baru
+430|New York
+431|Papan baru · {#0} lawan komputer · pratinjau
+432|Yang baru di
+433|Hanya permainan lokal baru yang memenuhi syarat: {#0} ronde, {#1} menit, {#2} aksi. Hanya pemilik profil; tanpa permainan online, simulasi, atau latihan berbantuan. Tanggal dan kemajuan tersimpan di perangkat. Target kota diperbarui setiap musim; target distrik harus dimiliki bersama di akhir. Kosmetik yang sudah dimiliki memberi kompensasi koin standar. Berakhir Jum {#3} Des {#4}:{#5}:{#6} GMT.
+434|Berikutnya
+435|Acara berikutnya di ronde {#0}
+436|Target berikutnya
+437|Token berikutnya
+438|Keunggulan tahap berikutnya
+439|Berikutnya: bingkai Skyline {@0} dan {#0} koin di {#1} kota Juara.
+440|Tidak ada keunggulan di Biasa
+441|Belum ada keunggulan
+442|Tidak ada kekuatan di Biasa. Pilih tahap di atas untuk melihat jalur token ini.
+443|Belum ada hadiah siap · terus main untuk maju · musim berakhir dalam {#0} h {#1} j
+444|Tanpa tukar
+445|Belum ada transaksi. Selesaikan tantangan untuk mendapat SC tersimpan.
+446|Tidak ada · riwayat permainan
+447|Normal
+448|Aturan normal dalam permainan dengan batas ronde. Kamu bisa membangun begitu memiliki {#0} jalan mana pun, seperti di Karier.
+449|Siap.
+450|Tidak ada yang acak di toko: kamu selalu tahu persis apa yang kamu dapat.
+451|OK
+452|Target
+453|Mati
+454|Aktif
+455|Sedang berjaya
+456|Selangkah lebih dekat ke grup lengkap.
+457|Juara online
+458|Debut online
+459|Duel online memakai peringkat keterampilan dan musim. Kemenangan memberi piala (tampil di Beranda) dan tempat di peringkat Duel; kekalahan bisa mengurangi beberapa.
+460|Aturan online dan klasik
+461|Ruang online
+462|Ruang online dan permainan offline dengan Kota Hidup mati
+463|Online {#0} lawan {#1} dengan pemain sungguhan · latihan lawan komputer
+464|Online {#0} lawan {#1} · power-up
+465|Buka menu profil
+466|Cadangan awal: {#0}. Total per sumber mencakup hadiah yang tercatat sejak pembaruan dompet ini; riwayat cadangan lama mungkin tidak lengkap. Ini kemajuan yang tersimpan di perangkat, bukan dompet online anti-utak-atik. Tidak tersinkron antarperangkat dan tidak bisa membeli koin, barang toko, atau hak. Sewa dan hari gajian tetap di dalam permainan.
+467|Keluar menghentikan kiriman sistem lama berikutnya. Baris yang sudah diterbitkan tetap ada sampai kamu memilih menghapusnya.
+468|Opsional
+469|Miliki satu grup warna lengkap.
+470|Miliki menara di akhir permainan
+471|Miliki keempat pusat transportasi.
+472|Miliki kedua utilitas.
+473|Miliki semua jalan satu warna dan sewa jadi dua kali lipat. Bangun rumah secara merata, lalu menara setelah empat rumah.
+474|Miliki jalan sebelah dan buka Pasar Malam.
+475|Miliki seluruh grup warna
+476|Miliki {#0} grup warna lengkap sekaligus.
+477|Miliki {#0} properti sekaligus.
+478|Miliki {#0} menara dalam satu permainan.
+479|Dimiliki
+480|Dimiliki ({#0})
+481|Kepemilikan
+482|Memiliki semua jalan satu warna menggandakan sewa, bahkan sebelum membangun.
+483|TANGGA KEUNGGULAN
+484|Kaya di atas kertas
+485|Pita partisipasi
+486|Oper dan main
+487|Lewati satu jalan dan kalian berdua menawar diam-diam. Mendarat di jalan lawan yang berdiri sendiri untuk menawar {#0}× harganya; lawan menerima atau membayar untuk menguncinya.
+488|Cap Paspor
+489|Hari gajian, Kantor Izin (bangun gratis), Tukar (tukar jalan dengan membayar selisih), Jam Sibuk (sewamu {#0} sampai giliranmu berikutnya). Khusus: Feri, Pajak Pelabuhan, Acara Kota.
+490|Atap permanen · hanya tampilan
+491|Dadu fisika
+492|Kantor tata kota
+493|Platinum
+494|Main
+495|Main online
+496|Main solo
+497|Main solo adalah Kejuaraan {#0} ronde: setelah ronde terakhir, Skor Kejuaraan tertinggi menang (uang, jalan, bangunan, bonus distrik lengkap dan Landmark). Lonceng Terakhir menandai lima ronde terakhir. Bangkrutkan semua orang untuk menang lebih cepat.
+498|Solo, Oper dan main, dan Kustom · aturan Kota Hidup
+499|Main bergantian dengan kondisi yang sama. Hasil santai dilaporkan perangkat, bukan skor peringkat terverifikasi. Tanpa hadiah kompetitif atau profil.
+500|Main online
+501|Main lawan komputer
+502|Mainkan aturan baru bersama teman. Server menjalankan permainan, jadi setiap langkah diperiksa. Ruang teman bersifat santai; Duel lewat pencocokan punya peringkat sendiri saat aktif.
+503|Main saat festival kota.
+504|Warna pemain
+505|Lapisan warna pemain
+506|Nama pemain {#0}
+507|Pemain
+508|Pemain, aturan, dan durasi
+509|Recehan.
+510|Portofolio
+511|Listrik dan air
+512|Power-up
+513|Kekuatan:
+514|Latihan
+515|Bonus latihan (tanpa hadiah)
+516|Premium
+517|Tiket Musim Premium, tingkat {#0}
+518|Musim premium, tingkat {#0}
+519|Pratinjau

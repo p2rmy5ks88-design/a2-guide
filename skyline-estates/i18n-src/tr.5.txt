@@ -1,0 +1,330 @@
+1065|Eski Şehir
+1066|Çarşı Yakası
+1067|Şehir Merkezi
+1068|Nehir Kıyısı
+1069|Yukarı Mahalle
+1070|Seçkin Sahil
+1071|Mola Yeri
+1072|{@0}! En yakın ulaşım merkezine git. Sahibi varsa ona iki katını öde.
+1073|Çarşının içinden kestirme. {#0} kare ilerle.
+1074|Yanlış dönüş! {#0} kare geri git.
+1075|Başlangıç’a dön. Maaş gününü al.
+1076|Serbest Geçiş: hücreden ücretsiz çık. Bu kartı sakla.
+1077|Elektrik kesintisi! En yakın kamu hizmetine git. Sahibi varsa ona zarlarının {#0}× katını öde.
+1078|{@0}’da evrak karışıklığı. Doğrudan hücreye git.
+1079|Kamera: tüm tahta
+1080|Kamera piyonu takip eder
+1081|Kamera tüm tahtayı gösterir
+1082|(çift)
+1083|Kira
+1084|Tam renk grubu
+1085|{#0} evle
+1086|{#0} evle
+1087|Kuleyle
+1088|Ev / kule maliyeti
+1089|{#0} merkez sahibiyken
+1090|{#0} merkez sahibiyken
+1091|{#0} hizmet sahibiyken
+1092|Zarın {#0}× katı
+1093|İkisine sahipken
+1094|İpotek değeri
+1095|· ipotekli
+1096|Sahibi {@0}{#0}
+1097|Sahibi {@0}{#0}s
+1098|Fiyat {#0}
+1099|Başlangıç’tan her geçtiğinde maaş gününü al.
+1100|Gösterilen tutarı bankaya öde.
+1101|Bir {@0} kartı çek ve ne diyorsa yap.
+1102|Bir {@0} kartı çek. Evrak işi iyi de olabilir, kötü de.
+1103|Şehrin hücresi. Sadece geçiyorsan bir şey olmaz.
+1104|Bir mola yeri. Burada bir şey olmaz, ikramiye kuralı açıksa başka.
+1105|Polis kontrolü! Doğrudan hücreye git. Maaş gününü almazsın.
+1106|Sahipsiz. Satın almak için buraya gel.
+1107|Şu anki kira:
+1108|({#0} zar atışında)
+1109|Tutar:
+1110|{@0} Başlangıç’a geldi, {#0}
+1111|{@0} hücreye gidiyor!
+1112|Bina yok: onarılacak bir şey yok
+1113|{@0} iflas etti!
+1114|{@0} hücrede. Bugün kira yok.
+1115|{@0} ipotekli. Kira yok.
+1116|{@0} kartı okuyor…
+1117|{#1} ulaşım hattından {#0} tanesine sahipsin. Eklediğin her hat hepsinin ücretini artırır.
+1118|Serbest inşaat: {#0} veya daha fazla sokağa sahipsin, yani sahip olduğun her sokağa inşa edebilirsin. Tam grup kirayı yine iki katına çıkarır.
+1119|Serbest inşaat: inşaata başlamak için herhangi {#0} sokağa (her renkten) sahip ol ({@0}/{#1}).
+1120|Serbest inşaat açık: burası senin olur olmaz inşa edebilirsin. Tam grup kirayı yine iki katına çıkarır.
+1121|{@1} grubunun geri kalanı {@0}’da. Bunu almak onun tam grubunu engeller.
+1122|Bu, {@0} grubunu tamamlıyor: kira iki katına çıkar ve inşaata başlayabilirsin.
+1123|{@0} oyuncular arasında bölünmüş, o yüzden henüz kimse orada inşa edemez.
+1124|{@0} içinde {#1} sokaktan {#0} tanesine sahipsin. Tam grupla inşa edebilirsin.
+1125|Kirayı iki katına çıkarıp inşa etmek için {@0} içindeki {#0} sokağın hepsine sahip ol.
+1126|{@0} pas geçti. Müzayede!
+1127|{@0} pas geçti
+1128|Neden önemli:
+1129|Şimdi satın al ya da herkesin teklif verebileceği müzayedeye gönder.
+1130|Paran yetmiyor. Mülklerinden para topla ya da müzayedeye çıkar.
+1131|Satılık
+1132|Paran
+1133|Satın alma
+1134|Müzayede
+1135|Para topla
+1136|{#0} karşılığında al
+1137|Teklifler şuradan başlar:
+1138|{@0} daha fazla veremez
+1139|{@0} {#0} teklif etti
+1140|{@0} çekildi
+1141|{@0}, {@1} mülkünü {#0} karşılığında kazandı
+1142|Teklif yok. Bankada kalıyor.
+1143|En yüksek teklif
+1144|Müzayede: bilgisayar oyuncuları teklifleri bitiriyor…
+1145|Önde:
+1146|Henüz teklif yok
+1147|{@0} karar veriyor…
+1148|, sıra sende. Nakit
+1149|Teklif ver
+1150|Çekil
+1151|{@0} portföyü
+1152|: nakit
+1153|Kalan nakit
+1154|Artık ödeyebilirsin.
+1155|Bina satarak veya ipotek ederek
+1156|daha topla. Toplamda {#0} kadar toplayabilirsin.
+1157|· {#0} Serbest Geçiş
+1158|Tam gruplar: {#0} Evleri grup boyunca eşit inşa et.
+1159|Net servet
+1160|Henüz mülkün yok. Sahipsiz bir sokağa gel ve satın al ya da müzayedede kazan.
+1161|Kule
+1162|Tam grup
+1163|Ulaşım
+1164|Kamu hizmeti
+1165|+Kule
+1166|+Ev
+1167|nakit yetmiyor
+1168|{#0} sat
+1169|{#0} ipoteği kaldır
+1170|{#0} ipotek et
+1171|İflas ilan et
+1172|Öde
+1173|Anlaşma yap
+1174|Renk grubunda bina olan sokaklar takas edilemez. Önce binaları sat.
+1175|Takas edilecek bir şey yok
+1176|Serbest Geçiş
+1177|Anlaşma öner
+1178|Bu anlaşma artık mümkün değil.
+1179|{@0} anlaşmayı kabul etti!
+1180|{@0}: “Abeg, no be so.” Anlaşma reddedildi.
+1181|{@0} yanıtı bekleniyor…
+1182|{@0} karşı teklif gönderdi
+1183|{@0} anlaşmayı reddetti
+1184|Karşı teklif
+1185|Teklif edilen anlaşma
+1186|Telefonu şu kişiye ver:
+1187|Reddet
+1188|Anlaşmayı kabul et
+1189|{@0} için karşı teklif
+1190|Karşı teklif gönder
+1191|{@0}, {@1} üzerine inşa ediyor
+1192|{@0}, {@1} ile anlaşma yapmak istiyor
+1193|hücrede…
+1194|Çift için zar at
+1195|Kefalet
+1196|(nakit yetmiyor)
+1197|Serbest Geçiş kullan
+1198|, hücredesin.
+1199|Deneme {#0} / {#1} {#2} kefalet öde, Serbest Geçiş kullan ya da çıkmak için çift at.
+1200|{@0} kefaleti ödüyor
+1201|{@0} serbest kaldı
+1202|Üçüncü deneme başarısız.
+1203|kefalet öde ve ilerle
+1204|{@0} hücrede kalıyor
+1205|Tam bir renk grubuna sahipsin. Evleri Mülkler’den inşa et.
+1206|🎲 Zar at
+1207|Üst üste üç çift. Hız ihlali!
+1208|, başka bir şey?
+1209|Turunu bitirmeden önce inşa et, ipotek et veya takas yap.
+1210|Turu bitir
+1211|Şampiyonluk Puanı’nın nasıl hesaplandığını göster
+1212|Nakit
+1213|· Bölge bonusu
+1214|· Simge yapı yatırımı
+1215|Toplam
+1216|Hedef
+1217|Ayakta kalan son ev sahibi ol. Diğer herkes iflas eder ya da oyunu bitirdiğinde en yüksek net servet sende olur.
+1218|İki zar at ve ilerle. Başlangıç’tan geçmek maaş gününü öder. Çift atarsan tekrar atarsın. Üst üste üç çift seni hücreye gönderir.
+1219|Mülkler
+1220|Satın almak için sahipsiz bir sokağa, ulaşım merkezine veya kamu hizmetine gel. Almazsan müzayedeye çıkar ve herkes teklif verebilir. Başkasının mülküne gelirsen kira ödersin.
+1221|Tam renk grubuna sahip olmak taban kirayı iki katına çıkarır. Ulaşım merkezleri ne kadar çoğuna sahipsen o kadar çok kazandırır. Kamu hizmetleri zarın {#0}× katını, ikisine birden sahipsen {#1}× katını alır.
+1222|İnşaat
+1223|İpoteksiz tam bir gruba sahip olunca evleri eşit inşa et, dört evden sonra kule dik. Bankada yalnızca {#0} ev ve {#1} kule var. Binalar yarı fiyatına geri satılır.
+1224|Bir mülkü fiyatının yarısına ipotek et. İpoteği artı {#0} ödeyip geri alana kadar kira toplamaz.
+1225|Hücre
+1226|{@0} seni hücreye gönderir. Kefalet öde, Serbest Geçiş kullan ya da en fazla üç tur çift atmayı dene. Üçüncü başarısızlıktan sonra kefaleti ödeyip ilerlersin.
+1227|{@0} ve {@1}
+1228|Kart çek: ödemeler, ücretler, hamleler, onarımlar ve arada bir Serbest Geçiş.
+1229|Takas
+1230|Sıran geldiğinde herhangi bir oyuncuyla sokak, nakit ve Serbest Geçiş takas et. Binalı bir gruptaki sokaklar takas edilemez.
+1231|Piyon avantajları (ev kuralı, varsayılan açık)
+1232|Yükseltilmiş piyonlar daha büyük maaş günü, oyun başına bir iki tekrar atış ve onları bir kez hücreden koruyan bir Şans Kartı alır. Ev sahibi avantajları kapatabilir.
+1233|Turbo zar (ev kuralı)
+1234|Başlangıç’tan geçtikten sonra kırmızı bir turbo zar da atarsın. Hamlene {#0}–{#1} eklenir. Yıldız seni ilerletir, sonra bir {@0} kartı çektirir. Taksi seni ilerletir, sonra bir sonraki ulaşım merkezine götürür.
+1235|Serbest inşaat (ev kuralı)
+1236|Tam renk grubu olmasa bile sahip olduğun her sokağa ev ve kule inşa et. Sahip olduğun o renkteki sokaklarda eşit inşaat kuralı yine geçerlidir.
+1237|Şehir etkinlikleri (ev kuralı)
+1238|İki turda bir, bir şehir etkinliği bir tur boyunca işleri değiştirir: elektrik kesintileri, parti hafta sonları, yakıt sıkıntısı, vergi tatilleri, {@0} bonusları, fırtınalar, inşaat patlamaları, girişim hibeleri, çekilişler, resmî tatiller, trafik sıkışıklığı ve pazar günleri. Her şehrin kendi festivali de var.
+1239|Mini oyunlar (ev kuralı, varsayılan açık)
+1240|Dünya Bilgi Yarışması şansı için {@0} veya {@1} karesine gel. Parayı Yakala oynamak için tam Başlangıç’a veya Mola Yeri’ne gel.
+1241|Zamanlayıcı açıksa her oyuncunun tur başına {#0} saniyesi vardır. Süre dolunca oyun zarı atar, satın almayı geçer ve turu onun yerine bitirir.
+1242|İflas
+1243|Ödeyemiyorsan bina sat ve ipotek et. Hâlâ yetmiyorsa oyun dışı kalırsın ve varlıkların borçlu olduğun kişiye geçer.
+1244|Çevrimiçi oyun
+1245|Oyun her turun başında bu cihaza kaydedilir.
+1246|Tahta çevresi
+1247|Ses
+1248|Bir oyuncuyu bildir
+1249|Kamera: piyonu takip et
+1250|Hız:
+1251|Oyunu bitir ve puanla
+1252|Çevrimiçi oyundan çık
+1253|Kaydet ve çık
+1254|Oyun şimdi bitsin mi?
+1255|Net serveti en yüksek oyuncu kazanır.
+1256|Bitir ve puanla
+1257|Bu çevrimiçi oyundan çıkılsın mı?
+1258|Oyun sensiz devam eder: senin yerini YZ oynar, oyunu sen kurduysan sıradaki oyuncu devralır. Oyun koduyla geri katılabilirsin.
+1259|Kal
+1260|Çık
+1261|Mülkler senin turunda açılır
+1262|Kendi turunda, zar atmadan önce veya sonra takas yapabilirsin
+1263|Takas yapacak kimse kalmadı
+1264|Bu kayıt daha yeni bir oyun sürümü gerektiriyor. Kaydetmeden önce güncelle.
+1265|Oyun kaydedilemedi. Açık tut ve kullanılabilir depolamayı kontrol et.
+1266|Biten oyunun kaydı silinemedi. Kullanılabilir depolamayı kontrol et.
+1267|Bu kayıt daha yeni bir oyun sürümü gerektiriyor. Devam etmeden önce güncelle.
+1268|Son kayıt okunamadı. Daha önce kaydedilmiş bir tur kurtarıldı.
+1269|Bu kayıtlı oyun okunamadı. Yeni bir oyun başlatabilirsin.
+1270|Kayıtlı oyunlar kullanılamıyor. Tarayıcı depolama ayarlarını kontrol et.
+1271|Güneşli lagün adası
+1272|Gece Lagos
+1273|Lagünde şehir ışıkları
+1274|Harmattan pusu
+1275|Tozlu bir aralık sabahı
+1276|Yağmur mevsimi
+1277|Haziran sağanağı
+1278|Yeşil tepeler ve sis
+1279|Şu an sahip olduğun
+1280|Zaten senin: sahip olduğun
+1281|Grubunu tamamlar
+1282|Grubunu bozar
+1283|: grup
+1284|Kart
+1285|Hiçbir şey
+1286|{@0} sana veriyor
+1287|{@0} senden istiyor
+1288|Sen
+1289|Hücre
+1290|Elendi
+1291|Tur
+1292|Sıra sende!
+1293|Skyline Estates oyunuma katıl! Oda kodu: {#0} iPhone veya iPad’de ücretsiz uygulamayı indir ve kodu gir: {#1} Ya da tarayıcında oyna:
+1294|Bekleniyor:
+1295|Kontrolü geri al
+1296|Bir sonraki turundan itibaren yeniden oynarsın
+1297|Oyuna ulaşılamadı. Tekrar dene.
+1298|YZ şunun yerine oynasın:
+1299|YZ, {@0} yerine oynuyor
+1300|Geçersiz bir oyun güncellemesi yok sayıldı. Sonraki güncelleme bekleniyor.
+1301|Müzayede: teklifin
+1302|En yüksek teklif:
+1303|Nakdin:
+1304|{@0} {#0} bir anlaşma
+1305|{#0} saniye içinde yanıt verilmezse reddedilmiş sayılır.
+1306|Karşı teklif:
+1307|Çevrimiçi oyunla bağlantı koptu
+1308|City Ventures tahtası
+1309|{@0} tahtası
+1310|Serbest inşaat (inşa için herhangi {#0} sokağa sahip ol)
+1311|Serbest inşaat
+1312|sn tur süresi
+1313|Tur sınırı
+1314|tur)
+1315|Çevrimiçi oyun bu sürümde henüz açık değil.
+1316|Anonim
+1317|Adın ve piyonun. Değiştirmek için piyona dokun.
+1318|Oyun kur
+1319|Tahta
+1320|Serbest inşaat
+1321|Mod, nakit ve diğer kurallar ana ekrandan gelir.
+1322|Oyun oluştur
+1323|Bir oyuna katıl
+1324|Açık oyunlar
+1325|Oyunlar aranıyor…
+1326|Devam eden oyunların
+1327|Yok
+1328|Arkadaşların Skyline Estates uygulamasından ya da web bağlantısından oynayabilir. Oyunu oluşturduktan sonra
+1329|Arkadaşlarını davet et
+1330|düğmesine dokunup kodu gönder.
+1331|Ev sahibi
+1332|Listeden kaldır
+1333|Oyun kapatıldı ve kaldırıldı
+1334|Listenden kaldırıldı
+1335|Şu an açık oyun yok. Bir tane oluştur ya da bir arkadaşından kodunu iste.
+1336|Geri katıl
+1337|Önce adını yaz ki arkadaşların kim olduğunu bilsin.
+1338|Arkadaşının paylaştığı {#0} karakterlik kodu gir.
+1339|Oyuncu
+1340|Boş bir oyun kodu bulunamadı. Tekrar dene.
+1341|Çevrimiçi oyun listesi dolu. Eski oyunları silip tekrar dene.
+1342|Oyun oluşturulamadı. Bağlantını kontrol edip tekrar dene.
+1343|Çevrimiçi hizmete ulaşılamadı. Tekrar dene.
+1344|{#0} kodlu oyun yok Kodu kontrol edip tekrar dene.
+1345|O oyun dolu.
+1346|Oyun meşgul. Tekrar katılmayı dene.
+1347|Engellenen oyuncu
+1348|Kaldır
+1349|En az bir oyuncu daha gerekiyor. Bir arkadaşını davet et ya da YZ oyuncu ekle.
+1350|{#1} oyuncudan {#0}.
+1351|Oynayacak herkes katılınca Oyunu başlat’a dokun.
+1352|Yalnızca ev sahibi başlatabilir. Bekleniyor:
+1353|oyunu başlatması…
+1354|Oyun {#0}
+1355|Bu kodu arkadaşlarınla paylaş:
+1356| host?(n
+1357|to start the game…`
+1358|📲 Arkadaşlarını davet et
+1359|YZ oyuncu ekle
+1360|Bot
+1361|Oyun güncellenemedi
+1362|Başlat ({#0}+ gerekli)
+1363|Oyunu başlat
+1364|Ev sahibi bu oyunu kapattı.
+1365|Oyun sensiz başladı.
+1366|Oyundan çıkarıldın.
+1367|Bağlantı koptu
+1368|Oyun başlatılamadı. Tekrar dene.
+1369|{@0} ve {@1} karelerinde oynadığın ülke, tahtası ve dünya hakkında bir bilgi yarışması; Başlangıç’a veya Mola Yeri’ne geldiğinde yerel para biriminde Parayı Yakala.
+1370|Kazanılan piyon güçleri ve mülk nadirlik bonusları: nadirlik ve ustalık kirayı artırır, Destansı veya üstündeki bir bölge ilk evinin yarısını geri öder ve sahip olunan, ipoteksiz Mitik sokaklar ortak bir tekrar atış (en fazla {#0}), ilk kira koruması ve her tapunun seçilen Mitik avantajını ekler. Eşit şartlar için kapat.
+1371|Sahip olduğun her sokağa ev ve kule inşa et. Tam renk grubu gerekmez.
+1372|İki turda bir oynadığın şehirde bir şey olur: kendi havası, elektrik kesintisi veya tren grevi gibi yalnızca gerçekten yaşandığı yerlerde görülen olaylar, inşaat patlamaları, çekilişler ve şehrin kendi festivali.
+1373|Turbo zar
+1374|İlk turundan sonra üçüncü bir zar at: {#0}–{#1} ekle, yıldız bir {@0} kartı çektirir, taksi bir sonraki ulaşım merkezine gider.
+1375|Mola Yeri ikramiyesi
+1376|Vergiler ve ücretler Mola Yeri’nde birikir. Hepsini almak için oraya gel.
+1377|Çift maaş günü
+1378|Çift maaş günü almak için tam Başlangıç’a gel.
+1379|Hücreden kira yok
+1380|Hücredeki sahipler kira toplayamaz.
+1381|Kimsenin almadığı mülk müzayedeye çıkar.
+1382|Eşit inşaat
+1383|Renk grubu boyunca eşit inşa et ve sat.
+1384|İpotek faizi
+1385|Sınırsız tur. Tek bir ev sahibi kalana kadar oyna.
+1386|Hızlı Dağıtım
+1387|Herkes {#0} rastgele mülkle başlar. İlk iflas oyunu bitirir ve en zengin kazanır.
+1388|Skyline Şampiyonası
+1389|Sabit sayıda tur oynanır. İflas daha önce gelmezse en iyi portföy kazanır.
+1390|Hızlı Dağıtım: herkes {#0} mülkle başlar.
+1391|Oyun devam ediyor.
+1392|Çevreni yalnızca sen görürsün. Mağazada daha fazlası var.
+1393|Radyo yüklenemedi. Bağlantını kontrol edip tekrar dene.
+1394|Şimdi {@0}’da: {#0} · {#1}

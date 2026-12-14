@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const {execFileSync}=require('node:child_process');const root=path.resolve(__dirname,'../..');
 const source=process.env.SOURCE_REF?execFileSync('git',['show',`${process.env.SOURCE_REF}:skyline-estates/game.html`],{cwd:root,encoding:'utf8',maxBuffer:4e6}):fs.readFileSync(path.join(root,'skyline-estates/game.html'),'utf8');
-const start=source.indexOf("const SKEY='skylineSave'"),code=source.slice(start,source.indexOf('try{window.claude?.hot',start));
+const start=source.indexOf("const SKEY='skylineSave'"),code=source.slice(start,source.indexOf('/* ================= CONFETTI',start));
 const clone=x=>JSON.parse(JSON.stringify(x));let count=0;
 function fixture(){
   const storage=new Map(),messages=[];const cards=Array.from({length:16},(_,i)=>({goojf:i===9}));
@@ -41,6 +41,6 @@ async function test(name,fn){await fn();count++;console.log('PASS',name)}
   await test('online and simulation completion cannot erase offline saves',()=>{for(const flag of ['online','sim']){const f=fixture();f.ctx.save();f.ctx.G[flag]=true;assert.equal(f.ctx.clearSave(),false);assert.ok(f.storage.get('skylineSave'))}});
   await test('completed offline game clears both active checkpoints',()=>{const f=fixture();f.ctx.save();f.ctx.save();f.ctx.G.over=true;assert.equal(f.ctx.clearSave(),true);assert.equal(f.ctx.loadSave(),null);assert.equal(f.storage.has('skylineSave.backup'),false)});
   await test('failed Save & exit keeps the active match open',async()=>{const f=fixture();let titles=0;Object.assign(f.ctx,{modal:async()=> 'quit',camMode:'follow',NET:{},esc:x=>x,GEN:10,showTitle:()=>titles++,save:()=>false});const a=source.indexOf('async function openMenu(){'),b=source.indexOf("$('#bAssets').onclick",a);vm.runInContext(source.slice(a,b),f.ctx);await f.ctx.openMenu();assert.equal(f.ctx.GEN,10);assert.equal(titles,0)});
-  const page=fs.readFileSync(path.join(root,'skyline-estates/index.html'),'utf8');assert.equal(code.replace(/\r\n/g,'\n'),page.slice(page.indexOf("const SKEY='skylineSave'"),page.indexOf('try{window.claude?.hot',page.indexOf("const SKEY='skylineSave'"))).replace(/\r\n/g,'\n'));
+  const page=fs.readFileSync(path.join(root,'skyline-estates/index.html'),'utf8');assert.equal(code.replace(/\r\n/g,'\n'),page.slice(page.indexOf("const SKEY='skylineSave'"),page.indexOf('/* ================= CONFETTI',page.indexOf("const SKEY='skylineSave'"))).replace(/\r\n/g,'\n'));
   console.log(`${count} save recovery regression tests passed`);
 })().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,330 @@
+3045|Ogiltigt avräkningsbelopp.
+3046|Slå tärningarna
+3047|Bygg på din hela färggrupp från Fastigheter och avsluta sedan turen
+3048|{@0}-gruppen komplett!
+3049|{@0} kan nu bygga här
+3050|{@0} har gått i konkurs
+3051|Allt går till {@0}
+3052|Banken tar gatorna
+3053|skylinePrefs.backup.
+3054|Det gick inte att spara en säkerhetskopia på enheten. Kontrollera lagringen.
+3055|Enhetens sparade spel kunde inte återställas. Inga framsteg ersattes.
+3056|Utloggad från testkontot. Dina egna framsteg är tillbaka.
+3057|Sparat Skyline Estates-spel
+3058|Kopia av sparat spel delad.
+3059|Sparat spel kopierat. Klistra in det i Anteckningar eller Filer för att spara det.
+3060|Det gick inte att kopiera det sparade spelet.
+3061|Delning är inte tillgängligt här.
+3062|Bearer
+3063|Spara dina framsteg på ditt konto?
+3064|Dina mynt (upp till {#0}), XP och samling på den här enheten flyttas till ditt konto, så de är säkra och följer med till dina andra enheter. En fullständig kopia av enhetens sparade spel finns kvar på enheten.
+3065|Flytta mina framsteg
+3066|Inte nu
+3067|Ditt konto har redan framsteg
+3068|Konto:
+3069|mynt,
+3070|Den här enheten:
+3071|tillagda, eftersom ett saldo bara kan finnas på ett ställe. De finns kvar i en sparad säkerhetskopia på enheten.
+3072|Lägg till enhetens samling
+3073|Använd bara mina kontoframsteg
+3074|Testkonto
+3075|Det här är ett testkonto för att kontrollera köp och molnsparning. Dina egna framsteg på den här enheten
+3076|läggs till. De sparas på enheten och kommer tillbaka automatiskt när du loggar ut från testkontot.
+3077|Använd testkonto
+3078|Den här enheten är kopplad till ett annat konto
+3079|Enhetens framsteg tillhör kontot du använde tidigare, så de kan inte läggas till det här kontot. Använda det här kontots framsteg här? Det nuvarande sparade spelet behålls som säkerhetskopia på enheten och ditt andra konto ändras inte.
+3080|Använd det här kontot
+3081|Den dagliga gränsen för molnintjäning är nådd. Extra mynt som tjänats i dag har inte lagts till ditt konto.
+3082|Den dagliga gränsen för moln-XP är nådd.
+3083|Kampanjkoden har redan använts på ditt konto.
+3084|Servern kunde inte bekräfta kampanjkoden.
+3085|Ditt kontosaldo var lägre än vad enheten visade. Saldot har rättats.
+3086|Ett återbetalt köp gav ditt konto ett minussaldo. Nya mynt betalar det först.
+3087|Enhetens mynt finns kvar i dess säkerhetskopia.
+3088|Mynt över {#0} finns kvar i enhetens säkerhetskopia.
+3089|Din samling är full.
+3090|Dina framsteg sparas nu på ditt konto.
+3091|Dina kontoframsteg finns nu på den här enheten.
+3092|Kontot har tagits bort. Dina framsteg finns kvar på enheten.
+3093|En ändring kunde inte sparas på ditt konto.
+3094|Verifiera din e-postadress för att använda molnsparning.
+3095|Det här är ett stängt testkonto. Dess testmynt kan inte användas. Logga in med ditt eget konto.
+3096|/v1/store/purchase
+3097|/v1/wallet/history
+3098|/v1/store/binding
+3099|Myntköp är pausade en stund. Inget debiterades. Försök igen senare.
+3100|Logga in på ditt Skyline-konto innan du köper mynt.
+3101|Köp är avstängda på den här enheten (Skärmtid eller begränsningar).
+3102|App Store går inte att nå just nu. Försök igen när du är ansluten.
+3103|Myntpaketet är inte tillgängligt just nu.
+3104|Ett köp pågår redan.
+3105|Skyline-tjänsten gick inte att nå. Kontrollera anslutningen och försök igen. Inget debiterades.
+3106|Köpet kunde inte slutföras än. Om du debiterades levereras dina mynt automatiskt nästa gång appen ansluter.
+3107|Din lokala säkerhetskopia är aktiv. Väntande köp tillhör kontots plånbok och kontrolleras när du väljer kontoframsteg. Dina lokala resurser är oförändrade.
+3108|Konfigurera plånboken för det inloggade kontot för att kontrollera dess köp. Ditt lokala sparade spel är oförändrat.
+3109|Gratis privata köptester kräver ett eget Skyline-testkonto. Ditt vanliga Apple-konto kan vara kvar på iPhonen.
+3110|Det inloggade spelkontot har ändrats. Logga in på kontot som gjorde köpet igen för att få tillbaka dess mynt.
+3111|Köpstatus
+3112|Din köpstatus är sparad, men kontosaldot kunde inte uppdateras. Prova Synka nu under Konto och återställning när du är ansluten. Köp inte igen bara för att försöka leverera på nytt.
+3113|Verifiera din e-post först
+3114|Köp och molnsparning kräver en verifierad e-post. Öppna Konto och återställning, tryck på
+3115|, öppna länken och tryck sedan på
+3116|Öppna konto
+3117|Visa pris
+3118|Öppnar App Store…
+3119|Logga in för att köpa mynt
+3120|Mynt du köper sparas på ditt Skyline-konto. Logga in eller skapa ett konto först.
+3121|Myntpaketet är inte tillgängligt
+3122|App Store returnerade inte myntpaketet. Kontrollera anslutningen och försök igen om några minuter. Inget debiterades.
+3123|Leverans av köp väntar
+3124|Köpet väntar på godkännande
+3125|Köpet verifieras fortfarande. Appen försöker leverera igen automatiskt. Köp inte igen för att försöka på nytt.
+3126|Mynten kommer automatiskt när köpet har godkänts.
+3127|Köpet sparat
+3128|Ditt köp har verifierats, men kontosaldot kunde inte uppdateras. Prova Synka nu under Konto och återställning när du är ansluten. Köp inte igen bara för att försöka leverera på nytt.
+3129|Mynt tillagda
+3130|Dina mynt har lagts till ditt Skyline-konto.
+3131|Köpet återbetalt
+3132|Transaktionen återbetalades. Inga mynt lades till för den.
+3133|Kontrollerar köpstatus
+3134|Ditt återställda lokala sparade spel är aktivt. Köpta mynt tillhör en kontoplånbok. Behåll det lokala sparade spelet som säkerhetskopia och välj kontoframsteg innan du köper. Inget debiterades.
+3135|Konfigurera molnsparning för det inloggade Skyline-kontot innan du köper mynt. Inget debiterades.
+3136|Kontoplånbok krävs
+3137|Köpet slutfördes inte
+3138|/v1/account
+3139|Enhetens sparade spel
+3140|Spara din egen kopia av enhetens framsteg (mynt, samling och inställningar) innan du testar.
+3141|Spara en kopia av mina framsteg
+3142|Molnsparning
+3143|Använd kontoframsteg
+3144|Framstegsvalet har sparats.
+3145|{#0} ändring väntar på synkning. Under tiden är dina framsteg säkra på enheten.
+3146|{#0} ändringar väntar på synkning. Under tiden är dina framsteg säkra på enheten.
+3147|Dina mynt, XP och samling är sparade på det här kontot.
+3148|Ett återbetalt köp lämnade {#0} mynt att betala tillbaka. Nya mynt betalar det först.
+3149|Synka nu
+3150|Den här enheten sparar inte på ditt konto än.
+3151|Konfigurera molnsparning
+3152|Molnsparningen uppdaterad.
+3153|Säkerhetskopior på enheten (bara på den här enheten):
+3154|{#0} · {#1} mynt
+3155|Återställ
+3156|Inga App Store-köp på den här enheten än.
+3157|Problem med ett köp? Apple granskar återbetalningsbegäranden. Om en återbetalning godkänns tas mynten bort från ditt konto.
+3158|Begär återbetalning
+3159|Begäran om återbetalning skickad till Apple. Mynten ändras bara om Apple godkänner den.
+3160|Köphistoriken är inte tillgänglig just nu.
+3161|Återställa säkerhetskopian?
+3162|Enheten går tillbaka till den sparade kopian och slutar spara på ditt konto tills du konfigurerar molnsparning igen. Själva kontot ändras inte.
+3163|Återställ säkerhetskopia
+3164|Säkerhetskopian kunde inte återställas. Dina nuvarande framsteg och säkerhetskopian är oförändrade.
+3165|skylineCloud.v1.
+3166|/v1/profile/sync
+3167|/v1/profile
+3168|/v1/profile/migrate
+3169|Lås upp först
+3170|Använd
+3171|Högsta sällsynthet nådd ✨
+3172|Kungligt {@0}
+3173|👑 {@0} tar {@1}-valvet! {#0}
+3174|Norrsken: {#0}{@0} ×{#1}
+3175|Monsun: sida {#0} {#1}
+3176|· du {#0}/{#1}
+3177|👑 Valv {#0}
+3178|📜 Dekret · {#0}
+3179|{@0} Glöd
+3180|, {#0} skyddad av en station
+3181|🌋 Utbrott! Lavan träffar sida {#0}
+3182|· dina {#0}
+3183|🌋 Utbrott om {#0} runda ·
+3184|🌋 Utbrott om {#0} rundor ·
+3185|sida {#0}
+3186|🚉 Äg sidans station för att skydda den
+3187|💎 Stenar på brädet {#0}
+3188|💎 Glödsten! {#0}
+3189|Extra omslag
+3190|{#0} omslag av tärningarna per match (högst {#1} totalt)
+3191|Slipp arresten en gång till (högst {#0})
+3192|Lönedag {#0}
+3193|{#0} på varje lönedag vid Start (högst {#1} från lagfarter)
+3194|Skyline-baron
+3195|Godset komplett
+3196|gator är Mytiska. Varje match börjar med din fulla godsbonus.
+3197|Varje samlad gata är Mytisk
+3198|Äg de andra
+3199|gatorna i en match för att samla och uppgradera dem.
+3200|Nästa:
+3201|Inte redo än.
+3202|Mitt Gods {@0}
+3203|Bästa nästa uppgradering
+3204|{#0} → {#1} · Hyra {#2} →
+3205|· Tornhyra {#0} →
+3206|{#0} uppgradering redo
+3207|{#0} uppgraderingar redo
+3208|Gods
+3209|Visa {@0}
+3210|Maxa varje samlad gata:
+3211|· kräver {#0} karriärvinster (du har {#1}) · ger upp till
+3212|på var och en.
+3213|{@0} · {#0} mynt
+3214|Gruppbonus ✓
+3215|Gruppbonus vid Episk
+3216|Uppgradering redo
+3217|Inte samlad än
+3218|Hyra {#0} · torn {#1}
+3219|Pågående match · runda {#0}
+3220|{#0} kontanter · {#1} nettovärde · {#2} fastigheter
+3221|Hantera matchens byggnader ↗
+3222|Matchdetaljer
+3223|Inkasserad hyra
+3224|Sällsynthets- och mästarbonus
+3225|Störst intäkt
+3226|Hämta belöning
+3227|✓ Hämtad — ny utmaning nästa vecka
+3228|Ta in hyra på {@0} {#0} gånger
+3229|Inte redo
+3230|, och att äga den låser upp de mytiska extrafördelarna och ditt val av mytisk förmån
+3231|Uppgradera {@0} till {@1}?
+3232|sparad Skyline Cash (du har {#0}). Hyran på gatan blir
+3233|{@0} är nu {@1}!
+3234|Milstolpe för godset:
+3235|{@0}! {#0} mynt
+3236|Veckans godsutmaning klar! {#0} mynt
+3237|vald. Gäller från din nästa match.
+3238|ep2Sheet
+3239|Startnivå
+3240|% hyra
+3241|Grundhyra
+3242|{#0} omslag · Hyressköld · mytisk förmån
+3243|Torn {#0}
+3244|Mytisk förmån för den här gatan
+3245|Välj en. Den gäller i matcher medan du äger gatan utan inteckning och läggs ihop med dina andra mytiska gator.
+3246|Ta bort från
+3247|Lägg till i
+3248|Äg den här gatan i en match för att samla den. Sedan kan du uppgradera den här.
+3249|Redo att uppgradera
+3250|· hyra +
+3251|% i varje framtida match
+3252|Högsta sällsynthet ♛
+3253|{#0} hyra, {#1} omslag och Hyressköld i varje match där du äger den
+3254|Högsta mästarnivå nådd.
+3255|Mästarskap {@0} {#0}
+3256|Ägd i slutet av
+3257|match. {@0} silver ger {#0} hyra, {@1} {#1}, utöver sällsyntheten.
+3258|matcher. {@0} silver ger {#0} hyra, {@1} {#1}, utöver sällsyntheten.
+3259|Sällsynthet, mästarskap och förmåner gäller i nya matcher med Samlingsförmåner på (standardhusregeln).
+3260|Uppgraderingar är permanenta. Byggnader i en match använder fortfarande matchpengar.
+3261|Alla fastighetsdetaljer →
+3262|Bilden kunde inte skapas.
+3263|Mitt Skyline-gods i Skyline Estates.
+3264|Bild av godset sparad.
+3265|Delning är inte tillgängligt just nu.
+3266|← Tillbaka till Mitt Gods
+3267|% genomsnittlig hyra på dina
+3268|samlade gator
+3269|områdesgruppbonus
+3270|Mytiska extrafördelar ({#0} omslag, Hyressköld)
+3271|Mytisk förmån
+3272|Ditt gods
+3273|Samlingsförmåner är avstängda, så dina godsbonusar vilar den här matchen.
+3274|Första hyresräkningen halverad
+3275|Första lönedagen vid Start tredubblad
+3276|Spelmynt +
+3277|Spelar-XP +
+3278|(nu
+3279|ytbehandling och sällsynthetsmärke
+3280|Lås upp den här pjäsen först
+3281|Högsta sällsynthet nådd
+3282|Kräver {#0} vinster med den här pjäsen (du har {#1})
+3283|Kräver {#0} sparade SC till
+3284|Hyra {#0} i framtida matcher med Samlingsförmåner (nu {#1})
+3285|Äg fastigheten i en avslutad match först
+3286|Kräver {#0} karriärvinst (du har {#1}). Assisterad övning räknas inte
+3287|Kräver {#0} karriärvinster (du har {#1}). Assisterad övning räknas inte
+3288|token-upgrade:
+3289|estate-upgrade:
+3290|Sällsynthetsuppgradering av pjäs
+3291|Sällsynthetsuppgradering av byggnad
+3292|Återställning av samlingsuppgradering:
+3293|Korta tips dyker upp i dina första spel när kort, pengar eller arresten kommer på tal.
+3294|för att bygga hus, så stiger hyran snabbt.
+3295|på brädet är matchpengar bara för det här spelet. Avslutade spel ger också
+3296|sparade SC
+3297|till samlingsuppgraderingar och
+3298|till butiken.
+3299|kort kan betala dig, flytta dig eller debitera reparationer på dina byggnader.
+3300|Skatterutor kostar beloppet som visas. Spara lite kontanter till dem.
+3301|I
+3302|: betala borgen för att komma ut direkt, eller försök slå dubbelslag. Du tar fortfarande in hyra medan du väntar.
+3303|Ont om kontanter? Öppna
+3304|för att inteckna en gata för halva priset eller sälja byggnader. Du kan också byta.
+3305|Tips avstängda. Slå på dem igen under Meny › Så spelar du.
+3306|Lönedag
+3307|Stadshändelse
+3308|Bygglovskontoret
+3309|Färja
+3310|Rusningstid
+3311|Hamnskatt
+3312|Filminspelning på din gata
+3313|Bidrag till techhubb
+3314|Festivalfolk
+3315|Vägarbete
+3316|Översvämningsreparationer
+3317|Parkeringsböter
+3318|Gata
+3319|Rival
+3320|{@0} sålde {@1} till banken
+3321|{@0} gick ett varv: lön {#0}
+3322|{@0} betalade {#0} i hyra på {@1}
+3323|{@0} landade på Lönedag {#0}
+3324|{@0}: inget område att bygga på
+3325|Rusningstid: {@0}s hyror {#0} till nästa tur
+3326|{@0} betalade {#0} i hamnskatt
+3327|Stadshändelse · {#0}: {#1}
+3328|{@0} går till slutet bud
+3329|(lika bud)
+3330|Ingen försäljning av {@0}{#0}
+3331|{@0} vann {@1} i slutet bud: {#0} mot {#1}
+3332|{@0} köpte {@1} för {#0}{@2}
+3333|ett torn
+3334|{@0} byggde {#0} på {@1}
+3335|{@0} tog över {@1}: {@2} fick {#0}
+3336|Bygglovskontoret: gratis {#0} på {@0}
+3337|{@0} tog färjan till {@1}
+3338|Lars
+3339|Vinst på Harbour Ring
+3340|Match på Harbour Ring
+3341|Slutet bud
+3342|Bygg {#0}
+3343|Din gata
+3344|Hyra {#0}
+3345|Gratis bygge
+3346|Byt gator
+3347|Segla till ett hörn
+3348|Lön ·
+3349|Matchen är slut
+3350|lägger ett hemligt bud…
+3351|tänker…
+3352|Flytta {#0}
+3353|Hemligt bud på
+3354|· listpris {#0}
+3355|Erbjud
+3356|för att ta över
+3357|? {@0} kan blockera det för {#0}
+3358|Lägg bud
+3359|Nej
+3360|Ta {#0}
+3361|Betala {#0} · lås {#1} rundor
+3362|Bygglovskontoret:
+3363|ett gratis bygge.
+3364|Hus
+3365|Byte:
+3366|byt en av dina gator.
+3367|Välj byte
+3368|{#0} alternativ
+3369|{#0} alternativ
+3370|Färja:
+3371|segla till ett hörn.
+3372|Final
+3373|Slutklockan
+3374|Slutklockan om {#0}

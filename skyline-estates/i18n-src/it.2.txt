@@ -1,0 +1,260 @@
+520|Anteprima di {@0}
+521|Anteprima.
+522|Pedina precedente
+523|Menu del profilo
+524|Progressi
+525|I progressi contano in una singola partita.
+526|Progressi, novità
+527|Proprietà
+528|Magnate immobiliare
+529|Pubblica i vecchi punteggi stagionali del dispositivo (non verificati)
+530|Partita locale valida: {#0} {#1} per vittoria; fino a tre al giorno. Almeno {#2} turni, {#3} minuti e {#4} azioni registrate. I risultati online non sono verificati per questa ricompensa.
+531|Rapida
+532|Dita veloci
+533|TIRA
+534|Radio spenta
+535|Gradi
+536|Raro
+537|Rarità
+538|Rarità e maestria
+539|Raggiungi Caotica per fondere questa pedina con un’altra pedina Caotica di Strada e Rotaia.
+540|Raggiungi una serie giornaliera di {#0} giorni
+541|Raggiungi una serie giornaliera di {#0} giorni.
+542|Raggiungi il livello {#0}
+543|Raggiungi la Lega {@0}
+544|Raggiungi la Lega {@0}.
+545|Raggiungi il livello {#0} in una stagione.
+546|Raggiungi un patrimonio di {#0} in una partita.
+547|Reazioni
+548|Pronto per giocare offline
+549|Cavalieri realistici
+550|Movimenti recenti
+551|Aggiornamento non riuscito · riprova
+552|Normale
+553|Percorso affidabile
+554|Rimuovi la mia riga stagionale del vecchio sistema
+555|Affitto nelle vie del Brasile {#0} · turni {#1}–{#2}
+556|Qui vedi gli affitti che incassi da ora in poi e quanto viene dal bonus della tua tenuta.
+557|Rivedi il tour
+558|Rivedi il tour di {#0} schermate con il pulsante qui sotto.
+559|Rivedi i suggerimenti
+560|XP necessaria
+561|Fondo di riserva
+562|Azzeramento dom {#0} dic {#1}:{#2} UTC
+563|Azzeramento tra {#0} h {#1} min · {#2}:{#3} UTC
+564|Controlla
+565|Ricompensa all’Argento
+566|Ricompensa:
+567|Ricompense
+568|Le ricompense sono proposte e non ancora assegnate. Quando saranno attive conteranno solo i risultati classificati verificati (mai l’allenamento né i punteggi del dispositivo), e ogni giocatore le riscatterà una volta finita la stagione il {#0}/{#1}/{#2}
+569|Segui la corrente: le tempeste ti spingono avanti.
+570|Prendi il tram per la via che vuoi.
+571|Cavalca con {@0}
+572|Cavalieri sulle pedine
+573|Rio e San Paolo
+574|Stella nascente
+575|Guida del fiume
+576|Strada e Rotaia
+577|Tira i dadi
+578|Fai uscire la stella sul dado turbo.
+579|Fai tre doppi di fila.
+580|Tira due dadi e muoviti di un dado o della somma. Lo stipendio arriva a ogni giro completo dalla tua partenza.
+581|Tira due dadi e muoviti. Passare da {@0} ti paga lo stipendio. Compra una via libera o mandala all’asta.
+582|Tira due dadi, poi muoviti di un dado o della somma. Le caselle che puoi raggiungere si illuminano.
+583|Giardino pensile
+584|Codice stanza
+585|Turni limitati: dopo {#0} turni vince il più ricco.
+586|Turno {#0}
+587|Turno {#0} · tocca a {@0}
+588|Turno {#0} · 🏠 {#1} · 🏙️ {#2} · 🏷️ {#3}
+589|Turno {#0}/{#1} · 🏠 {#2} · 🏙️ {#3} · 🏷️ {#4}
+590|Dividendo reale
+591|Regole
+592|Guida il consiglio e il tabellone.
+593|SC
+594|STAGIONE {#0}
+595|SKYLINE ESTATES
+596|SKYLINE FM {#0}
+597|Passaggio sicuro
+598|Lo stesso Skyline Cash, un nuovo modo di costruire. Gioca gratis o punta monete: quelle non spese tornano indietro e una vittoria aggiunge un bonus.
+599|Salva nome
+600|Risparmia {#0}
+601|Traguardi SC salvati: prima torre {#0} · tre torri {#1} · tutti i Premi cittadini {#2}. Solo nuovi risultati locali validi; una volta ciascuno.
+602|Skyline Cash guadagnato e salvato · separato dal denaro di partita
+603|Stagione
+604|Obiettivi di stagione e città
+605|Obiettivi di stagione e città · {#0} pronti · Vedi obiettivi
+606|Stagione / settimana
+607|Scalatore stagionale
+608|Costruttore stagionale
+609|Progressi Costruttore stagionale
+610|Investitore stagionale
+611|Progressi Investitore stagionale
+612|XP stagionale al prossimo livello
+613|Obiettivi di stagione e città
+614|Ricompense stagionali
+615|Percorso stagionale
+616|Percorso stagionale, livello {#0} (gratis)
+617|Stagione {#0} premium
+618|Classifica stagione {#0}
+619|Stagione {#0} · Ricompense classifica Luci del porto
+620|Seconda possibilità
+621|Guarda in movimento
+622|Le partite gestite dal server usano {#0}, {#1} turni, due giocatori umani, pedine di livello uno e niente vantaggi, eventi, aiuti o minigiochi. Contano solo le partite concluse di almeno cinque turni e due minuti. Contano fino a tre risultati per giocatore per giorno UTC. I punteggi locali o amichevoli non entrano mai in questa classifica. Niente trasferimenti di portafoglio, monete o vantaggi acquistati.
+623|Collezionista di gruppi
+624|Imposta ogni amico su Umano, poi tocca Inizia partita
+625|Prepara la tua partita
+626|Scegli il tuo nome utente.
+627|Impostazioni
+628|Categorie di impostazioni
+629|Impostazioni → Accessibilità: dimensione del testo (Normale, Grande, Molto grande), vie per daltonici (colori sicuri con una forma su ogni fascia) e riduzione del movimento.
+630|Serie di sette giorni
+631|Condividi la mia tenuta
+632|Condividi ↗
+633|Negozio
+634|A corto di soldi
+635|Brevi suggerimenti compaiono la prima volta che succede qualcosa nelle prime partite. Saltali quando vuoi o rivedili qui.
+636|Costruttore di scorciatoie
+637|Mostra la mappa del tabellone
+638|Mostra le immagini delle pedine sul tabellone. Disattiva per i modelli {#0}D con cavalieri. Vale dalla prossima partita.
+639|Accedi o vai online per giocare online.
+640|Argento
+641|Trofeo corona d’argento
+642|Distintivo stemma d’argento
+643|All’inizio vengono distribuite sei vie, tre a testa, in modo che entrambi abbiano più o meno lo stesso valore. Entrambi i giocatori partono con lo stesso denaro.
+644|Sei vie distribuite
+645|Salta i suggerimenti
+646|Skyline After Hours
+647|Skyline Apex
+648|Skyline Aurora
+649|Barone dello Skyline · {#0} monete
+650|Skyline Career
+651|Skyline Cash
+652|Lo Skyline Cash si usa per le operazioni immobiliari in partita. Le ricompense in SC guadagnate sono salvate a parte. Spendile in Portafoglio per miglioramenti permanenti di rarità degli edifici, o in potenziamenti facoltativi per l’allenamento in solitario.
+653|Portafoglio Skyline Cash: {#0}. Vedi guadagni, cronologia e utilizzi.
+654|Skyline Coach
+655|Monete Skyline
+656|Monete Skyline · negozio, oggetti estetici e sblocchi premium
+657|Skyline Duel
+658|Skyline Ember Isle
+659|Skyline Estates
+660|Cornice Skyline Gala + {@0} {#0} monete
+661|Cornice Skyline Gala + {@0} {#0} monete. Bloccato
+662|Sede Skyline
+663|Icona dello Skyline
+664|Skyline International
+665|Leggenda dello Skyline
+666|Leggenda dello Skyline · {#0} monete
+667|Creatore dello Skyline
+668|Skyline Monsoon
+669|Skyline Orbit
+670|Skyline Origins
+671|Skyline Platino
+672|Skyline Tramline
+673|Skyline {@0}
+674|Sgattaiolare
+675|Privacy social
+676|Venduta!
+677|L’allenamento in solitario è facoltativo: fino a {#0} e {#1} del denaro iniziale. Le partite assistite non fanno avanzare il profilo normalmente.
+678|Solitario contro l’IA
+679|Ordina
+680|Ordina pedine
+681|Commerciante lampo
+682|Spendi gli SC salvati in Portafoglio per miglioramenti permanenti degli edifici. Il denaro di partita è separato; i potenziamenti d’allenamento non fanno avanzare.
+683|Gira
+684|In primo piano
+685|In primo piano: Piedistallo giardino, {#0} partite su {#1}, ricompensa Piedistallo giardino
+686|In primo piano: Giardino pensile, {#0} partite su {#1}, ricompensa Giardino pensile
+687|Standard
+688|Partita standard
+689|Stelle
+690|Inizia la tua collezione
+691|Principiante
+692|Denaro iniziale
+693|Pentola fedele
+694|Adesivi
+695|Pietra
+696|Storia · {#0} / {#1} città
+697|Eventi cittadini strategici
+698|Serie
+699|Ambiente · Epico
+700|Ambiente · Leggendario
+701|Ambiente · Raro
+702|Ambienti
+703|Acquisizione
+704|Acquisizioni
+705|Tocca Skyline Duel, poi Trova partita online. Vieni abbinato a qualcuno del tuo livello; più aspetti, più la ricerca si allarga. Allenamento contro l’IA usa le stesse regole offline.
+706|Tocca un quartiere per vedere le sue vie. Epico o superiore su ogni via =
+707|Tocca una casella del tabellone per vederne il titolo di proprietà.
+708|Tocca per tirare o tieni premuto per agitare
+709|Tocca per cambiare: Suggerimenti → Auto (gioca ogni turno) → No
+710|Tocca 💬 (in alto a destra) per inviare un adesivo: un breve messaggio predefinito che compare sopra la tua pedina. Non serve scrivere, e puoi silenziare gli adesivi degli altri.
+711|Affittuario
+712|L’Astronauta
+713|La Costruttrice · Tiene una riserva di denaro, completa quartieri e ci costruisce. Scambia di rado.
+714|La Costruttrice, IA · Costruttrice
+715|Il Costruttore
+716|La Dirigente
+717|Lo Spendaccione · Spende con coraggio per crescere in fretta e compra quasi ogni via su cui finisce.
+718|Lo Spendaccione, IA · Investitore
+719|La prova di Londra
+720|La Produttrice
+721|Lo Squalo · Blocca i quartieri avversari, raccoglie nodi di trasporto e utenze e cerca scambi.
+722|Lo Squalo, IA · Commerciante
+723|Il tabellone
+724|La distribuzione
+725|Il finale: riempi il caveau e prendi la corona.
+726|L’obiettivo
+727|L’host sceglie il tabellone, {@0} o City Ventures (ogni colore sparso su più lati, con vie elettrificate), e la regola di costruzione: gruppi di colore o costruzione libera (costruisci su qualsiasi via appena possiedi {#0} vie qualsiasi).
+728|Il viaggio
+729|Il tour
+730|Il tabellone {#0}D consuma molta meno batteria e funziona su ogni dispositivo. Cambiarlo ricarica la schermata di gioco; i tuoi progressi restano.
+731|L’ambiente di tabellone {@0}.
+732|Tema
+733|Riflettere
+734|Questa settimana
+735|Livello
+736|Livello {#0}
+737|Suggerimenti
+738|Obiettivi di oggi
+739|Forgia delle pedine
+740|Progressi delle pedine
+741|Collezione di pedine
+742|Livelli di evoluzione delle pedine
+743|Vantaggi della pedina
+744|Vantaggi delle pedine online
+745|Vittorie con la pedina
+746|Officina delle pedine →
+747|Pedine
+748|Le pedine fanno gesti e gli avatar compaiono e reagiscono sul tabellone: acquisto, affitto, giorno di paga, doppi, cella e vittoria. Anche nella barra del tabellone.
+749|Le pedine nel Duello
+750|Luci di Tokyo
+751|Troppo veloce
+752|In cima allo skyline
+753|XP stagionale totale: {#0}
+754|Costruttore di torri
+755|Scambia
+756|Scambia, ipoteca una via per metà del suo prezzo o vendi edifici per riaverne la metà. Se ancora non puoi pagare, sei fuori.
+757|Gli scambi sono disattivati. Le vie arrivano dal tabellone, dalle aste e da ciò che costruisci.
+758|Nodo di scambio
+759|Magnate dei trasporti
+760|Viaggia per il mondo città dopo città. Raggiungi l’obiettivo di una città per sbloccare la successiva. {#0} / {#1} ★
+761|Trofei e classifica
+762|Punti trofeo
+763|Messo a punto
+764|Accendi o spegni la radio
+765|Timer del turno
+766|Ruota il telefono per una vista migliore.
+767|Due o più vie in un quartiere: affitto {#0}. Tutto il quartiere: costruisci Basso, Medio e Alto e scegli un Monumento, l’unica via che può diventare un Grattacielo.
+768|Tycoon
+769|Sblocca Premium
+770|Sblocca tutti i personaggi tranne la Leggenda.
+771|Sblocca la pedina {@0}.
+772|Sblocca {#0} personaggi.
+773|Sbloccato
+774|Monete non spese + bonus se vinci
+775|Migliora una via in Portafoglio per aumentarne l’affitto in ogni partita: fino a {#0} a Mitico, più fino a {#1} con la maestria.
+776|Migliora una pedina a Caotica.
+777|Migliora una pedina a Epico.
+778|Migliora una pedina a Leggendario.
+779|Migliora una pedina a Mitico.

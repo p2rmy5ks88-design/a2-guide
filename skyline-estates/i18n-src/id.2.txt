@@ -1,0 +1,260 @@
+520|Pratinjau {@0}
+521|Pratinjau.
+522|Token sebelumnya
+523|Menu profil
+524|Kemajuan
+525|Kemajuan dihitung dalam satu permainan.
+526|Kemajuan, yang baru
+527|Properti
+528|Taipan properti
+529|Terbitkan skor musim lama dari perangkat (tidak terverifikasi)
+530|Permainan lokal yang memenuhi syarat: {#0} {#1} per kemenangan; hingga tiga per hari. Minimal {#2} ronde, {#3} menit, dan {#4} aksi tercatat. Hasil online tidak diverifikasi untuk hadiah ini.
+531|Cepat
+532|Jari lincah
+533|LEMPAR
+534|Radio mati
+535|Pangkat
+536|Langka
+537|Kelangkaan
+538|Kelangkaan dan penguasaan
+539|Capai Kaotis untuk menggabungkan token ini dengan token Kaotis Jalan & Rel lainnya.
+540|Capai rentetan harian {#0} hari
+541|Capai rentetan harian {#0} hari.
+542|Capai level {#0}
+543|Capai Liga {@0}
+544|Capai Liga {@0}.
+545|Capai tingkat {#0} dalam satu musim.
+546|Capai kekayaan {#0} dalam satu permainan.
+547|Reaksi
+548|Siap main offline
+549|Penunggang realistis
+550|Transaksi terbaru
+551|Gagal menyegarkan · coba lagi
+552|Normal
+553|Rute andal
+554|Hapus baris musimku dari sistem lama
+555|Sewa jalan Brasil {#0} · ronde {#1}–{#2}
+556|Di sini terlihat sewa yang kamu tagih mulai sekarang, dan berapa yang berasal dari bonus Estatmu.
+557|Putar ulang tur
+558|Putar ulang tur {#0} slide dengan tombol di bawah.
+559|Putar ulang petunjuk
+560|XP yang dibutuhkan
+561|Dana cadangan
+562|Reset Min {#0} Des {#1}:{#2} UTC
+563|Reset dalam {#0} j {#1} m · {#2}:{#3} UTC
+564|Tinjau
+565|Hadiah di Perak
+566|Hadiah:
+567|Hadiah
+568|Hadiah masih usulan dan belum diberikan. Saat aktif, hanya hasil peringkat terverifikasi yang dihitung (tidak pernah latihan atau skor perangkat), dan setiap pemain mengklaim sekali setelah musim berakhir pada {#0}/{#1}/{#2}
+569|Ikuti arus: badai mendorongmu maju.
+570|Naik trem ke jalan mana pun yang kamu mau.
+571|Tunggangi bersama {@0}
+572|Penunggang di token
+573|Rio & São Paulo
+574|Bintang baru
+575|Pemandu sungai
+576|Jalan & Rel
+577|Lempar dadu
+578|Dapatkan bintang di dadu turbo.
+579|Dapat dobel tiga kali berturut-turut.
+580|Lempar dua dadu dan jalan sejauh satu dadu atau totalnya. Gaji dibayar setiap satu putaran penuh dari titik mulaimu sendiri.
+581|Lempar dua dadu dan jalan. Melewati {@0} membayar gajimu. Beli jalan kosong atau kirim ke lelang.
+582|Lempar dua dadu, lalu jalan sejauh satu dadu atau totalnya. Petak yang bisa kamu capai menyala.
+583|Taman atap
+584|Kode ruang
+585|Batas ronde: yang terkaya setelah {#0} ronde menang.
+586|Ronde {#0}
+587|Ronde {#0} · giliran {@0}
+588|Ronde {#0} · 🏠 {#1} · 🏙️ {#2} · 🏷️ {#3}
+589|Ronde {#0}/{#1} · 🏠 {#2} · 🏙️ {#3} · 🏷️ {#4}
+590|Dividen kerajaan
+591|Aturan
+592|Memimpin dewan direksi dan papan.
+593|SC
+594|MUSIM {#0}
+595|SKYLINE ESTATES
+596|SKYLINE FM {#0}
+597|Jalan aman
+598|Skyline Cash yang sama, cara baru membangun. Main gratis atau pertaruhkan koin: koin yang tak terpakai kembali, kemenangan menambah bonus.
+599|Simpan nama
+600|Hemat {#0}
+601|Pencapaian SC tersimpan: menara pertama {#0} · tiga menara {#1} · semua Penghargaan Kota {#2}. Hanya pencapaian lokal baru yang memenuhi syarat; masing-masing sekali.
+602|Skyline Cash yang didapat dan tersimpan · terpisah dari uang permainan
+603|Musim
+604|Target musim dan kota
+605|Target musim dan kota · {#0} siap · Lihat target
+606|Musim / mingguan
+607|Pendaki musim
+608|Pengembang musim
+609|Kemajuan Pengembang musim
+610|Investor musim
+611|Kemajuan Investor musim
+612|XP musim ke tingkat berikutnya
+613|Target musim dan kota
+614|Hadiah musim
+615|Jalur musim
+616|Jalur musim, tingkat {#0} (gratis)
+617|Musim {#0} premium
+618|Peringkat musim {#0}
+619|Musim {#0} · Hadiah peringkat Lampu Pelabuhan
+620|Kesempatan kedua
+621|Lihat dalam gerakan
+622|Pertandingan yang dijalankan server memakai {#0}, {#1} ronde, dua pemain manusia, token level satu, dan tanpa keunggulan, acara, bantuan, atau mini-game. Hanya pertandingan selesai minimal lima ronde dan dua menit yang dihitung. Hingga tiga hasil per pemain per hari UTC dihitung. Skor lokal atau santai tidak pernah masuk peringkat ini. Tanpa transfer dompet, koin, atau keunggulan berbayar.
+623|Kolektor grup
+624|Atur setiap teman ke Manusia, lalu ketuk Mulai permainan
+625|Siapkan permainanmu
+626|Tetapkan nama penggunamu.
+627|Pengaturan
+628|Kategori pengaturan
+629|Pengaturan → Aksesibilitas: ukuran teks (Normal, Besar, Ekstra besar), jalan ramah buta warna (warna aman dengan bentuk di setiap pita) dan kurangi gerakan.
+630|Rentetan tujuh hari
+631|Bagikan Estatku
+632|Bagikan ↗
+633|Toko
+634|Kekurangan uang
+635|Tips singkat muncul saat sesuatu terjadi pertama kali di permainan awalmu. Lewati kapan saja atau putar ulang di sini.
+636|Pembangun jalan pintas
+637|Tampilkan peta papan
+638|Menampilkan gambar token di papan. Matikan untuk model {#0}D dengan penunggang. Berlaku di permainan berikutnya.
+639|Masuk atau sambungkan internet untuk main online.
+640|Perak
+641|Piala mahkota perak
+642|Lencana lambang perak
+643|Enam jalan dibagikan di awal, masing-masing tiga, dibagi agar nilai kedua pihak kira-kira sama. Kedua pemain mulai dengan uang yang sama.
+644|Enam jalan dibagikan
+645|Lewati tips
+646|Skyline After Hours
+647|Skyline Apex
+648|Skyline Aurora
+649|Baron cakrawala · {#0} koin
+650|Skyline Career
+651|Skyline Cash
+652|Skyline Cash dipakai untuk transaksi properti selama permainan. Hadiah SC yang didapat disimpan terpisah. Belanjakan di Portofolio untuk peningkatan kelangkaan bangunan permanen, atau untuk bonus latihan solo opsional.
+653|Dompet Skyline Cash: {#0}. Lihat pendapatan, riwayat, dan penggunaan.
+654|Skyline Coach
+655|Koin Skyline
+656|Koin Skyline · toko, kosmetik, dan buka premium
+657|Skyline Duel
+658|Skyline Ember Isle
+659|Skyline Estates
+660|Bingkai Skyline Gala + {@0} {#0} koin
+661|Bingkai Skyline Gala + {@0} {#0} koin. Terkunci
+662|Markas Skyline
+663|Ikon cakrawala
+664|Skyline International
+665|Legenda cakrawala
+666|Legenda cakrawala · {#0} koin
+667|Pembuat cakrawala
+668|Skyline Monsoon
+669|Skyline Orbit
+670|Skyline Origins
+671|Skyline Platinum
+672|Skyline Tramline
+673|Skyline {@0}
+674|Menyelinap
+675|Privasi sosial
+676|Terjual!
+677|Latihan solo bersifat opsional: hingga {#0} dan {#1} uang awal. Permainan berbantuan tidak memajukan profil seperti biasa.
+678|Solo lawan AI
+679|Urutkan
+680|Urutkan token
+681|Pedagang kilat
+682|Belanjakan SC tersimpan di Portofolio untuk peningkatan bangunan permanen. Uang permainan terpisah; bonus latihan tidak memajukan kemajuan.
+683|Putar
+684|Sorotan
+685|Sorotan: Alas taman, {#0} dari {#1} permainan, hadiah Alas taman
+686|Sorotan: Taman atap, {#0} dari {#1} permainan, hadiah Taman atap
+687|Standar
+688|Permainan standar
+689|Bintang
+690|Mulai koleksimu
+691|Pemula
+692|Uang awal
+693|Panci setia
+694|Stiker
+695|Batu
+696|Cerita · {#0} / {#1} kota
+697|Acara kota strategis
+698|Rentetan
+699|Latar · Epik
+700|Latar · Legendaris
+701|Latar · Langka
+702|Latar
+703|Pengambilalihan
+704|Pengambilalihan
+705|Ketuk Skyline Duel, lalu Cari pertandingan online. Kamu dipasangkan dengan pemain setingkat; makin lama menunggu, pencarian makin luas. Latihan lawan AI memakai aturan yang sama secara offline.
+706|Ketuk distrik untuk melihat jalannya. Epik atau lebih di setiap jalan =
+707|Ketuk petak papan untuk melihat sertifikat kepemilikannya.
+708|Ketuk untuk melempar, atau tahan untuk mengocok
+709|Ketuk untuk mengganti: Petunjuk → Otomatis (memainkan setiap giliran) → Mati
+710|Ketuk 💬 (kanan atas) untuk mengirim stiker: pesan singkat siap pakai yang muncul di atas tokenmu. Tak perlu mengetik, dan kamu bisa membisukan stiker orang lain.
+711|Penyewa
+712|Sang Astronaut
+713|Sang Pembangun · Menyimpan cadangan uang, melengkapi distrik, dan membangun di atasnya. Jarang bertukar.
+714|Sang Pembangun, AI · Pembangun
+715|Sang Pengembang
+716|Sang Eksekutif
+717|Sang Penjudi · Belanja berani untuk tumbuh cepat dan membeli hampir setiap jalan yang dia singgahi.
+718|Sang Penjudi, AI · Investor
+719|Ujian London
+720|Sang Produser
+721|Sang Hiu · Menghalangi distrik lawan, mengumpulkan pusat transportasi dan utilitas, dan mencari peluang tukar.
+722|Sang Hiu, AI · Pedagang
+723|Papan
+724|Pembagian
+725|Babak akhir: isi brankas, rebut mahkota.
+726|Tujuannya
+727|Tuan rumah memilih papan, {@0} atau City Ventures (setiap warna tersebar di berbagai sisi, dengan jalan bertenaga listrik), dan aturan pembangunan: grup warna atau bangun bebas (bangun di jalan mana pun begitu memiliki {#0} jalan mana pun).
+728|Perjalanan
+729|Tur
+730|Papan {#0}D jauh lebih hemat baterai dan berjalan di semua perangkat. Menggantinya memuat ulang layar permainan; kemajuanmu tetap tersimpan.
+731|Latar papan {@0}.
+732|Tema
+733|Berpikir
+734|Minggu ini
+735|Tingkat
+736|Tingkat {#0}
+737|Tips
+738|Target hari ini
+739|Tempa Token
+740|Kemajuan token
+741|Koleksi token
+742|Tahap evolusi token
+743|Keunggulan token
+744|Keunggulan token online
+745|Kemenangan token
+746|Bengkel token →
+747|Token
+748|Token bergerak, dan avatar muncul serta bereaksi di papan: beli, sewa, hari gajian, dobel, sel, dan kemenangan. Juga di bilah papan.
+749|Token di Duel
+750|Lampu Tokyo
+751|Terlalu cepat
+752|Puncak cakrawala
+753|Total XP musim: {#0}
+754|Pembangun menara
+755|Tukar
+756|Tukar, gadaikan jalan seharga setengah harganya, atau jual kembali bangunan setengah harga. Jika tetap tak bisa membayar, kamu keluar.
+757|Tukar dimatikan. Jalan berasal dari papan, lelang, dan bangunanmu sendiri.
+758|Pusat transit
+759|Taipan transportasi
+760|Jelajahi dunia kota demi kota. Capai target sebuah kota untuk membuka kota berikutnya. {#0} / {#1} ★
+761|Piala dan peringkat
+762|Poin piala
+763|Disetel halus
+764|Nyalakan atau matikan radio
+765|Penghitung waktu giliran
+766|Putar ponselmu untuk tampilan terbaik.
+767|Dua jalan atau lebih di satu distrik: sewa {#0}. Seluruh distrik: bangun Rendah, Sedang, dan Tinggi, lalu pilih satu Landmark, satu-satunya jalan yang bisa jadi Pencakar Langit.
+768|Taipan
+769|Buka Premium
+770|Buka semua karakter kecuali Legenda.
+771|Buka token {@0}.
+772|Buka {#0} karakter.
+773|Terbuka
+774|Koin tak terpakai + bonus jika menang
+775|Tingkatkan jalan di Portofolio untuk menaikkan sewanya di setiap permainan: hingga {#0} di Mitis, ditambah hingga {#1} dari penguasaan.
+776|Tingkatkan token ke Kaotis.
+777|Tingkatkan token ke Epik.
+778|Tingkatkan token ke Legendaris.
+779|Tingkatkan token ke Mitis.

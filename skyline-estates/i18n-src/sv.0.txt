@@ -1,0 +1,260 @@
+0|(AI) förvaltar fastigheter…
+1|(AI) spelar…
+2|(AI) slår tärningarna…
+3|, din tur.
+4|/ {#0} landmärken
+5|/ {#0} spelpjäser
+6|/ {#0} · {#1} kvar till Silver
+7|: första huset där kostar halva priset i varje spel.
+8|Ett torn i Paris
+9|Ett fotfäste i Mumbai
+10|Ett fotfäste i Paris
+11|Ett fotfäste i Tokyo
+12|En polerad marmormiljö med guldinlägg.
+13|En andra belöning på alla {#0} nivåer
+14|En stabil investering.
+15|En resa genom världsbrädets åtta städer
+16|Ett drag tar {#0} sekunder; går tiden ut spelar spelet åt dig. Tre tidsöverskridanden i rad betyder förlust.
+17|AI
+18|AI SPELAR
+19|AI-nivå
+20|AI · Byggare
+21|AI · Investerare
+22|AI · Handlare
+23|Godkänn / jämför resultat
+24|Ta emot avslappnade inbjudningar
+25|Tillgänglighet
+26|Konto och återställning
+27|Uppfattat.
+28|Över alla veckans spel
+29|Avancerad
+30|Efter omgång {#0} vinner högsta Mästerskapspoäng. Slutklockan ringer under de sista fem omgångarna.
+31|Efter omgång {#0} vinner den största förmögenheten; varje torn ger en bonus. Slutklockan höjer hyrorna de sista tre omgångarna.
+32|Kaosagent
+33|Alla ({#0})
+34|Jag satsar allt på den här!
+35|Alltid på i Skyline Duel. I andra offlinespel slår du på dem under Fler husregler (de förblir av i avslappnade onlinerum). Drar du ett {@0}- eller {@1}-kort kan du också få en power-up, som visas bredvid Slå: ⚡ Blixt sänker en motståndares byggnad ett steg (ägaren får tillbaka halva kostnaden), 🔎 Inspektör stoppar hyran på en av motståndarens gator den här omgången och nästa, 🛡️ Sköld blockerar nästa attack mot dig. Den som leder kan inte attackera.
+36|Alltid på i Duellen. Ett {@0}- eller {@1}-kort kan också ge dig en: ⚡ Blixt sänker en motståndares byggnad ett steg (ägaren får tillbaka halva kostnaden), 🔎 Inspektör stoppar hyran på en av motståndarens gator den här omgången och nästa, 🛡️ Sköld blockerar nästa attack. Tryck på power-upen bredvid Slå när det är din tur. Ledaren kan inte attackera. Servern kontrollerar varje drag, så ingen kan fuska.
+37|En valfri röst som annonserar köp, kort och stadshändelser. Av som standard; slå på den i Inställningar.
+38|En till i samlingen.
+39|Svara rätt på {#0} frågor i Världsquizet.
+40|Valfri stad
+41|Utseende och kamera
+42|Hjälp med det här draget
+43|Auktionshus
+44|Ljud
+45|Hjälpläge: tips
+46|Tillgänglig · sparad på den här enheten
+47|Avatar och namn
+48|Avatar {#0}
+49|Avatarer är gratis och ändrar bara ditt utseende. Spelpjäserna och deras krafter är desamma.
+50|Snittbonus på hyra
+51|Utmärkelser
+52|BYGG · INVESTERA · VÄX
+53|Tillbaka
+54|Saldo medan du spelar: {#0} mynt.
+55|Sätt en annan spelare i konkurs.
+56|Sätt {#0} spelare i konkurs i ett spel.
+57|Fyndjägare
+58|Grundutseende
+59|Mot klockan
+60|Bud och uppköp
+61|Stor samling
+62|Svart basalt och glödande lava.
+63|Brädmästare: {#0} av {#1}
+64|Bräde och byggande
+65|Brädvy
+66|Bräde {#0}
+67|Brons
+68|Kronpokal i brons
+69|Bronsligan, {#0} pokaler
+70|Vapenmärke i brons
+71|Brons ·
+72|Brons · {#0}
+73|Bygg Mumbai
+74|Bygg en gemensam hamnstad
+75|Bygg ett torn.
+76|Bygg utan att äga hela färggruppen (fritt byggande).
+77|Bygg {#0} hus i godkända spel
+78|Bygg {#0} hus i ett avslutat spel
+79|På väg till Lagos
+80|På väg till London
+81|På väg till Nairobi
+82|På väg till Tokyo
+83|Byggnadsuppgraderingar
+84|Byggnader
+85|Köp ett föremål för mynt.
+86|Köp gator i vilket {@0}-spel som helst. Varje gata du äger blir en permanent del av ditt Gods.
+87|Köp gator, fyll grupper, bygg din skyline.
+88|Köp gator. Bygg torn. Äg skylinen.
+89|Köp gatan, eller passa så lägger ni båda hemliga bud. Högsta bud vinner; vid lika bud blir det ingen försäljning.
+90|Köp {@0} för {#0} mynt
+91|Köp
+92|VECKANS STAD · DEN HÄR VECKAN
+93|Kamera
+94|Kamera: följ spelpjäsen
+95|Kortess
+96|Kort och arresten
+97|Karriär
+98|Karriärbräden
+99|Karriärbräden multiplicerar spelets mynt och SC: City Ventures ×{#0} After Hours ×{#1} Tramline ×{#2} Apex ×{#3} Aurora ×{#4} Monsoon ×{#5} Ember Isle ×{#6} Orbit ×{#7} och {@0} ×{#8} En vinst i City Ventures ger {#9} mynt; en vinst i Skyline {@1} ger {#10}
+100|Karriärläge, {#0} av {#1} bräden upplåsta
+101|Ensemblefest
+102|Avslappnade onlinerum och vänrum använder din spelpjäs förmåner, även en Uppstigen pjäs kombinerade krafter; spelet frågar dig online när ett omslag är möjligt. Rankade Skyline Duel har förmånerna avstängda.
+103|Fånga {#0} sedlar i en runda Fånga pengarna.
+104|Jubla
+105|Utmana en vän
+106|Utmana en vän: skapa ett rum och välj Skyline Duel.
+107|Mästare
+108|Mästare i {@0}
+109|Mästarfinish för spelpjäs · {#0}× dubbel XP
+110|Mästerskap · Omgång {#0}/{#1}
+111|Byt spelare {#0}s spelpjäs: {@0}
+112|Kaotisk
+113|Karaktärer
+114|Karaktärer och profil
+115|Karaktärer reagerar under spelet.
+116|Karaktärer rider på {#0}D-modellpjäserna.
+117|Karaktärer, spelpjäser och ramarna du tjänar genom att spela.
+118|Välj din avatar
+119|Välj ditt drag
+120|City Forge
+121|Veckans stad · Skyline International
+122|City Ventures
+123|Stadens standard
+124|Stadshändelse · 🏗️ Byggboom
+125|Stadshändelse: Byggboom: hus och torn kostar {#0} mindre på alla gator · sista omgången
+126|Stadshändelse: Världsutställning: hyra på Brasiliens gator {#0} · sista omgången
+127|Stadshändelse: Världsutställning: hyra på Brasiliens gator {#0} · {#1} omgångar till
+128|Stadshändelser
+129|Stadshändelser: nästa händelse i omgång {#0}
+130|Stadsmål
+131|Att klara en stad första gången ger mynt: från {#0} i Nairobi upp till {#1} i New York.
+132|Stäng
+133|Stäng spellägen
+134|Coach och tips
+135|Mynt
+136|Mynt tjänas genom att spela. Ingen reklam, inga köp krävs. Spendera dem på spelpjäser, finisher, tärningar, miljöer och uppgraderingar. De är skilda från pengarna du köper gator för i spelet.
+137|Ta in hyra i Brasilien {#0} gånger
+138|Ta in {#0} eller mer i en enda hyra.
+139|Ta in {#0} i hyra i ett spel
+140|Insamlad
+141|Samla nätverket
+142|Samling
+143|Samlingskategorier
+144|Samlingsförmåner
+145|Comebackkung
+146|Vanlig
+147|Klar
+148|Genomför ett byte
+149|Slutför handledningen i Skyline Origins
+150|Klara dagens mål för en bonus.
+151|Klara {#0} toppmanöver i Skyline Apex
+152|Klara {#0} strömutmaning i Skyline Monsoon
+153|Klara {#0} distriktsutmaningar i City Ventures
+154|Klara {#0} ädelstensutmaning i Skyline Ember Isle
+155|Klara {#0} landmärkesutmaningar i Skyline After Hours
+156|Klara {#0} prutningsutmaning i Skyline Tramline
+157|Klara {#0} omloppsutmaning i Skyline Orbit
+158|Genomför {#0} byten.
+159|Klara {#0} önskeutmaning i Skyline Aurora
+160|Avslutade spel
+161|Veckoutmaning klar: {#0}.
+162|Anslut verifierad tävling
+163|Fortsätt spelet
+164|Fortsätt →
+165|Kontrakt · {@0}-investerare
+166|Hörn
+167|Kosmetisk finish
+168|Det gick inte att nå onlinetjänsten. Kontrollera internetanslutningen och försök igen.
+169|Topplistan kunde inte laddas. Kontrollera anslutningen och tryck på Uppdatera.
+170|Skapa ett spel och dela den korta rumskoden, eller tryck på Bjud in vänner. Vänner går med via appen eller webblänken.
+171|Skapa utmaning
+172|Skapa rum
+173|Nuvarande
+174|Nuvarande förmåner
+175|Nuvarande steg
+176|Nuvarande steg · aktivt när samlingsförmåner är på
+177|Anpassat spel
+178|Dagligen
+179|Dagliga utmaningar
+180|Dagens händelse
+181|Dagens händelse · Byggarnas dag
+182|Dagliga mål
+183|Dagens val
+184|Dag {#0}
+185|Affärsmakare
+186|Detaljer: inte tillgängliga · offline
+187|Utveckla {#0} fastigheter i Mumbai
+188|Exploatör
+189|Byggboom
+190|Pålitlig handlare
+191|Diamant
+192|Tärningar
+193|Tärningar rullar, studsar och krockar med riktig fysik, och hyror får mynt att regna. Spelet avgör ändå varje slag.
+194|Tärningar · Vanlig
+195|Tärningar · Episk
+196|Tärningar · Legendarisk
+197|Tärningar · Sällsynt
+198|Utställningssockel
+199|Distriktets gruppbonus
+200|Distrikt
+201|Klar
+202|Visa inte igen
+203|Dubbel XP × {#0}
+204|Dubbelt eller kvitt nästa gång!
+205|Dubbelslag! Slå igen
+206|Dra {#0} {@0}- eller {@1}-kort.
+207|Kör längs gatan med en mjuk gungning och motorbrum.
+208|Varje färg är utspridd över brädet. Koppla ihop dina gator med en elektrisk kedja.
+209|Varje distrikt består av två riktiga gator från en stad i spelet. Äg båda för att bygga; den rikaste efter omgång {#0} vinner.
+210|Alla börjar med tre gator av liknande värde och lika mycket pengar.
+211|Ta en stadsmedalj i brons.
+212|Ta en stadsmedalj i {@0}.
+213|Ta alla andra pokaler.
+214|Ta landmärket i brons ({#0} vinst på International-brädet) →
+215|Ta ”Flitig resenär”: slutför {#0} spel.
+216|Ta ”Passtämplar”: slutför {#0} spel.
+217|Ta ”Skyline Platinum”: ta alla andra pokaler.
+218|Intjänade ({#0})
+219|Plånbok med intjänade SC: {#0}
+220|Intjänade belöningar för säsongs-/stadsmål:
+221|Intjänat den här säsongen
+222|Lätt
+223|Godkänt dagligt uppdrag: {#0}; upp till tre per dag.
+224|Godkända avklarade uppdrag ger också {#0} vardera; högst tre per dag. Sparas på den här enheten.
+225|Elitprofilram · {#0}× dubbel XP
+226|Slutar om
+227|Episk
+228|Utrustad
+229|Utrustad ✓
+230|Godsmilstolpar
+231|Godsframsteg: {#0} av {#1} sällsynthetspoäng
+232|All XP du tjänar räknas också här. Veckoutmaningar ger {#0} säsongs-XP och {#1} mynt vardera. Det du hämtar ut är ditt, och föremål du redan äger ersätts med mynt.
+233|All XP du tjänar tar dig framåt i säsongen. Gratisnivåer ger {#0}–{#1} mynt, plus {#2} SC var femte nivå.
+234|Varje kapitel har sitt eget mål: äga en stads gator, bygga hus, ta in hyra, resa ett torn eller vinna bordet. Nå målet för att klara staden och låsa upp nästa.
+235|Varje stads egna landskap
+236|Varje gata du lägger till kommer från brädet: köp den, vinn den på auktion eller bygg på det du har.
+237|Var {#0}:e omgång får vulkanen utbrott på en sida.
+238|Alla
+239|Alla drar en nyckel till en slumpad våning i {@0}s högsta torn. Högsta våningen öppnar spelet.
+240|Utvecklingssteg
+241|Utmärkt pris.
+242|Det du redan har låst upp behåller du. Uppgraderingar gäller kommande spel och sparas på den här enheten.
+243|Expert
+244|VÅNING
+245|Medvind
+246|Snabba bygglov och billiga lån i hela staden. I {@0}-spel med
+247|Jag känner mig lycklig!
+248|Festivalfan
+249|Hitta match
+250|Söker match
+251|Klara ett dagligt mål varje dag för att behålla den
+252|Avsluta ett spel med {#0} eller fler valfria husregler på.
+253|Klara alla tre målen
+254|Avsluta ett onlinespel.
+255|Avsluta brädspel
+256|Avsluta ditt första spel.
+257|Avsluta {#0} godkända spel
+258|Avsluta {#0} spel
+259|Avsluta {#0} spel.

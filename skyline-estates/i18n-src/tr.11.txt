@@ -1,0 +1,330 @@
+3045|Geçersiz kapanış tutarı.
+3046|Zarları at
+3047|Mülkler’den tam renk grubuna inşa et, sonra turunu bitir
+3048|{@0} grubu tamamlandı!
+3049|{@0} artık burada inşa edebilir
+3050|{@0} iflas etti
+3051|Her şey {@0} kişisine geçiyor
+3052|Sokakları banka alıyor
+3053|skylinePrefs.backup.
+3054|Cihaz yedeği kaydedilemedi. Cihaz depolamasını kontrol et.
+3055|Cihaz kaydın geri yüklenemedi. Hiçbir ilerleme değiştirilmedi.
+3056|Test hesabından çıkış yapıldı. Kendi ilerlemen geri geldi.
+3057|Skyline Estates kaydı
+3058|Kayıt kopyası paylaşıldı.
+3059|Kayıt kopyalandı. Saklamak için Notlar’a veya Dosyalar’a yapıştır.
+3060|Kayıt kopyalanamadı.
+3061|Burada paylaşım kullanılamıyor.
+3062|Bearer
+3063|İlerlemen hesabına kaydedilsin mi?
+3064|Bu cihazdaki jetonların ({#0} kadar), XP’n ve koleksiyonun hesabına taşınır; böylece güvende kalır ve diğer cihazlarında da seninle olur. Bu cihazın kaydının tam bir kopyası cihazda tutulur.
+3065|İlerlememi taşı
+3066|Şimdi değil
+3067|Hesabında zaten ilerleme var
+3068|Hesap:
+3069|jeton,
+3070|Bu cihaz:
+3071|eklenir — çünkü bakiye yalnızca bir yerde bulunabilir. Bu cihazdaki bir yedekte kalırlar.
+3072|Bu cihazın koleksiyonunu ekle
+3073|Yalnızca hesap ilerlememi kullan
+3074|Test hesabı
+3075|Bu, satın almaları ve bulut kayıtlarını kontrol etmek için bir test hesabıdır. Bu cihazdaki kendi ilerlemen
+3076|buna eklenir. Bu cihazda kayıtlı kalır ve test hesabından çıkınca otomatik olarak geri gelir.
+3077|Test hesabını kullan
+3078|Bu cihaz başka bir hesaba bağlı
+3079|Bu cihazın ilerlemesi daha önce kullandığın hesaba ait, bu yüzden bu hesaba eklenemez. Burada bu hesabın ilerlemesi kullanılsın mı? Mevcut kayıt bu cihazda yedek olarak tutulur ve diğer hesabın değişmez.
+3080|Bu hesabı kullan
+3081|Günlük bulut kazanç sınırına ulaşıldı. Bugün kazanılan ekstra jetonlar hesabına eklenmedi.
+3082|Günlük bulut XP sınırına ulaşıldı.
+3083|Bu promosyon kodu hesabında zaten kullanıldı.
+3084|Bu promosyon kodu sunucu tarafından doğrulanamadı.
+3085|Hesap bakiyen bu cihazın gösterdiğinden düşüktü. Bakiyen düzeltildi.
+3086|İade edilen bir satın alma hesabını eksiye düşürdü. Yeni jetonlar önce bunu öder.
+3087|Bu cihazın jetonları yedeğinde kalır.
+3088|{#0} üzerindeki jetonlar bu cihazın yedeğinde kalır.
+3089|Koleksiyonun dolu.
+3090|İlerlemen artık hesabına kaydedildi.
+3091|Hesap ilerlemen artık bu cihazda.
+3092|Bu hesap kaldırıldı. İlerlemen bu cihazda kalır.
+3093|Bir değişiklik hesabına kaydedilemedi.
+3094|Bulut kaydını kullanmak için e-posta adresini doğrula.
+3095|Bu kapalı bir test hesabı. Test jetonları kullanılamaz. Kendi hesabınla giriş yap.
+3096|/v1/store/purchase
+3097|/v1/wallet/history
+3098|/v1/store/binding
+3099|Jeton satın alımları kısa süreliğine duraklatıldı. Ücret alınmadı. Lütfen daha sonra tekrar dene.
+3100|Jeton almadan önce Skyline hesabına giriş yap.
+3101|Bu cihazda satın almalar kapalı (Ekran Süresi veya cihaz kısıtlamaları).
+3102|App Store’a şu an ulaşılamıyor. Bağlandığında tekrar dene.
+3103|Bu jeton paketi şu an kullanılamıyor.
+3104|Zaten devam eden bir satın alma var.
+3105|Skyline hizmetine ulaşılamadı. Bağlantını kontrol edip tekrar dene. Ücret alınmadı.
+3106|Satın alma henüz tamamlanamadı. Ücret alındıysa jetonların uygulama bir sonraki bağlandığında otomatik olarak gelir.
+3107|Yerel yedeğin etkin. Bekleyen satın almalar hesap cüzdanına aittir ve hesap ilerlemesini seçtiğinde kontrol edilir. Yerel kaynakların değişmedi.
+3108|Satın almalarını kontrol etmek için giriş yapılmış hesabın cüzdanını kur. Yerel kaydın değişmedi.
+3109|Ücretsiz özel satın alma testleri için ayrı bir Skyline oyun test hesabı gerekir. Normal Apple hesabın iPhone’da kalabilir.
+3110|Giriş yapılan oyun hesabı değişti. Jetonlarını geri almak için satın almayı yapan hesaba tekrar giriş yap.
+3111|Satın alma durumu
+3112|Satın alma durumun kaydedildi ama hesap bakiyesi yenilenemedi. Bağlandığında Hesap ve kurtarma’da Şimdi eşitle’yi dene. Sırf teslimatı yeniden denemek için tekrar satın alma.
+3113|Önce e-postanı doğrula
+3114|Satın almalar ve bulut kaydı doğrulanmış bir e-posta gerektirir. Hesap ve kurtarma’yı aç,
+3115|düğmesine dokun, bağlantıyı aç, sonra şuna dokun:
+3116|Hesabı aç
+3117|Fiyatı gör
+3118|App Store açılıyor…
+3119|Jeton almak için giriş yap
+3120|Aldığın jetonlar Skyline hesabına kaydedilir. Önce giriş yap veya hesap oluştur.
+3121|Jeton paketi kullanılamıyor
+3122|App Store bu jeton paketini döndürmedi. Bağlantını kontrol edip birkaç dakika sonra tekrar dene. Ücret alınmadı.
+3123|Satın alma teslimatı bekliyor
+3124|Satın alma onay bekliyor
+3125|Satın alma hâlâ doğrulanıyor. Uygulama teslimatı otomatik olarak yeniden deneyecek. Tekrar denemek için yeniden satın alma.
+3126|Satın alma onaylanınca jetonlar otomatik olarak gelir.
+3127|Satın alma kaydedildi
+3128|Satın alman doğrulandı ama hesap bakiyesi yenilenemedi. Bağlandığında Hesap ve kurtarma’da Şimdi eşitle’yi dene. Sırf teslimatı yeniden denemek için tekrar satın alma.
+3129|Jetonlar eklendi
+3130|Jetonların Skyline hesabına eklendi.
+3131|Satın alma iade edildi
+3132|Bu işlem iade edildi. Bunun için jeton eklenmedi.
+3133|Satın alma durumu kontrol ediliyor
+3134|Geri yüklenen yerel kaydın etkin. Satın alınan jetonlar bir hesap cüzdanına aittir. Bu yerel kaydı yedek olarak tut ve satın almadan önce hesap ilerlemesini seç. Ücret alınmadı.
+3135|Jeton almadan önce giriş yapılmış Skyline hesabı için bulut kaydını kur. Ücret alınmadı.
+3136|Hesap cüzdanı gerekli
+3137|Satın alma tamamlanmadı
+3138|/v1/account
+3139|Bu cihazın kaydı
+3140|Test etmeden önce bu cihazın ilerlemesinin (jetonlar, koleksiyon ve ayarlar) kendi kopyanı al.
+3141|İlerlememin bir kopyasını kaydet
+3142|Bulut kaydı
+3143|Hesap ilerlemesini kullan
+3144|İlerleme seçimi kaydedildi.
+3145|Eşitlenmeyi bekleyen {#0} değişiklik var. Bu sırada ilerlemen bu cihazda güvende.
+3146|Eşitlenmeyi bekleyen {#0} değişiklik var. Bu sırada ilerlemen bu cihazda güvende.
+3147|Jetonların, XP’n ve koleksiyonun bu hesaba kaydedildi.
+3148|İade edilen bir satın alma {#0} jetonluk borç bıraktı. Yeni jetonlar önce bunu öder.
+3149|Şimdi eşitle
+3150|Bu cihaz henüz hesabına kaydetmiyor.
+3151|Bulut kaydını kur
+3152|Bulut kaydı güncellendi.
+3153|Cihaz yedekleri (yalnızca bu cihazda):
+3154|{#0} · {#1} jeton
+3155|Geri yükle
+3156|Bu cihazda henüz App Store satın alması yok.
+3157|Bir satın almayla ilgili sorun mu var? İade taleplerini Apple inceler. İade onaylanırsa o jetonlar hesabından kaldırılır.
+3158|İade talep et
+3159|İade talebi Apple’a gönderildi. Jetonlar yalnızca Apple onaylarsa değişir.
+3160|Satın alma geçmişi şu an kullanılamıyor.
+3161|Bu yedek geri yüklensin mi?
+3162|Bu cihaz kayıtlı kopyaya döner ve bulut kaydını yeniden kurana kadar hesabına kaydetmeyi bırakır. Hesabın değişmez.
+3163|Yedeği geri yükle
+3164|Bu yedek geri yüklenemedi. Mevcut ilerlemen ve yedek değişmedi.
+3165|skylineCloud.v1.
+3166|/v1/profile/sync
+3167|/v1/profile
+3168|/v1/profile/migrate
+3169|Önce kilidi aç
+3170|Kuşan
+3171|En yüksek nadirliğe ulaşıldı ✨
+3172|Kraliyet {@0}
+3173|👑 {@0}, {@1} Kasası’nı aldı! {#0}
+3174|Aurora: {#0}{@0} ×{#1}
+3175|Muson: {#0} tarafı {#1}
+3176|· sen {#0}/{#1}
+3177|👑 Kasa {#0}
+3178|📜 Ferman · {#0}
+3179|{@0} Köz
+3180|, {#0} bir istasyonla korundu
+3181|🌋 Patlama! Lav {#0} tarafına çarpıyor
+3182|· senin {#0}
+3183|🌋 {#0} tur sonra patlama ·
+3184|🌋 {#0} tur sonra patlama ·
+3185|{#0} tarafı
+3186|🚉 Korumak için o tarafın istasyonuna sahip ol
+3187|💎 Tahtadaki taşlar {#0}
+3188|💎 Köz taşı! {#0}
+3189|Ekstra tekrar atış
+3190|Maç başına {#0} zar tekrar atışı (toplam en fazla {#1})
+3191|Hücreden bir kez daha kurtul (en fazla {#0})
+3192|Maaş günü {#0}
+3193|Başlangıç’taki her maaş gününde {#0} (tapulardan en fazla {#1})
+3194|Skyline Baronu
+3195|Mülk tamamlandı
+3196|sokak Mitik. Her maç tam mülk bonusunla başlar.
+3197|Toplanan her sokak Mitik
+3198|Diğer
+3199|sokağa bir maçta sahip olup topla ve yükselt.
+3200|Sıradaki:
+3201|Henüz hazır değil.
+3202|Mülküm {@0}
+3203|En iyi sonraki yükseltme
+3204|{#0} → {#1} · Kira {#2} →
+3205|· Kule kirası {#0} →
+3206|{#0} yükseltme hazır
+3207|{#0} yükseltme hazır
+3208|Mülk
+3209|{@0} gör
+3210|Toplanan her sokağı en üste çıkar:
+3211|· {#0} kariyer galibiyeti gerekir (sende {#1}) · her birinde en fazla
+3212|kazandırır.
+3213|{@0} · {#0} jeton
+3214|Grup bonusu ✓
+3215|Destansı’da grup bonusu
+3216|Yükseltme hazır
+3217|Henüz toplanmadı
+3218|Kira {#0} · kule {#1}
+3219|Mevcut maç · {#0}. tur
+3220|{#0} nakit · {#1} net değer · {#2} mülk
+3221|Maç binalarını yönet ↗
+3222|Maç ayrıntıları
+3223|Toplanan kira
+3224|Nadirlik ve ustalık bonusu
+3225|En çok kazanan
+3226|Ödülü al
+3227|✓ Alındı — yeni görev gelecek hafta
+3228|{@0} içinde {#0} kez kira topla
+3229|Hazır değil
+3230|; ona sahip olmak Mitik ekstraları ve Mitik avantaj seçimini açar
+3231|{@0}, {@1} seviyesine yükseltilsin mi?
+3232|kayıtlı Skyline Cash (sende {#0}). Bu sokağın kirası şu olur:
+3233|{@0} artık {@1}!
+3234|Mülk kilometre taşı:
+3235|{@0}! {#0} jeton
+3236|Haftalık mülk görevi tamamlandı! {#0} jeton
+3237|seçildi. Bir sonraki maçından itibaren geçerli.
+3238|ep2Sheet
+3239|Başlangıç seviyesi
+3240|% kira
+3241|Temel kira
+3242|{#0} tekrar atış · Kira Kalkanı · Mitik avantaj
+3243|Kule {#0}
+3244|Bu sokağın Mitik avantajı
+3245|Birini seç. Bu sokağa ipoteksiz sahip olduğun maçlarda çalışır ve diğer Mitik sokaklarınla toplanır.
+3246|Şuradan kaldır:
+3247|Şuna ekle:
+3248|Toplamak için bu sokağa bir maçta sahip ol. Sonra burada yükseltebilirsin.
+3249|Yükseltmeye hazır
+3250|· kira +
+3251|% gelecekteki her maçta
+3252|En yüksek nadirlik ♛
+3253|Sahip olduğun her maçta {#0} kira, {#1} tekrar atış ve Kira Kalkanı
+3254|En yüksek ustalığa ulaşıldı.
+3255|Ustalık {@0} {#0}
+3256|Sonunda sahip olunan
+3257|maç. {@0} Gümüş nadirliğe ek olarak {#0} kira, {@1} {#1} ekler.
+3258|maç. {@0} Gümüş nadirliğe ek olarak {#0} kira, {@1} {#1} ekler.
+3259|Nadirlik, ustalık ve avantajlar Koleksiyon avantajları açık yeni maçlarda çalışır (varsayılan ev kuralı).
+3260|Yükseltmeler kalıcıdır. Maç içindeki binalar yine maç parasıyla yapılır.
+3261|Tüm mülk ayrıntıları →
+3262|Görsel oluşturulamadı.
+3263|Skyline Estates’teki Skyline mülküm.
+3264|Mülk görseli kaydedildi.
+3265|Paylaşım şu an kullanılamıyor.
+3266|← Mülküm’e dön
+3267|% ortalama kira:
+3268|toplanan sokaklarında
+3269|bölge grubu bonusu
+3270|Mitik ekstralar ({#0} tekrar atış, Kira Kalkanı)
+3271|Mitik avantaj
+3272|Mülkün
+3273|Koleksiyon avantajları kapalı, bu yüzden mülk bonusların bu maç dinleniyor.
+3274|İlk kira faturası yarıya iner
+3275|Başlangıç’taki ilk maaş günü üç katı
+3276|Oyun jetonu +
+3277|Oyuncu XP’si +
+3278|(şu an
+3279|kaplama ve nadirlik rozeti
+3280|Önce bu piyonun kilidini aç
+3281|En yüksek nadirliğe ulaşıldı
+3282|Bu piyonla {#0} galibiyet gerekir (sende {#1})
+3283|{#0} kayıtlı SC daha gerekiyor
+3284|Koleksiyon avantajlarıyla gelecek maçlarda kira {#0} (şu an {#1})
+3285|Önce bu mülke tamamlanmış bir maçta sahip ol
+3286|{#0} kariyer galibiyeti gerekir (sende {#1}). Asistanlı antrenman sayılmaz
+3287|{#0} kariyer galibiyeti gerekir (sende {#1}). Asistanlı antrenman sayılmaz
+3288|token-upgrade:
+3289|estate-upgrade:
+3290|Piyon nadirlik yükseltmesi
+3291|Bina nadirlik yükseltmesi
+3292|Koleksiyon yükseltmesi kurtarma:
+3293|İlk oyunlarında kartlar, nakit veya hücre devreye girince kısa ipuçları çıkacak.
+3294|ev inşa etmek için; kira hızla artar.
+3295|tahtadaki maç parasıdır, yalnızca bu oyun içindir. Oyunları bitirmek ayrıca kazandırır:
+3296|kayıtlı SC
+3297|Koleksiyon yükseltmeleri için ve
+3298|Mağaza için.
+3299|kartlar sana para verebilir, seni hareket ettirebilir veya binaların için onarım ücreti alabilir.
+3300|Vergi kareleri gösterilen tutara mal olur. Bunlar için biraz nakit ayır.
+3301|Şurada:
+3302|: hemen çıkmak için kefalet öde ya da çift atmayı dene. Beklerken kira toplamaya devam edersin.
+3303|Nakit mi az? Aç:
+3304|— bir sokağı fiyatının yarısına ipotek et veya bina sat. Takas da yapabilirsin.
+3305|İpuçları kapalı. Menü › Nasıl oynanır’dan tekrar aç.
+3306|Maaş günü
+3307|Şehir olayı
+3308|İzin Ofisi
+3309|Feribot
+3310|Trafik saati
+3311|Liman vergisi
+3312|Sokağında film çekimi
+3313|Teknoloji merkezi hibesi
+3314|Festival kalabalığı
+3315|Yol çalışması
+3316|Sel onarımları
+3317|Park cezaları
+3318|Sokak
+3319|Rakip
+3320|{@0}, {@1} mülkünü bankaya sattı
+3321|{@0} bir tur tamamladı: maaş {#0}
+3322|{@0}, {@1} üzerinde {#0} kira ödedi
+3323|{@0} Maaş günü karesine geldi {#0}
+3324|{@0}: inşa edilecek bölge yok
+3325|Trafik saati: {@0} kiraları bir sonraki turuna kadar {#0}
+3326|{@0} {#0} liman vergisi ödedi
+3327|Şehir olayı · {#0}: {#1}
+3328|{@0} gizli teklife çıkıyor
+3329|(eşit teklifler)
+3330|{@0} satılmadı{#0}
+3331|{@0}, {@1} mülkünü gizli teklifle kazandı: {#0} / {#1}
+3332|{@0}, {@1} mülkünü {#0}{@2} karşılığında aldı
+3333|bir kule
+3334|{@0}, {@1} üzerine {#0} inşa etti
+3335|{@0}, {@1} mülkünü devraldı: {@2} {#0} aldı
+3336|İzin Ofisi: {@0} üzerinde ücretsiz {#0}
+3337|{@0} feribotla {@1} konumuna gitti
+3338|Lars
+3339|Harbour Ring galibiyeti
+3340|Harbour Ring maçı
+3341|Gizli teklif
+3342|{#0} inşa et
+3343|Sokağın
+3344|Kira {#0}
+3345|Ücretsiz inşaat
+3346|Sokak takası
+3347|Bir köşeye yelken aç
+3348|Maaş ·
+3349|Maç bitti
+3350|gizli teklif veriyor…
+3351|düşünüyor…
+3352|{#0} ilerle
+3353|Gizli teklif:
+3354|· liste {#0}
+3355|Teklif et
+3356|devralmak için
+3357|? {@0} bunu {#0} ödeyerek engelleyebilir
+3358|Teklif yap
+3359|Hayır
+3360|{#0} al
+3361|{#0} öde · {#1} tur kilitle
+3362|İzin Ofisi:
+3363|bir ücretsiz inşaat.
+3364|Ev
+3365|Takas:
+3366|sokaklarından birini takas et.
+3367|Takası seç
+3368|{#0} seçenek
+3369|{#0} seçenek
+3370|Feribot:
+3371|bir köşeye yelken aç.
+3372|Final
+3373|Son Zil
+3374|Son Zil: {#0}

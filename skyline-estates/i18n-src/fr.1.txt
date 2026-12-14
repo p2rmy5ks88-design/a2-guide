@@ -1,0 +1,260 @@
+260|Termine {#0} parties éligibles d’Événement stratégique
+261|Finition · Commun
+262|Finition · Épique
+263|Finition · Légendaire
+264|Finition · Rare
+265|Finitions
+266|Premières clés
+267|Première victoire
+268|Premier loyer à moitié prix
+269|Première tour {#0} ; trois tours {#1} ; compléter une collection de Prix de ville {#2}, une fois chacun.
+270|Plan de vol
+271|Suis l’aurore : les rues illuminées paient ×{#0} de loyer.
+272|Suivre le pion
+273|Cadres
+274|Gratuit
+275|Paliers de saison gratuits
+276|Paliers de saison gratuits {#0}…{#1} : {#2} chacun.
+277|Récompenses de saison gratuites et premium. Balaie ou utilise les flèches pour parcourir les paliers.
+278|Gratuit en ligue Platine
+279|Palier gratuit {#0} {#1} : Verrouillé
+280|Gratuit · sans récompense
+281|Champion de la construction libre
+282|Grand voyageur
+283|Amis et équipes
+284|Amis sur leurs propres appareils
+285|Amis sur cet appareil
+286|À partir du tour {#0}, un Événement en ville tous les {#1} tours modifie un quartier. La Revue civique remplace la cellule : paie un Permis express, utilise un Laissez-passer ou passe un tour. Les coins offrent bonus, subventions et raccourcis.
+287|Troupe complète
+288|Groupe complet
+289|Groupes de couleur complets
+290|Règles complètes
+291|Plein à craquer
+292|Fusionne deux pions Chaotiques de la même famille (Route et Rail, Mer et Ciel, Culture et Fortune) en un pion Ascendant : la base garde sa forme, les deux pouvoirs restent actifs et les avantages identiques s’additionnent, jusqu’à {#0} de chaque. Cela coûte {#1} pièces et {#2} Noyaux de forge ; les deux pions restent à toi et chacun ne peut être que dans une fusion à la fois. Défais-la quand tu veux hors partie pour récupérer les {#3} Noyaux et la moitié des pièces. C’est dans Collection › Pions.
+293|Fusionne deux pions Chaotiques de la même famille (Route et Rail, Mer et Ciel, Culture et Fortune) en un pion Ascendant : la base garde sa forme, les deux pouvoirs restent actifs et les avantages identiques s’additionnent, jusqu’à {#0} de chaque. Cela coûte {#1} pièces et {#2} Noyaux de forge ; les deux pions restent à toi et chacun ne peut être que dans une fusion à la fois. Tu peux annuler une fusion pendant une heure ; ensuite elle reste au moins {#3} jours, puis Séparer (hors partie) rend les {#4} Noyaux et la moitié des pièces. C’est dans Collection › Pions.
+294|Tour Gala
+295|Tour Gala, Merveille, {@0}, nécessite le passe de saison Premium, palier {#0}
+296|Modes de jeu
+297|Modes de jeu → {@0}.
+298|Journal de partie
+299|Jeu
+300|Socle jardin
+301|Gestes et réactions
+302|Gestes et réactions
+303|Gestes activés. Désactiver gestes et réactions
+304|Gestes : activés
+305|Amène chaque rue d’un quartier à Épique ou mieux dans Portefeuille : à chaque partie, la première maison y rembourse la moitié de son prix.
+306|Va en cellule {#0} fois dans une partie.
+307|Cerveau planétaire
+308|Ligue dorée
+309|Dés dorés.
+310|Compris
+311|Belle affaire !
+312|Faire grandir le portefeuille
+313|Lumières du port
+314|Magnat du port · {#0} pièces
+315|Harbour Ring
+316|Récolte
+317|Haies circulaires, roseraies et fontaines.
+318|Aide et données
+319|Aide pendant le jeu
+320|Flambeur
+321|Plus grande fortune
+322|Indices
+323|Propriétaire
+324|Ouvrir un salon
+325|Rachat hostile
+326|Fan des règles maison
+327|Maisons et tours coûtent {#0} de moins dans toutes les rues · tour {#1} seulement
+328|Des maisons, puis une tour
+329|Comment fonctionne une mise
+330|Comment les objectifs comptent
+331|Comment se calcule le score ›
+332|Comment gagner et utiliser tes récompenses
+333|Comment gagner des pièces
+334|Comment jouer
+335|Humain
+336|Les joueurs humains partagent cet appareil. Touche un pion pour le changer.
+337|Pions illustrés
+338|Messagerie
+339|Inclure mon nom affiché dans les partages
+340|Intérêts encaissés.
+341|Promoteur international
+342|Progression Promoteur international
+343|Bâtisseur de tours international
+344|Progression Bâtisseur de tours international
+345|Investis {#0} et joue
+346|Forum de l’investissement
+347|Lien d’invitation ou code de résultat
+348|Rejoindre un salon
+349|Juste un petit pari.
+350|Continuer à jouer
+351|Je-sais-tout
+352|NIVEAU
+353|La chance m’adore !
+354|Ruée sur Lagos
+355|Accaparement
+356|Tombe sur une rue adverse isolée pour proposer {#0}× son prix. Le propriétaire prend l’argent, ou paie la moitié du prix pour la bloquer pendant {#1} tours. Les quartiers complets sont protégés.
+357|Tombe sous la lune et sa gravité t’attire.
+358|Bailleur
+359|Poussée au décollage
+360|Ligues
+361|Légende
+362|Légendaire
+363|Durée
+364|Laisse l’IA jouer ce tour pour toi
+365|C’est parti
+366|Niveau
+367|Récompenses de niveau
+368|Les montées de niveau, promotions de ligue, succès, médailles de ville et cadres de Champion de la ville rapportent des pièces.
+369|Niveau {#0}
+370|Niveau {#0} · Magnat · chaque niveau rapporte des pièces
+371|Niveau {#0} : badge doré
+372|Niveau {#0} : socle doré
+373|Niveau {#0} : dés {@0}
+374|Niveau {#0} : décor {@0}
+375|Niveau {#0} : pion {@0}
+376|Niveaux, ligues et récompenses
+377|Personnages réalistes, environ {#0} Mo chacun. Désactive pour économiser données et batterie.
+378|Les lumières vibrent avec la radio
+379|Living City en ligne
+380|Ville vivante
+381|Chargement…
+382|Verrouillé
+383|Verrouillés ({#0})
+384|Verrouillé · Niv {#0} / {#1}
+385|Pensionnaire
+386|Longue
+387|Tour de roue
+388|Bonne étoile
+389|Niv {#0}
+390|Niv {#0} / {#1}
+391|Niv {#0} · Commun
+392|Niv {#0} · Rare
+393|Niv {#0}
+394|Magnat
+395|Principal
+396|Sections principales
+397|Grandes étapes
+398|Rends le jeu agréable sur ton appareil.
+399|Carte
+400|Maître
+401|Vues de partie et détails →
+402|Partie {#0}
+403|Médaillé
+404|Menu
+405|Bonus du compteur
+406|Elle est à moi !
+407|Elle est à moi. Fais avec.
+408|Minimaliste
+409|Mode
+410|Magnat
+411|Hypothèque {#0} propriétés dans une partie.
+412|Très aimable.
+413|Portefeuille le plus précieux
+414|Emménagement
+415|Mon patrimoine
+416|Mon patrimoine · {@0}
+417|Ma rue, mes règles.
+418|À moi !
+419|Le mythe devenu réel
+420|Mythique
+421|Investisseur mythique · {#0} pièces
+422|NOUVEAU PLATEAU · {#0} CONTRE {#1} · {#2} TOURS
+423|Nairobi, Lagos, Mumbai, Rio et São Paulo, Londres, Paris, Tokyo et New York. Ada, ta guide Skyline Estates, t’attend dans chaque ville avec un nouvel adversaire.
+424|Nom
+425|Ton nom en lettres de lumière
+426|Il faut {#0} victoire avec ce pion (tu en as {#1})
+427|Négligeable.
+428|Négociateur
+429|Nouvelle partie solo
+430|New York
+431|Nouveau plateau · {#0} contre l’ordinateur · aperçu
+432|Nouveautés dans
+433|Nouvelles parties locales éligibles uniquement : {#0} tours, {#1} minutes, {#2} actions. Propriétaire du profil uniquement ; pas de parties en ligne, de simulation ni d’entraînement assisté. Dates et progression enregistrées sur l’appareil. Les objectifs de ville se renouvellent chaque saison ; les objectifs de quartier doivent être tenus ensemble à la fin. Les cosmétiques déjà possédés donnent la compensation standard en pièces. Fin le ven. {#3} déc. {#4}:{#5}:{#6} GMT.
+434|Suivant
+435|Prochain événement au tour {#0}
+436|Prochain objectif
+437|Pion suivant
+438|Avantages du niveau suivant
+439|Ensuite : le cadre Skyline {@0} et {#0} pièces avec {#1} villes de Champion.
+440|Aucun avantage en Commun
+441|Pas encore d’avantages
+442|Aucun pouvoir en Commun. Choisis une étape au-dessus pour voir le parcours de ce pion.
+443|Aucune récompense prête · continue de jouer pour progresser · la saison se termine dans {#0} j {#1} h
+444|Pas d’échanges
+445|Aucune opération pour l’instant. Réussis des défis pour gagner des SC enregistrés.
+446|Aucun · historique de jeu
+447|Normal
+448|Règles normales dans une partie à tours limités. Tu peux construire dès que tu possèdes {#0} rues quelconques, comme en Carrière.
+449|C’est noté.
+450|Rien n’est aléatoire dans la boutique : tu vois toujours exactement ce que tu obtiens.
+451|OK
+452|Objectifs
+453|Non
+454|Oui
+455|Sur une lancée
+456|Un pas de plus vers le groupe complet.
+457|Champion en ligne
+458|Débuts en ligne
+459|Les Duels en ligne utilisent un classement de niveau et des saisons. Les victoires rapportent des trophées (affichés sur l’Accueil) et te font monter dans le classement des Duels ; les défaites peuvent en coûter quelques-uns.
+460|Règles en ligne et classiques
+461|Salons en ligne
+462|Salons en ligne et parties hors ligne avec Ville vivante désactivée
+463|En ligne {#0} contre {#1} contre de vrais joueurs · entraînement contre l’ordinateur
+464|En ligne {#0} contre {#1} · bonus
+465|Ouvrir le menu du profil
+466|Réserve d’ouverture : {#0}. Les totaux par origine couvrent les récompenses enregistrées depuis cette mise à jour du portefeuille ; l’historique plus ancien peut être incomplet. C’est une progression enregistrée sur l’appareil, pas un portefeuille en ligne infalsifiable. Elle ne se synchronise pas entre appareils et n’achète ni pièces, ni objets de la boutique, ni droits. Les loyers et le jour de paie restent dans la partie.
+467|Te désinscrire arrête les futurs envois de l’ancien système. Les lignes déjà publiées restent jusqu’à ce que tu demandes leur suppression.
+468|Facultatif
+469|Possède un groupe de couleur complet.
+470|Possède une tour à la fin
+471|Possède les quatre pôles de transport.
+472|Possède les deux services publics.
+473|Possède toutes les rues d’une couleur et le loyer double. Construis les maisons de façon égale, puis une tour après quatre maisons.
+474|Possède la rue voisine et ouvre un Marché de nuit.
+475|Possède tout le groupe de couleur
+476|Possède {#0} groupes de couleur complets en même temps.
+477|Possède {#0} propriétés en même temps.
+478|Possède {#0} tours dans une partie.
+479|Possédés
+480|Possédés ({#0})
+481|Propriété
+482|Posséder toutes les rues d’une couleur double le loyer, même avant de construire.
+483|ÉCHELLE DES AVANTAGES
+484|Riche sur le papier
+485|Ruban de participation
+486|Passe et joue
+487|Passe une rue et vous enchérissez tous les deux en secret. Tombe sur une rue adverse isolée pour proposer {#0}× son prix ; il accepte ou paie pour la bloquer.
+488|Tampons du passeport
+489|Jour de paie, Bureau des permis (construction gratuite), Échange (échange une rue en payant la différence), Heure de pointe (tes loyers {#0} jusqu’à ton prochain tour). Spéciales : Ferry, Taxe portuaire, Événements en ville.
+490|Toit permanent · apparence uniquement
+491|Dés physiques
+492|Bureau d’urbanisme
+493|Platine
+494|Jouer
+495|Jouer en ligne
+496|Jouer en solo
+497|Le jeu en solo est un Championnat de {#0} tours : le meilleur Score de championnat après le dernier tour gagne (argent, rues, bâtiments, bonus de quartier complet et de Monument). La Cloche finale marque les cinq derniers tours. Mets tout le monde en faillite pour gagner plus tôt.
+498|Solo, Passe et joue et Personnalisée · règles Ville vivante
+499|Joue en différé dans les mêmes conditions. Les résultats amicaux sont déclarés par l’appareil, jamais des scores de classement vérifiés. Pas de récompenses compétitives ni de profil.
+500|Jouer en ligne
+501|Jouer contre l’ordinateur
+502|Joue aux nouvelles règles avec des amis. Le serveur gère la partie, chaque coup est donc vérifié. Les salons entre amis sont amicaux ; les Duels par matchmaking ont leur propre classement quand il est activé.
+503|Joue pendant un festival de la ville.
+504|Couleur du joueur
+505|Finition couleur du joueur
+506|Nom du joueur {#0}
+507|Joueurs
+508|Joueurs, règles et durée
+509|De la petite monnaie.
+510|Portefeuille
+511|Électricité et eau
+512|Bonus
+513|Pouvoir :
+514|Entraînement
+515|Bonus d’entraînement (sans récompense)
+516|Premium
+517|Passe de saison Premium, palier {#0}
+518|Saison premium, palier {#0}
+519|Aperçu

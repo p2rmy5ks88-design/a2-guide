@@ -1,0 +1,330 @@
+2715|Dificuldade
+2716|Estilo de jogo
+2717|Cor inteira
+2718|Quaisquer {#0} ruas
+2719|Assistência automática
+2720|· Preparação da Carreira · início {#0}
+2721|📖 Como jogar
+2722|▶ Começar
+2723|{@0} {@1} — Como jogar
+2724|Cinco tabuleiros · vença para desbloquear o próximo
+2725|Modo Carreira,
+2726|você tem {#0} de {#1}: o aluguel que você recebe {#2}
+2727|{#0} sem dono: compre uma para dividir o impulso
+2728|você pode construir em {#0} {@0}{#1} com {#2} de desconto agora
+2729|você tem {#0} de {#1}: complete o bairro para usar o desconto
+2730|Para
+2731|{#0} por etapa a cada rodada
+2732|{#0} e {#1} de aço a cada rodada
+2733|{#0} de energia a cada rodada
+2734|{#0} de vidro a cada rodada
+2735|Uma cidade mais recente está salva em outra janela. Recarregue para continuá-la.
+2736|O armazenamento do aparelho não está disponível. Esta partida não pode ser salva.
+2737|Voltar à cidade
+2738|· etapa
+2739|{#0}D não está disponível. Use o tabuleiro acessível de lotes.
+2740|★ {#0} pts · {#1} construídos
+2741|· resposta de troca
+2742|· vez da IA
+2743|· assistência automática
+2744|· sua vez
+2745|Explore e depois construa
+2746|Cidade concluída
+2747|Faça uma escolha
+2748|⚄ Rolar e explorar
+2749|Escolher projeto
+2750|Revisar troca
+2751|/ {#0} contribuições cívicas
+2752|· Toque em Construir para escolher um lote.
+2753|· Não é possível salvar
+2754|: role para explorar e depois faça duas ações.
+2755|Garantido. Escolha uma construção abaixo (uma ação).
+2756|Lote livre. Garanta-o por {#0} créditos (uma ação) e depois construa nele (uma ação).
+2757|Garantir lote ·
+2758|Totalmente desenvolvido. Este projeto já está moldando o skyline.
+2759|Melhorar para a etapa
+2760|Construir
+2761|PV por etapa
+2762|Nenhuma ação de IA disponível. Salve e retome esta cidade.
+2763|Passar para
+2764|O próximo construtor tem duas ações depois de explorar. Seus materiais e pontos são sempre públicos.
+2765|, uma proposta
+2766|Aceitar troca
+2767|Cada opção custa uma ação. Coletar é grátis. Troque dois materiais iguais por um de outro tipo.
+2768|em mãos ·
+2769|Coletar {#0} · grátis
+2770|Comprar {#0} ·
+2771|Vender {#0} ·
+2772|Comissão pequena · {#0} créditos
+2773|Trocar {#0} → {#1}
+2774|Troca de materiais
+2775|Uma ação. Dê duas unidades e receba uma unidade de outro material.
+2776|Dar {#0}
+2777|Receber {#0}
+2778|Trocar
+2779|Propor uma troca de recursos
+2780|Propor custa uma ação. O outro construtor pode aceitar ou recusar. A IA aceita valor de materiais igual ou melhor.
+2781|Trocar com
+2782|Você dá
+2783|Você recebe
+2784|Propor troca
+2785|Construa com propósito
+2786|Cumpra os requisitos de um contrato e resgate-o com uma ação. Cada contrato só pode ser concedido uma vez nesta cidade.
+2787|prestígio · +
+2788|Entregar contrato
+2789|Requisitos não cumpridos
+2790|Todos os contratos já foram concedidos. Construa por adjacência, diversidade e pontos cívicos.
+2791|Um marco que todos constroem
+2792|Contribua com {#0} de aço, {#1} de vidro, {#2} de energia e {#3} créditos por {#4} pontos cívicos. Há oito espaços de contribuição. Isso não encerra a partida antes.
+2793|/ {#0} espaços preenchidos
+2794|Contribuir · {#0} pontos
+2795|vence o City Forge
+2796|· ligações
+2797|· bairros mistos
+2798|· cívico
+2799|· marco
+2800|· prestígio
+2801|Volte ao Skyline Home para receber suas
+2802|moedas de partida não usadas e
+2803|bônus de vencedor. O resgate é uma vez por partida financiada.
+2804|Cidade de treino: não dá Skyline Coins nem XP.
+2805|Ver cidade
+2806|Receber moedas e voltar
+2807|Nova cidade
+2808|Construa uma cidade que valha a pena mostrar
+2809|{#0} Explore.
+2810|Role e ande pela orla para ganhar materiais, renda ou um Projeto de arquiteto.
+2811|{#0} Escolha duas ações.
+2812|{#0} Crie vizinhanças.
+2813|Construções iguais adjacentes num bairro valem {#0} ponto de ligação. Dois ou mais tipos de construção seus num bairro valem {#1} pontos de diversidade. Cada empreendimento pode chegar à etapa três.
+2814|{#0} Produzam juntos.
+2815|A cada nova rodada todos recebem {#0} créditos e {#1} de aço. Moradias dão renda, mercados dão créditos e aço, jardins dão energia e torres dão vidro. Cada material é guardado até {#2}.
+2816|{#0} Termine de forma justa.
+2817|Pulso da Cidade e a corrida pelo marco
+2818|A cada três rodadas um Pulso da Cidade muda a cidade naquela rodada: um boom de construção, um subsídio, falta de vidro e mais. O primeiro construtor com três empreendimentos que pagar {#0} créditos, {#1} de aço, {#2} de vidro e {#3} de energia ergue a Harbor Bridge por {#4} PV. Só existe uma.
+2819|Assistência automática e treinador
+2820|Moedas e recompensas salvas
+2821|Coleta grátis e comissões sempre deixam uma jogada útil. Planejar com calma pode vencer a torre mais alta.
+2822|Skyline FM {#0} · Kenstylez. Usa a mesma configuração de rádio e playlist do tabuleiro clássico.
+2823|Rádio: ligado · desligar
+2824|Rádio: desligado · ligar
+2825|Classificação da cidade
+2826|Conclua todas as rodadas para ganhar um bônus de vencedor. Encerrar antes devolve as moedas não usadas verificadas, até a sua reserva.
+2827|Encerrar e voltar
+2828|Espere o movimento terminar antes de abrir o menu.
+2829|Movimento dos peões e vezes dos rivais
+2830|Leve
+2831|Dicas sugerem sua melhor jogada
+2832|Jogo automático
+2833|Voz do treinador
+2834|Skyline FM {#0}
+2835|O mesmo rádio do tabuleiro clássico
+2836|Seguir
+2837|Não é possível salvar no aparelho.
+2838|Sua cidade é salva após cada ação.
+2839|✦ Jogue esta vez por mim
+2840|Classificação e fim de jogo
+2841|O jogo automático está ligado. Toque em Parar assistência para assumir.
+2842|Treinador ligado. Vou anunciar os grandes momentos.
+2843|A assistência está jogando esta vez por você.
+2844|Salvar e voltar ao início
+2845|Você pode trocar durante sua vez, depois de rolar.
+2846|Mostrar o tabuleiro inteiro
+2847|Escolha um resultado para continuar esta vez.
+2848|Jogadores humanos
+2849|Rivais IA
+2850|Reserva de moedas indisponível
+2851|Volte ao perfil Skyline original para retomar esta partida financiada. Nenhuma moeda foi alterada aqui.
+2852|Começar uma cidade nova?
+2853|Isso substitui só o seu jogo salvo do City Forge. O resto do seu progresso no Skyline continua como está.
+2854|Manter cidade atual
+2855|Começar cidade nova
+2856|Não foi possível abrir o jogo salvo
+2857|O jogo salvo do City Forge está danificado ou é de outra versão. Ele foi mantido intacto. Comece uma cidade nova só se quiser substituí-lo.
+2858|Volte à sua cidade financiada pelo Início
+2859|Abra o City Forge pelo perfil Skyline que reservou estas moedas. Seu jogo salvo continua intacto.
+2860|Comece ou retome uma cidade para construir.
+2861|Esta cidade está concluída. Comece uma nova para construir de novo.
+2862|Deixe o peão terminar de se mover antes de construir.
+2863|Espere sua vez, depois role e explore para receber duas ações.
+2864|Primeiro role e explore. Depois você tem duas ações para garantir lotes e construir.
+2865|Termine a escolha atual e volte aqui para construir.
+2866|Rolar e explorar
+2867|Garantir um lote
+2868|· {#0} ação · qualquer lote livre
+2869|Construir nele
+2870|{#0} ação · pague o custo abaixo
+2871|Melhorar
+2872|para a etapa {#0} · mais PV a cada etapa
+2873|Você tem {#0} ação restante · {#1}
+2874|Você tem {#0} ações restantes · {#1}
+2875|Etapa {#0}: {#1}
+2876|{#0} PV por etapa · {#1}
+2877|Construir e melhorar
+2878|você tem ·
+2879|está faltando (use Suprimentos)
+2880|Seus lotes
+2881|Lotes livres · {#0} cada
+2882|Nenhum ainda. Garanta um lote livre abaixo.
+2883|Vazio · escolha uma construção
+2884|Oeste
+2885|Centro
+2886|Leste
+2887|s são
+2888|Suas moedas de partida
+2889|O treino usa só dinheiro da partida. Nada é tirado ou somado às suas moedas salvas.
+2890|Termine a partida e cada moeda que sobrar volta para suas moedas salvas
+2891|Se a partida terminasse agora, você receberia de volta
+2892|Encerrar sua vez
+2893|Coletar {#0}
+2894|Comprar {#0}
+2895|Trocar {#0}
+2896|por {#0}
+2897|Cobrar uma comissão pequena ({#0})
+2898|Garantir nº
+2899|Entregar o contrato “
+2900|Contribuir para a Assembleia do Porto
+2901|Erguer a
+2902|Escolher:
+2903|Erguida por {@0} · {#0} PV
+2904|🌉 Corrida pelo marco · {@0}
+2905|O primeiro construtor a erguê-la marca {#0} PV. Precisa de {#1} empreendimentos (você tem {#2}) e {#3}
+2906|Erguer · {#0} ação
+2907|Um novo Pulso da Cidade chega a cada três rodadas.
+2908|⚡ Pulso na rodada
+2909|Pulso da Cidade:
+2910|Você ergueu
+2911|! Mais
+2912|pontos.
+2913|Erguida por
+2914|Última rodada! Faça cada ação valer.
+2915|Última rodada
+2916|Faça cada ação valer
+2917|Contrato pronto:
+2918|Sua vez.
+2919|· responda à troca
+2920|▥ Construir
+2921|Construa ou melhore um lote da cidade
+2922|⇄ Mercado
+2923|Consiga o que precisa
+2924|Cada opção usa uma ação.
+2925|Colete, compre ou venda materiais, ou cobre uma comissão pequena
+2926|⇄ Troca
+2927|Ofereça um acordo de materiais a um rival
+2928|Pontue alto
+2929|Contratos e a Assembleia do Porto dão pontos extras.
+2930|pronto para entregar ·
+2931|✧ Assembleia do Porto
+2932|moedas salvas reservadas ·
+2933|bônus de vencedor, mais as moedas não usadas. Sem mais débitos da carteira durante o jogo.
+2934|Abrir cidade financiada
+2935|As moedas reservadas continuam ligadas ao perfil Skyline de origem. Termine e receba pelo Início.
+2936|Começar treino grátis
+2937|Só treino · sem custo de moedas nem recompensas. Entre pelo Skyline Home para financiar uma partida.
+2938|O City Forge não conseguiu atualizar suas moedas.
+2939|Moedas do City Forge devolvidas
+2940|Moedas de partida não usadas:
+2941|Bônus de vencedor:
+2942|Seu saldo:
+2943|Voltar ao Skyline Estates
+2944|Sua cidade financiada está reservada
+2945|moedas estão reservadas para esta partida. Retome-a ou devolva as moedas não usadas verificadas, sem bônus de vencedor.
+2946|Retomar cidade
+2947|Devolver moedas não usadas
+2948|Noah
+2949|Você +
+2950|Continuar
+2951|Conhecendo a cidade
+2952|+ bônus se você vencer
+2953|+ bônus se vencer seu lugar
+2954|Você precisa de mais {#0} moedas para este nível. Escolha um nível menor ou jogue o Treino.
+2955|Precisa
+2956|Investir
+2957|e jogar
+2958|O City Forge não está disponível.
+2959|Madeira
+2960|Aço
+2961|Vidro
+2962|Energia
+2963|Lantern Quay
+2964|Azure Reach
+2965|Copper Works
+2966|Sunward Commons
+2967|Harbor Gate
+2968|Madeireira
+2969|Projeto de arquiteto
+2970|Fundição de aço
+2971|Pavilhão da balsa
+2972|Ateliê de vidro
+2973|Licitação pública
+2974|Bolsa de energia
+2975|Fórum cívico
+2976|Depósito de madeira
+2977|Cais do aço
+2978|Calçadão Skyline
+2979|Vidraria
+2980|Píer de energia
+2981|Dividendo da cidade
+2982|Mercado do construtor
+2983|Salão de trocas
+2984|Jardim suspenso
+2985|Torre farol
+2986|Um lugar para chamar de lar
+2987|Dois empreendimentos residenciais
+2988|Ruas mais frescas
+2989|Empresa local
+2990|Um novo horizonte
+2991|Três tipos de construção diferentes
+2992|Feito para durar
+2993|Um empreendimento na etapa três
+2994|Recupere madeira ou ganhe uma pequena taxa de projeto.
+2995|Recuperar {#0} de madeira
+2996|Taxa de projeto · {#0} créditos
+2997|Parceria solar
+2998|Escolha energia limpa ou vidraça especial.
+2999|Ganhar {#0} de energia
+3000|Ganhar {#0} de vidro
+3001|Oficina comunitária
+3002|Os moradores ajudam no seu próximo empreendimento.
+3003|Ganhar {#0} de madeira {#1} de aço
+3004|Subsídio comunitário · {#0} créditos
+3005|Fabricação de precisão
+3006|Uma oficina oferece um excedente útil.
+3007|Ganhar {#0} de aço
+3008|Ganhar {#0} de vidro {#1} de energia
+3009|Festival da orla
+3010|A cidade celebra seu skyline crescente.
+3011|Renda de visitantes · {#0} créditos
+3012|Expor seu trabalho · {#0} de prestígio
+3013|Boom da construção
+3014|Subsídio municipal
+3015|Falta de vidro
+3016|Festival dos jardins
+3017|Cada Jardim suspenso seu vale {#0} de prestígio.
+3018|Onda de aço
+3019|Todo construtor recebe {#0} de aço.
+3020|Contratos entregues nesta rodada dão {#0} de prestígio extra.
+3021|Harbor Bridge
+3022|Bem-vindo ao City Forge. Construa uma cidade que valha a pena mostrar.
+3023|vence o City Forge!
+3024|Última rodada!
+3025|Produção da cidade entregue.
+3026|: troca de recursos.
+3027|recusou a troca.
+3028|vendeu materiais.
+3029|trocou {#0}
+3030|entregou “
+3031|de prestígio.
+3032|contribuiu para a Assembleia do Porto · {#0} pontos cívicos.
+3033|propôs uma troca de recursos.
+3034|Ação inválida
+3035|Essa ação não está disponível agora.
+3036|Jogo salvo do City Forge incompatível ou danificado.
+3037|Não é possível ler este jogo salvo do City Forge.
+3038|Termine ou acerte primeiro sua partida reservada do City Forge.
+3039|É necessário um novo recibo de partida.
+3040|Moedas insuficientes para a partida completa.
+3041|Esta partida já foi acertada ou não tem reserva de moedas.
+3042|Volte à conta de jogador original para receber esta cidade.
+3043|A cidade salva não corresponde ao recibo de financiamento. Ela não foi paga.
+3044|Termine a partida para receber o resultado.

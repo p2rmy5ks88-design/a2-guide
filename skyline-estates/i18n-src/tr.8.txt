@@ -1,0 +1,330 @@
+2055|Piyonunun rengini ve parlaklığını değiştirir.
+2056|Kozmetik zarlar
+2057|Kozmetik çevre
+2058|Piyonlara dön
+2059|{#0} bölümüne dön
+2060|Kullan
+2061|Al
+2062|Kazan
+2063|{#0} jeton daha
+2064|👁 Tahtada önizle
+2065|Kullanımda
+2066|Şehri önizle
+2067|Piyonu önizle
+2068|Gereken jeton
+2069|Satın alma sonrası bakiye
+2070|Mevcut bakiye
+2071|Yalnızca kozmetik
+2072|Oyun avantajı yok.
+2073|{@0} artık kullanımda.
+2074|Sezon puanlaması
+2075|{#0}+ oyunda ikinci
+2076|Son
+2077|Puanlama nasıl çalışır
+2078|Çarpanlar ve sezon sıfırlama
+2079|· en üst lig
+2080|{@0} ödülü
+2081|✓ Zaten kazanıldı
+2082|{@0} seviyesinde ödül
+2083|Sezon {@0} sıralaması
+2084|(sen)
+2085|Sıralama için internet bağlantısı gerekir. Bu sezonki kupaların: {#0} 🏆.
+2086| x.rank
+2087|{#0} · {#1} galibiyet
+2088|{#0} · {#1} galibiyet
+2089|Sen: burada görünmek için {@0} yerleştirme düellosu kaldı.
+2090|Sen: burada görünmek için {@0} yerleştirme düellosu kaldı.
+2091|Sen: {#0} · {#1}–{#2}
+2092|Burada görünmek için {#0} dereceli düello oyna (Ana sayfa › Skyline Duel › Çevrimiçi maç bul).
+2093|Bu sezon henüz dereceli oyuncu yok. İlk sen ol!
+2094|Bu sezon dereceli düellolarda {#0} oyuncu.
+2095|Bu sezon dereceli düellolarda {#0} oyuncu.
+2096|{#0} Burada yalnızca sunucu tarafından doğrulanan çevrimiçi düellolar sayılır.
+2097|Bir oyun kazan:
+2098|kupa. {#0} veya daha fazla kişilik oyunda ikinci:
+2099|Zor YZ oyunları sayılır
+2100|, kolay YZ oyunları
+2101|ve çevrimiçi oyunlar
+2102|Her yeni sezonda {#0} üzerindeki kupalar yarıya iner. Yeni bir lige ulaşmak ödülünü bir kez verir.
+2103|Herkese açık sıralama, sunucumuzca doğrulanan dereceli Skyline Duel sonuçlarını kullanır; yani oradaki her puan gerçektir.
+2104|Model
+2105|Bahçe arsası
+2106|Sahipli, henüz bir şey inşa edilmedi. Ağaçlı bir arsa.
+2107|{#0} ev
+2108|Avlulu ev
+2109|Yeşil çatılı, pergolalı ve çıtalı paravanlı kireçtaşı bir ev.
+2110|{#0} ev
+2111|Pişmiş toprak kanatlar, ahşap panjurlar ve cam bir balkon.
+2112|Butik otel
+2113|Pişmiş toprak pilastrlar, bahçe terası ve çatıda ahşap bir köşk.
+2114|Taş kanatlı, pirinç taçlı ve kapısında palmiyeler olan cam bir kule.
+2115|İnşa ettikçe sokaklarında neler yükselir
+2116|Aç · {#0}
+2117|Sıradaki: {@0}{#0}
+2118|Yükselt · {#0}
+2119|Kaotik: tüm avantajlar açık
+2120|✓ Piyonun
+2121|{#0} senin piyonun
+2122|Yükseltme {#0}
+2123|· sonraki bakiye
+2124|Avantajlar yalnızca ev sahibi Piyon avantajlarını açtığında geçerlidir.
+2125|✓ Seninle yolculukta
+2126|Profil
+2127|Seviye {#0} · {@0} ligi · {#2} karakterden {#1}
+2128|{#0} platin · {#1} altın · {#2} gümüş · {#3} bronz
+2129|Karakterler piyonuna biner ve oyuna tepki verir: sıraları gelince el sallar, satın alınca sevinir, ödeyince surat asar, kazanınca dans eder.
+2130|Şehir trafiği, kuşlar ve hava durumu.
+2131|İnşa ederken Kenstylez müziği.
+2132|Oyun varsayılanları
+2133|Hızlı turlar
+2134|Rutin kartlar ve diğer oyuncuların kartları açılır pencere yerine kısa bildirimler olarak gösterilir.
+2135|Daha fazla dil yolda.
+2136|English
+2137|Tek bir maçın kuralları oyunu kurarken seçilir.
+2138|Yazı boyutu
+2139|Renk körlüğü dostu sokaklar
+2140|Her renk körlüğü türünde ayırt edilebilen sokak renkleri, her renk bandında bir şekil.
+2141|Hareketi azalt
+2142|Animasyonları, konfetiyi ve havai fişekleri kapatır. Telefonunun Hareketi Azalt ayarını da izler.
+2143|Klavye ve kontrolcü
+2144|Ok tuşları, Tab ve Enter her yerde çalışır; oyun kontrolcüleri desteklenir.
+2145|Her zaman açık
+2146|Sahiplik sembolleri
+2147|{#0}B tahta, oyuncu renklerinin yanında piyon simgelerini gösterir.
+2148|Büyük
+2149|Çok büyük
+2150|Yardım
+2151|Aç
+2152|Verilerin
+2153|Fotoğraf kaynakları
+2154|Şehir ödülleri {#0} / {#1}
+2155|▶ Tek başına oyna
+2156|Sezon tamamlandı
+2157|Seviye {#0} / {#1}
+2158|{#0} · Ödülleri gör →
+2159|Sırası gelince el sallar.
+2160|Satın alınca, Başlangıç’tan geçince veya kira toplayınca sevinir.
+2161|Kazanınca dans eder.
+2162|Piyon koleksiyonu yükleniyor…
+2163|Hâlâ gereken
+2164|Ödemeye hazır
+2165|Borcun
+2166|Mevcut nakit
+2167|Aşağıdan mülkleri ipotek et veya bina sat. Toplayabileceğin en fazla tutar:
+2168|Her şeyi ipotek edip satsan bile elinde olacak tutar
+2169|, eksik kalan
+2170|Yeterli nakdin var. Aşağıdaki
+2171|düğmesine dokun.
+2172|düğmesine dokun.'
+2173|İpotek edecek mülkün yok.
+2174|Zaten ipotekli
+2175|Eşit sat: en çok inşa edilmiş sokaktan başla
+2176|Önce bu bölgedeki binaları sat
+2177|Binalar bölge genelinde eşit satılmalıdır.
+2178|Aşağıdaki mülk işlemleriyle nakit topla.
+2179|: eksik
+2180|Sonraki alımını veya takasını planlamak için bölgeleri incele.
+2181|Varlıklarını kurmaya başlamak için sahipsiz bir mülk al veya bir müzayede kazan.
+2182|Varlık özeti
+2183|Sonraki hamle
+2184|Tamamlanmış bölgeler
+2185|Hızlı ev ve kule inşaatı
+2186|{#0} ev → kule
+2187|/ {#0} ev
+2188|· sonraki kira
+2189|+ Kule
+2190|+ Ev
+2191|🏗 Şimdi inşa et (
+2192|Sahip olduğun sokakları hemen geliştir
+2193|Tam bir gruba sahip ol ve inşaat koşullarını karşıla
+2194|Tümünü gör →
+2195|Şu an inşa edilemez
+2196|Eksik
+2197|Tam grup ({#0} / {#1})
+2198|Sahipsiz · satın alınabilir
+2199|Bu filtreye uyan mülk yok.
+2200|Burada görmek için bir mülk seç.
+2201|Tüm grup senin
+2202|Bu gruptaki tüm mülkler eşit geliştirilmelidir.
+2203|Bu mülke inşa edebilirsin.
+2204|İnşaata başlamak için bölgenin tamamına sahip ol.
+2205|{#0}. evi ekle
+2206|Tamamen gelişmiş
+2207|Gelişim seviyesi
+2208|İpotek et
+2209|{#0} karşılığında ipotek et
+2210|Takas teklif et
+2211|Takas şu an kullanılamıyor
+2212|Skyline Estates’e hoş geldin
+2213|Dünyanın en ünlü sokaklarını satın al, kuleler dik ve rakiplerinden fazla kazan. Önce söyle, sen kimsin?
+2214|Piyonunu seç
+2215|Tahtada bu sensin. Daha sonra başkalarını açıp yükseltebilirsin.
+2216|Hoş geldin hediyesi
+2217|Bir hoş geldin hediyesi
+2218|Mağazada tahta stillerine, zarlara ve kaplamalara harcayabileceğin {#0} jeton. Yeni misin? Kısa eğitim oyunu yaklaşık bir dakikada öğretir.
+2219|Etrafa bak
+2220|Geç, sadece oyna
+2221|Nasıl oynanır göster
+2222|Sahipsiz bir sokağı
+2223|için oraya gel. Sonradan oraya gelen herkes sana kira öder.
+2224|Tam bir renk grubun var! Ev inşa etmek için
+2225|bölümünü aç; kira hızla artar.
+2226|Bu tur bitti mi? Şuna dokun:
+2227|Ücretsiz çevirme hazır
+2228|Yeni sezon: {@0}
+2229|Alınacak {#0} sezon ödülü
+2230|Alınacak {#0} sezon ödülü
+2231|Yeni günlük görevler
+2232|Seni yeniden görmek güzel.
+2233|Market Road
+2234|Sokak satın al, kira topla ve inşa et. Diğer herkes iflas ettiğinde ayakta kalan son ev sahibi ol.
+2235|At ve ilerle
+2236|İki zar atıp tahtada ilerlemek için
+2237|düğmesine dokun. Her geçtiğinde
+2238|Sokak satın al
+2239|Sahipsiz bir sokağa gelince satın alabilirsin. Pas geçersen müzayedeye çıkar ve herkes teklif verebilir, bazen ucuza.
+2240|Kira zamanı
+2241|Kira topla
+2242|Diğer oyuncular senin sokağına gelince sana kira öder. Bir rengin tüm sokaklarına (tam grup) sahip olursan kira iki katına çıkar.
+2243|Kazanmak için inşa et
+2244|Tam bir renk grubuyla evleri eşit inşa et, dört evden sonra kule dik. Her bina kirayı epey artırır. Oyunlar böyle kazanılır.
+2245|Nakit sıkıntısı mı?
+2246|Sıran geldiğinde diğer oyuncularla takas yap, bir sokağı fiyatının yarısına ipotek et veya bina sat. Hâlâ ödeyemiyorsan oyun dışı kalırsın.
+2247|İmparatorluğunu büyüt
+2248|Her oyun XP ve jeton kazandırır. Yeni şehirler ve piyonlar aç, sezonda ve liglerde yüksel, tahta stilleri, zarlar ve kaplamalar topla. Bunlar kozmetiktir ve kuralları asla değiştirmez.
+2249|İlk oyunumu oyna
+2250|Sahipli, henüz bir şey inşa edilmedi. Çimenli, taş yollu ve bankı olan duvarlı bir bahçe.
+2251|Yeşil çatılı, asma kaplı pergolalı ve çıtalı paravanlı kireçtaşı bir villa.
+2252|Pişmiş toprak kanatlı, ahşap panjurlu ve cam balkonlu iki sıra ev.
+2253|Cam balkonlar ve saksılarla üç kat, çatıda güneş panelleri.
+2254|Pişmiş toprak pilastrlar, çiçekli balkonlar ve bahçe teraslı kiremit bir çatı köşkü.
+2255|Işıklı pencereli, gökyüzü bahçeli, altın taçlı ve kapısında palmiyeler olan basamaklı art deco bir kule.
+2256|İnşaata başlamak için tam bir renk grubuna sahip ol. Eklediğin her ev sokağı bir sonraki binaya dönüştürür ve dört evden sonra Skyline Kulesi’ni dikebilirsin. Ne kadar çok inşa edersen kira o kadar yükselir.
+2257|Bu oyuncuyu saldırgan bir ad veya davranış nedeniyle bildir ya da engelle. Engellenen oyuncuların oyunları listende gizlenir ve adları sana gösterilmez.
+2258|Engeli kaldır
+2259|Engelle
+2260|Bildir
+2261|{#0} engeli kaldırıldı
+2262|{#0} engellendi
+2263|Sorun ne?
+2264|Saldırgan ad
+2265|Hile veya oyunu bozma
+2266|Başka bir şey
+2267|Teşekkürler. Bildirim gönderildi.
+2268|Bildirim gönderilemedi. Daha sonra tekrar dene.
+2269|Bu oyunda başka kimse yok
+2270|Kimi bildirmek veya engellemek istediğini seç.
+2271|{@0} oyun dışı kaldı
+2272|Oyun bitti
+2273|🏷️ {#0} satılık
+2274|🏠 {#0} ev kaldı
+2275|🏙️ {#0} kule kaldı
+2276|Ayrıntılar için bir kareye dokun. Piyonunun nerede olduğunu görmek için soldaki bir oyuncuya çift dokun.
+2277|🔍 Uzaklaştır
+2278|🔍 Yakınlaştır
+2279|Her çatıda saksılar, çimen ve gölgelik bir ağaç.
+2280|Güneş Çatısı
+2281|Pirinç raylar üzerinde eğimli güneş panelleri.
+2282|Şezlonglu ve şemsiyeli turkuaz bir havuz.
+2283|Kuleli, ışıklı bir art deco taç.
+2284|{@0} saksılar ve yaldızlı budama süsleri. City Spotlight ödülü.
+2285|Her üç turda bir, adı olan bir şehir olayı bir bölgeyi belirli bir süre değiştirir: festival orada iki tur boyunca kirayı artırır, altyapı yenilemesi belirli bir oyuncunun turunda bir bölgedeki inşaat maliyetlerini yarıya indirir ya da inşaat patlaması bir tur boyunca tüm inşaatı {#0} ucuzlatır. Yalnızca yerel oyunlar. Şehir olaylarının yerini alır.
+2286|Tüm şehirde hızlı izinler ve ucuz kredi.
+2287|Festival kalabalığı bir bölgeyi doldurur.
+2288|Altyapı Yenilemesi
+2289|Yeni yollar ve hizmetler bir bölgede inşaatı hızlandırır.
+2290|{#0} sokakta kira {#1}
+2291|tüm sokaklarda
+2292|{#0}. turda {@0} sırasında
+2293|yalnızca {#0}. tur
+2294|{#0}–{#1}. turlar
+2295|yalnızca bu tur
+2296|{@0} sırasında
+2297|{#0} tur kaldı
+2298|🏙️ Stratejik olaylar
+2299|kira şimdi {#0}
+2300|inşaat şimdi {#0} (önce {#1})
+2301|Sahipsiz
+2302|Satış yine tam fiyatın yarısını geri öder.
+2303|Tahtadaki {#0} sokağın tümüne uygulanır.
+2304|Etki:
+2305|Ne zaman:
+2306|Portföyünde ve mülk kartlarında gösterilen maliyetler ve kiralar bu olayı zaten içerir. YZ oyuncular da aynı kurala uyar.
+2307|🏙️ Stratejik şehir olayları
+2308|Sonraki olay {#0}. turda başlıyor
+2309|Yatırımcı
+2310|Bu maç City Spotlight kapandıktan sonra bitti, bu yüzden sayılmaz.
+2311|City Spotlight: {@0} maçları {#0} / {#1}
+2312|Ödül alınmaya hazır
+2313|Sözleşme ilerlemesi
+2314|bir bölgede kira {#0}
+2315|inşaat {#0} daha ucuz
+2316|City Spotlight · {@0}
+2317|Hangi kuralı seçersen seç, biten her {@0} maçı sayılır.
+2318|Stratejik şehir olayı
+2319|: {#0} İsteğe bağlıdır ve yalnızca bu maça uygulanır. Kayıtlı oyun ayarların değişmez.
+2320|Stratejik olaylarla oyna
+2321|Standart kurallarla oyna
+2322|Şu an City Spotlight yok.
+2323|✓ {@0} alındı
+2324|{@0} al
+2325|Geçen haftanın {@0} ödülünü al
+2326|{#0} bölgesinde kira {#1}, {#2} tur boyunca
+2327|bir oyuncunun turunda {#0} bölgesinde inşaat {#1} daha ucuz
+2328|bir tur boyunca inşaat {#0} daha ucuz
+2329|Sözleşme · {@0}
+2330|Şehir olayı · {@0}
+2331|{#0} {@0} maçlarında
+2332|açıkken ilk olaydır ({#0}. tur): {#1} Standart maçlar değişmez.
+2333|Buna zaten sahipsin, bu yüzden yerine {#0} alırsın.
+2334|Artık kalıcı olarak senin. Yeni maçlarda binalarında görünür.
+2335|Şimdi kuşan
+2336|🔒 City Spotlight ödülü
+2337|Standart çatı
+2338|Her binanın özgün çatısı.
+2339|Yalnızca görünüm: kiraya, fiyatlara veya zarlara etkisi yok. Yeni maçlarda binalarında görünür.
+2340|Yalnızca görünüm. Yeni maçlarda binalarında görünür.
+2341|Ödül hazır:
+2342|{#0} / {#1} maç → {@0}
+2343|Bu cihaz WebGL kapalı ya da desteklenmediği için {#0}B tahtayı başlatamadı. {@0} veya Safari’nin güncel bir sürümünü dene.
+2344|(prefers-reduced-motion: reduce)
+2345|Apple
+2346|E-posta
+2347|Farklı bir oyuncu hesabı seçmeden önce oturumu kapat.
+2348|Lütfen mevcut hesap işleminin bitmesini bekle.
+2349|İade talebi kapatıldı. Hiçbir şey değiştirilmedi.
+2350|App Store iade talebini açamadı. Daha sonra tekrar dene.
+2351|İade talep etmek için bir satın alma seç.
+2352|Giriş hizmeti yüklenmedi (ACCOUNT-SDK). Bağlantını kontrol et ve bu paneli yeniden aç. Cihaz ilerlemen değişmedi.
+2353|Giriş başlamadı (ACCOUNT-INIT). Bu paneli kapatıp yeniden aç. Cihaz ilerlemen değişmedi.
+2354|Uygulama yüklü kimliğini okuyamadı (APPLE-APPINFO). Çevrimiçi hesap oluşturulmadı.
+2355|Apple kullanılabilir bir giriş jetonu olmadan yanıt verdi (APPLE-TOKEN). Çevrimiçi hesap oluşturulmadı.
+2356|Apple yanıt verdi ama giriş köprüsü gerekli güvenlik değerini döndürmedi (APPLE-NONCE). Çevrimiçi hesap oluşturulmadı.
+2357|Apple yetkilendirmeyi tamamlayamadı (APPLE-{#0}). Uygulama imzası veya Apple hesabı kurulumunun kontrol edilmesi gerekebilir. Yerel ilerlemen değişmedi.
+2358|Apple ile giriş iptal edildi (APPLE-{#0}). Çevrimiçi hesap oluşturulmadı.
+2359|Apple geçersiz bir yetkilendirme yanıtı döndürdü (APPLE-{#0}). Yerel ilerlemen değişmedi.
+2360|Apple yetkilendirme isteğini işlemedi (APPLE-{#0}). Yerel ilerlemen değişmedi.
+2361|Apple yetkilendirmesi başarısız oldu (APPLE-{#0}). Uygulama imzası ve Apple hesabı kurulumu kontrol edilmeli. Yerel ilerlemen değişmedi.
+2362|Apple etkileşimli bir giriş istiyor (APPLE-{#0}). Bu paneli kapatıp tekrar dene.
+2363|Apple bu girişi kullanamadı (APPLE-{#0}). Yerel ilerlemen değişmedi.
+2364|Apple yetkilendirmesi tamamlanmadı (APPLE-UNKNOWN). Yerel ilerlemen değişmedi.
+2365|Yerel Apple ile giriş yöntemi bu yüklü sürümde kullanılamıyor (APPLE-BRIDGE). Yerel ilerlemen değişmedi.
+2366|Giriş güvenlik kontrolü tamamlanmadı (APPLE-NONCE). Yerel ilerlemen değişmedi.
+2367|Bu yüklü kopya farklı bir uygulama kimliği kullanıyor. Apple ile giriş, com.kenstylez.skylineestates için Apple ile giriş izniyle imzalanmış test sürümünü gerektirir. Cihaz ilerlemeni korumak için mevcut oyununu yüklü tut.
+2368|Bu uygulama için Apple ve Google ile giriş bağlanıyor. Hesaplar kullanıma girdiğinde e-postayla giriş de olacak.
+2369|Hesap silme henüz hazır değil. Güvenli silme hazır olduğunda hesaplar kullanıma girecek.
+2370|Önce mevcut yönteminle giriş yap, sonra bu giriş yöntemini bağla.
+2371|Bu e-postanın zaten bir hesabı var. Giriş yap veya şifreni sıfırla.
+2372|E-postanı ve şifreni kontrol edip tekrar dene.
+2373|Geçerli bir e-posta adresi gir.
+2374|En az altı karakterli daha güçlü bir şifre seç.
+2375|Giriş iptal edildi. Oyunun değişmedi.
+2376|Tarayıcında giriş penceresine izin ver ve tekrar dene.
+2377|Çok fazla deneme. Tekrar denemeden önce lütfen bekle.
+2378|Bu giriş yöntemi henüz etkin değil. Cihaz ilerlemen güvende.
+2379|Bu oyun adresi henüz girişe açık değil.
+2380|Hesabını değiştirmeden önce tekrar giriş yap.
+2381|Hesap işlemi tamamlanamadı. Yerel oyun ilerlemen değişmedi.
+2382|Hesap güncellendi.
+2383|Oyuncu hesabını güvende tut
+2384|Çevrimiçi hesaplar bağlanıyor. Jetonların, koleksiyonun ve kayıtlı oyunun hâlâ bu cihazda. Ücretli satın almalar duraklatıldı.

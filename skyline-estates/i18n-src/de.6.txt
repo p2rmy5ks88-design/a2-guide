@@ -1,0 +1,330 @@
+1395|Spielgeräusche
+1396|Würfel, Münzen, Schritte auf dem Brett.
+1397|Straßenatmosphäre
+1398|Stimmengewirr, Verkehr, Vögel oder Regen passend zur Stadt.
+1399|Skyline FM
+1400|Ein Sender auf jedem Brett: ein zufälliger, vom DJ gemischter Mix aus {#0} Kenstylez-Tracks.
+1401|Vibration
+1402|Leichte Vibrationen auf dem iPhone beim Würfeln, Kaufen, Bauen, bei Miete und beim Sieg.
+1403|Lautstärke
+1404|Nächster Titel
+1405|Auf dem iPhone den Stummschalter ausschalten und die Lautstärke erhöhen.
+1406|Zeit abgelaufen! {@0}s Zug wird beendet
+1407|Stern
+1408|★ Glücksstern! {@0} zieht eine {@1}
+1409|🚕 Turbotaxi! {@0} fährt nach {@1}
+1410|Ein Brett, die besten Straßen der Welt
+1411|Paris
+1412|Brasilien
+1413|Terminal {#0}
+1414|Verkehrspolizei
+1415|das Stadtkrankenhaus
+1416|Schaukelt hin und her wie ein Dreirad auf holpriger Straße.
+1417|Hüpft von Feld zu Feld mit einem Schlag beim Landen.
+1418|Watschelt dahin, während der Deckel klappert.
+1419|Hebt ab, fliegt über das Brett und gleitet zur Landung.
+1420|Flitzt um die Ecken und hupt dabei.
+1421|Schaukelt dahin, während der Paddler rudert.
+1422|Tuckert dahin und pafft Rauch.
+1423|Dreht sich und hüpft wie ein Karnevalstänzer.
+1424|Hebt ab und fliegt zum nächsten Feld.
+1425|Startet durch und schwebt zur Landung herab.
+1426|Schwebt und dreht sich königlich.
+1427|Rollt auf der Seite dahin.
+1428|Noch keine Vorteile. Spielt in deiner Spielerfarbe.
+1429|Blaues Finish · Zahltag {#0} · {#1} Neuwurf pro Spiel
+1430|Lila Finish · Zahltag {#0} · {#1} Neuwurf · Glückspass
+1431|{@0}-Finish mit leuchtendem Sockel · Zahltag {#0} · {#1} Neuwürfe · Glückspass
+1432|Purpurrotes Finish mit pulsierender Glutaura · Zahltag {#0} · {#1} Neuwürfe · Glückspass · Mietschild (deine erste Mietrechnung pro Spiel wird halbiert) · {#2} Münzen aus jedem Spiel mit dieser Figur · Mythischer Titel
+1433|Wechselnde Regenbogenaura mit kreisenden Funken · Zahltag {#0} · {#1} Neuwürfe · {#2} Glückspässe · Mietschild · Chaoswelle (dein erstes Mal über Los pro Spiel zahlt dreifach) · {#3} Münzen und {#4} EP aus jedem Spiel mit dieser Figur · Chaotischer Titel
+1434|Zahltag +
+1435|Glückspass
+1436|erste Mietrechnung halbiert
+1437|erster Zahltag auf Los verdreifacht
+1438|Spielmünzen +
+1439|Spieler-EP +
+1440|Keine Kraft
+1441|Keine Kraft bei Gewöhnlich. Entwickle die Figur, um sie freizuschalten.
+1442|Meer & Himmel
+1443|Kultur & Glück
+1444|Mietrechnungen halbiert
+1445|Gewinne {#0} Spiele mit dieser Figur ({#1}/{#2})
+1446|Erreiche Spielerstufe {#0} (jetzt {#1})
+1447|Figurenfortschritt konnte nicht gespeichert werden. Prüf den Gerätespeicher.
+1448|Verkehrsknoten
+1449|Bank
+1450|Poliertes Gold-Finish für deine Figur.
+1451|Spiegelchrom. Gratis auf dem Saisonpfad bei Stufe {#0}
+1452|Tiefes Juwelenrot.
+1453|Glänzendes Vulkanschwarz.
+1454|Leuchtendes Cyan. Premium-Saisonpass, Stufe {#0}
+1455|Eisklarer Kristall. Premium-Saisonpass, Stufe {#0}
+1456|Erreiche Stufe {#0} oder schalte {@0} für {@1} frei
+1457|Beende {#0} Spiel in {@0} ({#1}/{#2}) oder schalte für {@1} frei
+1458|Beende {#0} Spiele in {@0} ({#1}/{#2}) oder schalte für {@1} frei
+1459|Abzeichen
+1460|Stufenaufstieg
+1461|Stadtmedaille
+1462|Erfolg freigeschaltet
+1463|Polierter weißer Marmor mit Goldeinlagen und vergoldetem Sockel.
+1464|Eine leuchtende Gitterstadt um Mitternacht. Lichtlinien bis zum Horizont.
+1465|Dein Brett schwebt auf einem Glasdeck über den Wolken.
+1466|Schwarzer Basalt, durchzogen von glühenden Lavaflüssen.
+1467|Gefrorene Kristallebenen mit einem funkelnden Eissockel.
+1468|Türkise Untiefen, weiße Sandbänke und Korallengärten.
+1469|Ein komplettes Brettdesign: Rand in Marineblau und Silber, eisblaue Straßen und in der Mitte ein Jachthafen mit Leuchtturm und Segelbooten.
+1470|Ein komplettes Brettdesign: Rand in Smaragd und Gold, mintgrüne Straßen und in der Mitte formale Gärten um einen Pavillon mit goldener Kuppel.
+1471|Bunte Partyfliesen voller Konfetti.
+1472|Willkommen in {@0}
+1473|Sieger in {@0}
+1474|Champion von {@0}
+1475|Einsteiger in {@0}
+1476|Besitzer in {@0}
+1477|Top-Straße
+1478|Turm in {@0}
+1479|Verkehrsmeister
+1480|Miettag
+1481|{#0}-Läufer
+1482|Stammgast im Arrest
+1483|Händler in {@0}
+1484|Auktionsprofi
+1485|Mogul von {@0}
+1486|Goldenes Abzeichen
+1487|{@0}-Figur
+1488|Goldener Sockel
+1489|{@0}-Umgebung
+1490|Stufe {#0}: {#1}
+1491|Freigeschaltet: {#0}
+1492|Neu:
+1493|Skyline-Gala
+1494|Nächte in {@0}
+1495|Goldene Stunde
+1496|Festivalfieber
+1497|Saisonstufe {#0}
+1498|{@0} (schon in deinem Besitz)
+1499|Baue {#0} Häuser
+1500|Schließe {#0} Tauschgeschäfte ab
+1501|Gewinne {#0} Auktionen
+1502|Baue {#0} Türme
+1503|Beende {#0} Online-Spiele
+1504|Wöchentlich:
+1505|Wochenherausforderung
+1506|{@0}-Liga!
+1507|{@0}-Liga
+1508|{#0} {@0}-Medaille
+1509|{#0} Medaille
+1510|Grundstückstag
+1511|Kaufe {#0} Grundstücke in einem beendeten Spiel
+1512|Mietrallye
+1513|✓ Belohnung gespeichert
+1514|Wird einmal am Spielende vergeben
+1515|Tagesereignis · {@0}
+1516|Kaufe {#0} Grundstücke in einem Spiel
+1517|Baue {#0} Häuser in einem Spiel
+1518|Beende ein Spiel
+1519|Gewinne ein Spiel
+1520|Ziehe in einem Spiel {#0}-mal über Los
+1521|Baue einen Turm
+1522|Tagesmission:
+1523|Täglich:
+1524|Alle Tagesmissionen erledigt!
+1525|Tagesbonus
+1526|{#0}-Tage-Serie 🔥
+1527|Komm morgen wieder
+1528|Jeden Tag ein Gratis-Dreh. Jeder Preis hat dieselbe Chance: {#0} zu {#1}.
+1529|Dein nächstes beendetes Spiel bringt doppelte EP.
+1530|Du hast {#0} gewonnen!
+1531|Versorger kassieren diese Runde keine Miete.
+1532|🎉 Partywochenende!
+1533|Die Miete aller Straßen steigt diese Runde um {#0}.
+1534|⛽ Treibstoffmangel!
+1535|Verkehrsmiete ist diese Runde verdoppelt.
+1536|🧾 Steuerferien!
+1537|Diese Runde sind keine Steuern oder Gebühren fällig.
+1538|💰 {@0}-Bonus!
+1539|🌧️ Sturmsaison!
+1540|Schlechtes Wetter: Die Miete der beiden billigsten Farbgruppen wird diese Runde halbiert.
+1541|🏗️ Bauboom!
+1542|Häuser und Türme kosten diese Runde die Hälfte.
+1543|🎁 Startzuschuss!
+1544|🎟️ Verlosung!
+1545|🎟️ {@0} gewinnt die Verlosung!
+1546|🏖️ Feiertag!
+1547|Über Los zahlt diese Runde das Doppelte.
+1548|Verkehrsknoten kassieren diese Runde keine Miete.
+1549|🛒 Markttag!
+1550|Die Miete auf {@0}- und {@1}-Straßen steigt diese Runde um {#0}.
+1551|🚆 Bahnstreik!
+1552|Die Züge stehen: Verkehrsknoten kassieren diese Runde keine Miete.
+1553|Die Miete auf {@0}-Straßen verdoppelt sich diese Runde, und alle bekommen {#0} zum Feiern.
+1554|Super!
+1555|Autsch!
+1556|Wow!
+1557|Los geht’s!
+1558|Oh nein!
+1559|Was ist die Hauptstadt von Japan?
+1560|Was ist die Hauptstadt von Australien?
+1561|Canberra
+1562|Was ist die Hauptstadt von Kanada?
+1563|Ottawa
+1564|Was ist die Hauptstadt von Nigeria?
+1565|Was ist die Hauptstadt von Brasilien?
+1566|Was ist die Hauptstadt von Kenia?
+1567|Was ist die Hauptstadt von Ghana?
+1568|Tamale
+1569|Cape Coast
+1570|Was ist die Währung von Japan?
+1571|Yen
+1572|Won
+1573|Yuan
+1574|Rupie
+1575|Was ist die Währung des Vereinigten Königreichs?
+1576|Pfund Sterling
+1577|Dollar
+1578|Krone
+1579|Was ist die Währung von Schweden?
+1580|Franken
+1581|Peso
+1582|Was ist die Währung von Südafrika?
+1583|Rand
+1584|Schilling
+1585|Was ist die Währung der Vereinigten Arabischen Emirate?
+1586|Rial
+1587|Dinar
+1588|Welcher Fluss fließt durch Paris?
+1589|Seine
+1590|Rhein
+1591|Donau
+1592|Spree
+1593|Welcher Fluss fließt durch Rom?
+1594|Po
+1595|Welches Land ist flächenmäßig das größte?
+1596|Russland
+1597|Kanada
+1598|China
+1599|Welcher Ozean ist der größte?
+1600|Pazifik
+1601|Atlantik
+1602|Indischer Ozean
+1603|Arktischer Ozean
+1604|In welchem Land liegt der Fuji?
+1605|Japan
+1606|Nepal
+1607|Über welcher Stadt thront der Tafelberg?
+1608|Kapstadt
+1609|Durban
+1610|Über welcher Stadt erhebt sich der Zuckerhut?
+1611|Lissabon
+1612|Lima
+1613|In welcher Stadt steht das Kolosseum?
+1614|Rom
+1615|Athen
+1616|Mailand
+1617|In welcher Stadt steht das Brandenburger Tor?
+1618|Berlin
+1619|München
+1620|Wien
+1621|Welches Land heißt Land der aufgehenden Sonne?
+1622|Mumbais Hindi-Filmindustrie hat den Spitznamen…
+1623|Hollywood
+1624|Nigerias Filmindustrie hat den Spitznamen…
+1625|Auf welcher Aztekenstadt wurde Mexiko-Stadt gebaut?
+1626|Tenochtitlan
+1627|Welcher ist der längste Fluss Afrikas?
+1628|Nil
+1629|Kongo
+1630|Welche Wüste bedeckt einen Großteil Nordafrikas?
+1631|Sahara
+1632|Gobi
+1633|In welchem Land liegt der Kilimandscharo?
+1634|Äthiopien
+1635|Was ist die Hauptsprache Brasiliens?
+1636|Portugiesisch
+1637|Spanisch
+1638|Französisch
+1639|Italienisch
+1640|Welches Land hat ein rotes Ahornblatt auf der Flagge?
+1641|Österreich
+1642|Dänemark
+1643|Welche Stadt heißt „der Big Apple“?
+1644|Boston
+1645|In welcher Stadt steht das Gateway of India?
+1646|Delhi
+1647|Die Hafenbrücke welcher Stadt heißt „der Kleiderbügel“?
+1648|Welche ist die größte Stadt Kanadas?
+1649|Auf wie viele Hauptinseln verteilt sich Stockholm?
+1650|In welcher Stadt steht der Eiffelturm?
+1651|Lyon
+1652|Brüssel
+1653|Genf
+1654|Welche Stadt feiert einen berühmten Karneval mit Sambaschulen?
+1655|Madrid
+1656|Havanna
+1657|Wie viele Felder hat ein Skyline-Estates-Brett?
+1658|Was zahlen Mieter an den Vermieter?
+1659|Steuer
+1660|Zinsen
+1661|Auf welchem Kontinent liegt Ghana?
+1662|Südamerika
+1663|In welchem Land liegt Barcelona?
+1664|Portugal
+1665|In welchem Land liegt Manchester?
+1666|In welchem Land liegt Uppsala?
+1667|Norwegen
+1668|Finnland
+1669|Mittelmeer
+1670|Rotes Meer
+1671|Ostsee
+1672|Nordsee
+1673|Wo liegt auf dem {@0}-Brett {#0}?
+1674|🧠 {@0}-Quiz
+1675|Richtig antworten und gewinnen
+1676|Richtig! {#0} 🎉
+1677|Nicht ganz. Die Antwort ist {#0}
+1678|💸 Fang das Geld!
+1679|Tippe auf die Scheine, bevor sie wegfliegen. {#0} pro Schein, {#1} Sekunden.
+1680|Du hast {#0} Scheine gefangen: {#1}!
+1681|Diesmal keinen Schein gefangen!
+1682|🍀 {@0}s Glückspass! Diesmal kein Arrest.
+1683|🌀 Chaoswelle! {@0} kassiert einen dreifachen Zahltag
+1684|Steuerferien! Nichts zu zahlen.
+1685|hat {#0} {#1}{@0} gewürfelt.
+1686|Dein Figurenvorteil erlaubt dir in diesem Spiel noch {#0} Neuwurf.
+1687|Dein Figurenvorteil erlaubt dir in diesem Spiel noch {#0} Neuwürfe.
+1688|Diesen Wurf behalten
+1689|🎲 Neu würfeln (noch {#0})
+1690|Doppel-EP-Booster
+1691|Sieg + Spiel-EP
+1692|Spiel-EP
+1693|Spiel
+1694|Höchste Miete
+1695|{@0} hat {#0} auf einmal kassiert
+1696|Top-Käufer
+1697|Baumeister
+1698|und {#0} Wolkenkratzer fertiggestellt
+1699|und {#0} Wolkenkratzer fertiggestellt
+1700|{@0} hat {#0} Gebäude-Upgrade gemacht
+1701|{@0} hat {#0} Gebäude-Upgrades gemacht
+1702|Stammgast im Arrest
+1703|{@0} war {#0}-mal im Arrest
+1704|{@0} war {#0}-mal im Arrest
+1705|Dealmaker
+1706|{@0} hat {#0} Tausch abgeschlossen
+1707|{@0} hat {#0} Tauschgeschäfte abgeschlossen
+1708|Spiel vorbei.
+1709|Endgültige Meisterschaftswertung
+1710|Endstand
+1711|· pleite
+1712|· Entwickelt zu {@0}!
+1713|· Belohnungen abholen!
+1714|🏆 Trophäen
+1715|Stufe {#0} · {#1}
+1716|{@0} ist der Vermieter von {@1}!
+1717|Start
+1718|Neues Spiel
+1719|Nochmal spielen
+1720|· {#0}× EP für {#1} Spiel
+1721|Drehen!
+1722|Der Gastronom
+1723|Besitzt jedes Eckcafé der Stadt.
+1724|Die Entdeckerin

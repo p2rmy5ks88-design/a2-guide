@@ -1,0 +1,330 @@
+1725|Haritadaki her ülkede iş yapmış.
+1726|Kaptan
+1727|Limanı satın almadan önce yönetiyordu.
+1728|Sanatçı
+1729|Galerisi diktiği her kuleyi doldurur.
+1730|Pilot
+1731|Her ulaşım merkezine iner.
+1732|Yarışçı
+1733|Şehrin en hızlı piyonu.
+1734|Portföyü bu dünyanın dışında.
+1735|Android
+1736|Her kirayı kuruşu kuruşuna hesaplar.
+1737|Kodaman
+1738|Siluetin sahibi. Hepsinin.
+1739|Koç
+1740|Yetmiş iki yaşında, yenilgisiz ve geciken kiraya düdük çalıyor.
+1741|İkon
+1742|Yalnızca her kupayı kazananlar için.
+1743|Başlangıç karakteri
+1744|“{@0}” kazan: {#0}
+1745|Yeni karakter açıldı
+1746|🛡️ Kira Kalkanı! {@0} yalnızca {#0} öder
+1747|Kafa
+1748|Popüler
+1749|En avantajlı
+1750|Başlangıç paketi
+1751|Jeton paketleri
+1752|Satın almalar henüz kullanılamıyor. Satın alınan jetonların cihazlar arasında seninle gelmesi için güvenli oyuncu hesaplarını bağlıyoruz. Bu arada oynayarak jeton kazanabilirsin.
+1753|{#0} jeton daha gerekiyor.
+1754|{#0} Skyline jetonu
+1755|Özel oyun
+1756|Portföy yükleniyor…
+1757|Hedefler bu sürümde kullanılamıyor.
+1758|Daha fazla al
+1759|Daha fazla nasıl kazanılır
+1760|· Seviye {#0}
+1761|Yetersiz jeton
+1762|{@0} fiyatı {#0} Sende {#1} var
+1763|Jeton al
+1764|Nasıl kazanılır
+1765|? Sende {#0} var
+1766|Satın al
+1767|En az iki oyuncu seç.
+1768|Değiştirmek için bir piyona dokun. Geliştirmelerin ve kaplamaların {#0}. oyuncuya uygulanır
+1769|Oyun modu
+1770|Ev kuralları
+1771|Açıp kapatmak için dokun
+1772|Hız
+1773|{@0}’da {#0}. Elden ele: her insan turunda telefonu sıradakine ver.
+1774|Zor
+1775|Hızlı
+1776|{#0} sn
+1777|Gerekli:
+1778|Şu an:
+1779|Piyonun
+1780|Bununla oyna
+1781|{@0} seviyesine yükselt {#0}
+1782|Kaotik: en yüksek seviye ✨
+1783|{#0} aç
+1784|{#1} içinden {#0} açık
+1785|Geliştirmeler biraz ekstra şans verir: daha büyük maaş günü, tekrar atışlar ve oyun başına bir kez seni hücreden koruyan bir Şans Kartı. Ev sahibi eşit şartlar için piyon avantajlarını kapatabilir.
+1786|Kaplama piyonunu boyar. Sen görürsün, çevrimiçinde oyundaki herkes de görür.
+1787|Kullanmak için dokun
+1788|Henüz değil:
+1789|{#0} piyonunu {@0} seviyesine yükselt
+1790|{#0} artık {@0}!
+1791|{@0} içinden {#0} kazanıldı
+1792|Bronz için {#0}, Gümüş için {#1}, {@0} için {#2} kazan
+1793|{#0} · madalyalar {#1} ve {#2} öder
+1794|Ücretsiz çevirmen hazır!
+1795|Çarkı çevir
+1796|Seviye {#0}: {@0}
+1797|Oynanacak yeni ülkeler.
+1798|Bugünkü görevler
+1799|Her biri {#0} XP {#1} · üçü için bonus
+1800|Seviye {#0} · {#1} · her seviye jeton kazandırır
+1801|Kim başlar
+1802|Ayakta kalan son ev sahibi ol. Diğer herkes iflas eder ya da oyun bittiğinde en zengin sen olursun.
+1803|Mülk satın alma
+1804|Satın almak için sahipsiz bir sokağa, ulaşım merkezine veya kamu hizmetine gel. Pas geçersen müzayedeye çıkar ve herkes teklif verebilir.
+1805|İpoteksiz tam bir renk grubuna sahip olunca evleri eşit inşa et, dört evden sonra kule dik. Bankada {#0} ev ve {#1} kule var.
+1806|Sıran geldiğinde herhangi bir oyuncuyla sokak, nakit ve Serbest Geçiş takas et. Kabul edebilir, reddedebilir ya da karşı teklif gönderebilirsin.
+1807|Kart çekmek için bu karelere gel: para, hamleler, onarımlar ve arada bir Serbest Geçiş.
+1808|Ödeyemiyorsan bina sat ve ipotek et. Hâlâ yetmiyorsa oyun dışı kalırsın ve varlıkların borçlu olduğun kişiye geçer.
+1809|▶ Başlangıç eğitimi
+1810|İsteğe bağlı: tur başına {#0} saniye. Süre dolunca oyun o oyuncunun turunu bitirir.
+1811|Nairobi, Lagos, Mumbai, Brezilya, Londra, Paris, Tokyo ve New York’un ünlü sokaklarıyla tek bir klasik tahta ve kendine ait {#0} tahta ödülü.
+1812|Galibiyetler, seviye atlamalar, başarımlar, görevler, sezon seviyeleri ve lig yükselmeleriyle jeton kazan. Piyonlara, geliştirmelere, kaplamalara, zarlara, tahta çevrelerine ve erken açmalara harca.
+1813|Piyon geliştirmeleri
+1814|Her {#0} günde bir, {#1} ödül seviyesi ve haftalık meydan okumalarla yeni bir sezon başlar. Tüm XP sezona sayılır.
+1815|Bronzdan Efsane’ye yükselmek ve terfi ödülleri kazanmak için kupa topla. Küresel sıralama her sezonun en iyi oyuncularını gösterir.
+1816|Günlük görevler
+1817|Her gün üç yeni görev XP ve jeton verir, üçünü de bitirirsen bonus var. Art arda günlerde görev yapmak seri oluşturur.
+1818|Tahta şampiyonu ve çerçeveler
+1819|Tahtanın {#0} ödülünün hepsini kazanarak şampiyonu ol: jeton, XP, hareketli bir avatar çerçevesi ve Skyline {@0}. Sezon çerçeveleri premium yoldan gelir.
+1820|Koleksiyon ve kozmetikler
+1821|Karakterler, piyonlar, çerçeveler, tahta stilleri, zarlar ve kaplamalar görünüşünü değiştirir, kuralları asla. Kaplamalar piyonunu yeniden boyar, tahta stilleri tahtanın çevresindeki manzarayı, zar setleri de attığın zarları değiştirir.
+1822|Yeni oyuncular
+1823|İlk açılışında {#0} jetonluk hoş geldin hediyesi, bu eğitim ve ilk oyununda birkaç ipucu var. Eğitimi istediğin zaman bu sayfanın üstündeki düğmeden tekrar izle.
+1824|Her oyuncunun karakterini piyonuna binmiş olarak gösterir. Yavaş telefonlarda kapat.
+1825|Hareket yakalama jestleriyle gerçekçi karakterler. Her biri bir kez indirilir (yaklaşık {#0} MB). Veri tasarrufu için kapat.
+1826|Zarlar, jetonlar ve piyon hareketi.
+1827|Her tahtada {#0} Kenstylez parçasının rastgele karışımını çalan tek bir istasyon.
+1828|Engellendi: {@0}
+1829|Kimseyi engellemedin.
+1830|Herkesin engelini kaldır
+1831|web · sürüm {#0}
+1832|Destek:
+1833|Görünüm
+1834|Renk teması
+1835|{@0} koyu lacivert ve altın renginde. Gündüz, aydınlık yerler için beyaz ve altın renginde.
+1836|Oyun hızı
+1837|Promosyon kodu
+1838|Kullan
+1839|Kodlar etkinliklerde ve Skyline Estates ekibi tarafından dağıtılır.
+1840|Çevrimiçi güvenlik
+1841|Adlar filtrelenir. Bir oyuncuyu çevrimiçi lobiden ya da oyun sırasında bildirebilir veya engelleyebilirsin. {@0}
+1842|Hakkında
+1843|Skyline Estates {#0} · bir emlak ticareti oyunu.
+1844|Radyo müzikleri: Kenstylez.
+1845|⭐ App Store’da puan ver
+1846|Gizlilik politikası
+1847|İlerlemeyi sıfırla
+1848|Tüm ilerleme sıfırlansın mı?
+1849|Bu işlem bu cihazdaki XP’ni, seviyelerini, jetonlarını, eşyalarını, piyon geliştirmelerini, başarımlarını, açılmış şehir ve piyonlarını, sezon ilerlemeni, kupalarını, günlük serini ve kayıtlı oyununu siler. Geri alınamaz.
+1850|İlerlemeyi koru
+1851|Her şeyi sıfırla
+1852|Acıdı!
+1853|Cidden mi?
+1854|Cüzdanım!
+1855|Teşekkürler! 😎
+1856|Şıkır şıkır!
+1857|Öde bakalım!
+1858|Skyline Estates’e hoş geldin!
+1859|Bir kullanıcı adı seç. Profilinde, çevrimiçi oyunlarda ve sıralamada görünür. Karakterler’den istediğin zaman değiştirebilirsin.
+1860|Sonra
+1861|Kaydet
+1862|✅ Açıldı
+1863|Seninle yolculukta
+1864|Birlikte bin:
+1865|Senin
+1866|{#0} · {#1} · {#2} · {#3} · Seviye {#4} · {#5} {@0}
+1867|Karakterler piyonuna biner ve oyuna tepki verir: sıraları gelince el sallar, satın alınca, Başlangıç’tan geçince ya da kira toplayınca sevinir, ödeyince surat asar, kazanınca dans eder. Oyun kazanarak, seviye atlayarak ve kupa toplayarak daha fazlasını aç.
+1868|Kullanıcı adı kaydedildi
+1869|{#0} jeton ve {#1} XP
+1870|Bir kod gir.
+1871|Bu kod geçerli değil.
+1872|Kayıtlı profilin okunamadı. Tekrar dene.
+1873|Ödül kaydedilmedi. Cihaz depolamasını kontrol edip tekrar dene.
+1874|Promosyon kodu:
+1875|eklendi!
+1876|bakiyene eklendi.
+1877|Çevre
+1878|{#0}. seviyede ücretsiz
+1879|{@0} Liginde ücretsiz
+1880|Sezon yolu, seviye {#0}
+1881|{@0} ile ücretsiz
+1882|Piyonunun tahtadaki rengini ve parlaklığını değiştirir.
+1883|Zarlarının her atıştaki görünüşünü değiştirir.
+1884|Tahtanın çevresindeki araziyi, suyu ve kaideyi değiştirir.
+1885|Buna sahipsin ve kullanımda.
+1886|Buna sahipsin. Geçmek için Kullan’a dokun.
+1887|Gereken
+1888|Satın aldıktan sonra
+1889|Fiyat
+1890|Yalnızca kozmetik. Kiraları, zarları ya da kazananı asla değiştirmez.
+1891|{@0} artık senin ve kullanımda.
+1892|Skyline Başlangıç Paketi
+1893|{@0} piyon kaplaması
+1894|{#0} Jeton nasıl kazanılır
+1895|{#0} oyun kaldı
+1896|{#0} oyun kaldı
+1897|Sezon {@0} premium
+1898|Sezon {@0} premium kartı
+1899|Bu sezonun {#0} seviyesinin hepsinde, ulaştıkların dahil, premium ödülü açar.
+1900|Jeton paketi
+1901|Satın almalar App Store üzerinden yapılır ve Skyline hesabına kaydedilir.
+1902|Jeton paketleri iPhone ve Android için Skyline Estates uygulamasında satılır.
+1903|{#0} Galibiyetler, seviye atlamalar, görevler, sezon seviyeleri ve lig yükselmeleriyle de jeton kazanırsın.
+1904|{#0} Ocak Çekirdeği
+1905|Skyline Gala çerçevesi
+1906|Premium açıldı
+1907|{#0} gün
+1908|Al
+1909|{#0}. seviyeyi al: {@0}
+1910|Ödül alındı!
+1911|{#0} ödülü alındı!
+1912|Seç
+1913|Zar at / turu bitir
+1914|Masaüstü uygulaması
+1915|Kontrolcü: A seç · B geri · X zar at ya da turu bitir · Y mülkler · LB/RB sekmeler · sağ çubuk kamerayı çevirir · tetikler yakınlaştırır · Görünüm haritayı açar · Menü menüyü açar.
+1916|Tam ekranı aç/kapat
+1917|Oyundan çık
+1918|Yaz
+1919|Aa
+1920|Boşluk
+1921|A yaz · X sil · Y boşluk · Menü bitti · B iptal
+1922|{@0} Şampiyonu ol
+1923|{@0}’daki {#0} ödülün hepsini kazan
+1924|{#0} Şampiyonu
+1925|{@0} çerçevesi
+1926|{@0}’daki her ödülü kazandın. {#0} jeton ve {#1} XP.
+1927|{#0} jeton.
+1928|Tak
+1929|Çerçeve yok
+1930|Takılı
+1931|Avatar çerçevesi
+1932|Çerçevesini kazanmak için Şehir Şampiyonu ol (bir şehirdeki {#0} ödülün hepsi)
+1933|{#0} ödül kaldı
+1934|{#0} ödül kaldı
+1935|Tak
+1936|{#0} jeton · {#1} XP · madalyalara ek olarak
+1937|Sırada: {#1} Şampiyon şehirde {@0} çerçevesi ve {#0} jeton.
+1938|Herkes {#0}’in en yüksek kulesinin rastgele bir katının anahtarını çeker. En yüksek kat oyunu açar.
+1939|Artık bu oyunun ev sahibisin
+1940|Artık ev sahibi {@0}
+1941|{@0} ayrıldı. Onun yerine YZ oynuyor.
+1942|Diğer herkes oyundan ayrıldı, bu yüzden {@0} kazandı.
+1943|Arsa
+1944|Skyline Kulesi
+1945|Ulaşım merkezleri topladıkça daha çok kazandırır ama üzerlerine inşa edilemez.
+1946|Kamu hizmetleri ikisine birden sahip olunca daha çok kazandırır ama üzerlerine inşa edilemez.
+1947|Önce borcunu öde.
+1948|İnşa etmek için {@0}’daki {#0} sokağın hepsine sahip ol ({#1}/{#2}).
+1949|İnşa etmeden önce bu sokağın ipoteğini kaldır.
+1950|Önce {@0}’daki ipotekli sokakların ipoteğini kaldır.
+1951|Tamamen inşa edildi.
+1952|Eşit inşa et: önce {@0}’daki diğer sokakları geliştir.
+1953|Bankada kule kalmadı.
+1954|Bankada ev kalmadı.
+1955|{#0} daha nakit gerekiyor.
+1956|: portföy
+1957|Portföyün
+1958|Varlıklar
+1959|daha topla, bina satarak veya ipotek ederek (toplam {#0}’e kadar).
+1960|İnşa edilebilir
+1961|Tam grup
+1962|Sahibi
+1963|Henüz sahipsiz
+1964|Bu mülkün ipoteğini kaldırmaya yetecek oyun nakdi yok.
+1965|Ulaşım merkezi
+1966|Grup
+1967|yok (ipotekli)
+1968|{#0} zar atışında
+1969|Gelişim
+1970|Sonraki inşaat: {#0}
+1971|Kira {#0} olur
+1972|Buraya inşa edilemez
+1973|Şu anki nakit
+1974|İnşaat maliyeti
+1975|Sonraki nakit
+1976|Şu anki kira
+1977|Alış fiyatı
+1978|Kule dik
+1979|Ev inşa et
+1980|Bina sat {#0}
+1981|Önce bu bölgedeki binaları sat.
+1982|Tahtada göster
+1983|Tahta zaten {#0}B gösteriliyor
+1984|{#0}B görünüm kullanılamıyor
+1985|Bu cihaz {#0}B tahtayı başlatamadı (WebGL kapalı veya desteklenmiyor). Oyunun tamamını yine de {#1}B tahtada oynayabilirsin.
+1986|Tekrar dene
+1987|{#0}B görünümü kullan
+1988|İpucu: {@0} içinde Ayarlar › Sistem’den donanım hızlandırmanın açık olduğunu kontrol et.
+1989|{#0}B tahtaya geçiliyor…
+1990|{#0}B şehre geçiliyor…
+1991|{#0} saniye
+1992|← Geri
+1993|Diğer ev kuralları
+1994|İnşaata hazır
+1995|Etkin ev kuralları
+1996|En az iki oyuncu seç
+1997|Devam etmek için en az iki oyuncu seç.
+1998|Görünüm
+1999|Oyuncu rengin
+2000|Gökkuşağı aurası ve kıvılcımlar
+2001|Köz auralı koyu kızıl
+2002|Parlayan kaideli {@0}
+2003|Mor kaplama
+2004|Mavi kaplama
+2005|Maaş günü bonusu
+2006|Oyun başına tekrar atış
+2007|oyun başına {#0}
+2008|Kira Kalkanı
+2009|Kaos Dalgası
+2010|Üç kat ilk maaş günü
+2011|Oyunlardan jeton
+2012|Oyunlardan XP
+2013|sende {#0} var
+2014|Bu piyonla {#0} oyun kazan
+2015|Oyuncu seviyesi {#0}
+2016|şimdi seviye {#0}
+2017|şimdi {@0}
+2018|Sonraki seviyeler ekler: {#0}
+2019|{#0} eksik
+2020|{@0} seviyesine yükselt
+2021|Yükseltmek için jeton al
+2022|Yükseltmek için jeton kazan
+2023|Henüz hazır değil
+2024|Yükseltme için gereken
+2025|Yükseltmeden sonra jeton
+2026| sonra
+2027|Bu piyonda var olan her avantaj var.
+2028|Geliştirmeler biraz ekstra şans verir, kesin galibiyet asla. Ev sahibi eşit şartlar için piyon avantajlarını kapatabilir.
+2029|Sonraki jeton: {#0}
+2030|Eşleşen piyon yok.
+2031|✓ Kullanımda
+2032|Ödül
+2033|(yalnızca kozmetik)
+2034|Piyonu aç
+2035|Sonraki bakiye:
+2036|Henüz yok
+2037|ⓘ Avantajlar yalnızca ev sahibi Piyon avantajlarını açtığında geçerlidir.
+2038|Yükseltmeden sonra bakiye:
+2039|↑ {@0} seviyesine yükselt
+2040|Kaotik: en yüksek seviye. Bu piyonda her avantaj var.
+2041|Bu piyonu kullan
+2042|Karakter
+2043|Piyon
+2044|Tüm piyonlar
+2045|⟳ Döndür
+2046|◎ Görünümü sıfırla
+2047|Mevcut kombinasyon
+2048|Hareket önizlemesi
+2049|Piyonun {@0}
+2050|✓ Takılı
+2051|Senin · takmak için dokun
+2052|Sade avatar
+2053|Çerçevesini ve Skyline {@0} ödülünü kazanmak için Şehir Şampiyonu ol (bir şehirdeki {#0} ödülün hepsi).
+2054|Kozmetik piyon kaplaması

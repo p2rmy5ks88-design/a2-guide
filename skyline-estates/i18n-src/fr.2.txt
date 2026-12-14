@@ -1,0 +1,260 @@
+520|Aperçu de {@0}
+521|Aperçu.
+522|Pion précédent
+523|Menu du profil
+524|Progression
+525|La progression compte sur une seule partie.
+526|Progression, nouveautés
+527|Propriétés
+528|Magnat de l’immobilier
+529|Publier les anciens scores de saison de l’appareil (non vérifiés)
+530|Partie locale éligible : {#0} {#1} par victoire ; jusqu’à trois par jour. Au moins {#2} tours, {#3} minutes et {#4} actions enregistrées. Les résultats en ligne ne sont pas vérifiés pour cette récompense.
+531|Rapide
+532|Doigts agiles
+533|LANCER
+534|Radio coupée
+535|Rangs
+536|Rare
+537|Rareté
+538|Rareté et maîtrise
+539|Atteins Chaotique pour fusionner ce pion avec un autre pion Chaotique Route et Rail.
+540|Atteins une série quotidienne de {#0} jours
+541|Atteins une série quotidienne de {#0} jours.
+542|Atteins le niveau {#0}
+543|Atteins la ligue {@0}
+544|Atteins la ligue {@0}.
+545|Atteins le palier {#0} dans une saison.
+546|Atteins une fortune de {#0} dans une partie.
+547|Réactions
+548|Prêt à jouer hors ligne
+549|Cavaliers réalistes
+550|Opérations récentes
+551|Échec de l’actualisation · réessaie
+552|Normal
+553|Itinéraire fiable
+554|Supprimer ma ligne de saison de l’ancien système
+555|Loyer des rues du Brésil {#0} · tours {#1}–{#2}
+556|Ici s’affichent les loyers que tu encaisses à partir de maintenant, et la part venant du bonus de ton patrimoine.
+557|Revoir la visite
+558|Revois la visite de {#0} écrans avec le bouton ci-dessous.
+559|Revoir les astuces
+560|XP requise
+561|Fonds de réserve
+562|Réinitialisation dim. {#0} déc. {#1}:{#2} UTC
+563|Réinitialisation dans {#0} h {#1} min · {#2}:{#3} UTC
+564|Vérifier
+565|Récompense en Argent
+566|Récompense :
+567|Récompenses
+568|Ces récompenses sont proposées et pas encore attribuées. Une fois actives, seuls les résultats classés vérifiés compteront (jamais l’entraînement ni les scores de l’appareil), et chaque joueur les réclamera une fois la saison terminée le {#0}/{#1}/{#2}
+569|Suis le courant : les tempêtes te poussent en avant.
+570|Prends le tram pour rejoindre la rue de ton choix.
+571|Monter avec {@0}
+572|Cavaliers sur les pions
+573|Rio et São Paulo
+574|Étoile montante
+575|Guide du fleuve
+576|Route et Rail
+577|Lancer les dés
+578|Obtiens l’étoile sur le dé turbo.
+579|Fais trois doubles d’affilée.
+580|Lance deux dés et avance de la valeur d’un dé ou du total. Le salaire est versé à chaque tour complet depuis ton propre départ.
+581|Lance deux dés et avance. Passer par {@0} te verse ton salaire. Achète une rue libre ou mets-la aux enchères.
+582|Lance deux dés, puis avance de la valeur d’un dé ou du total. Les cases que tu peux atteindre s’allument.
+583|Jardin sur le toit
+584|Code du salon
+585|Tours limités : le plus riche après {#0} tours gagne.
+586|Tour {#0}
+587|Tour {#0} · à {@0} de jouer
+588|Tour {#0} · 🏠 {#1} · 🏙️ {#2} · 🏷️ {#3}
+589|Tour {#0}/{#1} · 🏠 {#2} · 🏙️ {#3} · 🏷️ {#4}
+590|Dividende royal
+591|Règles
+592|Dirige la salle du conseil et le plateau.
+593|SC
+594|SAISON {#0}
+595|SKYLINE ESTATES
+596|SKYLINE FM {#0}
+597|Passage sûr
+598|Le même Skyline Cash, une nouvelle façon de construire. Joue gratuitement ou mise des pièces : les pièces non dépensées reviennent, une victoire ajoute un bonus.
+599|Enregistrer le nom
+600|Enregistrer {#0}
+601|Étapes SC enregistrées : première tour {#0} · trois tours {#1} · tous les Prix de ville {#2}. Uniquement les nouveaux succès locaux éligibles ; une fois chacun.
+602|Skyline Cash gagné et enregistré · distinct de l’argent de la partie
+603|Saison
+604|Objectifs de saison et de ville
+605|Objectifs de saison et de ville · {#0} prêts · Voir les objectifs
+606|Saison / hebdo
+607|Grimpeur de saison
+608|Promoteur de saison
+609|Progression Promoteur de saison
+610|Investisseur de saison
+611|Progression Investisseur de saison
+612|XP de saison jusqu’au palier suivant
+613|Objectifs de saison et de ville
+614|Récompenses de saison
+615|Parcours de saison
+616|Parcours de saison, palier {#0} (gratuit)
+617|Saison {#0} premium
+618|Classement de la saison {#0}
+619|Saison {#0} · Récompenses de classement Lumières du port
+620|Seconde chance
+621|Voir en mouvement
+622|Les parties gérées par le serveur utilisent {#0}, {#1} tours, deux joueurs humains, des pions de niveau un et ni avantages, ni événements, ni aide, ni mini-jeux. Seules les parties terminées d’au moins cinq tours et deux minutes comptent. Jusqu’à trois résultats comptent par joueur et par jour UTC. Les scores locaux ou amicaux n’entrent jamais dans ce classement. Ni transferts de portefeuille, ni pièces, ni avantages achetés.
+623|Collectionneur de groupes
+624|Mets chaque ami en Humain, puis touche Lancer la partie
+625|Prépare ta partie
+626|Choisis ton pseudo.
+627|Réglages
+628|Catégories de réglages
+629|Réglages → Accessibilité : taille du texte (Normale, Grande, Très grande), rues pour daltoniens (couleurs adaptées avec une forme sur chaque bande) et réduction des animations.
+630|Série de sept jours
+631|Partager mon patrimoine
+632|Partager ↗
+633|Boutique
+634|À court d’argent
+635|De courtes astuces s’affichent la première fois que quelque chose arrive dans tes premières parties. Passe-les quand tu veux ou revois-les ici.
+636|Bâtisseur de raccourcis
+637|Afficher la carte du plateau
+638|Affiche les images des pions sur le plateau. Désactive pour des modèles {#0}D avec cavaliers. S’applique à la prochaine partie.
+639|Connecte-toi ou va sur internet pour jouer en ligne.
+640|Argent
+641|Trophée couronne d’argent
+642|Badge écusson d’argent
+643|Six rues sont distribuées au départ, trois chacun, réparties pour que les deux camps aient à peu près la même valeur. Les deux joueurs commencent avec le même argent.
+644|Six rues distribuées
+645|Passer les astuces
+646|Skyline After Hours
+647|Skyline Apex
+648|Skyline Aurora
+649|Baron de la Skyline · {#0} pièces
+650|Skyline Career
+651|Skyline Cash
+652|Le Skyline Cash sert aux transactions immobilières pendant les parties. Les récompenses en SC gagnées sont enregistrées à part. Dépense-les en améliorations permanentes de rareté des bâtiments dans Portefeuille, ou en bonus facultatifs d’entraînement solo.
+653|Portefeuille Skyline Cash : {#0}. Voir les gains, l’historique et les usages.
+654|Skyline Coach
+655|Pièces Skyline
+656|Pièces Skyline · boutique, cosmétiques et déblocages premium
+657|Skyline Duel
+658|Skyline Ember Isle
+659|Skyline Estates
+660|Cadre Skyline Gala + {@0} {#0} pièces
+661|Cadre Skyline Gala + {@0} {#0} pièces. Verrouillé
+662|Siège Skyline
+663|Icône de la Skyline
+664|Skyline International
+665|Légende de la Skyline
+666|Légende de la Skyline · {#0} pièces
+667|Créateur de la Skyline
+668|Skyline Monsoon
+669|Skyline Orbit
+670|Skyline Origins
+671|Skyline Platine
+672|Skyline Tramline
+673|Skyline {@0}
+674|Faufilé
+675|Confidentialité sociale
+676|Vendu !
+677|L’entraînement solo est facultatif : jusqu’à {#0} et {#1} de l’argent de départ. Les parties assistées ne font pas progresser le profil normalement.
+678|Solo contre l’IA
+679|Trier
+680|Trier les pions
+681|Négociant express
+682|Dépense les SC enregistrés en améliorations permanentes des bâtiments dans Portefeuille. L’argent de la partie est à part ; les bonus d’entraînement ne font pas progresser.
+683|Tourner
+684|À l’honneur
+685|À l’honneur : Socle jardin, {#0} parties sur {#1}, récompense Socle jardin
+686|À l’honneur : Jardin sur le toit, {#0} parties sur {#1}, récompense Jardin sur le toit
+687|Standard
+688|Partie standard
+689|Étoiles
+690|Commence ta collection
+691|Débutant
+692|Argent de départ
+693|Marmite fidèle
+694|Stickers
+695|Pierre
+696|Histoire · {#0} / {#1} villes
+697|Événements stratégiques en ville
+698|Série
+699|Décor · Épique
+700|Décor · Légendaire
+701|Décor · Rare
+702|Décors
+703|Rachat
+704|Rachats
+705|Touche Skyline Duel, puis Trouver un match en ligne. Tu affrontes un joueur de ton niveau ; la recherche s’élargit plus tu attends. Entraînement contre l’IA reprend les mêmes règles hors ligne.
+706|Touche un quartier pour voir ses rues. Épique ou mieux dans chaque rue =
+707|Touche une case du plateau pour voir son titre de propriété.
+708|Touche pour lancer, ou maintiens pour secouer
+709|Touche pour changer : Indices → Auto (joue chaque tour) → Désactivé
+710|Touche 💬 (en haut à droite) pour envoyer un sticker : un court message prédéfini qui apparaît au-dessus de ton pion. Pas besoin d’écrire, et tu peux couper les stickers des autres.
+711|Locataire
+712|L’Astronaute
+713|La Bâtisseuse · Garde une réserve d’argent, complète des quartiers et y construit. Échange rarement.
+714|La Bâtisseuse, IA · Bâtisseuse
+715|Le Promoteur
+716|La Directrice
+717|Le Flambeur · Dépense sans compter pour grandir vite et achète presque toutes les rues où il tombe.
+718|Le Flambeur, IA · Investisseur
+719|L’épreuve de Londres
+720|La Productrice
+721|Le Requin · Bloque les quartiers adverses, rassemble pôles de transport et services publics, et cherche des échanges.
+722|Le Requin, IA · Négociant
+723|Le plateau
+724|La donne
+725|La finale : remplis le coffre et prends la couronne.
+726|L’objectif
+727|L’hôte choisit le plateau, {@0} ou City Ventures (chaque couleur répartie sur plusieurs côtés, avec des rues électrifiées), et la règle de construction : groupes de couleur ou construction libre (construis sur n’importe quelle rue dès que tu possèdes {#0} rues quelconques).
+728|Le voyage
+729|La visite
+730|Le plateau {#0}D consomme beaucoup moins de batterie et fonctionne sur tous les appareils. Le changer relance l’écran de jeu ; ta progression est conservée.
+731|Le décor de plateau {@0}.
+732|Thème
+733|Réfléchir
+734|Cette semaine
+735|Palier
+736|Palier {#0}
+737|Astuces
+738|Objectifs du jour
+739|Forge de pions
+740|Progression des pions
+741|Collection de pions
+742|Étapes d’évolution des pions
+743|Avantages du pion
+744|Avantages du pion en ligne
+745|Victoires avec le pion
+746|Atelier des pions →
+747|Pions
+748|Les pions font des gestes et les avatars apparaissent et réagissent sur le plateau : achat, loyer, jour de paie, doubles, cellule et victoire. Aussi dans la barre du plateau.
+749|Les pions en Duel
+750|Lumières de Tokyo
+751|Trop rapide
+752|Au sommet de la Skyline
+753|XP de saison totale : {#0}
+754|Bâtisseur de tours
+755|Échanger
+756|Échange, hypothèque une rue pour la moitié de son prix, ou vends des bâtiments pour en récupérer la moitié. Si tu ne peux toujours pas payer, tu es éliminé.
+757|Les échanges sont désactivés. Les rues viennent du plateau, des enchères et de tes propres constructions.
+758|Pôle d’échange
+759|Magnat des transports
+760|Parcours le monde ville après ville. Atteins l’objectif d’une ville pour débloquer la suivante. {#0} / {#1} ★
+761|Trophées et classement
+762|Points de trophée
+763|Bien réglé
+764|Allumer ou couper la radio
+765|Minuteur de tour
+766|Tourne ton téléphone pour une meilleure vue.
+767|Deux rues ou plus dans un quartier : loyer {#0}. Tout le quartier : construis Bas, Moyen et Haut, et choisis un Monument, la seule rue qui peut devenir un Gratte-ciel.
+768|Magnat
+769|Débloquer Premium
+770|Débloque tous les personnages sauf la Légende.
+771|Débloque le pion {@0}.
+772|Débloque {#0} personnages.
+773|Débloqué
+774|Pièces non dépensées + bonus si tu gagnes
+775|Améliore une rue dans Portefeuille pour augmenter son loyer à chaque partie : jusqu’à {#0} en Mythique, plus jusqu’à {#1} grâce à la maîtrise.
+776|Améliore un pion en Chaotique.
+777|Améliore un pion en Épique.
+778|Améliore un pion en Légendaire.
+779|Améliore un pion en Mythique.

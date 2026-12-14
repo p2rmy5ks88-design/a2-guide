@@ -1,0 +1,330 @@
+2385|Testa Apples inloggningsruta på den här iPhonen. Testet skapar inget Firebase-spelarkonto och flyttar inte dina mynt.
+2386|Apple returnerade en inloggningsuppgift. Onlinespelarkonton är fortfarande pausade.
+2387|Ansluter till ditt konto…
+2388|Ditt spelarkonto
+2389|Logga in på Skyline Estates
+2390|Inloggad
+2391|Kopplade metoder:
+2392|Annat
+2393|Verifiera din e-post innan du använder en betald plånbok.
+2394|Skicka verifieringsmejl
+2395|Verifieringsmejl skickat.
+2396|Jag har verifierat min e-post
+2397|Kontostatus uppdaterad.
+2398|Koppla
+2399|Inloggningsmetoden är kopplad till samma spelarkonto.
+2400|Koppla e-post
+2401|Logga ut
+2402|Utloggad. Enhetens framsteg är oförändrade.
+2403|Ta bort konto
+2404|Fortsätt med
+2405|Inloggad. Enhetens framsteg är oförändrade.
+2406|E-postadress
+2407|Lösenord
+2408|Ta bort ditt onlinekonto och tillhörande molnframsteg. Enhetens framsteg stannar här. Det går inte att ångra.
+2409|Mynt på kontot, även sådana som köpts för riktiga pengar, och samlingsföremål som sparats på kontot raderas också. Åtkomsten via Apple-inloggning återkallas. Uppgifter som behövs för att förhindra återbetalningsbedrägeri sparas utan ditt namn eller konto-ID.
+2410|Jag förstår att borttagning av kontot är permanent.
+2411|Skapa e-postkonto
+2412|Ta bort konto permanent
+2413|Logga in med e-post
+2414|Kontot är skapat. Skicka ett verifieringsmejl för att skydda det.
+2415|Kontot uppdaterat. Enhetens framsteg är oförändrade.
+2416|Jag har redan ett konto
+2417|Skapa ett e-postkonto
+2418|Glömt lösenordet?
+2419|Om ett konto använder den e-postadressen har instruktioner för återställning skickats.
+2420|Tillbaka till kontot
+2421|Molnsparning blir tillgänglig när du har loggat in och valt hur dina framsteg ska kopplas. En säkerhetskopia på enheten behålls.
+2422|Framstegen stannar på den här enheten tills molnsynkningen är klar. Inloggning ersätter aldrig ditt lokala sparade spel.
+2423|🌙 Nattmarknad! {@0} {#0} från staden
+2424|🌙 {@0} öppnade en nattmarknad!
+2425|Byggare
+2426|Har en kontantbuffert, gör klart områden och bygger på dem. Byter sällan.
+2427|Handlare
+2428|Spenderar djärvt för att växa snabbt och köper de flesta gator den landar på.
+2429|Blockerar {@0} i {#0}
+2430|Stadig inkomst
+2431|Bygger mot {#0}
+2432|Ett fotfäste i {#0}
+2433|Har en kontantbuffert
+2434|Inte värt det till det här priset
+2435|Podium
+2436|Du landade här, så du vinner vid lika.
+2437|🏗️ Stadsbyggnad · {@0}
+2438|{@0}, slutet bud på
+2439|i Grand Apex.
+2440|Utropspris
+2441|ditt bud {#0}
+2442|Buden är hemliga. En etapp per spelare. {#0}
+2443|Ditt bud:
+2444|🔒 Försegla bud
+2445|Passa
+2446|🏗️ Stadsbyggnad: Grand Apex är klart
+2447|🏗️ Stadsbyggnad: ingen kan bjuda på {@0} än (gator på två sidor krävs)
+2448|🏗️ Sluten auktion för {@0}
+2449|Inga bud på {@0}
+2450|🏗️ {@0} bygger {@1}!
+2451|🌗 Apex-skugga! {#0} till {@0}
+2452|Apex-utbetalning i slutet:
+2453|👑 Grand Apex är klart!
+2454|Polarnatt
+2455|×{#0} hyra
+2456|🧊 Frusen sida ×{#0} hyra
+2457|🌌 Norrskenet flyttar till {@0} — hyra ×{#0} där
+2458|🧊 Frusen gata: halv hyra
+2459|{@0} betalade hyra på en upplyst gata
+2460|🌌 Norrskensönskan
+2461|Dina {#0} skärvor lyser upp himlen. Välj din önskan:
+2462|🏠 Gratis hus på {@0}
+2463|🌌 Norrskensönskan! Gratis hus på {@0}
+2464|🌌 Norrskensönskan! {#0}
+2465|❄️ Norrskensskärva till {@0}! {#0}/{#1}
+2466|landade på en upplyst gata
+2467|köpte en upplyst gata
+2468|Namnet sparat
+2469|■ Stoppa assistans
+2470|Stoppa assistans
+2471|Tips av
+2472|Auto ⟳
+2473|Automatisk assistans:
+2474|spelar varje tur
+2475|Hajen
+2476|Blockerade mig. Självklart.
+2477|Betala. Det är affärer.
+2478|Kaching. Tack.
+2479|Det kommer du att ångra.
+2480|Skriv upp det på mig.
+2481|Mina advokater kommer att höra om det här.
+2482|Tillbaka om en minut.
+2483|Ett nöje att göra affärer.
+2484|Priserna har just gått upp.
+2485|Igen. Självklart.
+2486|Het svit.
+2487|Det här är en fälla!
+2488|Förutsägbart.
+2489|Staden är min.
+2490|Inte illa … för en amatör.
+2491|Byggaren
+2492|En sund avkastning.
+2493|Inom budget.
+2494|En mindre utgift.
+2495|Bokförd som förlust.
+2496|Högst oegentligt!
+2497|Jag kräver en revision.
+2498|Stadig tillväxt.
+2499|Grunden läggs.
+2500|En våning till!
+2501|Ränta på ränta!
+2502|Ett skrivfel!
+2503|Byggt för att hålla.
+2504|Ett välskött spel.
+2505|Storspelaren
+2506|Vinst, vinst!
+2507|Lätt fånget, lätt förgånget!
+2508|Värt risken!
+2509|Otur!
+2510|Låt det rulla!
+2511|Större insatser!
+2512|DUBBELSLAG! Låt det rulla!
+2513|Slå igen!
+2514|Utmanade turen …
+2515|Jackpot!
+2516|Nästa gång vinner banken.
+2517|Gester: av
+2518|Varning: ett tredje dubbelslag i rad betyder fortkörning och raka vägen till arresten!
+2519|Tre dubbelslag i rad
+2520|Största hyran
+2521|{@0} betalade {#0} till {@1} på {#1}
+2522|Knockout
+2523|{@0} gick i konkurs i runda {#0}
+2524|Comebacken
+2525|{@0} klättrade från sista plats till vinst.
+2526|Fortkörning!
+2527|{@0} slog tre dubbelslag och åkte direkt till arresten.
+2528|Första tornet
+2529|{@0} reste det första tornet på {#0}
+2530|Ögonblick
+2531|Matchens höjdpunkter
+2532|Visa resultat
+2533|Matchens höjdpunkter · {#0}/{#1}
+2534|Matchens höjdpunkter …
+2535|Nederkant
+2536|Vänster
+2537|Överkant
+2538|Höger
+2539|Ställer in …
+2540|Skyline FM spelar
+2541|Slå på radion Skyline FM
+2542|Nu kör vi!
+2543|Nu bygger vi!
+2544|Min!
+2545|Såld till mig!
+2546|Bra köp!
+2547|In i portföljen!
+2548|Lönedag!
+2549|Tack!
+2550|Pengar!
+2551|Byggt!
+2552|Bra affär!
+2553|Ser bra ut!
+2554|Inte igen …
+2555|Småpengar.
+2556|Åkt fast!
+2557|Inte arresten!
+2558|Jag är oskyldig!
+2559|Mästare!
+2560|Jag vinner!
+2561|Skyline-magnat!
+2562|Bra spelat!
+2563|Bra spel!
+2564|Heta tärningar!
+2565|Igen!
+2566|Tre dubbelslag?!
+2567|Stoppad!
+2568|Ägande och utbyggnad
+2569|Kvadratisk bana med {#0} rutor
+2570|Tärningar runt banan
+2571|Högsta mästerskapspoäng vid rundgränsen, eller sista solventa spelare.
+2572|Sex kraftfulla hörn
+2573|{@0}-bräde med {#0} rutor där varje färg är spridd över olika sidor
+2574|Slå två tärningar och flytta medurs
+2575|Äg en hel färg för att bygga, som på det klassiska brädet.
+2576|{@0}-bräde med {#0} rutor och ett marknadspar i blandade färger på varje sida
+2577|Spårvagnsresor
+2578|{@0}-bräde med {#0} rutor, en spårvagnsslinga och fyra hållplatser
+2579|Bygg Grand Apex
+2580|Följ norrskenet
+2581|{@0}-bräde med {#0} rutor i Polarnatt-utseende med Norrskensprisman på en frusen sjö
+2582|Följ strömmen
+2583|{@0}-bräde med {#0} rutor i Monsunjade-utseende med Lotusvirveln
+2584|Trotsa utbrotten
+2585|{@0}-bräde med {#0} rutor i {@1} Glöd-utseende med Glödtoppen i mitten
+2586|Använd månens dragningskraft
+2587|{@0}-bräde med {#0} rutor i Rymden-utseende med en ringplanet i mitten
+2588|Ta {@0}-valvet
+2589|{@0}-bräde med {#0} rutor i Kungligt {@1}-utseende med {@2}-valvet i mitten
+2590|Gör klart guiden för {@0}
+2591|Klara {#0} utmaning i {@0}
+2592|Klara {#0} utmaningar i {@0}
+2593|Crossroads Capital
+2594|vinst ×
+2595|Din vinst
+2596|Din match
+2597|{#0} utbetalt
+2598|{@0} betalar {#0} gånger de vanliga belöningarna för det här resultatet.
+2599|Toppen
+2600|skylineCareerInbox:
+2601|det var ingen Karriärmatch
+2602|den simulerades eller spolades fram
+2603|onlinematcher räknas inte
+2604|den startades med sparad Skyline Cash
+2605|den spelades inte klart
+2606|den spelades inte klart på den här enheten
+2607|ingen spelarprofil ägde den
+2608|den slutade före runda {#0}
+2609|den var redan registrerad
+2610|den kunde inte sparas
+2611|Räknas inte i Karriären
+2612|Matchen räknades inte eftersom
+2613|Vinster räknas bara mot datorspelare på Normal eller Svår.
+2614|upplåst!
+2615|Karriärvinst räknad
+2616|Karriärmatch räknad
+2617|För att låsa upp {@0}:
+2618|Alla Karriärbräden är upplåsta.
+2619|Alla Karriärbräden är upplåsta.'
+2620|Öppna guiden
+2621|{#0} rundor · endast mästerskaps-XP
+2622|{#0} rundor · cirka {#1} min
+2623|Förlängd
+2624|Obegränsad
+2625|Spela tills en spelare är kvar
+2626|Kort träning · endast mästerskaps-XP
+2627|Vinstbelöningar:
+2628|En godkänd Karriärvinst i Standard eller Förlängd ger
+2629|i Skyline Coins och Skyline Cash (SC). Gå tillbaka till Skyline Estates efter matchen för att hämta. Snabba matcher ger bara Karriärens mästerskaps-XP.
+2630|Mål:
+2631|bli den rikaste spelaren efter {#0} rundor (Snabb: {#1}), eller den sista kvar.
+2632|Varje runda ligger ett stormmoln över en sida av brädet. Landar du på den sidan (utom hörnen) sveper strömmen dig
+2633|{#0} rutor framåt
+2634|innan du landar.
+2635|Sidan som stormen just lämnat är
+2636|: dess gator tar
+2637|{#0} hyra
+2638|Märket högst upp visar stormsidan, den bördiga sidan och vart stormen drar härnäst.
+2639|slå, flytta, köp, ta hyra, bygg och byt som på det klassiska brädet.
+2640|Skyline Monsoon ger
+2641|{#0}× de vanliga matchmynten och SC
+2642|Var
+2643|får Glödtoppen utbrott över en sida av brädet (märket visar vilken i förväg).
+2644|Lavan slår av
+2645|från varje bebyggd gata där (ett hotell sjunker till {#0} hus), om inte ägaren har sidans
+2646|: stationen är din lavasköld.
+2647|Varje utbrott lämnar
+2648|{#0} glödstenar
+2649|på den sidan. Landa på en för att få
+2650|Skyline Ember Isle ger
+2651|En stor måne svävar över
+2652|{#0} rutor
+2653|av brädet och flyttar sig varje runda.
+2654|Landar du under den drar gravitationen dig
+2655|en ruta framåt eller bakåt
+2656|: du väljer (datorspelare tar den bättre rutan).
+2657|Var tredje runda är det
+2658|: gator under den ger
+2659|Skyline Orbit ger
+2660|All skatt och alla avgifter till banken går till
+2661|{@0}-valvet
+2662|, som öppnar vid {#0}.
+2663|I början av din tur, om du äger
+2664|hela färger på två olika sidor
+2665|och valvet innehåller minst {#0},
+2666|tar du allt
+2667|Varje runda ett
+2668|Kungligt dekret
+2669|Norrsken
+2670|Monsun
+2671|(en sida {#0}) eller
+2672|(gator i en färg där ägaren har {#0} eller fler, {#1}).
+2673|Skyline {@0} ger
+2674|Norrskensprisman:
+2675|en kristall svävar över den frusna sjön i mitten. Varje runda vrider den sig och lyser upp
+2676|en färggrupp
+2677|, och en norrskensblixt slår ner när hyra betalas där. Märket högst upp visar den upplysta färgen och nästa, så du kan planera.
+2678|🧊 Frost:
+2679|sidan mitt emot norrskenet fryser. Hyran på dess gator är
+2680|den rundan, så det är en billig sida att passera.
+2681|du får en skärva när du landar på din upplysta gata, när du köper en upplyst gata och när en rival betalar hyra till dig på din upplysta gata. Med
+2682|{#0} skärvor
+2683|gör du en
+2684|Norrskensönskan
+2685|: ett gratis hus på en färg du äger helt, eller
+2686|Skyline Aurora ger
+2687|Twisten:
+2688|en spårvagn kör runt den inre slingan med en hållplats på varje sida (de fyra transportrutorna). Landar du vid en hållplats kan du betala
+2689|{#0} i biljett
+2690|för att åka till nästa hållplats. Innan du väljer ser du gatan där du kliver av, om den är till salu och vilken hyra som gäller där.
+2691|en resa per tur och ingen lönedag för resan, inte ens förbi Start. Allt annat är det klassiska brädet: köp, hyra, bygg och byt.
+2692|Tramline ger
+2693|bli den rikaste spelaren efter {#0} rundor (Snabb: {#1}), eller den sista kvar. Apex-utbetalningar räknas.
+2694|Grand Apex:
+2695|spelarna bygger mittpunkten på marinaön i tre etapper: Podium → Torn → {@0}.
+2696|Stadsbyggnad:
+2697|de två skatterutorna är Stadsbyggnad (ingen skatt). Att landa där öppnar en
+2698|i slutet får en etappinnehavare som fortfarande är solvent tillbaka sitt bud plus bonus: Podium {#0}, Torn {#1}, {@0} {#2}. Bind kontanter i tornet eller spara dem till gator och hyra.
+2699|Taklagsfest:
+2700|när {@0} sätts på plats skjuts fyrverkerier upp och varje etappinnehavare får {#0}.
+2701|Apex-skugga:
+2702|när {@0} är byggt faller dess skugga över en sida av brädet och flyttar sig varje runda. En rival som betalar hyra på en gata i skuggan betalar också {@1}-innehavaren extra {#0} av den hyran.
+2703|Skyline Apex ger
+2704|varje sida av brädet har ett märkt par grannar i två olika färger. Äg båda så öppnas en
+2705|🌙 Nattmarknad
+2706|bakom dem: markiser fälls ut och ljusslingor tänds.
+2707|Nattmarknadsbonus:
+2708|första gången varje runda som en rival betalar hyra vid en av dina marknader betalar staden dig en bonus på
+2709|{#0} av den hyran
+2710|det här är det klassiska brädet, men de tre gatorna i varje färg är spridda över olika sidor av brädet, alltid med andra gator emellan. Du måste resa runt hela brädet för att fullborda en färg.
+2711|⚡ Kedja:
+2712|äg två gator i en färg så laddas båda: blixtar sprakar över dem och de tar
+2713|, och en rival som landar där får en stöt. Äg hela färgen så fungerar det som på det klassiska brädet: dubbel hyra, du kan bygga och blixten slår hårdare.
+2714|slå, flytta, köp eller auktionera, betala hyra, bygg och byt som på det klassiska brädet.

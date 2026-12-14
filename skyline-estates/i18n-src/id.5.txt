@@ -1,0 +1,330 @@
+1065|Kota Tua
+1066|Sisi Pasar
+1067|Pusat Kota
+1068|Tepi Sungai
+1069|Kawasan Atas
+1070|Tepi Laut Utama
+1071|Tempat Istirahat
+1072|{@0}! Naik ke pusat transportasi terdekat. Jika ada pemiliknya, bayar dia dua kali lipat.
+1073|Jalan pintas lewat pasar. Maju {#0} petak.
+1074|Salah belok! Mundur {#0} petak.
+1075|Kembali ke Mulai. Ambil hari gajianmu.
+1076|Bebas Lewat: keluar dari sel gratis. Simpan kartu ini.
+1077|Listrik padam! Pergi ke utilitas terdekat. Jika ada pemiliknya, bayar dia {#0}× angka dadumu.
+1078|Urusan berkas kacau di {@0}. Langsung masuk sel.
+1079|Kamera: seluruh papan
+1080|Kamera mengikuti token
+1081|Kamera menampilkan seluruh papan
+1082|(dobel)
+1083|Sewa
+1084|Grup warna lengkap
+1085|Dengan {#0} rumah
+1086|Dengan {#0} rumah
+1087|Dengan menara
+1088|Biaya rumah / menara
+1089|Punya {#0} pusat
+1090|Punya {#0} pusat
+1091|Punya {#0} utilitas
+1092|{#0}× dadu
+1093|Punya keduanya
+1094|Nilai gadai
+1095|· digadaikan
+1096|Milik {@0}{#0}
+1097|Milik {@0}{#0}s
+1098|Harga {#0}
+1099|Ambil hari gajianmu setiap melewati Mulai.
+1100|Bayar jumlah yang tertera ke bank.
+1101|Ambil kartu {@0} dan lakukan isinya.
+1102|Ambil kartu {@0}. Urusan berkas bisa kabar baik atau buruk.
+1103|Sel kota. Kalau cuma lewat, tidak terjadi apa-apa.
+1104|Tempat istirahat. Tidak terjadi apa-apa di sini, kecuali aturan jackpot aktif.
+1105|Pemeriksaan polisi! Langsung masuk sel. Kamu tidak mendapat hari gajian.
+1106|Belum dimiliki. Mendarat di sini untuk membelinya.
+1107|Sewa saat ini:
+1108|(dengan lemparan {#0})
+1109|Jumlah:
+1110|{@0} mendarat di Mulai, {#0}
+1111|{@0} masuk sel!
+1112|Tidak ada bangunan, tidak ada yang perlu diperbaiki
+1113|{@0} bangkrut!
+1114|{@0} di dalam sel. Tidak ada sewa hari ini.
+1115|{@0} sedang digadaikan. Tidak ada sewa.
+1116|{@0} membaca kartu…
+1117|Kamu punya {#0} dari {#1} jalur transportasi. Setiap jalur tambahan menaikkan tarif semuanya.
+1118|Bangun bebas: kamu punya {#0} jalan atau lebih, jadi kamu bisa membangun di jalan mana pun milikmu. Grup lengkap tetap menggandakan sewa.
+1119|Bangun bebas: miliki {#0} jalan apa saja (warna apa pun) untuk mulai membangun ({@0}/{#1}).
+1120|Bangun bebas aktif: kamu bisa membangun di sini begitu jalan ini milikmu. Grup lengkap tetap menggandakan sewa.
+1121|{@0} memiliki sisa {@1}. Membeli ini menghalangi grup lengkapnya.
+1122|Ini melengkapi grup {@0} milikmu: sewa jadi dua kali lipat dan kamu bisa mulai membangun.
+1123|{@0} terbagi antara beberapa pemain, jadi belum ada yang bisa membangun di sana.
+1124|Kamu punya {#0} dari {#1} di {@0}. Grup lengkap memungkinkanmu membangun.
+1125|Miliki semua {#0} jalan di {@0} untuk menggandakan sewa dan membangun.
+1126|{@0} melewatkan. Lelang!
+1127|{@0} melewatkan
+1128|Kenapa ini penting:
+1129|Beli sekarang, atau kirim ke lelang tempat semua orang bisa menawar.
+1130|Uangmu tidak cukup. Kumpulkan dana dari propertimu, atau lelang saja.
+1131|Dijual
+1132|Kamu punya
+1133|Jangan beli
+1134|Lelang
+1135|Kumpulkan dana
+1136|Beli seharga {#0}
+1137|Penawaran dibuka dari
+1138|{@0} tidak bisa menawar lebih tinggi
+1139|{@0} menawar {#0}
+1140|{@0} mundur
+1141|{@0} memenangkan {@1} seharga {#0}
+1142|Tidak ada tawaran. Tetap milik bank.
+1143|Tawaran tertinggi
+1144|Lelang: pemain komputer sedang menyelesaikan penawaran…
+1145|Unggul:
+1146|Belum ada tawaran
+1147|{@0} sedang memutuskan…
+1148|, giliranmu. Uang
+1149|Tawar
+1150|Mundur
+1151|Portofolio {@0}
+1152|: uang
+1153|Sisa uang
+1154|Sekarang kamu bisa membayar.
+1155|Kumpulkan
+1156|lagi dengan menjual bangunan atau menggadaikan. Totalnya kamu bisa mengumpulkan hingga {#0}.
+1157|· {#0} Bebas Lewat
+1158|Grup lengkap: {#0} Bangun rumah secara merata di seluruh grup.
+1159|Kekayaan bersih
+1160|Belum ada properti. Mendarat di jalan yang belum dimiliki dan beli, atau menangkan lewat lelang.
+1161|Menara
+1162|Grup lengkap
+1163|Transportasi
+1164|Utilitas
+1165|+Menara
+1166|+Rumah
+1167|uang tidak cukup
+1168|Jual {#0}
+1169|Tebus {#0}
+1170|Gadaikan {#0}
+1171|Nyatakan bangkrut
+1172|Bayar
+1173|Buat kesepakatan
+1174|Jalan yang grup warnanya punya bangunan tidak bisa ditukar. Jual bangunannya dulu.
+1175|Tidak ada yang bisa ditukar
+1176|Bebas Lewat
+1177|Ajukan kesepakatan
+1178|Kesepakatan itu sudah tidak mungkin.
+1179|{@0} menerima kesepakatan!
+1180|{@0}: “Abeg, no be so.” Kesepakatan ditolak.
+1181|Menunggu jawaban {@0}…
+1182|{@0} mengirim penawaran balik
+1183|{@0} menolak kesepakatan
+1184|Penawaran balik
+1185|Kesepakatan ditawarkan
+1186|Berikan ponsel kepada
+1187|Tolak
+1188|Terima kesepakatan
+1189|Penawaran balik untuk {@0}
+1190|Kirim penawaran balik
+1191|{@0} membangun di {@1}
+1192|{@0} ingin membuat kesepakatan dengan {@1}
+1193|ada di dalam sel…
+1194|Lempar untuk dobel
+1195|Jaminan
+1196|(uang tidak cukup)
+1197|Pakai Bebas Lewat
+1198|, kamu ada di dalam sel.
+1199|Percobaan {#0} dari {#1} Bayar jaminan {#2}, pakai Bebas Lewat, atau dapatkan dobel untuk bebas.
+1200|{@0} membayar jaminan
+1201|{@0} keluar bebas
+1202|Percobaan ketiga gagal. Bayar jaminan
+1203|lalu jalan
+1204|{@0} tetap di dalam sel
+1205|Kamu punya grup warna lengkap. Bangun rumah dari Properti.
+1206|🎲 Lempar dadu
+1207|Tiga dobel berturut-turut. Ngebut!
+1208|, ada lagi?
+1209|Bangun, gadaikan, atau tukar sebelum mengakhiri giliranmu.
+1210|Akhiri giliran
+1211|Tampilkan cara menghitung Skor Kejuaraan
+1212|Uang
+1213|· Bonus distrik
+1214|· Investasi landmark
+1215|Total
+1216|Tujuan
+1217|Jadilah tuan tanah terakhir yang bertahan. Semua orang lain bangkrut, atau kekayaan bersihmu tertinggi saat kamu mengakhiri permainan.
+1218|Lempar dua dadu dan jalan. Melewati Mulai memberi hari gajian. Dobel berarti lempar lagi. Tiga dobel berturut-turut mengirimmu ke sel.
+1219|Properti
+1220|Mendarat di jalan, pusat transportasi, atau utilitas yang belum dimiliki untuk membelinya. Kalau tidak dibeli, properti dilelang dan siapa pun bisa menawar. Mendarat di properti orang lain berarti bayar sewa.
+1221|Memiliki grup warna lengkap menggandakan sewa dasar. Pusat transportasi membayar lebih makin banyak yang kamu punya. Utilitas menagih {#0}× angka dadu, atau {#1}× jika kamu punya keduanya.
+1222|Membangun
+1223|Setelah punya grup lengkap tanpa gadai, bangun rumah secara merata, lalu menara setelah empat rumah. Bank hanya punya {#0} rumah dan {#1} menara. Bangunan dijual kembali setengah harga.
+1224|Gadaikan properti seharga setengah harganya. Properti itu tidak menagih sewa sampai kamu menebusnya dengan nilai gadai plus {#0}.
+1225|Sel
+1226|{@0} mengirimmu ke sel. Bayar jaminan, pakai Bebas Lewat, atau coba dapat dobel selama paling lama tiga giliran. Setelah gagal ketiga kalinya kamu bayar jaminan lalu jalan.
+1227|{@0} dan {@1}
+1228|Ambil kartu: pembayaran, biaya, perpindahan, perbaikan, dan sesekali Bebas Lewat.
+1229|Tukar
+1230|Pada giliranmu, tukar jalan, uang, dan Bebas Lewat dengan pemain mana pun. Jalan dalam grup yang punya bangunan tidak bisa ditukar.
+1231|Keunggulan token (aturan rumah, aktif secara bawaan)
+1232|Token yang ditingkatkan mendapat hari gajian lebih besar, satu atau dua lemparan ulang per permainan, dan Tiket Keberuntungan yang membebaskannya dari sel sekali. Tuan rumah bisa mematikan keunggulan.
+1233|Dadu turbo (aturan rumah)
+1234|Setelah melewati Mulai, kamu juga melempar dadu turbo merah. {#0}–{#1} ditambahkan ke langkahmu. Bintang memindahkanmu lalu mengambil kartu {@0}. Taksi memindahkanmu lalu membawamu ke pusat transportasi berikutnya.
+1235|Bangun bebas (aturan rumah)
+1236|Bangun rumah dan menara di jalan mana pun milikmu, bahkan tanpa grup warna lengkap. Membangun merata tetap berlaku di jalan warna itu yang kamu miliki.
+1237|Acara kota (aturan rumah)
+1238|Setiap dua ronde, acara kota mengubah keadaan selama satu ronde: listrik padam, akhir pekan pesta, kelangkaan BBM, libur pajak, bonus {@0}, badai, ledakan pembangunan, hibah usaha, undian, hari libur, macet, dan hari pasar. Setiap kota juga punya festivalnya sendiri.
+1239|Mini-game (aturan rumah, aktif secara bawaan)
+1240|Mendarat di {@0} atau {@1} untuk kesempatan ikut Kuis Dunia. Mendarat tepat di Mulai atau Tempat Istirahat untuk main Tangkap Uang.
+1241|Jika penghitung waktu aktif, setiap pemain punya {#0} detik per giliran. Saat waktu habis, permainan melempar dadu, tidak membeli, dan mengakhiri giliran untuknya.
+1242|Bangkrut
+1243|Jika tidak bisa membayar, jual bangunan dan gadaikan. Jika masih belum cukup, kamu keluar dan asetmu menjadi milik orang yang kamu utangi.
+1244|Permainan online
+1245|Permainan disimpan di perangkat ini setiap awal giliran.
+1246|Latar papan
+1247|Suara
+1248|Laporkan pemain
+1249|Kamera: ikuti token
+1250|Kecepatan:
+1251|Akhiri dan hitung skor
+1252|Keluar dari permainan online
+1253|Simpan dan keluar
+1254|Akhiri permainan sekarang?
+1255|Pemain dengan kekayaan bersih tertinggi menang.
+1256|Akhiri dan hitung skor
+1257|Keluar dari permainan online ini?
+1258|Permainan berlanjut tanpamu: AI memainkan kursimu, dan jika kamu tuan rumah, pemain berikutnya mengambil alih. Kamu bisa bergabung lagi dengan kode permainan.
+1259|Tetap
+1260|Keluar
+1261|Properti terbuka saat giliranmu
+1262|Kamu bisa bertukar pada giliranmu sendiri, sebelum atau sesudah melempar
+1263|Tidak ada lagi yang bisa diajak bertukar
+1264|Simpanan ini butuh versi game yang lebih baru. Perbarui sebelum menyimpan.
+1265|Permainan tidak bisa disimpan. Biarkan tetap terbuka dan periksa ruang penyimpanan.
+1266|Simpanan permainan yang selesai tidak bisa dihapus. Periksa ruang penyimpanan.
+1267|Simpanan ini butuh versi game yang lebih baru. Perbarui sebelum melanjutkan.
+1268|Simpanan terbaru tidak bisa dibaca. Giliran yang tersimpan sebelumnya berhasil dipulihkan.
+1269|Simpanan ini tidak bisa dibaca. Kamu bisa memulai permainan baru.
+1270|Permainan tersimpan tidak tersedia. Periksa pengaturan penyimpanan browser.
+1271|Pulau laguna yang cerah
+1272|Lagos di Malam Hari
+1273|Lampu kota di atas laguna
+1274|Kabut Harmattan
+1275|Pagi Desember yang berdebu
+1276|Musim hujan
+1277|Hujan deras bulan Juni
+1278|Bukit hijau dan kabut
+1279|Saat ini kamu punya
+1280|Sudah milikmu: kamu punya
+1281|Melengkapi grupmu
+1282|Memecah grupmu
+1283|: grup
+1284|Kartu
+1285|Tidak ada
+1286|{@0} memberimu
+1287|{@0} meminta darimu
+1288|Kamu
+1289|Sel
+1290|Keluar
+1291|Ronde
+1292|Giliranmu!
+1293|Ayo ikut permainan Skyline Estates-ku! Kode ruang: {#0} Di iPhone atau iPad, unduh aplikasinya gratis dan masukkan kode: {#1} Atau main di browser:
+1294|Menunggu
+1295|Ambil alih lagi
+1296|Kamu akan bermain lagi mulai giliran berikutnya
+1297|Tidak bisa menjangkau permainan. Coba lagi.
+1298|Biarkan AI bermain untuk
+1299|AI bermain untuk {@0}
+1300|Pembaruan permainan yang tidak valid diabaikan. Menunggu pembaruan berikutnya.
+1301|Lelang: tawaranmu
+1302|Tawaran tertinggi:
+1303|Uangmu:
+1304|{@0} {#0} kesepakatan
+1305|Tidak menjawab dalam {#0} detik dianggap menolak.
+1306|Penawaran balik untuk
+1307|Koneksi ke permainan online terputus
+1308|Papan City Ventures
+1309|Papan {@0}
+1310|Bangun bebas (miliki {#0} jalan apa saja untuk membangun)
+1311|Bangun bebas
+1312|dtk waktu per giliran
+1313|Batas ronde
+1314|ronde)
+1315|Permainan online belum diaktifkan di versi ini.
+1316|Anonim
+1317|Nama dan tokenmu. Ketuk token untuk menggantinya.
+1318|Jadi tuan rumah
+1319|Papan
+1320|Bangun bebas
+1321|Mode, uang, dan aturan lainnya diatur dari layar beranda.
+1322|Buat permainan
+1323|Gabung permainan
+1324|Permainan terbuka
+1325|Mencari permainan…
+1326|Permainanmu yang sedang berjalan
+1327|Tidak ada
+1328|Teman bisa bermain lewat aplikasi Skyline Estates atau tautan web. Setelah membuat permainan, ketuk
+1329|Undang teman
+1330|untuk mengirim kodenya.
+1331|Tuan rumah
+1332|Hapus dari daftar
+1333|Permainan ditutup dan dihapus
+1334|Dihapus dari daftarmu
+1335|Belum ada permainan terbuka. Buat satu, atau minta kode dari teman.
+1336|Gabung lagi
+1337|Ketik namamu dulu supaya temanmu tahu siapa kamu.
+1338|Masukkan kode {#0} karakter yang dibagikan temanmu.
+1339|Pemain
+1340|Tidak menemukan kode permainan yang kosong. Coba lagi.
+1341|Daftar permainan online penuh. Hapus permainan lama lalu coba lagi.
+1342|Tidak bisa membuat permainan. Periksa koneksimu lalu coba lagi.
+1343|Tidak bisa menjangkau layanan online. Coba lagi.
+1344|Tidak ada permainan dengan kode {#0} Periksa kodenya lalu coba lagi.
+1345|Permainan itu sudah penuh.
+1346|Permainan sedang sibuk. Coba bergabung lagi.
+1347|Pemain diblokir
+1348|Hapus
+1349|Kamu butuh setidaknya satu pemain lagi. Undang teman atau tambahkan pemain AI.
+1350|{#0} dari {#1} pemain.
+1351|Ketuk Mulai permainan setelah semua pemain bergabung.
+1352|Hanya tuan rumah yang bisa memulai. Menunggu
+1353|memulai permainan…
+1354|Permainan {#0}
+1355|Bagikan kode ini ke teman-temanmu:
+1356| host?(n
+1357|to start the game…`
+1358|📲 Undang teman
+1359|Tambah pemain AI
+1360|Bot
+1361|Tidak bisa memperbarui permainan
+1362|Mulai (butuh {#0}+)
+1363|Mulai permainan
+1364|Tuan rumah menutup permainan ini.
+1365|Permainan dimulai tanpamu.
+1366|Kamu dikeluarkan dari permainan.
+1367|Koneksi terputus
+1368|Tidak bisa memulai permainan. Coba lagi.
+1369|Kuis tentang negara tempatmu bermain, papannya, dan dunia di petak {@0} dan {@1}, serta Tangkap Uang dalam mata uang lokal saat mendarat di Mulai atau Tempat Istirahat.
+1370|Kekuatan token dan bonus kelangkaan properti: kelangkaan dan penguasaan menaikkan sewa, distrik Epik atau lebih mengembalikan setengah harga rumah pertamanya, dan jalan Mitis milikmu yang tidak digadaikan menambah lemparan ulang bersama (maksimal {#0}), perlindungan sewa pertama, dan keunggulan Mitis pilihan tiap sertifikat. Matikan agar setara.
+1371|Bangun rumah dan menara di jalan mana pun milikmu. Tidak perlu grup warna lengkap.
+1372|Setiap dua ronde ada kejadian di kota tempatmu bermain: cuacanya sendiri, kejadian lokal seperti listrik padam atau mogok kereta hanya di tempat yang memang mengalaminya, ledakan pembangunan, undian, dan festival kota itu sendiri.
+1373|Dadu turbo
+1374|Setelah putaran pertama, lempar dadu ketiga: tambah {#0}–{#1}, bintang mengambil kartu {@0}, taksi menuju pusat transportasi berikutnya.
+1375|Jackpot Tempat Istirahat
+1376|Pajak dan biaya menumpuk di Tempat Istirahat. Mendarat di sana untuk mengambil semuanya.
+1377|Hari gajian ganda
+1378|Mendarat tepat di Mulai untuk mendapat hari gajian ganda.
+1379|Tidak ada sewa dari sel
+1380|Pemilik yang sedang di sel tidak bisa menagih sewa.
+1381|Properti yang tidak dibeli siapa pun dilelang.
+1382|Membangun merata
+1383|Bangun dan jual secara merata di seluruh grup warna.
+1384|Bunga gadai
+1385|Ronde tanpa batas. Main sampai tersisa satu tuan tanah.
+1386|Pembagian Cepat
+1387|Semua mulai dengan {#0} properti acak. Kebangkrutan pertama mengakhiri permainan dan yang terkaya menang.
+1388|Kejuaraan Skyline
+1389|Main sejumlah ronde tertentu. Portofolio terbaik menang, kecuali ada yang bangkrut lebih dulu.
+1390|Pembagian Cepat: semua mulai dengan {#0} properti.
+1391|Permainan dilanjutkan.
+1392|Hanya kamu yang melihat latarmu. Dapatkan lebih banyak di toko.
+1393|Radio tidak bisa dimuat. Periksa koneksimu lalu coba lagi.
+1394|Sekarang di {@0}: {#0} · {#1}

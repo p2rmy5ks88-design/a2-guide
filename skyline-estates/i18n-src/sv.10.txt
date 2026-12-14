@@ -1,0 +1,330 @@
+2715|Svårighetsgrad
+2716|Spelstil
+2717|Hel färg
+2718|Valfria {#0} gator
+2719|Automatisk assistans
+2720|· Karriärinställning · start {#0}
+2721|📖 Så spelar du
+2722|▶ Starta
+2723|{@0} {@1} — Så spelar du
+2724|Fem bräden · vinn för att låsa upp nästa
+2725|Karriärläge,
+2726|du äger {#0} av {#1}: hyran du tar in {#2}
+2727|{#0} utan ägare: köp en för att dela på lyftet
+2728|du kan bygga på {#0} {@0}{#1} med {#2} rabatt nu
+2729|du äger {#0} av {#1}: fullborda området för att använda rabatten
+2730|För
+2731|{#0} per etapp varje runda
+2732|{#0} och {#1} stål varje runda
+2733|{#0} energi varje runda
+2734|{#0} glas varje runda
+2735|En nyare stad är sparad i ett annat fönster. Ladda om för att fortsätta den.
+2736|Enhetens lagring är inte tillgänglig. Matchen kan inte sparas.
+2737|Tillbaka till staden
+2738|· etapp
+2739|{#0}D är inte tillgängligt. Använd det tillgängliga tomtbrädet.
+2740|★ {#0} p · {#1} byggda
+2741|· bytessvar
+2742|· AI:ns tur
+2743|· automatisk assistans
+2744|· din tur
+2745|Utforska, bygg sedan
+2746|Staden klar
+2747|Gör ett val
+2748|⚄ Slå och utforska
+2749|Välj uppdrag
+2750|Granska byte
+2751|/ {#0} medborgarbidrag
+2752|· Tryck på Bygg för att välja tomt.
+2753|· Det går inte att spara
+2754|: slå för att utforska, gör sedan två åtgärder.
+2755|Säkrad. Välj en byggnad nedan (en åtgärd).
+2756|Ledig tomt. Säkra den för {#0} krediter (en åtgärd) och bygg sedan på den (en åtgärd).
+2757|Säkra tomt ·
+2758|Fullt utbyggd. Projektet formar nu skylinen.
+2759|Uppgradera till etapp
+2760|Bygg
+2761|SP per etapp
+2762|Ingen AI-åtgärd tillgänglig. Spara och fortsätt den här staden.
+2763|Skicka till
+2764|Nästa byggare har två åtgärder efter utforskningen. Dina material och poäng är alltid offentliga.
+2765|, ett förslag
+2766|Godta bytet
+2767|Varje alternativ kostar en åtgärd. Att samla är gratis. Byt två likadana material mot ett av en annan sort.
+2768|i lager ·
+2769|Samla {#0} · gratis
+2770|Köp {#0} ·
+2771|Sälj {#0} ·
+2772|Liten provision · {#0} krediter
+2773|Byt {#0} → {#1}
+2774|Materialbyte
+2775|En åtgärd. Ge två enheter och få en enhet av ett annat material.
+2776|Ge {#0}
+2777|Få {#0}
+2778|Byt
+2779|Föreslå ett resursbyte
+2780|Att föreslå kostar en åtgärd. Den andra byggaren kan tacka ja eller nej. AI:n godtar lika eller bättre materialvärde.
+2781|Byt med
+2782|Du ger
+2783|Du får
+2784|Föreslå byte
+2785|Bygg med ett syfte
+2786|Uppfyll ett kontrakts krav och ta det sedan med en åtgärd. Varje kontrakt kan bara delas ut en gång i den här staden.
+2787|prestige · +
+2788|Leverera kontrakt
+2789|Kraven är inte uppfyllda
+2790|Alla kontrakt har delats ut. Bygg för grannskap, mångfald och medborgarpoäng.
+2791|Ett landmärke som alla bygger
+2792|Bidra med {#0} stål, {#1} glas, {#2} energi och {#3} krediter för {#4} medborgarpoäng. Det finns åtta bidragsplatser. Det avslutar inte matchen i förtid.
+2793|/ {#0} platser fyllda
+2794|Bidra · {#0} poäng
+2795|vinner City Forge
+2796|· länkar
+2797|· blandade områden
+2798|· medborgar
+2799|· landmärke
+2800|· prestige
+2801|Gå tillbaka till Skyline Home för att hämta dina
+2802|oanvända matchmynt och
+2803|vinnarbonus. Hämtas en gång per finansierad match.
+2804|Övningsstad: inga Skyline Coins eller XP delas ut.
+2805|Granska staden
+2806|Hämta mynt och gå hem
+2807|Ny stad
+2808|Bygg en stad värd att visa upp
+2809|{#0} Utforska.
+2810|Slå och flytta längs vattnet för att få material, inkomst eller ett arkitektuppdrag.
+2811|{#0} Välj två åtgärder.
+2812|{#0} Skapa kvarter.
+2813|Likadana byggnader bredvid varandra i ett område ger {#0} länkpoäng. Två eller fler av dina byggnadstyper i ett område ger {#1} mångfaldspoäng. Varje projekt kan nå etapp tre.
+2814|{#0} Producera tillsammans.
+2815|Varje ny runda får alla {#0} krediter och {#1} stål. Bostäder ger inkomst, marknader krediter och stål, trädgårdar energi och torn glas. Material lagras upp till {#2} av varje sort.
+2816|{#0} Avsluta rättvist.
+2817|Stadspuls och kapplöpningen om landmärket
+2818|Var tredje runda ändrar en Stadspuls staden den rundan: byggboom, stadsbidrag, glasbrist med mera. Den första byggaren med tre projekt som betalar {#0} krediter, {#1} stål, {#2} glas och {#3} energi reser Harbor Bridge för {#4} SP. Det finns bara en.
+2819|Automatisk assistans och coach
+2820|Sparade mynt och belöningar
+2821|Gratis insamling och provisioner ger dig alltid ett användbart drag. Att ta tid att planera kan slå det högsta tornet.
+2822|Skyline FM {#0} · Kenstylez. Använder samma radioinställning och spellista som det klassiska brädet.
+2823|Radio: på · stäng av
+2824|Radio: av · slå på
+2825|Stadsställning
+2826|Spela alla rundor för att få vinnarbonus. Att avsluta tidigt ger tillbaka verifierade oanvända mynt, högst din reserv.
+2827|Avsluta och gå tillbaka
+2828|Vänta tills förflyttningen är klar innan du öppnar menyn.
+2829|Pjäsförflyttningar och rivalernas turer
+2830|Lätt
+2831|Tips föreslår ditt bästa drag
+2832|Autospel
+2833|Coachens röst
+2834|Skyline FM {#0}
+2835|Samma radio som det klassiska brädet
+2836|Följ
+2837|Det går inte att spara på enheten.
+2838|Din stad sparas efter varje åtgärd.
+2839|✦ Spela den här turen åt mig
+2840|Ställning och avslut
+2841|Autospel är på. Tryck på Stoppa assistans för att ta över.
+2842|Coachen är på. Jag ropar ut de stora ögonblicken.
+2843|Assistansen spelar den här turen åt dig.
+2844|Spara och gå hem
+2845|Du kan byta under din tur, efter att du slagit.
+2846|Visa hela brädet
+2847|Välj ett utfall för att fortsätta turen.
+2848|Mänskliga spelare
+2849|AI-motståndare
+2850|Myntreservering inte tillgänglig
+2851|Gå tillbaka till den ursprungliga Skyline-profilen för att fortsätta den här finansierade matchen. Inga mynt ändrades här.
+2852|Starta en ny stad?
+2853|Det här ersätter bara ditt sparade City Forge-spel. Resten av dina Skyline-framsteg förblir som de är.
+2854|Behåll nuvarande stad
+2855|Starta ny stad
+2856|Det sparade spelet kunde inte öppnas
+2857|Det sparade City Forge-spelet är skadat eller från en annan version. Det har lämnats orört. Starta en ny stad bara om du vill ersätta det.
+2858|Gå tillbaka till din finansierade stad från Hem
+2859|Öppna City Forge från Skyline-profilen som reserverade mynten. Ditt sparade spel finns kvar.
+2860|Starta eller fortsätt en stad för att bygga.
+2861|Den här staden är klar. Starta en ny stad för att bygga igen.
+2862|Låt pjäsen förflytta sig klart innan du bygger.
+2863|Vänta på din tur, slå sedan och utforska för att få två åtgärder.
+2864|Slå och utforska först. Sedan har du två åtgärder för att säkra tomter och bygga.
+2865|Gör klart det aktuella valet och kom sedan tillbaka hit för att bygga.
+2866|Slå och utforska
+2867|Säkra en tomt
+2868|· {#0} åtgärd · valfri ledig tomt
+2869|Bygg på den
+2870|{#0} åtgärd · betala kostnaden nedan
+2871|Uppgradera
+2872|till etapp {#0} · fler SP för varje etapp
+2873|Du har {#0} åtgärd kvar · {#1}
+2874|Du har {#0} åtgärder kvar · {#1}
+2875|Etapp {#0}: {#1}
+2876|{#0} SP per etapp · {#1}
+2877|Bygg och uppgradera
+2878|du har det ·
+2879|du har för lite (använd Förråd)
+2880|Dina tomter
+2881|Lediga tomter · {#0} styck
+2882|Inga än. Säkra en ledig tomt nedan.
+2883|Tom · välj en byggnad
+2884|Väst
+2885|Centrum
+2886|Öst
+2887|är
+2888|Dina matchmynt
+2889|Övning använder bara matchpengar. Inget dras från eller läggs till dina sparade mynt.
+2890|Spela klart matchen så går varje mynt du har kvar tillbaka till dina sparade mynt
+2891|Om matchen slutade nu skulle du få tillbaka
+2892|Avsluta din tur
+2893|Samla {#0}
+2894|Köp {#0}
+2895|Byt {#0}
+2896|mot {#0}
+2897|Ta en liten provision ({#0})
+2898|Säkra nr
+2899|Leverera kontraktet ”
+2900|Bidra till Hamnförsamlingen
+2901|Res
+2902|Välj:
+2903|Rest av {@0} · {#0} SP
+2904|🌉 Kapplöpning om landmärket · {@0}
+2905|Den första byggaren som reser det får {#0} SP. Kräver {#1} projekt (du har {#2}) och {#3}
+2906|Res det · {#0} åtgärd
+2907|En ny Stadspuls kommer var tredje runda.
+2908|⚡ Puls i runda
+2909|Stadspuls:
+2910|Du reste
+2911|! Plus
+2912|poäng.
+2913|Rest av
+2914|Sista rundan! Få varje åtgärd att räknas.
+2915|Sista rundan
+2916|Få varje åtgärd att räknas
+2917|Kontrakt redo:
+2918|Din tur.
+2919|· svara på bytet
+2920|▥ Bygg
+2921|Bygg eller uppgradera en tomt
+2922|⇄ Marknad
+2923|Skaffa det du behöver
+2924|Varje alternativ använder en åtgärd.
+2925|Samla, köp eller sälj material, eller ta en liten provision
+2926|⇄ Byte
+2927|Erbjud en rival ett materialavtal
+2928|Ta stora poäng
+2929|Kontrakt och Hamnförsamlingen ger extrapoäng.
+2930|redo att levereras ·
+2931|✧ Hamnförsamlingen
+2932|sparade mynt reserverade ·
+2933|vinnarbonus plus oanvända mynt. Inga fler dragningar från plånboken under spelet.
+2934|Öppna finansierad stad
+2935|Reserverade mynt förblir kopplade till den ursprungliga Skyline-profilen. Spela klart och hämta från Hem.
+2936|Starta gratis övning
+2937|Endast övning · ingen myntkostnad eller belöning. Gå in från Skyline Home för att finansiera en match.
+2938|City Forge kunde inte uppdatera dina mynt.
+2939|City Forge-mynt återlämnade
+2940|Oanvända matchmynt:
+2941|Vinnarbonus:
+2942|Ditt saldo:
+2943|Tillbaka till Skyline Estates
+2944|Din finansierade stad är reserverad
+2945|mynt är reserverade för den här matchen. Fortsätt den eller få tillbaka dess verifierade oanvända mynt utan vinnarbonus.
+2946|Fortsätt staden
+2947|Lämna tillbaka oanvända mynt
+2948|Noah
+2949|Du +
+2950|Fortsätt
+2951|Lär känna staden
+2952|+ bonus om du vinner
+2953|+ bonus om du vinner din plats
+2954|Du behöver {#0} mynt till för den här nivån. Välj en lägre nivå eller spela Övning.
+2955|Kräver
+2956|Investera
+2957|och spela
+2958|City Forge är inte tillgängligt.
+2959|Timmer
+2960|Stål
+2961|Glas
+2962|Energi
+2963|Lantern Quay
+2964|Azure Reach
+2965|Copper Works
+2966|Sunward Commons
+2967|Harbor Gate
+2968|Brädgård
+2969|Arkitektuppdrag
+2970|Stålgjuteri
+2971|Färjepaviljong
+2972|Glasateljé
+2973|Offentlig upphandling
+2974|Energibörs
+2975|Medborgarforum
+2976|Timmerdepå
+2977|Stålkaj
+2978|Skyline-promenaden
+2979|Glasbruk
+2980|Energipir
+2981|Stadsutdelning
+2982|Byggarnas marknad
+2983|Bytessal
+2984|Takträdgård
+2985|Fyrtorn
+2986|Ett hem att kalla sitt
+2987|Två bostadsprojekt
+2988|Svalare gator
+2989|Lokalt företag
+2990|En ny horisont
+2991|Tre olika byggnadstyper
+2992|Byggt för att hålla
+2993|Ett projekt i etapp tre
+2994|Bärga timmer eller tjäna ett litet designarvode.
+2995|Bärga {#0} timmer
+2996|Designarvode · {#0} krediter
+2997|Solpartnerskap
+2998|Välj ren kraft eller specialglas.
+2999|Få {#0} energi
+3000|Få {#0} glas
+3001|Kvartersverkstad
+3002|Invånarna hjälper till med ditt nästa projekt.
+3003|Få {#0} timmer {#1} stål
+3004|Kvartersbidrag · {#0} krediter
+3005|Precisionstillverkning
+3006|En verkstad erbjuder ett användbart överskott.
+3007|Få {#0} stål
+3008|Få {#0} glas {#1} energi
+3009|Strandfestival
+3010|Staden firar sin växande skyline.
+3011|Besöksintäkter · {#0} krediter
+3012|Ställ ut ditt verk · {#0} prestige
+3013|Byggboom
+3014|Stadsbidrag
+3015|Glasbrist
+3016|Trädgårdsfestival
+3017|Varje takträdgård du äger ger {#0} prestige.
+3018|Stålvåg
+3019|Varje byggare får {#0} stål.
+3020|Kontrakt som levereras den här rundan ger {#0} extra prestige.
+3021|Harbor Bridge
+3022|Välkommen till City Forge. Bygg en stad värd att visa upp.
+3023|vinner City Forge!
+3024|Sista rundan!
+3025|Stadens produktion utdelad.
+3026|s resursbyte.
+3027|tackade nej till bytet.
+3028|sålde material.
+3029|bytte {#0}
+3030|levererade ”
+3031|prestige.
+3032|bidrog till Hamnförsamlingen · {#0} medborgarpoäng.
+3033|föreslog ett resursbyte.
+3034|Ogiltig åtgärd
+3035|Den åtgärden är inte tillgänglig nu.
+3036|Inkompatibelt eller skadat sparat City Forge-spel.
+3037|Det sparade City Forge-spelet kan inte läsas.
+3038|Spela klart eller gör upp din reserverade City Forge-match först.
+3039|Ett nytt matchkvitto krävs.
+3040|Inte tillräckligt med mynt för hela matchen.
+3041|Matchen är redan uppgjord eller har ingen myntreservering.
+3042|Gå tillbaka till det ursprungliga spelarkontot för att hämta den här staden.
+3043|Den sparade staden matchar inte sitt finansieringskvitto. Den har inte betalats ut.
+3044|Spela klart matchen för att hämta resultatet.

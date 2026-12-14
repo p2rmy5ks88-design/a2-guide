@@ -1,0 +1,260 @@
+260|Beende {#0} gültige Spiele mit Strategieereignis
+261|Finish · Gewöhnlich
+262|Finish · Episch
+263|Finish · Legendär
+264|Finish · Selten
+265|Finishes
+266|Erste Schlüssel
+267|Erster Sieg
+268|Erste Miete halbiert
+269|Erster Turm {#0}; drei Türme {#1}; eine Sammlung Stadtauszeichnungen abschließen {#2}, jeweils einmal.
+270|Flugplan
+271|Folge dem Polarlicht: beleuchtete Straßen zahlen ×{#0} Miete.
+272|Figur folgen
+273|Rahmen
+274|Gratis
+275|Kostenlose Saisonstufen
+276|Kostenlose Saisonstufen {#0}…{#1}: je {#2}.
+277|Kostenlose und Premium-Saisonbelohnungen. Wische oder nutze die Pfeiltasten, um die Stufen zu durchblättern.
+278|Gratis in der Platinliga
+279|Kostenlose Stufe {#0} {#1}: Gesperrt
+280|Gratis · keine Belohnungen
+281|Champion des freien Bauens
+282|Vielflieger
+283|Freunde und Crews
+284|Freunde auf eigenen Geräten
+285|Freunde auf diesem Gerät
+286|Ab Runde {#0} verändert alle {#1} Runden ein Stadtereignis einen Bezirk. Die Bürgerprüfung ersetzt den Arrest: Zahle eine Expressgenehmigung, nutze einen Kautionsschein oder setze eine Runde aus. Ecken bringen Boni, Zuschüsse und Abkürzungen.
+287|Volles Ensemble
+288|Volle Gruppe
+289|Volle Farbgruppen
+290|Alle Regeln
+291|Voll ausgestattet
+292|Verschmelze zwei Chaotische Figuren derselben Familie (Straße & Schiene, Meer & Himmel, Kultur & Glück) zu einer Aufgestiegenen Figur: Die Basis behält ihre Form, beide Kräfte bleiben aktiv und gleiche Vorteile addieren sich, bis zu {#0} von jedem. Kostet {#1} Münzen und {#2} Schmiedekerne; beide Figuren bleiben deine und jede kann nur in einer Fusion gleichzeitig sein. Löse sie außerhalb eines Spiels jederzeit, um die {#3} Kerne und die Hälfte der Münzen zurückzubekommen. Zu finden unter Sammlung › Figuren.
+293|Verschmelze zwei Chaotische Figuren derselben Familie (Straße & Schiene, Meer & Himmel, Kultur & Glück) zu einer Aufgestiegenen Figur: Die Basis behält ihre Form, beide Kräfte bleiben aktiv und gleiche Vorteile addieren sich, bis zu {#0} von jedem. Kostet {#1} Münzen und {#2} Schmiedekerne; beide Figuren bleiben deine und jede kann nur in einer Fusion gleichzeitig sein. Eine Fusion kannst du innerhalb einer Stunde rückgängig machen; danach bleibt sie mindestens {#3} Tage, dann gibt Trennen (außerhalb eines Spiels) die {#4} Kerne und die Hälfte der Münzen zurück. Zu finden unter Sammlung › Figuren.
+294|Galaturm
+295|Galaturm, Wunder, {@0}, benötigt Premium-Saisonpass, Stufe {#0}
+296|Spielmodi
+297|Spielmodi → {@0}.
+298|Spielprotokoll
+299|Spielablauf
+300|Gartensockel
+301|Gesten und Reaktionen
+302|Gesten und Reaktionen
+303|Gesten an. Gesten und Reaktionen ausschalten
+304|Gesten: an
+305|Bringe jede Straße eines Bezirks im Portfolio auf Episch oder besser: In jedem Spiel zahlt das erste Haus dort die Hälfte seines Preises zurück.
+306|Lande in einem Spiel {#0}-mal im Arrest.
+307|Weltwissen
+308|Goldliga
+309|Goldene Würfel.
+310|Verstanden
+311|Tolles Geschäft!
+312|Das Portfolio wächst
+313|Hafenlichter
+314|Hafenmagnat · {#0} Münzen
+315|Harbour Ring
+316|Ernte
+317|Heckenringe, Rosenbeete und Brunnen.
+318|Hilfe und Daten
+319|Hilfe beim Spielen
+320|Großspieler
+321|Höchstes Vermögen
+322|Tipps
+323|Hausbesitzer
+324|Raum eröffnen
+325|Feindliche Übernahme
+326|Hausregel-Fan
+327|Häuser und Türme kosten in allen Straßen {#0} weniger · nur Runde {#1}
+328|Erst Häuser, dann ein Turm
+329|So funktioniert ein Einsatz
+330|So zählen Ziele
+331|So wird gewertet ›
+332|So verdienst und nutzt du Belohnungen
+333|So verdienst du Münzen
+334|Spielanleitung
+335|Mensch
+336|Menschliche Spieler teilen sich dieses Gerät. Tippe auf eine Figur, um sie zu ändern.
+337|Illustrierte Figuren
+338|Posteingang
+339|Meinen Anzeigenamen beim Teilen einschließen
+340|Zinsen kassiert.
+341|Internationaler Bauträger
+342|Fortschritt Internationaler Bauträger
+343|Internationaler Turmbauer
+344|Fortschritt Internationaler Turmbauer
+345|{#0} investieren und spielen
+346|Investorenforum
+347|Einladungslink oder Ergebniscode
+348|Raum beitreten
+349|Nur eine kleine Wette.
+350|Weiterspielen
+351|Besserwisser
+352|STUFE
+353|Fortuna liebt mich!
+354|Ansturm auf Lagos
+355|Landnahme
+356|Lande auf einer einzelnen gegnerischen Straße, um das {#0}-Fache ihres Preises zu bieten. Der Besitzer nimmt das Geld oder zahlt den halben Preis, um sie {#1} Runden lang zu sperren. Volle Bezirke sind geschützt.
+357|Lande unter dem Mond, und seine Schwerkraft zieht dich an.
+358|Vermieter
+359|Startschub
+360|Ligen
+361|Legende
+362|Legendär
+363|Dauer
+364|Lass die KI diesen Zug für dich spielen
+365|Los geht’s
+366|Stufe
+367|Stufenbelohnungen
+368|Stufenaufstiege, Ligaaufstiege, Erfolge, Stadtmedaillen und Stadtchampion-Rahmen bringen alle Münzen.
+369|Stufe {#0}
+370|Stufe {#0} · Mogul · jeder Aufstieg bringt Münzen
+371|Stufe {#0}: goldenes Abzeichen
+372|Stufe {#0}: goldener Sockel
+373|Stufe {#0}: {@0}-Würfel
+374|Stufe {#0}: {@0}-Umgebung
+375|Stufe {#0}: {@0}-Figur
+376|Stufen, Ligen und Auszeichnungen
+377|Lebensechte Charaktere, je etwa {#0} MB. Ausschalten spart Daten und Akku.
+378|Lichter pulsieren zum Radio
+379|Living City online
+380|Lebendige Stadt
+381|Wird geladen…
+382|Gesperrt
+383|Gesperrt ({#0})
+384|Gesperrt · St {#0} / {#1}
+385|Untermieter
+386|Lang
+387|Glücksrad
+388|Glücksstern
+389|St {#0}
+390|St {#0} / {#1}
+391|St {#0} · Gewöhnlich
+392|St {#0} · Selten
+393|St {#0}
+394|Magnat
+395|Hauptmenü
+396|Hauptbereiche
+397|Große Meilensteine
+398|Stell das Spiel bequem für dein Gerät ein.
+399|Karte
+400|Meister
+401|Spiel- und Detailansichten →
+402|Spiel {#0}
+403|Medaillengewinner
+404|Menü
+405|Taxameter-Bonus
+406|Jetzt gehört sie mir!
+407|Jetzt gehört sie mir. Find dich damit ab.
+408|Minimalist
+409|Modus
+410|Mogul
+411|Belaste {#0} Grundstücke in einem Spiel mit Hypotheken.
+412|Sehr freundlich.
+413|Wertvollstes Portfolio
+414|Einzug
+415|Mein Anwesen
+416|Mein Anwesen · {@0}
+417|Meine Straße, meine Regeln.
+418|Ich bin dran!
+419|Wahr gewordener Mythos
+420|Mythisch
+421|Mythischer Investor · {#0} Münzen
+422|NEUES BRETT · {#0} GEGEN {#1} · {#2} RUNDEN
+423|Nairobi, Lagos, Mumbai, Rio & São Paulo, London, Paris, Tokio und New York. Ada, deine Skyline-Estates-Begleiterin, trifft dich in jeder Stadt mit einem neuen Rivalen.
+424|Name
+425|Dein Name in Leuchtschrift
+426|Benötigt {#0} Sieg mit dieser Figur (du hast {#1})
+427|Vernachlässigbar.
+428|Verhandler
+429|Neues Solospiel
+430|New York
+431|Neues Brett · {#0} gegen den Computer · Vorschau
+432|Neues in
+433|Nur neue gültige lokale Spiele: {#0} Runden, {#1} Minuten, {#2} Aktionen. Nur der Profilinhaber; keine Online-Spiele, Simulationen oder unterstütztes Training. Daten und Fortschritt auf dem Gerät. Stadtziele erneuern sich jede Saison; Bezirksziele müssen am Ende zusammen gehalten werden. Bereits besessene Kosmetik gibt die übliche Münzentschädigung. Endet Fr., {#3}. Dez. {#4}:{#5}:{#6} GMT.
+434|Weiter
+435|Nächstes Ereignis in Runde {#0}
+436|Nächstes Ziel
+437|Nächste Figur
+438|Vorteile der nächsten Stufe
+439|Als Nächstes: der Skyline-{@0}-Rahmen und {#0} Münzen bei {#1} Champion-Städten.
+440|Keine Vorteile bei Gewöhnlich
+441|Noch keine Vorteile
+442|Keine Kräfte bei Gewöhnlich. Wähle oben eine Stufe, um den Weg dieser Figur anzusehen.
+443|Noch keine Belohnungen bereit · spiel weiter, um voranzukommen · Saison endet in {#0} T {#1} Std
+444|Kein Tausch
+445|Noch keine Buchungen. Schließe Herausforderungen ab, um gespeicherte SC zu verdienen.
+446|Keine · Spielverlauf
+447|Normal
+448|Normale Spielregeln in einem Spiel mit Rundenlimit. Du kannst bauen, sobald du beliebige {#0} Straßen besitzt, wie in der Karriere.
+449|Notiert.
+450|Im Shop ist nichts zufällig: Du siehst immer genau, was du bekommst.
+451|OK
+452|Ziele
+453|Aus
+454|An
+455|Auf Erfolgskurs
+456|Ein Schritt näher an der vollen Gruppe.
+457|Online-Champion
+458|Online-Debüt
+459|Online-Duelle nutzen eine Spielstärkewertung und Saisons. Siege bringen Trophäen (auf dem Startbildschirm) und Plätze in der Duell-Rangliste; Niederlagen können ein paar kosten.
+460|Online- und klassische Regeln
+461|Online-Räume
+462|Online-Räume und Offline-Spiele ohne Lebendige Stadt
+463|Online {#0} gegen {#1} gegen echte Spieler · Training gegen den Computer
+464|Online {#0} gegen {#1} · Power-ups
+465|Profilmenü öffnen
+466|Anfangsreserve: {#0}. Die Summen nach Quelle umfassen die seit diesem Update erfassten Belohnungen; ältere Reserveverläufe können unvollständig sein. Dies ist ein Fortschritt auf dem Gerät, keine manipulationssichere Online-Geldbörse. Er wird nicht zwischen Geräten abgeglichen und kauft keine Münzen, Shop-Artikel oder Berechtigungen. Miete und Zahltag bleiben im Spiel.
+467|Das Abmelden stoppt künftige Übermittlungen des alten Systems. Bereits veröffentlichte Zeilen bleiben, bis du die Entfernung wählst.
+468|Optional
+469|Besitze eine volle Farbgruppe.
+470|Besitze am Ende einen Turm
+471|Besitze alle vier Verkehrsknoten.
+472|Besitze beide Versorger.
+473|Besitze alle Straßen einer Farbe und die Miete verdoppelt sich. Baue Häuser gleichmäßig, dann nach vier Häusern einen Turm.
+474|Besitze die Nachbarstraße und eröffne einen Nachtmarkt.
+475|Besitze die ganze Farbgruppe
+476|Besitze gleichzeitig {#0} volle Farbgruppen.
+477|Besitze gleichzeitig {#0} Grundstücke.
+478|Besitze {#0} Türme in einem Spiel.
+479|Im Besitz
+480|Im Besitz ({#0})
+481|Besitz
+482|Alle Straßen einer Farbe zu besitzen verdoppelt die Miete, schon vor dem Bauen.
+483|VORTEILSLEITER
+484|Reich auf dem Papier
+485|Teilnahmeschleife
+486|Weitergeben und spielen
+487|Passe bei einer Straße, dann bietet ihr beide geheim. Lande auf einer einzelnen gegnerischen Straße, um das {#0}-Fache des Preises zu bieten; der Gegner nimmt an oder zahlt fürs Sperren.
+488|Passstempel
+489|Zahltag, Genehmigungsamt (kostenlos bauen), Tausch (tausche eine Straße gegen Aufpreis), Rushhour (deine Mieten {#0} bis zu deinem nächsten Zug). Spezialfelder: Fähre, Hafensteuer, Stadtereignisse.
+490|Dauerhaftes Dach · nur Optik
+491|Physik-Würfel
+492|Planungsamt
+493|Platin
+494|Spielen
+495|Online spielen
+496|Solo spielen
+497|Solo spielen ist eine Meisterschaft über {#0} Runden: Nach der letzten Runde gewinnt die höchste Meisterschaftswertung (Geld, Straßen, Gebäude, Boni für volle Bezirke und Wahrzeichen). Die Schlussglocke markiert die letzten fünf Runden. Treibe alle anderen in den Bankrott, um früher zu gewinnen.
+498|Solo, Weitergeben und spielen und Eigenes Spiel · Regeln der Lebendigen Stadt
+499|Spiele zeitversetzt unter gleichen Bedingungen. Lockere Ergebnisse meldet das Gerät, sie sind nie verifizierte Ranglistenwertungen. Keine Wettbewerbs- oder Profilbelohnungen.
+500|Online spielen
+501|Gegen den Computer spielen
+502|Spiele die neuen Regeln mit Freunden. Der Server führt das Spiel, also wird jeder Zug geprüft. Freundesräume sind locker; per Matchmaking gefundene Duelle haben eine eigene Rangliste, wenn aktiviert.
+503|Spiele während eines Stadtfestivals.
+504|Spielerfarbe
+505|Finish in Spielerfarbe
+506|Name von Spieler {#0}
+507|Spieler
+508|Spieler, Regeln und Dauer
+509|Kleingeld.
+510|Portfolio
+511|Strom und Wasser
+512|Power-ups
+513|Kraft:
+514|Training
+515|Trainingsbonus (keine Belohnungen)
+516|Premium
+517|Premium-Saisonpass, Stufe {#0}
+518|Premium-Saison, Stufe {#0}
+519|Vorschau

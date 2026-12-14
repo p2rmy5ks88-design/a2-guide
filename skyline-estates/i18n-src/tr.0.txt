@@ -1,0 +1,260 @@
+0|(YZ) mülklerini yönetiyor…
+1|(YZ) oynuyor…
+2|(YZ) zar atıyor…
+3|, sıra sende.
+4|/ {#0} simge yapı
+5|/ {#0} piyon
+6|/ {#0} · Gümüşe {#1}
+7|: Oradaki ilk ev her oyunda yarı fiyatına.
+8|Paris’te bir kule
+9|Mumbai’de bir dayanak
+10|Paris’te bir dayanak
+11|Tokyo’da bir dayanak
+12|Altın kakmalı, cilalı mermer bir ortam.
+13|{#0} seviyenin hepsinde ikinci bir ödül
+14|Sağlam bir yatırım.
+15|Dünya tahtasının sekiz şehrinde bir yolculuk
+16|Bir hamle {#0} saniye sürer; süre dolarsa oyun senin yerine oynar. Üst üste üç kez süre aşımı oyunu kaybettirir.
+17|YZ
+18|YZ OYNUYOR
+19|YZ düzeyi
+20|YZ · Müteahhit
+21|YZ · Yatırımcı
+22|YZ · Tüccar
+23|Sonuçları kabul et / karşılaştır
+24|Dostça davetleri kabul et
+25|Erişilebilirlik
+26|Hesap ve kurtarma
+27|Anlaşıldı.
+28|Bu haftaki tüm oyunlarda
+29|İleri düzey
+30|{#0}. turdan sonra en yüksek Şampiyonluk Puanı kazanır. Son Zil, son beş tur için çalar.
+31|{#0}. turdan sonra en yüksek servet kazanır; her kule bonus ekler. Son Zil son üç turun kirasını artırır.
+32|Kaos ajanı
+33|Tümü ({#0})
+34|Bunda her şeyimi ortaya koyuyorum!
+35|Skyline Duel’de her zaman açık. Diğer çevrimdışı oyunlarda Diğer ev kuralları’ndan aç (gündelik çevrimiçi odalarda kapalı kalır). {@0} veya {@1} kartı çekmek sana Zar At’ın yanında görünen bir güçlendirme de verebilir: ⚡ Yıldırım bir rakip binayı bir seviye düşürür (sahibi maliyetin yarısını geri alır), 🔎 Müfettiş bir rakip sokağın kirasını bu tur ve sonraki tur durdurur, 🛡️ Kalkan sana yapılacak bir sonraki saldırıyı engeller. Önde olan saldıramaz.
+36|Düelloda her zaman açık. {@0} veya {@1} kartı sana bir tane de verebilir: ⚡ Yıldırım bir rakip binayı bir seviye düşürür (sahibi maliyetin yarısını geri alır), 🔎 Müfettiş bir rakip sokağın kirasını bu tur ve sonraki tur durdurur, 🛡️ Kalkan bir sonraki saldırıyı engeller. Sıran gelince Zar At’ın yanındaki güçlendirmeye dokun. Önde olan saldıramaz. Sunucu her hamleyi kontrol eder, kimse hile yapamaz.
+37|İsteğe bağlı bir ses alımları, kartları ve şehir etkinliklerini duyurur. Varsayılan olarak kapalı; Ayarlar’dan aç.
+38|Koleksiyonuma bir tane daha.
+39|Dünya Bilgi Yarışması’nda {#0} soruyu doğru yanıtla.
+40|Herhangi bir şehir
+41|Görünüm ve kamera
+42|Bu hamle için yardım
+43|Müzayede evi
+44|Ses
+45|Yardım modu: ipuçları
+46|Kullanılabilir · bu cihazda kayıtlı
+47|Avatar ve ad
+48|Avatar {#0}
+49|Avatarlar ücretsizdir ve yalnızca görünümünü değiştirir. Piyonlar ve güçleri aynı kalır.
+50|Ort. kira bonusu
+51|Ödüller
+52|İNŞA ET · YATIRIM YAP · BÜYÜ
+53|Geri
+54|Oynarken bakiye: {#0} jeton.
+55|Başka bir oyuncuyu iflas ettir.
+56|Bir oyunda {#0} oyuncuyu iflas ettir.
+57|Fırsat avcısı
+58|Temel görünüm
+59|Zamana karşı
+60|Teklifler ve devralmalar
+61|Büyük koleksiyon
+62|Kara bazalt ve parlayan lav.
+63|Tahta şampiyonu: {#1} içinden {#0}
+64|Tahta ve inşaat
+65|Tahta görünümü
+66|Tahta {#0}
+67|Bronz
+68|Bronz taç kupası
+69|Bronz Lig, {#0} kupa
+70|Bronz arma rozeti
+71|Bronz ·
+72|Bronz · {#0}
+73|Mumbai’yi inşa et
+74|Ortak bir liman şehri kurun
+75|Bir kule inşa et.
+76|Tüm renk grubuna sahip olmadan inşa et (serbest inşaat).
+77|Geçerli oyunlarda {#0} ev inşa et
+78|Biten bir oyunda {#0} ev inşa et
+79|Lagos’a doğru
+80|Londra’ya doğru
+81|Nairobi’ye doğru
+82|Tokyo’ya doğru
+83|Bina geliştirmeleri
+84|Binalar
+85|Jetonla bir eşya satın al.
+86|Herhangi bir {@0} oyununda sokak satın al. Sahip olduğun her sokak kalıcı olarak mülküne katılır.
+87|Sokak al, grupları tamamla, siluetini kur.
+88|Sokak al. Kule dik. Siluetin sahibi ol.
+89|Sokağı satın al ya da pas geç, ardından ikiniz de gizli teklif verin. En yüksek teklif kazanır; eşitlikte satış olmaz.
+90|{@0} için {#0} jeton öde
+91|Satın al
+92|ÖNE ÇIKAN ŞEHİR · BU HAFTA
+93|Kamera
+94|Kamera: piyonu takip et
+95|Kart ustası
+96|Kartlar ve hücre
+97|Kariyer
+98|Kariyer tahtaları
+99|Kariyer tahtaları bu oyun jetonlarını ve SC’yi çarpar: City Ventures ×{#0} After Hours ×{#1} Tramline ×{#2} Apex ×{#3} Aurora ×{#4} Monsoon ×{#5} Ember Isle ×{#6} Orbit ×{#7} ve {@0} ×{#8} City Ventures galibiyeti {#9} jeton; Skyline {@1} galibiyeti {#10} kazandırır
+100|Kariyer modu, {#1} tahtadan {#0} tanesi açık
+101|Kadro partisi
+102|Gündelik ve arkadaş çevrimiçi odaları, bir Yükselmiş piyonun birleşik güçleri de dahil, piyonunun avantajlarını kullanır; tekrar atış mümkün olduğunda oyun sana çevrimiçi sorar. Dereceli Skyline Duel’lerde avantajlar kapalıdır.
+103|Parayı Yakala turunda {#0} banknot yakala.
+104|Kutla
+105|Bir arkadaşa meydan oku
+106|Bir arkadaşa meydan oku: bir oda kur ve Skyline Duel’i seç.
+107|Şampiyon
+108|{@0} şampiyonu
+109|Şampiyon piyon kaplaması · {#0}× çift XP
+110|Şampiyonluk · Tur {#0}/{#1}
+111|{#0}. oyuncunun piyonunu değiştir: {@0}
+112|Kaotik
+113|Karakterler
+114|Karakterler ve profil
+115|Karakterler oyun sırasında tepki verir.
+116|Karakterler {#0}B model piyonlara biner.
+117|Karakterler, piyonlar ve oynayarak kazandığın çerçeveler.
+118|Avatarını seç
+119|Hamleni seç
+120|City Forge
+121|Öne çıkan şehir · Skyline International
+122|City Ventures
+123|Şehir varsayılanı
+124|Şehir etkinliği · 🏗️ İnşaat patlaması
+125|Şehir etkinliği: İnşaat patlaması: evler ve kuleler tüm sokaklarda {#0} daha ucuz · son tur
+126|Şehir etkinliği: Dünya Fuarı: Brezilya sokaklarında kira {#0} · son tur
+127|Şehir etkinliği: Dünya Fuarı: Brezilya sokaklarında kira {#0} · {#1} tur daha
+128|Şehir etkinlikleri
+129|Şehir etkinlikleri: sonraki etkinlik {#0}. turda
+130|Şehir hedefleri
+131|Bir şehri ilk kez tamamlamak jeton kazandırır: Nairobi’de {#0}, New York’ta {#1}’e kadar.
+132|Kapat
+133|Oyun modlarını kapat
+134|Koç ve ipuçları
+135|Jeton
+136|Jetonlar oynayarak kazanılır. Reklam yok, satın alma gerekmez. Piyonlara, kaplamalara, zarlara, ortamlara ve geliştirmelere harca. Oyunda sokak almak için kullanılan paradan ayrıdır.
+137|Brezilya’da {#0} kez kira topla
+138|Tek kirada {#0} veya daha fazla topla.
+139|Bir oyunda {#0} kira topla
+140|Toplandı
+141|Ağı topla
+142|Koleksiyon
+143|Koleksiyon kategorileri
+144|Koleksiyon avantajları
+145|Geri dönüş kralı
+146|Sıradan
+147|Tamamlandı
+148|Bir takas tamamla
+149|Skyline Origins eğitimini tamamla
+150|Bonus için bugünkü hedefleri tamamla.
+151|Skyline Apex’te {#0} zirve meydan okuması tamamla
+152|Skyline Monsoon’da {#0} akıntı meydan okuması tamamla
+153|City Ventures’ta {#0} bölge meydan okuması tamamla
+154|Skyline Ember Isle’da {#0} mücevher meydan okuması tamamla
+155|Skyline After Hours’ta {#0} simge yapı meydan okuması tamamla
+156|Skyline Tramline’da {#0} pazarlık meydan okuması tamamla
+157|Skyline Orbit’te {#0} yörünge meydan okuması tamamla
+158|{#0} takas tamamla.
+159|Skyline Aurora’da {#0} dilek meydan okuması tamamla
+160|Tamamlanan oyunlar
+161|Haftalık meydan okuma tamamlandı: {#0}.
+162|Doğrulanmış yarışmayı bağla
+163|Oyuna devam et
+164|Devam →
+165|Sözleşme · {@0} yatırımcısı
+166|Köşeler
+167|Kozmetik kaplama
+168|Çevrimiçi hizmete ulaşılamadı. İnternet bağlantını kontrol edip tekrar dene.
+169|Sıralama yüklenemedi. Bağlantını kontrol edip Yenile’ye dokun.
+170|Bir oyun kur ve kısa oda kodunu paylaş ya da Arkadaşlarını davet et’e dokun. Arkadaşların uygulamadan veya web bağlantısından katılır.
+171|Meydan okuma oluştur
+172|Oda oluştur
+173|Mevcut
+174|Mevcut avantajlar
+175|Mevcut aşama
+176|Mevcut aşama · koleksiyon avantajları açıkken etkin
+177|Özel oyun
+178|Günlük
+179|Günlük meydan okumalar
+180|Günlük etkinlik
+181|Günlük etkinlik · Müteahhitler Günü
+182|Günlük hedefler
+183|Günün seçimi
+184|{#0}. gün
+185|Anlaşma ustası
+186|Ayrıntılar: kullanılamıyor · çevrimdışı
+187|Mumbai’de {#0} mülk geliştir
+188|Geliştirici
+189|İnşaat patlaması
+190|Güvenilir tüccar
+191|Elmas
+192|Zarlar
+193|Zarlar gerçek fizikle yuvarlanır, sıçrar ve çarpışır; kira jeton yağdırır. Her atışa yine de oyun karar verir.
+194|Zar · Sıradan
+195|Zar · Destansı
+196|Zar · Efsanevi
+197|Zar · Nadir
+198|Sergi kaidesi
+199|Bölge grup bonusu
+200|Bölgeler
+201|Tamam
+202|Bir daha gösterme
+203|Çift XP × {#0}
+204|Gelecek sefer ya hep ya hiç!
+205|Çift! Tekrar at
+206|{#0} {@0} veya {@1} kartı çek.
+207|Hafif sallanarak ve motor sesiyle sokakta ilerler.
+208|Her renk tahtaya dağılmıştır. Sokaklarını elektrik zinciriyle birbirine bağla.
+209|Her bölge, oyundaki bir şehrin iki gerçek sokağından oluşur. İnşa etmek için ikisine de sahip ol; {#0}. turdan sonra en zengin olan kazanır.
+210|Herkes benzer değerde üç sokak ve aynı parayla başlar.
+211|Bronz şehir madalyası kazan.
+212|{@0} şehir madalyası kazan.
+213|Diğer tüm kupaları kazan.
+214|Bronz simge yapıyı kazan (International tahtasında {#0} galibiyet) →
+215|“Sık Uçan Yolcu”yu kazan: {#0} oyun bitir.
+216|“Pasaport Damgaları”nı kazan: {#0} oyun bitir.
+217|“Skyline Platin”i kazan: diğer tüm kupaları kazan.
+218|Kazanılan ({#0})
+219|Kazanılan SC cüzdanı: {#0}
+220|Kazanılan sezon/şehir hedefi ödülleri:
+221|Bu sezon kazanılan
+222|Kolay
+223|Geçerli günlük görev: {#0}; günde en fazla üç.
+224|Geçerli tamamlanan görevler de her biri {#0} kazandırır; günde en fazla üç. Bu cihazda kayıtlı.
+225|Elit profil çerçevesi · {#0}× çift XP
+226|Bitişe kalan
+227|Destansı
+228|Kuşanıldı
+229|Kuşanıldı ✓
+230|Mülk kilometre taşları
+231|Mülk ilerlemesi: {#1} nadirlik puanından {#0}
+232|Kazanılan her XP burada da sayılır. Haftalık meydan okumaların her biri {#0} sezon XP’si ve {#1} jeton verir. Talep ettiklerin senindir; zaten sahip olduğun eşyalar jeton olarak ödenir.
+233|Kazanılan her XP seni sezonda ilerletir. Ücretsiz seviyeler {#0}–{#1} jeton, her beş seviyede bir de {#2} SC verir.
+234|Her bölümün kendi hedefi var: bir şehrin sokaklarına sahip olmak, ev inşa etmek, kira toplamak, kule dikmek ya da masayı kazanmak. Şehri tamamlamak ve sonrakini açmak için hedefe ulaş.
+235|Her şehrin kendine özgü manzarası
+236|Eklediğin her sokak tahtadan gelir: satın al, müzayedede kazan ya da elindekinin üstüne inşa et.
+237|Her {#0} turda yanardağ bir kenarda patlar.
+238|Herkes
+239|Herkes {@0}’nin en yüksek kulesinin rastgele bir katının anahtarını çeker. En yüksek kat oyunu açar.
+240|Evrim aşamaları
+241|Mükemmel fiyat.
+242|Zaten açtıkların senin kalır. Geliştirmeler gelecek oyunlarda geçerlidir ve bu cihazda kaydedilir.
+243|Uzman
+244|KAT
+245|Elverişli rüzgârlar
+246|Şehir genelinde hızlı izinler ve ucuz kredi. {@0} oyunlarında,
+247|Şanslı hissediyorum!
+248|Festival hayranı
+249|Maç bul
+250|Maç aranıyor
+251|Korumak için her gün bir günlük hedef tamamla
+252|{#0} veya daha fazla isteğe bağlı ev kuralı açıkken bir oyun bitir.
+253|Üç hedefin hepsini tamamla
+254|Bir çevrimiçi oyun bitir.
+255|Tahta oyunları bitir
+256|İlk oyununu bitir.
+257|{#0} geçerli oyun bitir
+258|{#0} oyun bitir
+259|{#0} oyun bitir.

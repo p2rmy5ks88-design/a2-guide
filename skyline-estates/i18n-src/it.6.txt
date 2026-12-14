@@ -1,0 +1,330 @@
+1395|Suoni di gioco
+1396|Dadi, monete e passi sul tabellone.
+1397|Atmosfera di strada
+1398|Brusio, traffico, uccelli o pioggia in base alla città.
+1399|Skyline FM
+1400|Una stazione su ogni tabellone: un mix casuale, mixato da un DJ, di {#0} brani di Kenstylez.
+1401|Vibrazione
+1402|Leggere vibrazioni su iPhone per dadi, acquisti, costruzioni, affitti e vittorie.
+1403|Volume
+1404|Brano successivo
+1405|Su iPhone, disattiva il silenzioso e alza il volume.
+1406|Tempo scaduto! Chiusura del turno di {@0}
+1407|Stella
+1408|★ Stella fortunata! {@0} pesca una {@1}
+1409|🚕 Taxi turbo! {@0} va fino a {@1}
+1410|Un tabellone, le vie più belle del mondo
+1411|Parigi
+1412|Brasile
+1413|Terminal {#0}
+1414|Polizia stradale
+1415|l’ospedale cittadino
+1416|Ondeggia da un lato all’altro come un tuk-tuk su una strada dissestata.
+1417|Rimbalza di casella in casella con un colpo all’atterraggio.
+1418|Avanza dondolando mentre il coperchio sbatacchia.
+1419|Decolla, sorvola il tabellone e plana fino all’atterraggio.
+1420|Sfreccia in curva suonando il clacson.
+1421|Dondola mentre il rematore rema.
+1422|Sbuffa avanti tra nuvole di fumo.
+1423|Gira e saltella come un ballerino di carnevale.
+1424|Decolla e vola fino alla casella successiva.
+1425|Parte a razzo e scende fluttuando all’atterraggio.
+1426|Fluttua e ruota con portamento regale.
+1427|Rotola su un fianco.
+1428|Ancora nessun vantaggio. Gioca con il tuo colore.
+1429|Finitura blu · Giorno di paga {#0} · {#1} ritiro a partita
+1430|Finitura viola · Giorno di paga {#0} · {#1} ritiro · Pass fortuna
+1431|Finitura {@0} con base luminosa · Giorno di paga {#0} · {#1} ritiri · Pass fortuna
+1432|Finitura cremisi con aura di brace pulsante · Giorno di paga {#0} · {#1} ritiri · Pass fortuna · Scudo affitto (il tuo primo affitto di ogni partita è dimezzato) · {#2} monete da ogni partita con questa pedina · Titolo Mitico
+1433|Aura arcobaleno cangiante con scintille in orbita · Giorno di paga {#0} · {#1} ritiri · {#2} Pass fortuna · Scudo affitto · Ondata del caos (il primo passaggio dal Via di ogni partita paga il triplo) · {#3} monete e {#4} XP da ogni partita con questa pedina · Titolo Caotico
+1434|Giorno di paga +
+1435|Pass fortuna
+1436|primo affitto dimezzato
+1437|primo giorno di paga al Via triplicato
+1438|monete di partita +
+1439|XP giocatore +
+1440|Nessun potere
+1441|Nessun potere a Comune. Fai evolvere la pedina per sbloccarlo.
+1442|Mare e Cielo
+1443|Cultura e Fortuna
+1444|affitti dimezzati
+1445|Vinci {#0} partite con questa pedina ({#1}/{#2})
+1446|Raggiungi il livello giocatore {#0} (ora {#1})
+1447|Impossibile salvare i progressi della pedina. Controlla lo spazio del dispositivo.
+1448|Nodi di trasporto
+1449|Banca
+1450|Finitura in oro lucido per la tua pedina.
+1451|Cromo a specchio. Gratis nel percorso stagionale al livello {#0}
+1452|Rosso gemma intenso.
+1453|Nero vulcanico lucido.
+1454|Ciano luminoso. Pass stagionale Premium, livello {#0}
+1455|Cristallo limpido come il ghiaccio. Pass stagionale Premium, livello {#0}
+1456|Raggiungi il livello {#0} o sblocca {@0} per {@1}
+1457|Completa {#0} partita in {@0} ({#1}/{#2}) o sblocca per {@1}
+1458|Completa {#0} partite in {@0} ({#1}/{#2}) o sblocca per {@1}
+1459|Distintivo
+1460|Livello superiore
+1461|Medaglia cittadina
+1462|Obiettivo sbloccato
+1463|Marmo bianco lucido con intarsi d’oro e piedistallo dorato.
+1464|Una città a griglia luminosa a mezzanotte. Linee di luce fino all’orizzonte.
+1465|Il tuo tabellone galleggia su una terrazza di vetro sopra le nuvole.
+1466|Basalto nero solcato da fiumi di lava incandescente.
+1467|Pianure di cristallo ghiacciato con un piedistallo di ghiaccio scintillante.
+1468|Bassi fondali turchesi, banchi di sabbia bianca e giardini di corallo.
+1469|Un rivestimento completo del tabellone: bordo blu navy e argento, vie azzurro ghiaccio e al centro un porticciolo con faro e barche a vela.
+1470|Un rivestimento completo del tabellone: bordo smeraldo e oro, vie verde menta e al centro giardini all’italiana attorno a un padiglione con cupola dorata.
+1471|Piastrelle da festa luminose coperte di coriandoli.
+1472|Benvenuto a {@0}
+1473|Vincitore a {@0}
+1474|Campione di {@0}
+1475|Principiante a {@0}
+1476|Proprietario a {@0}
+1477|Via di punta
+1478|Torre a {@0}
+1479|Maestro dei trasporti
+1480|Giorno d’affitto
+1481|Corridore da {#0}
+1482|Habitué della cella
+1483|Commerciante a {@0}
+1484|Asso delle aste
+1485|Magnate di {@0}
+1486|Distintivo dorato
+1487|Pedina {@0}
+1488|Base dorata
+1489|Ambiente {@0}
+1490|Livello {#0}: {#1}
+1491|Sbloccato: {#0}
+1492|Novità:
+1493|Gala Skyline
+1494|Notti di {@0}
+1495|Ora dorata
+1496|Febbre da festival
+1497|Livello stagionale {#0}
+1498|{@0} (già posseduto)
+1499|Costruisci {#0} case
+1500|Concludi {#0} scambi
+1501|Vinci {#0} aste
+1502|Costruisci {#0} torri
+1503|Completa {#0} partite online
+1504|Settimanale:
+1505|Sfida settimanale
+1506|Lega {@0}!
+1507|Lega {@0}
+1508|{#0} medaglia {@0}
+1509|{#0} medaglia
+1510|Giornata delle proprietà
+1511|Compra {#0} proprietà in una partita conclusa
+1512|Rally degli affitti
+1513|✓ Ricompensa salvata
+1514|Assegnata una volta a fine partita
+1515|Evento del giorno · {@0}
+1516|Compra {#0} proprietà in una partita
+1517|Costruisci {#0} case in una partita
+1518|Completa una partita
+1519|Vinci una partita
+1520|Passa dal Via {#0} volte in una partita
+1521|Costruisci una torre
+1522|Missione del giorno:
+1523|Giornaliero:
+1524|Tutte le missioni del giorno completate!
+1525|Bonus del giorno
+1526|Serie di {#0} giorni 🔥
+1527|Torna domani
+1528|Un giro gratis ogni giorno. Ogni premio ha la stessa probabilità: {#0} su {#1}.
+1529|La tua prossima partita conclusa dà XP doppia.
+1530|Hai vinto {#0}!
+1531|Le utenze non incassano affitti in questo turno.
+1532|🎉 Weekend di festa!
+1533|L’affitto di tutte le vie sale di {#0} in questo turno.
+1534|⛽ Carenza di carburante!
+1535|L’affitto dei trasporti raddoppia in questo turno.
+1536|🧾 Vacanza fiscale!
+1537|Nessuna tassa o commissione da pagare in questo turno.
+1538|💰 Bonus {@0}!
+1539|🌧️ Stagione delle tempeste!
+1540|Maltempo: l’affitto dei due gruppi di colore più economici è dimezzato in questo turno.
+1541|🏗️ Boom edilizio!
+1542|Case e torri a metà prezzo in questo turno.
+1543|🎁 Contributo per avviare!
+1544|🎟️ Estrazione a premi!
+1545|🎟️ {@0} vince l’estrazione a premi!
+1546|🏖️ Giorno festivo!
+1547|Passare dal Via paga il doppio in questo turno.
+1548|I nodi di trasporto non incassano affitti in questo turno.
+1549|🛒 Giorno di mercato!
+1550|L’affitto delle vie {@0} e {@1} sale di {#0} in questo turno.
+1551|🚆 Sciopero dei treni!
+1552|I treni si fermano: i nodi di trasporto non incassano affitti in questo turno.
+1553|L’affitto delle vie {@0} raddoppia in questo turno, e tutti ricevono {#0} per festeggiare.
+1554|Ottimo!
+1555|Ahi!
+1556|Wow!
+1557|Andiamo!
+1558|Oh no!
+1559|Qual è la capitale del Giappone?
+1560|Qual è la capitale dell’Australia?
+1561|Canberra
+1562|Qual è la capitale del Canada?
+1563|Ottawa
+1564|Qual è la capitale della Nigeria?
+1565|Qual è la capitale del Brasile?
+1566|Qual è la capitale del Kenya?
+1567|Qual è la capitale del Ghana?
+1568|Tamale
+1569|Cape Coast
+1570|Qual è la valuta del Giappone?
+1571|Yen
+1572|Won
+1573|Yuan
+1574|Rupia
+1575|Qual è la valuta del Regno Unito?
+1576|Sterlina
+1577|Dollaro
+1578|Corona
+1579|Qual è la valuta della Svezia?
+1580|Franco
+1581|Peso
+1582|Qual è la valuta del Sudafrica?
+1583|Rand
+1584|Scellino
+1585|Qual è la valuta degli Emirati Arabi Uniti?
+1586|Riyal
+1587|Dinaro
+1588|Quale fiume attraversa Parigi?
+1589|Senna
+1590|Reno
+1591|Danubio
+1592|Sprea
+1593|Quale fiume attraversa Roma?
+1594|Po
+1595|Qual è il paese più grande per superficie?
+1596|Russia
+1597|Canada
+1598|Cina
+1599|Qual è l’oceano più grande?
+1600|Pacifico
+1601|Atlantico
+1602|Indiano
+1603|Artico
+1604|In quale paese si trova il monte Fuji?
+1605|Giappone
+1606|Nepal
+1607|La Table Mountain domina quale città?
+1608|Città del Capo
+1609|Durban
+1610|Il Pan di Zucchero si erge su quale città?
+1611|Lisbona
+1612|Lima
+1613|In quale città si trova il Colosseo?
+1614|Roma
+1615|Atene
+1616|Milano
+1617|In quale città si trova la Porta di Brandeburgo?
+1618|Berlino
+1619|Monaco di Baviera
+1620|Vienna
+1621|Quale paese è chiamato il Paese del Sol Levante?
+1622|L’industria del cinema hindi di Mumbai è soprannominata…
+1623|Hollywood
+1624|L’industria del cinema nigeriana è soprannominata…
+1625|Su quale città azteca è stata costruita Città del Messico?
+1626|Tenochtitlán
+1627|Qual è il fiume più lungo dell’Africa?
+1628|Nilo
+1629|Congo
+1630|Quale deserto copre gran parte del Nord Africa?
+1631|Sahara
+1632|Gobi
+1633|In quale paese si trova il Kilimangiaro?
+1634|Etiopia
+1635|Qual è la lingua principale del Brasile?
+1636|Portoghese
+1637|Spagnolo
+1638|Francese
+1639|Italiano
+1640|La bandiera di quale paese ha una foglia d’acero rossa?
+1641|Austria
+1642|Danimarca
+1643|Quale città è soprannominata «la Grande Mela»?
+1644|Boston
+1645|In quale città si trova il Gateway of India?
+1646|Delhi
+1647|Il ponte del porto di quale città è soprannominato «la Gruccia»?
+1648|Qual è la città più grande del Canada?
+1649|Su quante isole principali si estende Stoccolma?
+1650|In quale città si trova la Torre Eiffel?
+1651|Lione
+1652|Bruxelles
+1653|Ginevra
+1654|Quale città ospita un famoso carnevale con le scuole di samba?
+1655|Madrid
+1656|L’Avana
+1657|Quante caselle ha un tabellone di Skyline Estates?
+1658|Cosa pagano gli inquilini al proprietario?
+1659|Tassa
+1660|Interessi
+1661|In quale continente si trova il Ghana?
+1662|Sud America
+1663|In quale paese si trova Barcellona?
+1664|Portogallo
+1665|In quale paese si trova Manchester?
+1666|In quale paese si trova Uppsala?
+1667|Norvegia
+1668|Finlandia
+1669|Mar Mediterraneo
+1670|Mar Rosso
+1671|Mar Baltico
+1672|Mare del Nord
+1673|Sul tabellone {@0}, dove si trova {#0}?
+1674|🧠 Quiz {@0}
+1675|Rispondi giusto per vincere
+1676|Esatto! {#0} 🎉
+1677|Non proprio. La risposta è {#0}
+1678|💸 Afferra i soldi!
+1679|Tocca le banconote prima che volino via. {#0} l’una, {#1} secondi.
+1680|Hai afferrato {#0} banconote: {#1}!
+1681|Nessuna banconota afferrata questa volta!
+1682|🍀 Pass fortuna di {@0}! Niente cella stavolta.
+1683|🌀 Ondata del caos! {@0} incassa un giorno di paga triplo
+1684|Vacanza fiscale! Niente da pagare.
+1685|ha tirato {#0} {#1}{@0}.
+1686|Il vantaggio della tua pedina ti permette di ritirare ancora {#0} volta in questa partita.
+1687|Il vantaggio della tua pedina ti permette di ritirare ancora {#0} volte in questa partita.
+1688|Tieni questo tiro
+1689|🎲 Ritira ({#0} rimasti)
+1690|Potenziamento XP doppia
+1691|Vittoria + XP di partita
+1692|XP di partita
+1693|Partita
+1694|Affitto più alto
+1695|{@0} ha incassato {#0} in un colpo solo
+1696|Miglior acquirente
+1697|Maestro costruttore
+1698|e ha completato {#0} grattacielo
+1699|e ha completato {#0} grattacieli
+1700|{@0} ha fatto {#0} miglioramento edilizio
+1701|{@0} ha fatto {#0} miglioramenti edilizi
+1702|Habitué della cella
+1703|{@0} è finito in cella {#0} volta
+1704|{@0} è finito in cella {#0} volte
+1705|Re degli affari
+1706|{@0} ha concluso {#0} scambio
+1707|{@0} ha concluso {#0} scambi
+1708|Partita finita.
+1709|Punteggio campionato finale
+1710|Classifica finale
+1711|· in bancarotta
+1712|· Evoluta in {@0}!
+1713|· ricompense da riscattare!
+1714|🏆 trofei
+1715|Livello {#0} · {#1}
+1716|{@0} è il padrone di casa di {@1}!
+1717|Home
+1718|Nuova partita
+1719|Gioca ancora
+1720|· {#0}× XP per {#1} partita
+1721|Gira!
+1722|Il Ristoratore
+1723|Possiede tutti i bar d’angolo della città.
+1724|L’Esploratrice

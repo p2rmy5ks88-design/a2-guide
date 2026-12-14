@@ -1,0 +1,330 @@
+2385|Uji lembar masuk Apple di iPhone ini. Pemeriksaan ini tidak membuat akun pemain Firebase atau memindahkan koinmu.
+2386|Apple mengembalikan kredensial masuk. Akun pemain online masih dijeda.
+2387|Menghubungkan ke akunmu…
+2388|Akun pemainmu
+2389|Masuk ke Skyline Estates
+2390|Sudah masuk
+2391|Metode tertaut:
+2392|Lainnya
+2393|Verifikasi emailmu sebelum memakai dompet berbayar.
+2394|Kirim email verifikasi
+2395|Email verifikasi terkirim.
+2396|Saya sudah memverifikasi email
+2397|Status akun diperbarui.
+2398|Tautkan
+2399|Metode masuk ditautkan ke akun pemain yang sama.
+2400|Tautkan email
+2401|Keluar
+2402|Sudah keluar. Kemajuan perangkat tidak berubah.
+2403|Hapus akun
+2404|Lanjutkan dengan
+2405|Sudah masuk. Kemajuan perangkat tidak berubah.
+2406|Alamat email
+2407|Kata sandi
+2408|Hapus akun online dan kemajuan cloud terkait. Kemajuan perangkat tetap di sini. Tindakan ini tidak bisa dibatalkan.
+2409|Koin di akunmu, termasuk yang dibeli dengan uang sungguhan, dan item koleksi yang tersimpan di akun ikut terhapus. Akses masuk Apple dicabut. Catatan yang diperlukan untuk mencegah penipuan refund disimpan tanpa nama atau ID akunmu.
+2410|Saya paham penghapusan akun bersifat permanen.
+2411|Buat akun email
+2412|Hapus akun secara permanen
+2413|Masuk dengan email
+2414|Akun dibuat. Kirim email verifikasi untuk mengamankannya.
+2415|Akun diperbarui. Kemajuan perangkat tidak berubah.
+2416|Saya sudah punya akun
+2417|Buat akun email
+2418|Lupa kata sandi?
+2419|Jika ada akun yang memakai email itu, petunjuk pemulihan sudah dikirim.
+2420|Kembali ke akun
+2421|Simpan cloud tersedia setelah kamu masuk dan memilih cara menghubungkan kemajuanmu. Cadangan di perangkat tetap disimpan.
+2422|Kemajuan tetap di perangkat ini sampai sinkronisasi cloud siap. Masuk tidak pernah menggantikan simpanan lokalmu.
+2423|🌙 Pasar Malam! {@0} {#0} dari kota
+2424|🌙 {@0} membuka Pasar Malam!
+2425|Pembangun
+2426|Menyimpan cadangan uang, melengkapi distrik, lalu membangun di sana. Jarang bertukar.
+2427|Pedagang
+2428|Belanja berani untuk tumbuh cepat, membeli sebagian besar jalan yang ia singgahi.
+2429|Menghalangi {@0} di {#0}
+2430|Pendapatan stabil
+2431|Membangun menuju {#0}
+2432|Pijakan di {#0}
+2433|Menyimpan cadangan uang
+2434|Tidak sepadan di harga ini
+2435|Podium
+2436|Kamu mendarat di sini, jadi kamu menang saat seri.
+2437|🏗️ Proyek Kota · {@0}
+2438|{@0}, tawaran tertutup untuk
+2439|Grand Apex.
+2440|Harga dasar
+2441|tawaranmu {#0}
+2442|Tawaran bersifat rahasia. Satu tahap per pemain. {#0}
+2443|Tawaranmu:
+2444|🔒 Segel tawaran
+2445|Lewati
+2446|🏗️ Proyek Kota: Grand Apex selesai
+2447|🏗️ Proyek Kota: belum ada yang bisa menawar {@0} (perlu jalan di dua sisi)
+2448|🏗️ Lelang tertutup untuk {@0}
+2449|Tidak ada tawaran untuk {@0}
+2450|🏗️ {@0} membangun {@1}!
+2451|🌗 Bayangan Apex! {#0} untuk {@0}
+2452|Pembayaran Apex di akhir:
+2453|👑 Grand Apex selesai!
+2454|Malam Kutub
+2455|sewa ×{#0}
+2456|🧊 Sisi beku: sewa ×{#0}
+2457|🌌 Aurora pindah ke {@0} — sewa ×{#0} di sana
+2458|🧊 Jalan beku: setengah sewa
+2459|{@0} membayar sewa di jalan bercahaya
+2460|🌌 Harapan Utara
+2461|{#0} pecahanmu menerangi langit. Pilih harapanmu:
+2462|🏠 Rumah gratis di {@0}
+2463|🌌 Harapan Utara! Rumah gratis di {@0}
+2464|🌌 Harapan Utara! {#0}
+2465|❄️ Pecahan aurora untuk {@0}! {#0}/{#1}
+2466|mendarat di jalan bercahaya
+2467|membeli jalan bercahaya
+2468|Nama tersimpan
+2469|■ Hentikan bantuan
+2470|Hentikan bantuan
+2471|Petunjuk mati
+2472|Otomatis ⟳
+2473|Mode bantuan otomatis:
+2474|memainkan setiap giliran
+2475|Sang Hiu
+2476|Kamu memblokir. Jelas sekali.
+2477|Bayar. Ini bisnis.
+2478|Cring. Terima kasih.
+2479|Kamu akan menyesal.
+2480|Catat di bonku.
+2481|Pengacaraku akan dengar soal ini.
+2482|Sebentar lagi kembali.
+2483|Senang berbisnis denganmu.
+2484|Harga baru saja naik.
+2485|Lagi. Tentu saja.
+2486|Lagi beruntung.
+2487|Ini jebakan!
+2488|Mudah ditebak.
+2489|Kota ini milikku.
+2490|Lumayan… untuk seorang amatir.
+2491|Sang Pembangun
+2492|Imbal hasil yang sehat.
+2493|Sesuai anggaran.
+2494|Pengeluaran kecil.
+2495|Dicatat sebagai kerugian.
+2496|Sangat tidak wajar!
+2497|Saya minta audit.
+2498|Pertumbuhan stabil.
+2499|Meletakkan fondasi.
+2500|Satu lantai lagi!
+2501|Bunga majemuk!
+2502|Salah ketik administrasi!
+2503|Dibangun agar awet.
+2504|Permainan yang dikelola dengan baik.
+2505|Sang Penjudi
+2506|Menang besar!
+2507|Gampang datang, gampang pergi!
+2508|Sepadan dengan risikonya!
+2509|Sial sekali!
+2510|Terus saja!
+2511|Taruhan lebih besar!
+2512|DOBEL! Terus saja!
+2513|Lempar lagi!
+2514|Terlalu memaksa keberuntungan…
+2515|Jackpot!
+2516|Lain kali, bandar yang menang.
+2517|Gestur: mati
+2518|Hati-hati: dobel ketiga berturut-turut berarti ngebut dan langsung ke sel!
+2519|Tiga dobel berturut-turut
+2520|Sewa terbesar
+2521|{@0} membayar {#0} ke {@1} di {#1}
+2522|KO
+2523|{@0} bangkrut di ronde {#0}
+2524|Bangkit kembali
+2525|{@0} naik dari posisi terakhir hingga menang.
+2526|Ngebut!
+2527|{@0} melempar tiga dobel dan langsung masuk sel.
+2528|Menara pertama
+2529|{@0} mendirikan menara pertama di {#0}
+2530|Momen
+2531|Sorotan pertandingan
+2532|Lihat hasil
+2533|Sorotan pertandingan · {#0}/{#1}
+2534|Sorotan pertandingan…
+2535|Bawah
+2536|Kiri
+2537|Atas
+2538|Kanan
+2539|Mencari siaran…
+2540|Skyline FM sedang diputar
+2541|Nyalakan radio Skyline FM
+2542|Ayo mulai!
+2543|Ayo membangun!
+2544|Punyaku!
+2545|Terjual padaku!
+2546|Beli yang bagus!
+2547|Masuk portofolio!
+2548|Hari gajian!
+2549|Terima kasih!
+2550|Uang!
+2551|Jadi!
+2552|Kesepakatan bagus!
+2553|Kelihatan bagus!
+2554|Jangan lagi…
+2555|Receh.
+2556|Ketahuan!
+2557|Jangan ke sel!
+2558|Aku tidak bersalah!
+2559|Juara!
+2560|Aku menang!
+2561|Taipan skyline!
+2562|Main bagus!
+2563|Permainan seru!
+2564|Dadu panas!
+2565|Lagi!
+2566|Tiga dobel?!
+2567|Ditilang!
+2568|Kepemilikan dan pembangunan
+2569|Keliling persegi {#0} petak
+2570|Dadu mengelilingi tepi
+2571|Skor Kejuaraan tertinggi di batas ronde, atau pemain terakhir yang masih solven.
+2572|Enam sudut kekuatan
+2573|Papan {@0} {#0} petak dengan setiap warna tersebar di sisi berbeda
+2574|Lempar dua dadu dan jalan searah jarum jam
+2575|Miliki satu warna penuh untuk membangun, seperti di papan klasik.
+2576|Papan {@0} {#0} petak dengan sepasang pasar warna campuran di setiap sisi
+2577|Naik trem
+2578|Papan {@0} {#0} petak dengan jalur trem melingkar dan empat halte
+2579|Bangun Grand Apex
+2580|Ikuti aurora
+2581|Papan {@0} {#0} petak bertema Malam Kutub dengan Prisma Aurora di atas danau beku
+2582|Ikuti arus
+2583|Papan {@0} {#0} petak bertema Giok Monsun dengan Pusaran Teratai
+2584|Hadapi letusan
+2585|Papan {@0} {#0} petak bertema {@1} Bara dengan Puncak Bara di tengah
+2586|Manfaatkan tarikan bulan
+2587|Papan {@0} {#0} petak bertema Luar Angkasa dengan planet bercincin di tengah
+2588|Rebut Brankas {@0}
+2589|Papan {@0} {#0} petak bertema {@1} Kerajaan dengan Brankas {@2} di tengah
+2590|Selesaikan tutorial {@0}
+2591|Selesaikan {#0} tantangan di {@0}
+2592|Selesaikan {#0} tantangan di {@0}
+2593|Crossroads Capital
+2594|menang ×
+2595|Kemenanganmu
+2596|Pertandinganmu
+2597|{#0} dibayar
+2598|{@0} membayar {#0} kali hadiah biasa untuk hasil ini.
+2599|Hebat
+2600|skylineCareerInbox:
+2601|bukan pertandingan Karier
+2602|disimulasikan atau dipercepat
+2603|pertandingan online tidak dihitung
+2604|dimulai dengan Skyline Cash tersimpan
+2605|tidak diselesaikan
+2606|tidak diselesaikan di perangkat ini
+2607|tidak dimiliki profil pemain mana pun
+2608|berakhir sebelum ronde {#0}
+2609|sudah tercatat
+2610|tidak bisa disimpan
+2611|Tidak dihitung untuk Karier
+2612|Pertandingan ini tidak dihitung karena
+2613|Kemenangan hanya dihitung melawan pemain komputer Normal atau Sulit.
+2614|terbuka!
+2615|Kemenangan Karier dihitung
+2616|Pertandingan Karier dihitung
+2617|Untuk membuka {@0}:
+2618|Semua papan Karier sudah terbuka.
+2619|Semua papan Karier sudah terbuka.'
+2620|Buka tutorial
+2621|{#0} ronde · hanya XP penguasaan
+2622|{#0} ronde · sekitar {#1} mnt
+2623|Panjang
+2624|Tanpa batas
+2625|Main sampai tersisa satu pemain
+2626|Latihan singkat · hanya XP penguasaan
+2627|Hadiah kemenangan:
+2628|Kemenangan Karier Standar atau Panjang yang memenuhi syarat memberi
+2629|dalam Skyline Coins dan Skyline Cash (SC). Kembali ke Skyline Estates setelah pertandingan untuk mengambilnya. Pertandingan cepat hanya memberi XP penguasaan Karier.
+2630|Tujuan:
+2631|jadi pemain terkaya setelah {#0} ronde (Cepat: {#1}), atau yang terakhir bertahan.
+2632|Setiap ronde awan badai berada di atas satu sisi papan. Mendarat di sisi itu (kecuali sudut) dan arus menyeretmu
+2633|{#0} petak maju
+2634|sebelum kamu mendarat.
+2635|Sisi yang baru ditinggalkan badai menjadi
+2636|: jalannya memungut
+2637|sewa {#0}
+2638|Penanda di atas menunjukkan sisi badai, sisi subur, dan arah badai berikutnya.
+2639|lempar, jalan, beli, tagih sewa, bangun, dan bertukar seperti di papan klasik.
+2640|Skyline Monsoon membayar
+2641|{#0}× koin dan SC pertandingan biasa
+2642|Setiap
+2643|Puncak Bara meletus ke satu sisi papan (penanda menunjukkan sisi mana, lebih dulu).
+2644|Lava merobohkan
+2645|dari setiap jalan yang dibangun di sana (hotel turun jadi {#0} rumah), kecuali pemiliknya memegang
+2646|sisi itu: stasiun adalah perisai lavamu.
+2647|Setiap letusan meninggalkan
+2648|{#0} permata bara
+2649|di sisi itu. Mendarat di salah satunya untuk mendapat
+2650|Skyline Ember Isle membayar
+2651|Bulan besar melayang di atas
+2652|{#0} petak
+2653|papan dan bergeser setiap ronde.
+2654|Mendarat di bawahnya dan gravitasinya menarikmu
+2655|satu petak maju atau mundur
+2656|: kamu yang pilih (pemain komputer memilih petak yang lebih baik).
+2657|Setiap ronde ketiga adalah
+2658|: jalan di bawahnya membayar
+2659|Skyline Orbit membayar
+2660|Setiap pajak dan biaya yang dibayar ke bank masuk ke
+2661|Brankas {@0}
+2662|, yang dibuka pada {#0}.
+2663|Di awal giliranmu, jika kamu memiliki
+2664|warna lengkap di dua sisi berbeda
+2665|dan brankas berisi setidaknya {#0}, kamu
+2666|mengambil semuanya
+2667|Setiap ronde sebuah
+2668|Dekret Kerajaan
+2669|Aurora
+2670|Monsun
+2671|(satu sisi {#0}) atau
+2672|(jalan satu warna yang pemiliknya memegang {#0} atau lebih, {#1}).
+2673|Skyline {@0} membayar
+2674|Prisma Aurora:
+2675|kristal melayang di atas danau beku di tengah. Setiap ronde ia berputar dan menyinari
+2676|satu grup warna
+2677|, dan petir aurora menyambar saat sewa dibayar. Penanda di atas menunjukkan warna yang menyala dan berikutnya, agar kamu bisa merencanakan.
+2678|🧊 Embun beku:
+2679|sisi papan yang berseberangan dengan aurora membeku. Sewa di jalannya menjadi
+2680|pada ronde itu, jadi sisi itu murah untuk dilewati.
+2681|kamu mendapat pecahan saat mendarat di jalan bercahaya milikmu, saat membeli jalan bercahaya, dan saat rival membayarmu sewa di jalan bercahayamu. Dengan
+2682|{#0} pecahan
+2683|kamu membuat
+2684|Harapan Utara
+2685|: rumah gratis di warna yang kamu miliki penuh, atau
+2686|Skyline Aurora membayar
+2687|Keunikannya:
+2688|trem berjalan di jalur dalam dengan halte di setiap sisi (empat petak transportasi). Saat mendarat di halte kamu bisa membayar
+2689|tiket {#0}
+2690|untuk naik ke halte berikutnya. Sebelum memilih, kamu melihat jalan tempat kamu turun, apakah dijual, dan sewa yang harus dibayar di sana.
+2691|satu perjalanan per giliran dan tanpa hari gajian untuk perjalanan itu, bahkan saat melewati Mulai. Sisanya papan klasik: beli, sewa, bangun, dan bertukar.
+2692|Tramline membayar
+2693|jadi pemain terkaya setelah {#0} ronde (Cepat: {#1}), atau yang terakhir bertahan. Pembayaran Apex dihitung.
+2694|Grand Apex:
+2695|para pemain membangun ikon di pulau marina dalam tiga tahap: Podium → Menara → {@0}.
+2696|Proyek Kota:
+2697|dua petak pajak menjadi Proyek Kota (tanpa pajak). Mendarat di sana membuka
+2698|di akhir, pemegang tahap yang masih solven menerima kembali tawarannya plus bonus: Podium {#0}, Menara {#1}, {@0} {#2}. Tanam uang di menara, atau simpan untuk jalan dan sewa.
+2699|Topping off:
+2700|saat {@0} terpasang, kembang api meluncur dan setiap pemegang tahap menerima {#0}.
+2701|Bayangan Apex:
+2702|setelah {@0} dibangun, bayangannya jatuh di satu sisi papan dan bergeser setiap ronde. Rival yang membayar sewa di jalan dalam bayangan juga membayar pemegang {@1} tambahan {#0} dari sewa itu.
+2703|Skyline Apex membayar
+2704|setiap sisi papan punya sepasang jalan bertetangga bertanda dengan dua warna berbeda. Miliki keduanya dan
+2705|🌙 Pasar Malam
+2706|terbuka di belakangnya: tenda membentang dan lampu untai menyala.
+2707|Bonus Pasar Malam:
+2708|pertama kali tiap ronde rival membayar sewa di salah satu pasarmu, kota membayarmu bonus sebesar
+2709|{#0} dari sewa itu
+2710|ini papan klasik, tetapi tiga jalan setiap warna tersebar di sisi papan yang berbeda, selalu dengan jalan lain di antaranya. Kamu harus mengelilingi seluruh papan untuk melengkapi satu warna.
+2711|⚡ Rantai:
+2712|miliki dua jalan satu warna dan keduanya teraliri listrik: petir berderak di atasnya dan memungut
+2713|, dan rival yang mendarat di sana tersengat. Miliki seluruh warna dan berlaku seperti papan klasik: sewa dobel, kamu bisa membangun, dan petirnya menyambar lebih keras.
+2714|lempar, jalan, beli atau lelang, bayar sewa, bangun, dan bertukar seperti di papan klasik.

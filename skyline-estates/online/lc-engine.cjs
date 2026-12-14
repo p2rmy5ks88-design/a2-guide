@@ -31,6 +31,11 @@ askRemote=async function(q,kind,payload){
 `;
 const ADAPTER_RULES=String.raw`
 LCUI.humanInFast=true;
+// Token re-rolls online (casual rooms with perks on): the server asks the player, records the answer on the tape and
+// rolls again with the turn's seeded dice. Ranked Duels keep perks off, so this never fires there.
+offerReroll=async function(p,d){if(!p||p.ai||!perksOn())return;const left=perkOf(p).rr-(p.rrUsed||0);if(left<=0||d[0]===d[1])return;
+  const k=await actions('<b>'+esc(p.name)+'</b> rolled '+d[0]+' + '+d[1]+(d.s!=null?' + '+speedLabel(d.s):'')+'.<span class="sub">Your token perk lets you re-roll '+left+' more time'+(left>1?'s':'')+' this game.</span>',[{k:'keep',label:'Keep this roll',primary:true},{k:'rr',label:'🎲 Re-roll ('+left+' left)'}]);
+  if(k!=='rr')return;p.rrUsed=(p.rrUsed||0)+1;log(p.name+' used a re-roll');const n=await rollDice();d[0]=n[0];d[1]=n[1];d.sv=n.sv;d.s=n.s};
 LCUI.decide=async function(kind,p,s){
   const opt=kind==='card'?{deck:s.deck,id:s.c&&s.c.id,choices:(s.ch||[]).map(x=>({k:x.k,ok:x.ok!==false,label:String(x.label||''),info:String(x.info||'')}))}:kind==='review'?{can:s.can,passes:p.goojf.length}:kind==='landmark'?{group:s.g,opts:s.opts}:kind==='corner'?{square:p.pos,icon:s.icon,title:s.title,text:s.text,choices:s.choices.map(x=>({k:x.k,ok:x.ok!==false,label:String(x.label||''),info:String(x.info||'')}))}:{};
   if(kind==='info'||kind==='card'&&!s.ch)return 'ok';
@@ -61,7 +66,7 @@ function createEngine(root){
       if(!Array.isArray(seats)||seats.length<2||seats.length>6)throw new EngineError('invalid-seats',400);
       const ids=seats.filter(s=>!s.ai).map(s=>s.uid);if(!ids.length||ids.some(u=>typeof u!=='string'||!/^[A-Za-z0-9_-]{1,128}$/.test(u))||new Set(ids).size!==ids.length)throw new EngineError('invalid-seats',400);
       rt.run('FAST=true;GEN++');rt.ctx.__cfg={seats,set:{ai:'normal',speed:'fast',pot:false,maxRounds:300,city:'skyline',perks:false,...set,online:false},seed};
-      rt.run(`applyCity(__cfg.set.city);newGame({lc:true,cash:1600,set:__cfg.set,players:__cfg.seats.map((s,i)=>({name:s.name,tok:s.tok||TOKENS[i],col:PCOL[i],ai:!!s.ai,tl:1,uid:s.ai?null:s.uid}))});G.first=0;G.turn=0;G.players.forEach((p,i)=>{p.uid=__cfg.seats[i].ai?null:__cfg.seats[i].uid});if(G.set.duel===1)lcDuelSetup()`);
+      rt.run(`applyCity(__cfg.set.city);newGame({lc:true,cash:1600,set:__cfg.set,players:__cfg.seats.map((s,i)=>({name:s.name,tok:(s.look&&s.look.tok)||s.tok||TOKENS[i],col:PCOL[i],ai:!!s.ai,tl:(s.look&&s.look.tl)||1,fx:(s.look&&s.look.fx)||null,uid:s.ai?null:s.uid}))});G.first=0;G.turn=0;G.players.forEach((p,i)=>{p.uid=__cfg.seats[i].ai?null:__cfg.seats[i].uid});if(G.set.duel===1)lcDuelSetup()`);
       if(rt.run('G.rv')!==2)throw new EngineError('living-city-unavailable',500);
       // Test rooms only: the first human holds one whole district (Landmark + development) and the second human opens
       // the match under Civic Review. Everything after this is ordinary server play.

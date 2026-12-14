@@ -1,0 +1,330 @@
+1395|Sonidos del juego
+1396|Dados, monedas y pasos sobre el tablero.
+1397|Ambiente de la calle
+1398|Murmullo de gente, tráfico, pájaros o lluvia según la ciudad.
+1399|Skyline FM
+1400|Una emisora en cada tablero: una mezcla aleatoria, pinchada por un DJ, de {#0} temas de Kenstylez.
+1401|Vibración
+1402|Toques suaves en el iPhone al tirar, comprar, construir, cobrar y ganar.
+1403|Volumen
+1404|Siguiente tema
+1405|En el iPhone, desactiva el modo silencio y sube el volumen.
+1406|¡Se acabó el tiempo! Terminando el turno de {@0}
+1407|Estrella
+1408|★ ¡Estrella de la suerte! {@0} saca una {@1}
+1409|🚕 ¡Taxi turbo! {@0} va hasta {@1}
+1410|Un tablero, las mejores calles del mundo
+1411|París
+1412|Brasil
+1413|Terminal {#0}
+1414|Policía de tráfico
+1415|el hospital de la ciudad
+1416|Se balancea de lado a lado como un mototaxi en un camino con baches.
+1417|Salta de casilla en casilla con un golpe al aterrizar.
+1418|Avanza contoneándose mientras le tiembla la tapa.
+1419|Despega, vuela sobre el tablero y planea hasta aterrizar.
+1420|Toma las curvas zumbando y tocando la bocina.
+1421|Se mece mientras el remero rema.
+1422|Avanza resoplando y echando humo.
+1423|Gira y salta como un bailarín de carnaval.
+1424|Despega y vuela hasta la siguiente casilla.
+1425|Sale disparado y desciende flotando al aterrizar.
+1426|Flota y gira como la realeza.
+1427|Rueda de lado.
+1428|Aún sin ventajas. Juega con tu color de jugador.
+1429|Acabado azul · Día de cobro {#0} · {#1} repetición de tirada por partida
+1430|Acabado morado · Día de cobro {#0} · {#1} repetición de tirada · Pase de Suerte
+1431|Acabado {@0} con base brillante · Día de cobro {#0} · {#1} repeticiones de tirada · Pase de Suerte
+1432|Acabado carmesí con aura de brasas palpitante · Día de cobro {#0} · {#1} repeticiones de tirada · Pase de Suerte · Escudo de Alquiler (tu primer alquiler de cada partida se reduce a la mitad) · {#2} monedas en cada partida con esta ficha · Título Mítico
+1433|Aura arcoíris cambiante con chispas en órbita · Día de cobro {#0} · {#1} repeticiones de tirada · {#2} Pases de Suerte · Escudo de Alquiler · Oleada de Caos (tu primer paso por la Salida en cada partida paga el triple) · {#3} monedas y {#4} XP en cada partida con esta ficha · Título Caótico
+1434|Día de cobro +
+1435|Pase de Suerte
+1436|primer alquiler a mitad de precio
+1437|primer día de cobro en la Salida triplicado
+1438|monedas de partida +
+1439|XP de jugador +
+1440|Sin poder
+1441|Sin poder en Común. Evoluciona para desbloquearlo.
+1442|Mar y Cielo
+1443|Cultura y Fortuna
+1444|alquileres a mitad de precio
+1445|Gana {#0} partidas con esta ficha ({#1}/{#2})
+1446|Alcanza el nivel de jugador {#0} (ahora {#1})
+1447|No se pudo guardar el progreso de la ficha. Revisa el almacenamiento del dispositivo.
+1448|Nudos de transporte
+1449|Banco
+1450|Acabado de oro pulido para tu ficha.
+1451|Cromo espejo. Gratis en el pase de temporada, nivel {#0}
+1452|Rojo joya intenso.
+1453|Negro volcánico brillante.
+1454|Cian luminoso. Pase de temporada Premium, nivel {#0}
+1455|Cristal transparente como el hielo. Pase de temporada Premium, nivel {#0}
+1456|Alcanza el nivel {#0} o desbloquea {@0} por {@1}
+1457|Termina {#0} partida en {@0} ({#1}/{#2}) o desbloquea por {@1}
+1458|Termina {#0} partidas en {@0} ({#1}/{#2}) o desbloquea por {@1}
+1459|Insignia
+1460|Subida de nivel
+1461|Medalla de ciudad
+1462|Logro desbloqueado
+1463|Mármol blanco pulido con incrustaciones de oro y un pedestal dorado.
+1464|Una ciudad de cuadrícula luminosa a medianoche. Líneas de luz hasta el horizonte.
+1465|Tu tablero flota sobre una cubierta de cristal por encima de las nubes.
+1466|Basalto negro agrietado con ríos de lava incandescente.
+1467|Llanuras de cristal helado con un pedestal de hielo centelleante.
+1468|Aguas turquesa poco profundas, bancos de arena blanca y jardines de coral.
+1469|Un diseño completo de tablero: borde azul marino y plata, calles azul hielo y un puerto deportivo con faro y veleros en el centro.
+1470|Un diseño completo de tablero: borde esmeralda y oro, calles color menta y jardines formales alrededor de un pabellón de cúpula dorada en el centro.
+1471|Baldosas de fiesta brillantes cubiertas de confeti.
+1472|Bienvenido a {@0}
+1473|Ganador de {@0}
+1474|Campeón de {@0}
+1475|Principiante en {@0}
+1476|Propietario en {@0}
+1477|Calle estrella
+1478|Torre en {@0}
+1479|Maestro del transporte
+1480|Día de alquiler
+1481|Corredor de {#0}
+1482|Habitual del calabozo
+1483|Negociante de {@0}
+1484|Tiburón de subastas
+1485|Magnate de {@0}
+1486|Insignia dorada
+1487|Ficha {@0}
+1488|Base dorada
+1489|Entorno {@0}
+1490|Nivel {#0}: {#1}
+1491|Desbloqueado: {#0}
+1492|Nuevo:
+1493|Gala Skyline
+1494|Noches de {@0}
+1495|Hora dorada
+1496|Fiebre de festival
+1497|Nivel de temporada {#0}
+1498|{@0} (ya lo tienes)
+1499|Construye {#0} casas
+1500|Haz {#0} intercambios
+1501|Gana {#0} subastas
+1502|Construye {#0} torres
+1503|Termina {#0} partidas online
+1504|Semanal:
+1505|Desafío semanal
+1506|¡Liga {@0}!
+1507|Liga {@0}
+1508|{#0} medalla de {@0}
+1509|{#0} medalla
+1510|Día de la propiedad
+1511|Compra {#0} propiedades en una partida terminada
+1512|Rally de alquileres
+1513|✓ Recompensa guardada
+1514|Se otorga una vez al terminar una partida
+1515|Evento diario · {@0}
+1516|Compra {#0} propiedades en una partida
+1517|Construye {#0} casas en una partida
+1518|Termina una partida
+1519|Gana una partida
+1520|Pasa por la Salida {#0} veces en una partida
+1521|Construye una torre
+1522|Misión diaria:
+1523|Diario:
+1524|¡Todas las misiones diarias completadas!
+1525|Bono diario
+1526|Racha de {#0} días 🔥
+1527|Vuelve mañana
+1528|Un giro gratis cada día. Cada premio tiene la misma probabilidad: {#0} entre {#1}.
+1529|Tu próxima partida terminada da doble XP.
+1530|¡Ganaste {#0}!
+1531|Los servicios no cobran alquiler esta ronda.
+1532|🎉 ¡Fin de semana de fiesta!
+1533|El alquiler de todas las calles sube {#0} esta ronda.
+1534|⛽ ¡Falta de combustible!
+1535|El alquiler del transporte se duplica esta ronda.
+1536|🧾 ¡Día sin impuestos!
+1537|Esta ronda no hay impuestos ni tasas que pagar.
+1538|💰 ¡Bono de {@0}!
+1539|🌧️ ¡Temporada de tormentas!
+1540|Mal tiempo: el alquiler de los dos grupos de color más baratos se reduce a la mitad esta ronda.
+1541|🏗️ ¡Boom de la construcción!
+1542|Las casas y torres cuestan la mitad esta ronda.
+1543|🎁 ¡Ayuda para emprender!
+1544|🎟️ ¡Sorteo!
+1545|🎟️ ¡{@0} gana el sorteo!
+1546|🏖️ ¡Día festivo!
+1547|Pasar por la Salida paga el doble esta ronda.
+1548|Los nudos de transporte no cobran alquiler esta ronda.
+1549|🛒 ¡Día de mercado!
+1550|El alquiler de las calles {@0} y {@1} sube {#0} esta ronda.
+1551|🚆 ¡Huelga de trenes!
+1552|Los trenes paran: los nudos de transporte no cobran alquiler esta ronda.
+1553|El alquiler de las calles {@0} se duplica esta ronda, y todos reciben {#0} para celebrarlo.
+1554|¡Bien!
+1555|¡Ay!
+1556|¡Guau!
+1557|¡Vamos!
+1558|¡Oh, no!
+1559|¿Cuál es la capital de Japón?
+1560|¿Cuál es la capital de Australia?
+1561|Canberra
+1562|¿Cuál es la capital de Canadá?
+1563|Ottawa
+1564|¿Cuál es la capital de Nigeria?
+1565|¿Cuál es la capital de Brasil?
+1566|¿Cuál es la capital de Kenia?
+1567|¿Cuál es la capital de Ghana?
+1568|Tamale
+1569|Cape Coast
+1570|¿Cuál es la moneda de Japón?
+1571|Yen
+1572|Won
+1573|Yuan
+1574|Rupia
+1575|¿Cuál es la moneda del Reino Unido?
+1576|Libra esterlina
+1577|Dólar
+1578|Corona
+1579|¿Cuál es la moneda de Suecia?
+1580|Franco
+1581|Peso
+1582|¿Cuál es la moneda de Sudáfrica?
+1583|Rand
+1584|Chelín
+1585|¿Cuál es la moneda de los Emiratos Árabes Unidos?
+1586|Riyal
+1587|Dinar
+1588|¿Qué río pasa por París?
+1589|Sena
+1590|Rin
+1591|Danubio
+1592|Spree
+1593|¿Qué río pasa por Roma?
+1594|Po
+1595|¿Cuál es el país más grande por superficie?
+1596|Rusia
+1597|Canadá
+1598|China
+1599|¿Cuál es el océano más grande?
+1600|Pacífico
+1601|Atlántico
+1602|Índico
+1603|Ártico
+1604|¿En qué país está el monte Fuji?
+1605|Japón
+1606|Nepal
+1607|¿Sobre qué ciudad se alza la Montaña de la Mesa?
+1608|Ciudad del Cabo
+1609|Durban
+1610|¿Sobre qué ciudad se eleva el Pan de Azúcar?
+1611|Lisboa
+1612|Lima
+1613|¿En qué ciudad está el Coliseo?
+1614|Roma
+1615|Atenas
+1616|Milán
+1617|¿En qué ciudad está la Puerta de Brandeburgo?
+1618|Berlín
+1619|Múnich
+1620|Viena
+1621|¿Qué país es conocido como la Tierra del Sol Naciente?
+1622|A la industria del cine hindi de Bombay se la apoda…
+1623|Hollywood
+1624|A la industria del cine de Nigeria se la apoda…
+1625|¿Sobre qué ciudad azteca se construyó Ciudad de México?
+1626|Tenochtitlan
+1627|¿Cuál es el río más largo de África?
+1628|Nilo
+1629|Congo
+1630|¿Qué desierto cubre gran parte del norte de África?
+1631|Sahara
+1632|Gobi
+1633|¿En qué país está el Kilimanjaro?
+1634|Etiopía
+1635|¿Cuál es el idioma principal de Brasil?
+1636|Portugués
+1637|Español
+1638|Francés
+1639|Italiano
+1640|¿Qué país tiene una hoja de arce roja en su bandera?
+1641|Austria
+1642|Dinamarca
+1643|¿Qué ciudad se conoce como «la Gran Manzana»?
+1644|Boston
+1645|¿En qué ciudad está la Puerta de la India?
+1646|Delhi
+1647|¿El puente del puerto de qué ciudad se apoda «la Percha»?
+1648|¿Cuál es la ciudad más grande de Canadá?
+1649|¿Sobre cuántas islas principales se extiende Estocolmo?
+1650|¿En qué ciudad está la Torre Eiffel?
+1651|Lyon
+1652|Bruselas
+1653|Ginebra
+1654|¿Qué ciudad celebra un famoso carnaval con escuelas de samba?
+1655|Madrid
+1656|La Habana
+1657|¿Cuántas casillas tiene un tablero de Skyline Estates?
+1658|¿Qué pagan los inquilinos al casero?
+1659|Impuesto
+1660|Intereses
+1661|¿En qué continente está Ghana?
+1662|Sudamérica
+1663|¿En qué país está Barcelona?
+1664|Portugal
+1665|¿En qué país está Mánchester?
+1666|¿En qué país está Uppsala?
+1667|Noruega
+1668|Finlandia
+1669|Mar Mediterráneo
+1670|Mar Rojo
+1671|Mar Báltico
+1672|Mar del Norte
+1673|En el tablero {@0}, ¿dónde está {#0}?
+1674|🧠 Quiz {@0}
+1675|Acierta para ganar
+1676|¡Correcto! {#0} 🎉
+1677|Casi. La respuesta es {#0}
+1678|💸 ¡Atrapa el dinero!
+1679|Toca los billetes antes de que se vuelen. {#0} cada uno, {#1} segundos.
+1680|Atrapaste {#0} billetes: ¡{#1}!
+1681|¡Esta vez no atrapaste ningún billete!
+1682|🍀 ¡Pase de Suerte de {@0}! Esta vez se libra del calabozo.
+1683|🌀 ¡Oleada de Caos! {@0} cobra un día de cobro triple
+1684|¡Día sin impuestos! No hay nada que pagar.
+1685|sacó {#0} {#1}{@0}.
+1686|La ventaja de tu ficha te permite repetir la tirada {#0} vez más en esta partida.
+1687|La ventaja de tu ficha te permite repetir la tirada {#0} veces más en esta partida.
+1688|Quedarme con esta tirada
+1689|🎲 Repetir tirada (quedan {#0})
+1690|Potenciador de doble XP
+1691|Victoria + XP de partida
+1692|XP de partida
+1693|Partida
+1694|Mayor alquiler
+1695|{@0} cobró {#0} de una vez
+1696|Mejor comprador
+1697|Maestro constructor
+1698|y terminó {#0} rascacielos
+1699|y terminó {#0} rascacielos
+1700|{@0} hizo {#0} mejora de edificio
+1701|{@0} hizo {#0} mejoras de edificios
+1702|Habitual del calabozo
+1703|{@0} fue al calabozo {#0} vez
+1704|{@0} fue al calabozo {#0} veces
+1705|Rey del trato
+1706|{@0} cerró {#0} intercambio
+1707|{@0} cerró {#0} intercambios
+1708|Fin de la partida.
+1709|Puntuación final del campeonato
+1710|Clasificación final
+1711|· en bancarrota
+1712|· ¡Evolucionó a {@0}!
+1713|· ¡recompensas por reclamar!
+1714|🏆 trofeos
+1715|Nivel {#0} · {#1}
+1716|¡{@0} es el casero de {@1}!
+1717|Inicio
+1718|Nueva partida
+1719|Jugar otra vez
+1720|· {#0}× XP durante {#1} partida
+1721|¡Gira!
+1722|El Restaurador
+1723|Es dueño de todas las cafeterías de esquina de la ciudad.
+1724|La Exploradora

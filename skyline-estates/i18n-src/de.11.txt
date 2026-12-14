@@ -1,0 +1,330 @@
+3045|Ungültiger Abrechnungsbetrag.
+3046|Würfeln
+3047|Bebaue deine komplette Farbgruppe über Grundstücke und beende dann deinen Zug
+3048|Gruppe {@0} komplett!
+3049|{@0} kann hier jetzt bauen
+3050|{@0} ist pleite
+3051|Alles geht an {@0}
+3052|Die Bank übernimmt die Straßen
+3053|skylinePrefs.backup.
+3054|Gerätesicherung konnte nicht gespeichert werden. Prüfe den Gerätespeicher.
+3055|Der Gerätespielstand konnte nicht wiederhergestellt werden. Es wurde kein Fortschritt ersetzt.
+3056|Vom Testkonto abgemeldet. Dein eigener Fortschritt ist zurück.
+3057|Skyline-Estates-Spielstand
+3058|Spielstandkopie geteilt.
+3059|Spielstand kopiert. Füge ihn in Notizen oder Dateien ein, um ihn aufzubewahren.
+3060|Spielstand konnte nicht kopiert werden.
+3061|Teilen ist hier nicht verfügbar.
+3062|Bearer
+3063|Fortschritt in deinem Konto speichern?
+3064|Deine Münzen (bis zu {#0}), XP und Sammlung auf diesem Gerät wandern in dein Konto – so sind sie sicher und begleiten dich auf andere Geräte. Eine vollständige Kopie dieses Spielstands bleibt auf dem Gerät.
+3065|Fortschritt übertragen
+3066|Nicht jetzt
+3067|Dein Konto hat schon Fortschritt
+3068|Konto:
+3069|Münzen,
+3070|Dieses Gerät:
+3071|hinzugefügt, weil ein Guthaben nur an einem Ort liegen kann. Sie bleiben in einer Sicherung auf diesem Gerät.
+3072|Sammlung dieses Geräts hinzufügen
+3073|Nur meinen Kontofortschritt nutzen
+3074|Testkonto
+3075|Dies ist ein Testkonto zum Prüfen von Käufen und Cloud-Speicherung. Dein eigener Fortschritt auf diesem Gerät wird
+3076|hinzugefügt. Er bleibt auf diesem Gerät gespeichert und kommt automatisch zurück, wenn du dich vom Testkonto abmeldest.
+3077|Testkonto nutzen
+3078|Dieses Gerät ist mit einem anderen Konto verknüpft
+3079|Der Fortschritt dieses Geräts gehört zu dem Konto, das du vorher genutzt hast, und kann diesem Konto nicht hinzugefügt werden. Den Fortschritt dieses Kontos hier verwenden? Der aktuelle Spielstand bleibt als Sicherung auf dem Gerät, dein anderes Konto bleibt unverändert.
+3080|Dieses Konto nutzen
+3081|Tägliches Cloud-Verdienstlimit erreicht. Heute zusätzlich verdiente Münzen wurden deinem Konto nicht gutgeschrieben.
+3082|Tägliches Cloud-XP-Limit erreicht.
+3083|Dieser Promo-Code wurde in deinem Konto bereits verwendet.
+3084|Der Server konnte diesen Promo-Code nicht bestätigen.
+3085|Dein Kontoguthaben war niedriger als auf diesem Gerät angezeigt. Dein Guthaben wurde korrigiert.
+3086|Durch einen erstatteten Kauf ist dein Konto im Minus. Neue Münzen gleichen das zuerst aus.
+3087|Die Münzen dieses Geräts bleiben in seiner Sicherung.
+3088|Münzen über {#0} bleiben in der Sicherung dieses Geräts.
+3089|Deine Sammlung ist voll.
+3090|Dein Fortschritt ist jetzt in deinem Konto gespeichert.
+3091|Dein Kontofortschritt ist jetzt auf diesem Gerät.
+3092|Dieses Konto wurde entfernt. Dein Fortschritt bleibt auf diesem Gerät.
+3093|Eine Änderung konnte nicht in deinem Konto gespeichert werden.
+3094|Bestätige deine E-Mail-Adresse, um die Cloud-Speicherung zu nutzen.
+3095|Dies ist ein geschlossenes Testkonto. Seine Testmünzen können nicht genutzt werden. Melde dich mit deinem eigenen Konto an.
+3096|/v1/store/purchase
+3097|/v1/wallet/history
+3098|/v1/store/binding
+3099|Münzkäufe sind kurz pausiert. Es wurde nichts berechnet. Bitte versuch es später erneut.
+3100|Melde dich bei deinem Skyline-Konto an, bevor du Münzen kaufst.
+3101|Käufe sind auf diesem Gerät deaktiviert (Bildschirmzeit oder Einschränkungen).
+3102|Der App Store ist gerade nicht erreichbar. Versuch es mit Verbindung erneut.
+3103|Dieses Münzpaket ist gerade nicht verfügbar.
+3104|Ein Kauf läuft bereits.
+3105|Der Skyline-Dienst ist nicht erreichbar. Prüfe deine Verbindung und versuch es erneut. Es wurde nichts berechnet.
+3106|Der Kauf konnte noch nicht abgeschlossen werden. Falls dir etwas berechnet wurde, kommen deine Münzen automatisch beim nächsten Verbinden der App.
+3107|Deine lokale Sicherung ist aktiv. Ausstehende Käufe gehören zur Geldbörse deines Kontos und werden geprüft, wenn du den Kontofortschritt wählst. Deine lokalen Ressourcen sind unverändert.
+3108|Richte die Geldbörse des angemeldeten Kontos ein, um seine Käufe zu prüfen. Dein lokaler Spielstand ist unverändert.
+3109|Kostenlose private Kauftests brauchen ein eigenes Skyline-Testkonto. Dein normales Apple-Konto kann auf dem iPhone bleiben.
+3110|Das angemeldete Spielkonto hat sich geändert. Melde dich wieder bei dem Konto an, mit dem gekauft wurde, um dessen Münzen zu erhalten.
+3111|Kaufstatus
+3112|Dein Kaufstatus ist gespeichert, aber das Kontoguthaben konnte nicht aktualisiert werden. Tippe mit Verbindung unter Konto & Wiederherstellung auf Jetzt synchronisieren. Kauf nicht erneut, nur um die Lieferung zu wiederholen.
+3113|Bestätige zuerst deine E-Mail
+3114|Käufe und Cloud-Speicherung brauchen eine bestätigte E-Mail. Öffne Konto & Wiederherstellung, tippe auf
+3115|, öffne den Link und tippe dann auf
+3116|Konto öffnen
+3117|Preis ansehen
+3118|App Store wird geöffnet…
+3119|Zum Münzkauf anmelden
+3120|Gekaufte Münzen werden in deinem Skyline-Konto gespeichert. Melde dich zuerst an oder erstelle ein Konto.
+3121|Münzpaket nicht verfügbar
+3122|Der App Store hat dieses Münzpaket nicht geliefert. Prüfe deine Verbindung und versuch es in ein paar Minuten erneut. Es wurde nichts berechnet.
+3123|Kauflieferung ausstehend
+3124|Kauf wartet auf Genehmigung
+3125|Der Kauf wird noch geprüft. Die App wiederholt die Lieferung automatisch. Kauf nicht erneut, um es nochmal zu versuchen.
+3126|Die Münzen kommen automatisch, sobald der Kauf genehmigt ist.
+3127|Kauf gespeichert
+3128|Dein Kauf wurde geprüft, aber das Kontoguthaben konnte nicht aktualisiert werden. Tippe mit Verbindung unter Konto & Wiederherstellung auf Jetzt synchronisieren. Kauf nicht erneut, nur um die Lieferung zu wiederholen.
+3129|Münzen hinzugefügt
+3130|Deine Münzen wurden deinem Skyline-Konto gutgeschrieben.
+3131|Kauf erstattet
+3132|Diese Transaktion wurde erstattet. Dafür wurden keine Münzen gutgeschrieben.
+3133|Kaufstatus wird geprüft
+3134|Dein wiederhergestellter lokaler Spielstand ist aktiv. Gekaufte Münzen gehören zu einer Kontogeldbörse. Behalte diesen lokalen Spielstand als Sicherung und wähle vor dem Kauf den Kontofortschritt. Es wurde nichts berechnet.
+3135|Richte vor dem Münzkauf die Cloud-Speicherung für das angemeldete Skyline-Konto ein. Es wurde nichts berechnet.
+3136|Kontogeldbörse benötigt
+3137|Kauf nicht abgeschlossen
+3138|/v1/account
+3139|Spielstand dieses Geräts
+3140|Sichere vor dem Testen deine eigene Kopie des Gerätefortschritts (Münzen, Sammlung und Einstellungen).
+3141|Kopie meines Fortschritts speichern
+3142|Cloud-Speicherung
+3143|Kontofortschritt nutzen
+3144|Fortschrittswahl gespeichert.
+3145|{#0} Änderung wartet auf Synchronisierung. Bis dahin ist dein Fortschritt auf diesem Gerät sicher.
+3146|{#0} Änderungen warten auf Synchronisierung. Bis dahin ist dein Fortschritt auf diesem Gerät sicher.
+3147|Deine Münzen, XP und Sammlung sind in diesem Konto gespeichert.
+3148|Durch einen erstatteten Kauf sind noch {#0} Münzen auszugleichen. Neue Münzen gleichen das zuerst aus.
+3149|Jetzt synchronisieren
+3150|Dieses Gerät speichert noch nicht in deinem Konto.
+3151|Cloud-Speicherung einrichten
+3152|Cloud-Speicherung aktualisiert.
+3153|Gerätesicherungen (nur auf diesem Gerät):
+3154|{#0} · {#1} Münzen
+3155|Wiederherstellen
+3156|Noch keine App-Store-Käufe auf diesem Gerät.
+3157|Problem mit einem Kauf? Apple prüft Erstattungsanfragen. Wird eine Erstattung genehmigt, werden diese Münzen aus deinem Konto entfernt.
+3158|Erstattung anfragen
+3159|Erstattungsanfrage an Apple gesendet. Die Münzen ändern sich nur, wenn Apple zustimmt.
+3160|Der Kaufverlauf ist gerade nicht verfügbar.
+3161|Diese Sicherung wiederherstellen?
+3162|Dieses Gerät kehrt zur gespeicherten Kopie zurück und speichert nicht mehr in deinem Konto, bis du die Cloud-Speicherung neu einrichtest. Dein Konto selbst bleibt unverändert.
+3163|Sicherung wiederherstellen
+3164|Diese Sicherung konnte nicht wiederhergestellt werden. Dein aktueller Fortschritt und die Sicherung sind unverändert.
+3165|skylineCloud.v1.
+3166|/v1/profile/sync
+3167|/v1/profile
+3168|/v1/profile/migrate
+3169|Erst freischalten
+3170|Ausrüsten
+3171|Höchste Seltenheit erreicht ✨
+3172|Königliches {@0}
+3173|👑 {@0} räumt den {@1}-Tresor ab! {#0}
+3174|Aurora: {#0}{@0} ×{#1}
+3175|Monsun: Seite {#0} {#1}
+3176|· du {#0}/{#1}
+3177|👑 Tresor {#0}
+3178|📜 Dekret · {#0}
+3179|{@0}-Glut
+3180|, {#0} durch einen Bahnhof geschützt
+3181|🌋 Ausbruch! Lava trifft die Seite {#0}
+3182|· deine {#0}
+3183|🌋 Ausbruch in {#0} Runde ·
+3184|🌋 Ausbruch in {#0} Runden ·
+3185|Seite {#0}
+3186|🚉 Besitze den Bahnhof dieser Seite, um sie zu schützen
+3187|💎 Edelsteine auf dem Brett {#0}
+3188|💎 Glutedelstein! {#0}
+3189|Zusätzlicher Neuwurf
+3190|{#0} Würfel-Neuwurf pro Match (insgesamt höchstens {#1})
+3191|Noch einmal dem Arrest entgehen (höchstens {#0})
+3192|Zahltag {#0}
+3193|{#0} an jedem Zahltag auf Los (höchstens {#1} aus Urkunden)
+3194|Skyline-Baron
+3195|Anwesen komplett
+3196|Straßen sind mythisch. Jedes Match beginnt mit deinem vollen Anwesensbonus.
+3197|Jede gesammelte Straße ist mythisch
+3198|Besitze die anderen
+3199|Straßen in einem Match, um sie zu sammeln und aufzuwerten.
+3200|Als Nächstes:
+3201|Noch nicht bereit.
+3202|Mein Anwesen {@0}
+3203|Bestes nächstes Upgrade
+3204|{#0} → {#1} · Miete {#2} →
+3205|· Turmmiete {#0} →
+3206|{#0} Upgrade bereit
+3207|{#0} Upgrades bereit
+3208|Anwesen
+3209|{@0} ansehen
+3210|Jede gesammelte Straße maximieren:
+3211|· braucht {#0} Karrieresiege (du hast {#1}) · bringt bis zu
+3212|pro Straße.
+3213|{@0} · {#0} Münzen
+3214|Gruppenbonus ✓
+3215|Gruppenbonus ab Episch
+3216|Upgrade bereit
+3217|Noch nicht gesammelt
+3218|Miete {#0} · Turm {#1}
+3219|Aktuelles Match · Runde {#0}
+3220|{#0} Bargeld · {#1} Nettovermögen · {#2} Grundstücke
+3221|Match-Gebäude verwalten ↗
+3222|Match-Details
+3223|Kassierte Miete
+3224|Seltenheits- & Meisterschaftsbonus
+3225|Top-Verdiener
+3226|Belohnung abholen
+3227|✓ Abgeholt – nächste Woche neue Herausforderung
+3228|Kassiere {#0}-mal Miete in {@0}
+3229|Nicht bereit
+3230|, und ihr Besitz schaltet die mythischen Extras und deine mythische Vorteilswahl frei
+3231|{@0} auf {@1} aufwerten?
+3232|gespeichertes Skyline Cash (du hast {#0}). Die Miete dieser Straße wird
+3233|{@0} ist jetzt {@1}!
+3234|Anwesens-Meilenstein:
+3235|{@0}! {#0} Münzen
+3236|Wöchentliche Anwesens-Herausforderung geschafft! {#0} Münzen
+3237|gewählt. Gilt ab deinem nächsten Match.
+3238|ep2Sheet
+3239|Startstufe
+3240|% Miete
+3241|Grundmiete
+3242|{#0} Neuwurf · Mietschild · mythischer Vorteil
+3243|Turm {#0}
+3244|Mythischer Vorteil dieser Straße
+3245|Wähle einen. Er wirkt in Matches, solange du diese Straße ohne Hypothek besitzt, und addiert sich mit deinen anderen mythischen Straßen.
+3246|Entfernen aus
+3247|Hinzufügen zu
+3248|Besitze diese Straße in einem Match, um sie zu sammeln. Dann kannst du sie hier aufwerten.
+3249|Bereit zum Aufwerten
+3250|· Miete +
+3251|% in jedem künftigen Match
+3252|Maximale Seltenheit ♛
+3253|{#0} Miete, {#1} Neuwurf und Mietschild in jedem Match, in dem du sie besitzt
+3254|Höchste Meisterschaft erreicht.
+3255|Meisterschaft {@0} {#0}
+3256|Im Besitz am Ende von
+3257|Match. {@0}-Silber bringt {#0} Miete, {@1} {#1}, zusätzlich zur Seltenheit.
+3258|Matches. {@0}-Silber bringt {#0} Miete, {@1} {#1}, zusätzlich zur Seltenheit.
+3259|Seltenheit, Meisterschaft und Vorteile wirken in neuen Matches mit eingeschalteten Sammlungsvorteilen (die Standard-Hausregel).
+3260|Upgrades sind dauerhaft. Gebäude in einem Match kosten weiterhin Match-Geld.
+3261|Alle Grundstücksdetails →
+3262|Das Bild konnte nicht erstellt werden.
+3263|Mein Skyline-Anwesen in Skyline Estates.
+3264|Anwesensbild gespeichert.
+3265|Teilen ist gerade nicht verfügbar.
+3266|← Zurück zu Mein Anwesen
+3267|% Durchschnittsmiete auf deinen
+3268|gesammelten Straßen
+3269|Viertelgruppenbonus
+3270|Mythische Extras ({#0} Neuwurf, Mietschild)
+3271|Mythischer Vorteil
+3272|Dein Anwesen
+3273|Sammlungsvorteile sind aus, daher ruhen deine Anwesensboni in diesem Match.
+3274|Erste Miete halbiert
+3275|Erster Zahltag auf Los verdreifacht
+3276|Spielmünzen +
+3277|Spieler-XP +
+3278|(jetzt
+3279|Oberfläche und Seltenheitsabzeichen
+3280|Schalte diese Figur zuerst frei
+3281|Höchste Seltenheit erreicht
+3282|Braucht {#0} Siege mit dieser Figur (du hast {#1})
+3283|Es fehlen {#0} gespeicherte SC
+3284|Miete {#0} in künftigen Matches mit Sammlungsvorteilen (jetzt {#1})
+3285|Besitze dieses Grundstück zuerst in einem beendeten Match
+3286|Braucht {#0} Karrieresieg (du hast {#1}). Unterstütztes Training zählt nicht
+3287|Braucht {#0} Karrieresiege (du hast {#1}). Unterstütztes Training zählt nicht
+3288|token-upgrade:
+3289|estate-upgrade:
+3290|Seltenheits-Upgrade der Figur
+3291|Seltenheits-Upgrade des Gebäudes
+3292|Wiederherstellung des Sammlungs-Upgrades:
+3293|In deinen ersten Spielen erscheinen kurze Tipps, wenn Karten, Geld oder das Arrest ins Spiel kommen.
+3294|, um Häuser zu bauen – die Miete steigt schnell.
+3295|auf dem Brett ist Match-Geld nur für dieses Spiel. Beendete Spiele bringen außerdem
+3296|gespeicherte SC
+3297|für Sammlungs-Upgrades und
+3298|für den Shop.
+3299|Karten können dir Geld geben, dich bewegen oder Reparaturen an deinen Gebäuden berechnen.
+3300|Steuerfelder kosten den angezeigten Betrag. Halte etwas Bargeld dafür bereit.
+3301|Im
+3302|: Zahle Kaution, um sofort rauszukommen, oder versuche einen Pasch. Miete kassierst du währenddessen weiter.
+3303|Knapp bei Kasse? Öffne
+3304|, um eine Straße für den halben Preis zu beleihen oder Gebäude zu verkaufen. Du kannst auch tauschen.
+3305|Tipps aus. Schalte sie unter Menü › So wird gespielt wieder ein.
+3306|Zahltag
+3307|Stadtereignis
+3308|Bauamt
+3309|Fähre
+3310|Rushhour
+3311|Hafensteuer
+3312|Filmdreh in deiner Straße
+3313|Zuschuss für Tech-Hub
+3314|Festivalmassen
+3315|Straßenbauarbeiten
+3316|Hochwasserschäden
+3317|Strafzettel
+3318|Straße
+3319|Rivale
+3320|{@0} hat {@1} an die Bank verkauft
+3321|{@0} hat eine Runde vollendet: Gehalt {#0}
+3322|{@0} zahlte {#0} Miete auf {@1}
+3323|{@0} ist auf Zahltag {#0} gelandet
+3324|{@0}: kein Viertel zum Bebauen
+3325|Rushhour: Mieten von {@0} {#0} bis zum nächsten Zug
+3326|{@0} zahlte {#0} Hafensteuer
+3327|Stadtereignis · {#0}: {#1}
+3328|{@0} geht in ein verdecktes Gebot
+3329|(gleiche Gebote)
+3330|Kein Verkauf von {@0}{#0}
+3331|{@0} gewann {@1} per verdecktem Gebot: {#0} gegen {#1}
+3332|{@0} kaufte {@1} für {#0}{@2}
+3333|einen Turm
+3334|{@0} baute {#0} auf {@1}
+3335|{@0} übernahm {@1}: {@2} erhielt {#0}
+3336|Bauamt: {#0} gratis auf {@0}
+3337|{@0} nahm die Fähre nach {@1}
+3338|Lars
+3339|Sieg im Harbour Ring
+3340|Match im Harbour Ring
+3341|Verdecktes Gebot
+3342|{#0} bauen
+3343|Deine Straße
+3344|Miete {#0}
+3345|Gratis bauen
+3346|Straßen tauschen
+3347|Zu einer Ecke segeln
+3348|Gehalt ·
+3349|Match vorbei
+3350|gibt ein geheimes Gebot ab…
+3351|denkt nach…
+3352|{#0} ziehen
+3353|Geheimes Gebot für
+3354|· Listenpreis {#0}
+3355|Anbieten
+3356|zur Übernahme von
+3357|? {@0} kann es für {#0} blockieren
+3358|Angebot machen
+3359|Nein
+3360|{#0} nehmen
+3361|{#0} zahlen · {#1} Runden sperren
+3362|Bauamt:
+3363|ein Gratis-Bau.
+3364|Haus
+3365|Tausch:
+3366|tausche eine deiner Straßen.
+3367|Tausch wählen
+3368|{#0} Option
+3369|{#0} Optionen
+3370|Fähre:
+3371|segle zu einer Ecke.
+3372|Finale
+3373|Schlussglocke
+3374|Schlussglocke in {#0}

@@ -1,0 +1,260 @@
+520|Förhandsvisa {@0}
+521|Förhandsvisning.
+522|Föregående spelpjäs
+523|Profilmeny
+524|Framsteg
+525|Framstegen räknas inom ett spel.
+526|Framsteg, nyheter
+527|Fastigheter
+528|Fastighetsmogul
+529|Publicera gamla säsongspoäng från enheten (ej verifierade)
+530|Godkänt lokalt spel: {#0} {#1} per vinst; upp till tre per dag. Minst {#2} omgångar, {#3} minuter och {#4} registrerade handlingar. Onlineresultat verifieras inte för den här belöningen.
+531|Snabb
+532|Snabba fingrar
+533|SLÅ
+534|Radio av
+535|Grader
+536|Sällsynt
+537|Sällsynthet
+538|Sällsynthet och mästerskap
+539|Nå Kaotisk för att smälta samman den här pjäsen med en annan Kaotisk Väg & Räls-pjäs.
+540|Nå en daglig svit på {#0} dagar
+541|Nå en daglig svit på {#0} dagar.
+542|Nå nivå {#0}
+543|Nå {@0}-ligan
+544|Nå {@0}-ligan.
+545|Nå nivå {#0} under en säsong.
+546|Nå en förmögenhet på {#0} i ett spel.
+547|Reaktioner
+548|Redo att spela offline
+549|Verklighetstrogna ryttare
+550|Senaste transaktioner
+551|Uppdateringen misslyckades · försök igen
+552|Normal
+553|Pålitlig rutt
+554|Ta bort min säsongsrad från det gamla systemet
+555|Hyra på Brasiliens gator {#0} · omgång {#1}–{#2}
+556|Här ser du hyran du tar in från och med nu, och hur mycket av den som kommer från din Godsbonus.
+557|Visa rundturen igen
+558|Visa rundturen på {#0} sidor igen med knappen nedan.
+559|Visa tipsen igen
+560|XP som krävs
+561|Reservfond
+562|Återställs sön {#0} dec {#1}:{#2} UTC
+563|Återställs om {#0} h {#1} min · {#2}:{#3} UTC
+564|Granska
+565|Belöning vid Silver
+566|Belöning:
+567|Belöningar
+568|Belöningarna är förslag och delas inte ut än. När de aktiveras räknas bara verifierade rankade resultat (aldrig träning eller enbart enhetspoäng), och varje spelare hämtar ut dem en gång när säsongen slutar {#0}/{#1}/{#2}
+569|Följ strömmen: stormar knuffar dig framåt.
+570|Ta spårvagnen till valfri gata.
+571|Rid med {@0}
+572|Ryttare på spelpjäser
+573|Rio & São Paulo
+574|Stigande stjärna
+575|Flodguide
+576|Väg & Räls
+577|Slå tärningarna
+578|Slå stjärnan på turbotärningen.
+579|Slå dubbelslag tre gånger i rad.
+580|Slå två tärningar och flytta en tärnings värde eller summan. Lön betalas för varje hel runda från din egen start.
+581|Slå två tärningar och flytta. Att passera {@0} ger dig lön. Köp en ledig gata eller skicka den på auktion.
+582|Slå två tärningar och flytta sedan en tärnings värde eller summan. Rutorna du kan nå lyser upp.
+583|Takträdgård
+584|Rumskod
+585|Omgångsgräns: den rikaste efter {#0} omgångar vinner.
+586|Omgång {#0}
+587|Omgång {#0} · {@0}s tur
+588|Omgång {#0} · 🏠 {#1} · 🏙️ {#2} · 🏷️ {#3}
+589|Omgång {#0}/{#1} · 🏠 {#2} · 🏙️ {#3} · 🏷️ {#4}
+590|Kunglig utdelning
+591|Regler
+592|Leder styrelsen och brädet.
+593|SC
+594|SÄSONG {#0}
+595|SKYLINE ESTATES
+596|SKYLINE FM {#0}
+597|Säker passage
+598|Samma Skyline Cash, ett nytt sätt att bygga. Spela gratis eller satsa mynt: oanvända mynt kommer tillbaka och en vinst ger en bonus.
+599|Spara namn
+600|Spara {#0}
+601|Sparade SC-milstolpar: första tornet {#0} · tre torn {#1} · alla Stadsutmärkelser {#2}. Endast nya godkända lokala prestationer; en gång vardera.
+602|Sparad intjänad Skyline Cash · skild från spelpengar
+603|Säsong
+604|Säsongs- och stadsmål
+605|Säsongs- och stadsmål · {#0} redo · Visa mål
+606|Säsong / vecka
+607|Säsongsklättrare
+608|Säsongsexploatör
+609|Framsteg Säsongsexploatör
+610|Säsongsinvesterare
+611|Framsteg Säsongsinvesterare
+612|Säsongs-XP till nästa nivå
+613|Säsongs- och stadsmål
+614|Säsongsbelöningar
+615|Säsongsväg
+616|Säsongsväg, nivå {#0} (gratis)
+617|Säsong {#0} premium
+618|Topplista säsong {#0}
+619|Säsong {#0} · Hamnljus-topplistans belöningar
+620|Andra chansen
+621|Se den i rörelse
+622|Serverstyrda matcher använder {#0}, {#1} omgångar, två mänskliga spelare, spelpjäser på nivå ett och inga förmåner, händelser, hjälp eller minispel. Endast avslutade matcher på minst fem omgångar och två minuter räknas. Upp till tre resultat per spelare och UTC-dag räknas. Lokala eller avslappnade poäng kommer aldrig in på den här topplistan. Inga plånboksöverföringar, mynt eller köpta förmåner.
+623|Gruppsamlare
+624|Ställ in varje vän som Människa och tryck sedan på Starta spelet
+625|Ställ in ditt spel
+626|Välj ditt användarnamn.
+627|Inställningar
+628|Inställningskategorier
+629|Inställningar → Tillgänglighet: textstorlek (Normal, Stor, Extra stor), färgblindvänliga gator (säkra färger med en form på varje band) och minska rörelse.
+630|Sjudagarssvit
+631|Dela mitt Gods
+632|Dela ↗
+633|Butik
+634|Ont om pengar
+635|Korta tips visas första gången något händer i dina första spel. Hoppa över dem när du vill eller se dem igen här.
+636|Genvägsbyggare
+637|Visa brädkarta
+638|Visar pjäsbilderna på brädet. Stäng av för {#0}D-modeller med ryttare. Gäller från nästa spel.
+639|Logga in eller anslut till internet för att spela online.
+640|Silver
+641|Kronpokal i silver
+642|Vapenmärke i silver
+643|Sex gator delas ut i början, tre var, fördelade så att båda sidor är ungefär lika mycket värda. Båda spelarna börjar med lika mycket pengar.
+644|Sex gator utdelade
+645|Hoppa över tips
+646|Skyline After Hours
+647|Skyline Apex
+648|Skyline Aurora
+649|Skylinebaron · {#0} mynt
+650|Skyline Career
+651|Skyline Cash
+652|Skyline Cash används för fastighetsaffärer under spelet. Intjänade SC-belöningar sparas separat. Spendera dem i Portföljen på permanenta sällsynthetsuppgraderingar av byggnader, eller på valfria boostar för soloträning.
+653|Skyline Cash-plånbok: {#0}. Visa intäkter, historik och användning.
+654|Skyline Coach
+655|Skyline-mynt
+656|Skyline-mynt · butik, kosmetika och premiumupplåsningar
+657|Skyline Duel
+658|Skyline Ember Isle
+659|Skyline Estates
+660|Skyline Gala-ram + {@0} {#0} mynt
+661|Skyline Gala-ram + {@0} {#0} mynt. Låst
+662|Skylines huvudkontor
+663|Skylineikon
+664|Skyline International
+665|Skylinelegend
+666|Skylinelegend · {#0} mynt
+667|Skylineskapare
+668|Skyline Monsoon
+669|Skyline Orbit
+670|Skyline Origins
+671|Skyline Platinum
+672|Skyline Tramline
+673|Skyline {@0}
+674|Smita förbi
+675|Social integritet
+676|Såld!
+677|Soloträning är valfri: upp till {#0} och {#1} av startpengarna. Assisterade spel ger inte vanliga profilframsteg.
+678|Solo mot AI
+679|Sortera
+680|Sortera spelpjäser
+681|Blixthandlare
+682|Spendera sparade SC i Portföljen på permanenta byggnadsuppgraderingar. Spelpengar är separata; träningsboostar ger inga framsteg.
+683|Snurra
+684|I fokus
+685|I fokus: Trädgårdssockel, {#0} av {#1} spel, belöning Trädgårdssockel
+686|I fokus: Takträdgård, {#0} av {#1} spel, belöning Takträdgård
+687|Standard
+688|Standardspel
+689|Stjärnor
+690|Starta din samling
+691|Nybörjare
+692|Startpengar
+693|Trogen gryta
+694|Klistermärken
+695|Sten
+696|Berättelse · {#0} / {#1} städer
+697|Strategiska stadshändelser
+698|Svit
+699|Miljö · Episk
+700|Miljö · Legendarisk
+701|Miljö · Sällsynt
+702|Miljöer
+703|Uppköp
+704|Uppköp
+705|Tryck på Skyline Duel och sedan Hitta match online. Du paras ihop med någon på din nivå; ju längre du väntar, desto bredare blir sökningen. Träna mot AI spelar samma regler offline.
+706|Tryck på ett distrikt för att se dess gator. Episk eller bättre på varje gata =
+707|Tryck på en ruta på brädet för att se dess lagfart.
+708|Tryck för att slå, eller håll för att skaka
+709|Tryck för att byta: Tips → Auto (spelar varje drag) → Av
+710|Tryck på 💬 (uppe till höger) för att skicka ett klistermärke: ett kort färdigt meddelande som visas ovanför din spelpjäs. Inget skrivande behövs, och du kan tysta andras klistermärken.
+711|Hyresgäst
+712|Astronauten
+713|Byggaren · Håller en kassabuffert, fyller distrikt och bygger på dem. Byter sällan.
+714|Byggaren, AI · Byggare
+715|Exploatören
+716|Chefen
+717|Storspelaren · Spenderar djärvt för att växa snabbt och köper nästan varje gata hen landar på.
+718|Storspelaren, AI · Investerare
+719|Londonprovet
+720|Producenten
+721|Hajen · Blockerar motståndarnas distrikt, samlar trafiknav och verk och letar efter byten.
+722|Hajen, AI · Handlare
+723|Brädet
+724|Utdelningen
+725|Finalen: fyll valvet, ta kronan.
+726|Målet
+727|Värden väljer brädet, {@0} eller City Ventures (varje färg utspridd över flera sidor, med strömförande gator), och byggregeln: färggrupper eller fritt byggande (bygg på valfri gata så snart du äger {#0} valfria gator).
+728|Resan
+729|Rundturen
+730|{#0}D-brädet drar mycket mindre batteri och fungerar på alla enheter. Att byta startar om spelskärmen; dina framsteg sparas.
+731|Brädmiljön {@0}.
+732|Tema
+733|Tänker
+734|Den här veckan
+735|Nivå
+736|Nivå {#0}
+737|Tips
+738|Dagens mål
+739|Pjässmedjan
+740|Pjäsframsteg
+741|Pjässamling
+742|Pjäsens utvecklingssteg
+743|Pjäsförmåner
+744|Pjäsförmåner online
+745|Pjäsvinster
+746|Pjäsverkstad →
+747|Spelpjäser
+748|Spelpjäser gestikulerar och avatarer dyker upp och reagerar på brädet: köp, hyra, lönedag, dubbelslag, arresten och vinst. Även i brädfältet.
+749|Spelpjäser i Duellen
+750|Tokyos ljus
+751|För snabbt
+752|Skylinens topp
+753|Total säsongs-XP: {#0}
+754|Tornbyggare
+755|Byt
+756|Byt, belåna en gata för halva priset eller sälj tillbaka byggnader för halva priset. Kan du ändå inte betala är du ute.
+757|Byten är avstängda. Gator kommer från brädet, auktioner och ditt eget byggande.
+758|Omstigningsnav
+759|Transportmagnat
+760|Res jorden runt stad för stad. Nå en stads mål för att låsa upp nästa. {#0} / {#1} ★
+761|Pokaler och topplista
+762|Pokalpoäng
+763|Finjusterad
+764|Slå på eller av radion
+765|Dragtimer
+766|Vänd telefonen för bästa vy.
+767|Två eller fler gator i ett distrikt: hyra {#0}. Hela distriktet: bygg Låg, Mellan och Hög och välj ett Landmärke, den enda gatan som kan bli en Skyskrapa.
+768|Tycoon
+769|Lås upp Premium
+770|Lås upp alla karaktärer utom Legenden.
+771|Lås upp spelpjäsen {@0}.
+772|Lås upp {#0} karaktärer.
+773|Upplåst
+774|Oanvända mynt + bonus om du vinner
+775|Uppgradera en gata i Portföljen för att höja dess hyra i varje spel: upp till {#0} på Mytisk, plus upp till {#1} från mästerskap.
+776|Uppgradera en spelpjäs till Kaotisk.
+777|Uppgradera en spelpjäs till Episk.
+778|Uppgradera en spelpjäs till Legendarisk.
+779|Uppgradera en spelpjäs till Mytisk.
