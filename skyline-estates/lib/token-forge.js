@@ -8,7 +8,7 @@
 (()=>{
  'use strict';
  if(window.SkylineTokenForge)return;
- const COST={coins:50000,cores:3},REFUND={coins:25000,cores:3},DAILY_DUEL_CORES=3;
+ const COST={coins:50000,cores:3},REFUND={coins:25000,cores:3},DAILY_DUEL_CORES=3,UNDO_MS=36e5,LOCK_MS=7*864e5;
  const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
  const nm=t=>((typeof TOKEN_INFO!=='undefined'&&TOKEN_INFO[t])||[t])[0];
  const nf=n=>{try{return nfmt(n)}catch(e){return String(n)}};
@@ -33,7 +33,11 @@
   if(!spendCoins(COST.coins))return{ok:false,reason:`You need ${nf(COST.coins)} coins.`};
   const F=st();F.cores-=COST.cores;F.fused[base]={donor,at:Date.now()};F.seen[base+'|'+donor]=F.seen[base+'|'+donor]||Date.now();savePref();
   try{if(typeof refreshCoins==='function')refreshCoins()}catch(e){}return{ok:true}}
+ // A fusion can be undone within an hour (mistakes), then stays locked for 7 days so fusions can't be swapped per match.
+ function unfuseWait(base){const f=fusionOf(base);if(!f)return 0;const at=st().fused[f.base].at||0,age=Date.now()-at;return age<UNDO_MS||age>=LOCK_MS?0:at+LOCK_MS-Date.now()}
+ const dayText=ms=>{try{return new Date(Date.now()+ms).toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'})}catch(e){return Math.ceil(ms/864e5)+' days'}};
  function unfuse(base){const f=fusionOf(base);if(!f)return{ok:false,reason:'This token is not in a fusion.'};if(inMatch())return{ok:false,reason:'Finish your match first.'};
+  const wait=unfuseWait(base);if(wait>0)return{ok:false,reason:`Fusions are locked for 7 days after the first hour. You can unfuse from ${dayText(wait)}.`};
   const F=st();delete F.fused[f.base];F.cores+=REFUND.cores;savePref();addCoins(REFUND.coins,'Unfuse refund');return{ok:true,base:f.base,donor:f.donor}}
  function earnCore(source,n){n=Number.isSafeInteger(n)&&n>0?Math.min(n,5):1;const F=st();
   if(source==='duel'){const d=new Date().toISOString().slice(0,10);if(!F.day||F.day.d!==d)F.day={d,n:0};if(F.day.n>=DAILY_DUEL_CORES)return 0;F.day.n++;n=1}
@@ -57,7 +61,7 @@
  async function confirmFuse(base,donor){const R=preview(base,donor),F=fam(base);
   const k=await modal({cls:'wide tf-modal',html:`<div class="mh">Fuse ${esc(nm(base))} + ${esc(nm(donor))}?</div>
    <div class="tf-pair"><span class="tf-ic big">${img(base)}</span><span class="tf-plus">+</span><span class="tf-ic big">${img(donor)}</span><span class="tf-plus">→</span>${art(base,donor)?`<span class="tf-ic big tf-art"><img src="${esc(art(base,donor).src)}" alt=""></span>`:''}<span class="tf-asc" style="--tf:${F.ui}">Ascendant<br><b>${esc(title(base,donor))}</b></span></div>
-   <p class="tf-perks"><b>${esc(R.powerName)}</b><br>${esc(perkList(R))}</p><p class="tf-cost">${nf(COST.coins)} coins + ${COST.cores} Forge Cores. You can unfuse later and get back ${REFUND.cores} Cores and ${nf(REFUND.coins)} coins.</p>`,
+   <p class="tf-perks"><b>${esc(R.powerName)}</b><br>${esc(perkList(R))}</p><p class="tf-cost">${nf(COST.coins)} coins + ${COST.cores} Forge Cores. You can undo it within an hour; after that it stays for at least 7 days. Unfusing gives back ${REFUND.cores} Cores and ${nf(REFUND.coins)} coins.</p>`,
    btns:[{k:'go',label:'Fuse',primary:true},{k:'x',label:'Cancel'}]});
   if(k!=='go')return;const r=fuse(base,donor);if(!r.ok){toast(r.reason);return}return reveal(base,donor)}
  async function reveal(base,donor){const F=fam(base),R=preview(base,donor);try{sfx('win')}catch(e){}
@@ -66,8 +70,8 @@
   paint(true)}
  async function manage(f){const R=preview(f.base,f.donor),F=fam(f.base);
   const k=await modal({cls:'wide tf-modal',html:`<div class="mh">${esc(title(f.base,f.donor))}</div><div class="tf-pair">${art(f.base,f.donor)?`<span class="tf-ic big tf-art"><img src="${esc(art(f.base,f.donor).src)}" alt=""></span>`:''}<span class="tf-ic big">${img(f.base)}</span><span class="tf-plus">+</span><span class="tf-ic big">${img(f.donor)}</span><span class="tf-asc" style="--tf:${F.ui}">${esc(F.name)}</span></div>
-   <p class="tf-perks"><b>${esc(R.powerName)}</b><br>${esc(perkList(R))}</p><p class="tf-cost">Unfuse to free both tokens for another fusion. You get back ${REFUND.cores} Forge Cores and ${nf(REFUND.coins)} coins; this fusion stays in your Forge history.</p>`,
-   btns:[{k:'x',label:'Close',primary:true},{k:'un',label:'Unfuse',danger:true}]});
+   <p class="tf-perks"><b>${esc(R.powerName)}</b><br>${esc(perkList(R))}</p><p class="tf-cost">${unfuseWait(f.base)>0?`Locked: you can unfuse from ${esc(dayText(unfuseWait(f.base)))}. Fusions can be undone within an hour, then stay for at least 7 days.`:`Unfuse to free both tokens for another fusion. You get back ${REFUND.cores} Forge Cores and ${nf(REFUND.coins)} coins; this fusion stays in your Forge history.`}</p>`,
+   btns:[{k:'x',label:'Close',primary:true},...(unfuseWait(f.base)>0?[]:[{k:'un',label:'Unfuse',danger:true}])]});
   if(k!=='un')return;const c=await modal({html:`<div class="mh">Unfuse ${esc(title(f.base,f.donor))}?</div><div class="mtxt">${esc(title(f.base,f.donor))} goes away and ${esc(nm(f.base))} and ${esc(nm(f.donor))} are free again. You get back ${REFUND.cores} Forge Cores and ${nf(REFUND.coins)} coins (half the coin cost).</div>`,btns:[{k:'y',label:'Unfuse',danger:true},{k:'x',label:'Keep it',primary:true}]});
   if(c!=='y')return;const r=unfuse(f.base);toast(r.ok?`Unfused · +${REFUND.cores} Forge Cores · +${nf(REFUND.coins)} coins`:r.reason);paint(true)}
 
@@ -124,5 +128,5 @@
  let raf=0;const mo=new MutationObserver(()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;try{paint(false)}catch(e){}})});
  const start=()=>{const T=document.getElementById('title');if(T)mo.observe(T,{childList:true,subtree:true,attributes:true,attributeFilter:['class']})};
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
- window.SkylineTokenForge=Object.freeze({version:1,COST,REFUND,DAILY_DUEL_CORES,cores:()=>st().cores,fusionOf,reason,fuse,unfuse,earnCore,open,preview,paint});
+ window.SkylineTokenForge=Object.freeze({version:1,COST,REFUND,DAILY_DUEL_CORES,UNDO_MS,LOCK_MS,unfuseWait,cores:()=>st().cores,fusionOf,reason,fuse,unfuse,earnCore,open,preview,paint});
 })();

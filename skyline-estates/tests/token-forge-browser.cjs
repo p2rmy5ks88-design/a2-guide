@@ -46,6 +46,8 @@ const TYPES={'.html':'text/html','.js':'text/javascript','.css':'text/css','.png
  check('the Collection panel shows the fusion and its family',/Road & Rail/.test(ui.box)&&/Tuk-Tuk Express · City Bus \+ Tuk-tuk/.test(ui.box)&&/asc-tuk-tuk-express/.test(ui.pic));
  check('the token card says Ascendant and shows the donor',ui.pill==='Ascendant'&&ui.badge==='🛺'&&ui.donor);
 
+ const lock=await p.evaluate(()=>{const f=PREF.forge.fused['🚌'],at=f.at;f.at=Date.now()-2*864e5;const r=SkylineTokenForge.unfuse('🚌');f.at=Date.now()-8*864e5;const late=SkylineTokenForge.unfuseWait('🚌');f.at=at;return{blocked:!r.ok&&/locked for 7 days/.test(r.reason),late}});
+ check('after the first hour a fusion is locked for 7 days',lock.blocked&&lock.late===0);
  const u=await p.evaluate(()=>{const c0=PREF.coins,res=SkylineTokenForge.unfuse('🚌');return{res,coins:PREF.coins-c0,cores:SkylineTokenForge.cores(),fx:fusedDonor('🚌'),seen:Object.keys(PREF.forge.seen).includes('🚌|🛺')}});
  check('pairs without their own art get the Ascendant name',await p.evaluate(()=>ascName('✈️','🦅')==='Ascendant Plane'||/^Ascendant /.test(ascName('✈️','🦅'))&&ascName('🦅','⛵')==='Tidewing'&&ascName('👑','🥁')==='Crownbeat'));
  check('Unfuse returns 3 Cores and half the coins',u.res.ok&&u.coins===25000&&u.cores===3&&u.fx===null);
