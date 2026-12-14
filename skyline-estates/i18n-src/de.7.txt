@@ -1,0 +1,330 @@
+1725|Hat in jedem Land auf der Karte Geschäfte gemacht.
+1726|Der Kapitän
+1727|Leitete den Hafen, bevor er ihn kaufte.
+1728|Die Künstlerin
+1729|Ihre Galerie füllt jeden Turm, den sie baut.
+1730|Die Pilotin
+1731|Landet auf jedem Verkehrsknoten.
+1732|Die Rennfahrerin
+1733|Die schnellste Figur der Stadt.
+1734|Ihr Portfolio ist nicht von dieser Welt.
+1735|Der Android
+1736|Berechnet jede Miete auf den Cent.
+1737|Der Tycoon
+1738|Besitzt die Skyline. Die ganze.
+1739|Der Trainer
+1740|Zweiundsiebzig, ungeschlagen, und pfeift bei verspäteter Miete ab.
+1741|Die Ikone
+1742|Nur für alle, die jede Trophäe holen.
+1743|Startcharakter
+1744|Verdiene „{@0}“: {#0}
+1745|Neuer Charakter freigeschaltet
+1746|🛡️ Mietschild! {@0} zahlt nur {#0}
+1747|Kopf
+1748|Beliebt
+1749|Bester Wert
+1750|Starterpaket
+1751|Münzpakete
+1752|Käufe sind noch nicht verfügbar. Wir verbinden gerade sichere Spielerkonten, damit gekaufte Münzen dich auf alle Geräte begleiten. Münzen kannst du weiterhin durch Spielen verdienen.
+1753|Dir fehlen {#0} Münzen.
+1754|{#0} Skyline-Münzen
+1755|Eigenes Spiel
+1756|Portfolio wird geladen…
+1757|Ziele sind in dieser Version nicht verfügbar.
+1758|Mehr holen
+1759|So verdienst du mehr
+1760|· Stufe {#0}
+1761|Nicht genug Münzen
+1762|{@0} kostet {#0} Du hast {#1}
+1763|Münzen holen
+1764|So verdienst du
+1765|? Du hast {#0}
+1766|Kaufen
+1767|Wähle mindestens zwei Spieler.
+1768|Tippe auf eine Figur, um sie zu ändern. Deine Upgrades und Finishes gelten für Spieler {#0}
+1769|Spielmodus
+1770|Hausregeln
+1771|Zum Ein- oder Ausschalten tippen
+1772|Tempo
+1773|{#0} in {@0}. Weitergeben und spielen: Gib das Handy bei jedem menschlichen Zug weiter.
+1774|Schwer
+1775|Schnell
+1776|{#0} Sek.
+1777|Benötigt:
+1778|Jetzt:
+1779|Deine Figur
+1780|Damit spielen
+1781|Auf {@0} verbessern {#0}
+1782|Chaotisch: die höchste Stufe ✨
+1783|{#0} freischalten
+1784|{#0} von {#1} freigeschaltet
+1785|Upgrades bringen ein bisschen mehr Glück: einen größeren Zahltag, Neuwürfe und einen Glückspass, der dich einmal pro Spiel vor dem Arrest bewahrt. Der Gastgeber kann Figurenvorteile für gleiche Bedingungen abschalten.
+1786|Ein Finish färbt deine Figur. Du siehst es und online auch alle in deinem Spiel.
+1787|Zum Nutzen tippen
+1788|Noch nicht:
+1789|{#0} auf {@0} verbessern
+1790|{#0} ist jetzt {@0}!
+1791|{#0} von {@0} verdient
+1792|Verdiene {#0} für Bronze, {#1} für Silber, {#2} für {@0}
+1793|{#0} · Medaillen zahlen {#1} und {#2}
+1794|Dein Gratis-Dreh ist bereit!
+1795|Glücksrad drehen
+1796|Stufe {#0}: {@0}
+1797|Neue Länder zum Spielen.
+1798|Heutige Missionen
+1799|{#0} EP {#1} je · Bonus für alle drei
+1800|Stufe {#0} · {#1} · jeder Aufstieg bringt Münzen
+1801|Wer anfängt
+1802|Sei der letzte Vermieter im Spiel. Alle anderen gehen pleite, oder du bist am Spielende am reichsten.
+1803|Grundstücke kaufen
+1804|Lande auf einer freien Straße, einem Verkehrsknoten oder Versorger, um ihn zu kaufen. Passt du, kommt er in die Auktion und alle können bieten.
+1805|Besitze eine volle Farbgruppe ohne Hypotheken, um gleichmäßig Häuser zu bauen und nach vier Häusern einen Turm. Die Bank hat {#0} Häuser und {#1} Türme.
+1806|In deinem Zug tauschst du Straßen, Geld und Kautionsscheine mit jedem Spieler. Du kannst annehmen, ablehnen oder ein Gegenangebot schicken.
+1807|Lande auf diesen Feldern, um eine Karte zu ziehen: Geld, Züge, Reparaturen und ab und zu ein Kautionsschein.
+1808|Wenn du nicht zahlen kannst, verkauf Gebäude und nimm Hypotheken auf. Reicht das nicht, bist du raus und dein Besitz geht an den, dem du etwas schuldest.
+1809|▶ Einsteiger-Tutorial
+1810|Optional {#0} Sekunden pro Zug. Läuft die Zeit ab, beendet das Spiel den Zug für diesen Spieler.
+1811|Ein klassisches Brett mit berühmten Straßen aus Nairobi, Lagos, Mumbai, Brasilien, London, Paris, Tokio und New York, dazu eigene {#0} Brett-Auszeichnungen.
+1812|Verdiene Münzen mit Siegen, Stufenaufstiegen, Erfolgen, Missionen, Saisonstufen und Ligaaufstiegen. Gib sie für Figuren, Upgrades, Finishes, Würfel, Brettumgebungen und frühe Freischaltungen aus.
+1813|Figuren-Upgrades
+1814|Alle {#0} Tage beginnt eine neue Saison mit {#1} Belohnungsstufen und Wochenherausforderungen. Alle EP zählen für die Saison.
+1815|Gewinne Trophäen, um von Bronze bis Legende aufzusteigen und Aufstiegsbelohnungen zu verdienen. Die weltweite Rangliste zeigt die besten Spieler jeder Saison.
+1816|Tagesmissionen
+1817|Jeden Tag bringen drei neue Missionen EP und Münzen, mit Bonus, wenn du alle drei schaffst. Missionen an aufeinanderfolgenden Tagen bauen eine Serie auf.
+1818|Brettchampion und Rahmen
+1819|Verdiene alle {#0} Auszeichnungen eines Bretts, um sein Champion zu werden: Münzen, EP, ein animierter Avatarrahmen und die Skyline {@0}. Saisonrahmen gibt es auf dem Premium-Pfad.
+1820|Sammlung und Kosmetik
+1821|Charaktere, Figuren, Rahmen, Brettstile, Würfel und Finishes ändern dein Aussehen, nie die Regeln. Finishes färben deine Figur neu, Brettstile ändern die Landschaft ums Brett und Würfelsets die Würfel, mit denen du würfelst.
+1822|Neue Spieler
+1823|Beim ersten Start gibt es ein Willkommensgeschenk von {#0} Münzen, dieses Tutorial und ein paar Tipps im ersten Spiel. Das Tutorial kannst du jederzeit über den Knopf oben auf dieser Seite wiederholen.
+1824|Zeigt den Charakter jedes Spielers auf seiner Figur reitend. Auf langsameren Handys ausschalten.
+1825|Lebensechte Charaktere mit Motion-Capture-Gesten. Jeder wird einmal heruntergeladen (etwa {#0} MB). Ausschalten spart Daten.
+1826|Würfel, Münzen und Figurenbewegung.
+1827|Ein Sender auf jedem Brett mit einem zufälligen Mix aus {#0} Kenstylez-Tracks.
+1828|Blockiert: {@0}
+1829|Du hast niemanden blockiert.
+1830|Alle freigeben
+1831|Web · Version {#0}
+1832|Support:
+1833|Darstellung
+1834|Farbschema
+1835|{@0} ist dunkles Marineblau mit Gold. Tag ist Weiß mit Gold für helle Umgebungen.
+1836|Spieltempo
+1837|Promo-Code
+1838|Einlösen
+1839|Codes gibt es bei Events und vom Skyline-Estates-Team.
+1840|Online-Sicherheit
+1841|Namen werden gefiltert. Du kannst einen Spieler in der Online-Lobby oder während eines Spiels melden oder blockieren. {@0}
+1842|Über
+1843|Skyline Estates {#0} · ein Immobilienhandelsspiel.
+1844|Radiomusik von Kenstylez.
+1845|⭐ Im App Store bewerten
+1846|Datenschutzerklärung
+1847|Fortschritt zurücksetzen
+1848|Gesamten Fortschritt zurücksetzen?
+1849|Dadurch werden deine EP, Stufen, Münzen, Gegenstände, Figuren-Upgrades, Erfolge, freigeschalteten Städte und Figuren, dein Saisonfortschritt, deine Trophäen, deine Tagesserie und das gespeicherte Spiel auf diesem Gerät gelöscht. Das lässt sich nicht rückgängig machen.
+1850|Fortschritt behalten
+1851|Alles zurücksetzen
+1852|Das tut weh!
+1853|Im Ernst?
+1854|Mein Geldbeutel!
+1855|Danke! 😎
+1856|Kling-kling!
+1857|Zahltag!
+1858|Willkommen bei Skyline Estates!
+1859|Wähle einen Benutzernamen. Er erscheint in deinem Profil, in Online-Spielen und in der Rangliste. Unter Charaktere kannst du ihn jederzeit ändern.
+1860|Später
+1861|Speichern
+1862|✅ Freigeschaltet
+1863|Fährt mit dir
+1864|Mitfahren mit
+1865|Deins
+1866|{#0} · {#1} · {#2} · {#3} · Stufe {#4} · {#5} {@0}
+1867|Charaktere reiten auf deiner Figur und reagieren aufs Spiel: Sie winken, wenn sie dran sind, jubeln beim Kaufen, über Los oder bei Mieteinnahmen, schmollen beim Zahlen und tanzen beim Sieg. Schalte mehr frei, indem du Spiele gewinnst, aufsteigst und Trophäen holst.
+1868|Benutzername gespeichert
+1869|{#0} Münzen und {#1} EP
+1870|Gib einen Code ein.
+1871|Dieser Code ist ungültig.
+1872|Dein gespeichertes Profil konnte nicht gelesen werden. Versuch es noch mal.
+1873|Belohnung nicht gespeichert. Prüf den Gerätespeicher und versuch es noch mal.
+1874|Promo-Code:
+1875|hinzugefügt!
+1876|deinem Guthaben hinzugefügt.
+1877|Umgebung
+1878|Gratis ab Stufe {#0}
+1879|Gratis in der {@0}-Liga
+1880|Saisonpfad, Stufe {#0}
+1881|Gratis mit {@0}
+1882|Ändert Farbe und Glanz deiner Figur auf dem Brett.
+1883|Ändert, wie deine Würfel bei jedem Wurf aussehen.
+1884|Ändert Land, Wasser und Sockel rund ums Brett.
+1885|Gehört dir und ist in Gebrauch.
+1886|Gehört dir. Tippe auf Nutzen, um es zu verwenden.
+1887|Du brauchst
+1888|Nach dem Kauf
+1889|Preis
+1890|Nur Kosmetik. Ändert nie Mieten, Würfel oder wer gewinnt.
+1891|{@0} gehört dir und ist jetzt in Gebrauch.
+1892|Skyline-Starterpaket
+1893|{@0}-Figurenfinish
+1894|{#0} So verdienst du Münzen
+1895|Noch {#0} Spiel
+1896|Noch {#0} Spiele
+1897|Saison {@0} Premium
+1898|Premium-Pass für Saison {@0}
+1899|Schaltet die Premium-Belohnung auf allen {#0} Stufen dieser Saison frei, auch auf bereits erreichten.
+1900|Münzpaket
+1901|Käufe laufen über den App Store und werden in deinem Skyline-Konto gespeichert.
+1902|Münzpakete gibt es in der Skyline-Estates-App für iPhone und Android.
+1903|{#0} Münzen verdienst du auch mit Siegen, Stufenaufstiegen, Missionen, Saisonstufen und Ligaaufstiegen.
+1904|{#0} Schmiedekern
+1905|Skyline-Gala-Rahmen
+1906|Premium freigeschaltet
+1907|{#0} Tag
+1908|Abholen
+1909|Stufe {#0} abholen: {@0}
+1910|Belohnung abgeholt!
+1911|{#0}-Belohnung abgeholt!
+1912|Auswählen
+1913|Würfeln / Zug beenden
+1914|Desktop-App
+1915|Controller: A auswählen · B zurück · X würfeln oder Zug beenden · Y Grundstücke · LB/RB Tabs · rechter Stick dreht die Kamera · Trigger zoomen · Ansicht öffnet die Karte · Menü öffnet das Menü.
+1916|Vollbild umschalten
+1917|Spiel beenden
+1918|Tippen
+1919|Aa
+1920|Leerzeichen
+1921|A tippen · X löschen · Y Leerzeichen · Menü fertig · B abbrechen
+1922|Werde Champion von {@0}
+1923|Verdiene alle {#0} Auszeichnungen in {@0}
+1924|{#0}-Champion
+1925|{@0}-Rahmen
+1926|Du hast jede Auszeichnung in {@0} verdient. {#0} Münzen und {#1} EP.
+1927|{#0} Münzen.
+1928|Anlegen
+1929|Kein Rahmen
+1930|Angelegt
+1931|Avatarrahmen
+1932|Werde Stadtchampion (alle {#0} Auszeichnungen einer Stadt), um ihren Rahmen zu verdienen
+1933|Noch {#0} Auszeichnung
+1934|Noch {#0} Auszeichnungen
+1935|Anlegen
+1936|{#0} Münzen · {#1} EP · zusätzlich zu den Medaillen
+1937|Als Nächstes: der {@0}-Rahmen und {#0} Münzen bei {#1} Champion-Städten.
+1938|Alle ziehen einen Schlüssel zu einem zufälligen Stockwerk des höchsten Turms von {#0}. Das höchste Stockwerk eröffnet das Spiel.
+1939|Du bist jetzt Gastgeber dieses Spiels
+1940|{@0} ist jetzt Gastgeber
+1941|{@0} ist gegangen. Die KI spielt für ihn.
+1942|Alle anderen haben das Spiel verlassen, also gewinnt {@0}.
+1943|Grundstück
+1944|Skyline Tower
+1945|Verkehrsknoten bringen mehr, je mehr du sammelst, aber dort kann nicht gebaut werden.
+1946|Versorger bringen mit beiden mehr, aber dort kann nicht gebaut werden.
+1947|Zahl zuerst, was du schuldest.
+1948|Besitze alle {#0} Straßen in {@0}, um zu bauen ({#1}/{#2}).
+1949|Löse diese Straße aus, bevor du baust.
+1950|Löse zuerst die belasteten Straßen in {@0} aus.
+1951|Voll bebaut.
+1952|Gleichmäßig bauen: Entwickle zuerst die anderen Straßen in {@0}.
+1953|Die Bank hat keine Türme mehr.
+1954|Die Bank hat keine Häuser mehr.
+1955|Dir fehlen {#0}.
+1956|: Portfolio
+1957|Dein Portfolio
+1958|Besitz
+1959|mehr, indem du Gebäude verkaufst oder Hypotheken aufnimmst (insgesamt bis zu {#0}).
+1960|Bebaubar
+1961|Volle Gruppe
+1962|Besitzer
+1963|Noch ohne Besitzer
+1964|Nicht genug Spielgeld, um dieses Grundstück auszulösen.
+1965|Verkehrsknoten
+1966|Gruppe
+1967|keine (belastet)
+1968|bei einem Wurf von {#0}
+1969|Bebauung
+1970|Nächster Bau: {#0}
+1971|Miete steigt auf {#0}
+1972|Hier kann nicht gebaut werden
+1973|Geld jetzt
+1974|Baukosten
+1975|Geld danach
+1976|Miete jetzt
+1977|Gekauft für
+1978|Turm bauen
+1979|Haus bauen
+1980|Gebäude verkaufen {#0}
+1981|Verkaufe zuerst die Gebäude in diesem Bezirk.
+1982|Auf dem Brett zeigen
+1983|Das Brett wird schon in {#0}D gezeigt
+1984|{#0}D-Ansicht nicht verfügbar
+1985|Dieses Gerät konnte das {#0}D-Brett nicht starten (WebGL ist aus oder wird nicht unterstützt). Du kannst das ganze Spiel trotzdem auf einem {#1}D-Brett spielen.
+1986|Erneut versuchen
+1987|{#0}D-Ansicht nutzen
+1988|Tipp: Prüfe in {@0} unter Einstellungen › System, ob die Hardwarebeschleunigung an ist.
+1989|Wechsel zum {#0}D-Brett…
+1990|Wechsel zur {#0}D-Stadt…
+1991|{#0} Sekunden
+1992|← Zurück
+1993|Weitere Hausregeln
+1994|Bereit zum Bauen
+1995|Aktive Hausregeln
+1996|Wähle mindestens zwei Spieler
+1997|Wähle mindestens zwei Spieler, um fortzufahren.
+1998|Aussehen
+1999|Deine Spielerfarbe
+2000|Regenbogenaura und Funken
+2001|Purpurrot mit Glutaura
+2002|{@0} mit leuchtendem Sockel
+2003|Lila Finish
+2004|Blaues Finish
+2005|Zahltag-Bonus
+2006|Neuwürfe pro Spiel
+2007|{#0} pro Spiel
+2008|Mietschild
+2009|Chaoswelle
+2010|Dreifacher erster Zahltag
+2011|Münzen aus Spielen
+2012|EP aus Spielen
+2013|du hast {#0}
+2014|Gewinne {#0} Spiele mit dieser Figur
+2015|Spielerstufe {#0}
+2016|jetzt Stufe {#0}
+2017|jetzt {@0}
+2018|Spätere Stufen bringen: {#0}
+2019|{#0} fehlen
+2020|Auf {@0} verbessern
+2021|Hol Münzen zum Verbessern
+2022|Verdiene Münzen zum Verbessern
+2023|Noch nicht bereit
+2024|Upgrade braucht
+2025|Münzen nach dem Upgrade
+2026| danach
+2027|Diese Figur hat jeden Vorteil, den es gibt.
+2028|Upgrades bringen ein bisschen mehr Glück, nie einen sicheren Sieg. Der Gastgeber kann Figurenvorteile für gleiche Bedingungen abschalten.
+2029|Münzen danach: {#0}
+2030|Keine passenden Figuren.
+2031|✓ In Gebrauch
+2032|Belohnung
+2033|(nur Kosmetik)
+2034|Figur freischalten
+2035|Guthaben danach:
+2036|Noch keine
+2037|ⓘ Vorteile gelten nur, wenn der Gastgeber Figurenvorteile einschaltet.
+2038|Guthaben nach dem Upgrade:
+2039|↑ Auf {@0} verbessern
+2040|Chaotisch: die höchste Stufe. Diese Figur hat jeden Vorteil.
+2041|Diese Figur nutzen
+2042|Charakter
+2043|Figur
+2044|Alle Figuren
+2045|⟳ Drehen
+2046|◎ Ansicht zurücksetzen
+2047|Aktuelle Kombination
+2048|Gestenvorschau
+2049|{@0} ist deine Figur
+2050|✓ Angelegt
+2051|In deinem Besitz · zum Anlegen tippen
+2052|Einfacher Avatar
+2053|Werde Stadtchampion (alle {#0} Auszeichnungen einer Stadt), um ihren Rahmen und die Skyline {@0} zu verdienen.
+2054|Kosmetisches Figurenfinish

@@ -1,0 +1,330 @@
+1725|Ha hecho negocios en todos los países del mapa.
+1726|El Capitán
+1727|Dirigía el puerto antes de comprarlo.
+1728|La Artista
+1729|Su galería llena cada torre que construye.
+1730|La Piloto
+1731|Aterriza en todos los nudos de transporte.
+1732|La Corredora
+1733|La ficha más rápida de la ciudad.
+1734|Su cartera está fuera de este mundo.
+1735|El Androide
+1736|Calcula cada alquiler hasta el último céntimo.
+1737|El Magnate
+1738|Es dueño del horizonte. De todo.
+1739|El Entrenador
+1740|Setenta y dos años, invicto, y pita cuando el alquiler llega tarde.
+1741|La Leyenda
+1742|Solo para quien consiga todos los trofeos.
+1743|Personaje inicial
+1744|Consigue «{@0}»: {#0}
+1745|Nuevo personaje desbloqueado
+1746|🛡️ ¡Escudo de Alquiler! {@0} solo paga {#0}
+1747|Cabeza
+1748|Popular
+1749|Mejor valor
+1750|Pack de inicio
+1751|Packs de monedas
+1752|Las compras aún no están disponibles. Estamos conectando cuentas de jugador seguras para que las monedas compradas te acompañen entre dispositivos. Mientras tanto puedes ganar monedas jugando.
+1753|Te faltan {#0} monedas.
+1754|{#0} monedas Skyline
+1755|Partida personalizada
+1756|Cargando cartera…
+1757|Los objetivos no están disponibles en esta versión.
+1758|Conseguir más
+1759|Cómo ganar más
+1760|· Nivel {#0}
+1761|No tienes suficientes monedas
+1762|{@0} cuesta {#0} Tienes {#1}
+1763|Conseguir monedas
+1764|Cómo ganar
+1765|? Tienes {#0}
+1766|Comprar
+1767|Elige al menos dos jugadores.
+1768|Toca una ficha para cambiarla. Tus mejoras y acabados se aplican al jugador {#0}
+1769|Modo de juego
+1770|Reglas de la casa
+1771|Toca para activar o desactivar
+1772|Velocidad
+1773|{#0} en {@0}. Pasa y juega: pasa el teléfono en cada turno humano.
+1774|Difícil
+1775|Rápida
+1776|{#0} s
+1777|Necesitas:
+1778|Ahora:
+1779|Tu ficha
+1780|Jugar con esta
+1781|Mejorar a {@0} {#0}
+1782|Caótica: el nivel más alto ✨
+1783|Desbloquear {#0}
+1784|{#0} de {#1} desbloqueadas
+1785|Las mejoras dan un poco más de suerte: un día de cobro mayor, repeticiones de tirada y un Pase de Suerte que te libra del calabozo una vez por partida. El anfitrión puede desactivar las ventajas de las fichas para jugar en igualdad.
+1786|Un acabado pinta tu ficha. Lo ves tú y, online, todos los de tu partida.
+1787|Toca para usar
+1788|Aún no:
+1789|Mejorar {#0} a {@0}
+1790|¡{#0} ahora es {@0}!
+1791|{#0} de {@0} conseguidos
+1792|Consigue {#0} para Bronce, {#1} para Plata, {#2} para {@0}
+1793|{#0} · las medallas dan {#1} y {#2}
+1794|¡Tu giro gratis está listo!
+1795|Girar la ruleta
+1796|Nivel {#0}: {@0}
+1797|Nuevos países donde jugar.
+1798|Misiones de hoy
+1799|{#0} XP {#1} cada una · bono por las tres
+1800|Nivel {#0} · {#1} · cada subida de nivel da monedas
+1801|Quién empieza
+1802|Sé el último propietario en pie. Todos los demás quiebran, o eres el más rico cuando termina la partida.
+1803|Comprar propiedades
+1804|Cae en una calle, nudo de transporte o servicio sin dueño para comprarlo. Si pasas, va a subasta y cualquiera puede pujar.
+1805|Ten un grupo de color completo sin hipotecas para construir casas de forma pareja y una torre tras cuatro casas. El banco tiene {#0} casas y {#1} torres.
+1806|En tu turno, intercambia calles, dinero y Pases de Fianza con cualquier jugador. Puedes aceptar, rechazar o enviar una contraoferta.
+1807|Cae en estas casillas para sacar una carta: dinero, movimientos, reparaciones y algún Pase de Fianza.
+1808|Si no puedes pagar, vende edificios e hipoteca. Si aun así no alcanza, quedas fuera y tus bienes pasan a quien le debías.
+1809|▶ Tutorial para principiantes
+1810|Opcional: {#0} segundos por turno. Cuando se acaba el tiempo, el juego termina el turno de ese jugador.
+1811|Un tablero clásico con calles famosas de Nairobi, Lagos, Bombay, Brasil, Londres, París, Tokio y Nueva York, con sus propios {#0} premios de tablero.
+1812|Gana monedas con victorias, subidas de nivel, logros, misiones, niveles de temporada y ascensos de liga. Gástalas en fichas, mejoras, acabados, dados, entornos de tablero y desbloqueos anticipados.
+1813|Mejoras de ficha
+1814|Cada {#0} días empieza una nueva temporada con {#1} niveles de recompensas y desafíos semanales. Toda la XP cuenta para la temporada.
+1815|Gana trofeos para subir de Bronce a Leyenda y conseguir recompensas por ascenso. La clasificación mundial muestra a los mejores jugadores de cada temporada.
+1816|Misiones diarias
+1817|Cada día hay tres misiones nuevas que dan XP y monedas, con un bono por completar las tres. Hacer misiones días seguidos crea una racha.
+1818|Campeón del tablero y marcos
+1819|Consigue los {#0} premios del tablero para ser su Campeón: monedas, XP, un marco de avatar animado y el Skyline {@0}. Los marcos de temporada vienen del pase premium.
+1820|Colección y cosméticos
+1821|Personajes, fichas, marcos, estilos de tablero, dados y acabados cambian tu aspecto, nunca las reglas. Los acabados recolorean tu ficha, los estilos de tablero cambian el paisaje alrededor del tablero y los juegos de dados cambian los dados que tiras.
+1822|Jugadores nuevos
+1823|Tu primer inicio incluye un regalo de bienvenida de {#0} monedas, este tutorial y algunos consejos durante tu primera partida. Repite el tutorial cuando quieras con el botón de arriba de esta página.
+1824|Muestra el personaje de cada jugador montado en su ficha. Desactívalo en teléfonos más lentos.
+1825|Personajes realistas con gestos capturados por movimiento. Cada uno se descarga una vez (unos {#0} MB). Desactívalo para ahorrar datos.
+1826|Dados, monedas y movimiento de fichas.
+1827|Una emisora en cada tablero con una mezcla aleatoria de {#0} temas de Kenstylez.
+1828|Bloqueado: {@0}
+1829|No has bloqueado a nadie.
+1830|Desbloquear a todos
+1831|web · versión {#0}
+1832|Soporte:
+1833|Apariencia
+1834|Tema de color
+1835|{@0} es azul marino oscuro y oro. Día es blanco y oro para lugares con mucha luz.
+1836|Velocidad de juego
+1837|Código promocional
+1838|Canjear
+1839|Los códigos se reparten en eventos y por el equipo de Skyline Estates.
+1840|Seguridad online
+1841|Los nombres se filtran. Puedes denunciar o bloquear a un jugador desde la sala online o durante una partida. {@0}
+1842|Acerca de
+1843|Skyline Estates {#0} · un juego de compraventa de propiedades.
+1844|Música de radio de Kenstylez.
+1845|⭐ Valorar en la App Store
+1846|Política de privacidad
+1847|Restablecer progreso
+1848|¿Restablecer todo el progreso?
+1849|Esto borra tu XP, niveles, monedas, objetos, mejoras de fichas, logros, ciudades y fichas desbloqueadas, progreso de temporada, trofeos, racha diaria y partida guardada en este dispositivo. No se puede deshacer.
+1850|Conservar progreso
+1851|Restablecer todo
+1852|¡Eso duele!
+1853|¿En serio?
+1854|¡Mi cartera!
+1855|¡Gracias! 😎
+1856|¡Caja!
+1857|¡A pagar!
+1858|¡Bienvenido a Skyline Estates!
+1859|Elige un nombre de usuario. Aparece en tu perfil, en las partidas online y en la clasificación. Puedes cambiarlo cuando quieras en Personajes.
+1860|Más tarde
+1861|Guardar
+1862|✅ Desbloqueado
+1863|Va contigo
+1864|Montar con
+1865|Tuyo
+1866|{#0} · {#1} · {#2} · {#3} · Nivel {#4} · {#5} {@0}
+1867|Los personajes montan en tu ficha y reaccionan al juego: saludan en su turno, celebran al comprar, pasar por la Salida o cobrar alquiler, se enfurruñan al pagar y bailan al ganar. Desbloquea más ganando partidas, subiendo de nivel y consiguiendo trofeos.
+1868|Nombre de usuario guardado
+1869|{#0} monedas y {#1} XP
+1870|Introduce un código.
+1871|Ese código no es válido.
+1872|No se pudo leer tu perfil guardado. Inténtalo de nuevo.
+1873|Recompensa no guardada. Revisa el almacenamiento del dispositivo e inténtalo de nuevo.
+1874|Código promocional:
+1875|¡añadido!
+1876|añadido a tu saldo.
+1877|Entorno
+1878|Gratis en el nivel {#0}
+1879|Gratis en la liga {@0}
+1880|Pase de temporada, nivel {#0}
+1881|Gratis con {@0}
+1882|Cambia el color y el brillo de tu ficha en el tablero.
+1883|Cambia el aspecto de tus dados en cada tirada.
+1884|Cambia el terreno, el agua y el pedestal alrededor del tablero.
+1885|Lo tienes y está en uso.
+1886|Lo tienes. Toca Usar para cambiar a él.
+1887|Necesitas
+1888|Después de comprar
+1889|Precio
+1890|Solo cosmético. Nunca cambia alquileres, dados ni quién gana.
+1891|{@0} es tuyo y ya está en uso.
+1892|Pack de inicio Skyline
+1893|Acabado de ficha {@0}
+1894|{#0} Cómo ganar monedas
+1895|Queda {#0} partida
+1896|Quedan {#0} partidas
+1897|Temporada {@0} premium
+1898|Pase premium de la temporada {@0}
+1899|Desbloquea la recompensa premium de los {#0} niveles de esta temporada, incluidos los que ya alcanzaste.
+1900|Pack de monedas
+1901|Las compras las gestiona la App Store y se guardan en tu cuenta Skyline.
+1902|Los packs de monedas se venden en la app de Skyline Estates para iPhone y Android.
+1903|{#0} También ganas monedas con victorias, subidas de nivel, misiones, niveles de temporada y ascensos de liga.
+1904|{#0} Núcleo de forja
+1905|Marco Gala Skyline
+1906|Premium desbloqueado
+1907|{#0} día
+1908|Reclamar
+1909|Reclamar nivel {#0}: {@0}
+1910|¡Recompensa reclamada!
+1911|¡Recompensa de {#0} reclamada!
+1912|Seleccionar
+1913|Tirar / terminar turno
+1914|App de escritorio
+1915|Mando: A seleccionar · B atrás · X tirar o terminar turno · Y propiedades · LB/RB pestañas · stick derecho gira la cámara · gatillos zoom · Vista abre el mapa · Menú abre el menú.
+1916|Pantalla completa
+1917|Salir del juego
+1918|Escribir
+1919|Aa
+1920|Espacio
+1921|A escribir · X borrar · Y espacio · Menú listo · B cancelar
+1922|Hazte Campeón de {@0}
+1923|Consigue los {#0} premios de {@0}
+1924|Campeón {#0}
+1925|Marco {@0}
+1926|Conseguiste todos los premios de {@0}. {#0} monedas y {#1} XP.
+1927|{#0} monedas.
+1928|Ponérmelo
+1929|Sin marco
+1930|Puesto
+1931|Marco de avatar
+1932|Hazte Campeón de una ciudad (los {#0} premios de una ciudad) para ganar su marco
+1933|Falta {#0} premio
+1934|Faltan {#0} premios
+1935|Poner
+1936|{#0} monedas · {#1} XP · además de las medallas
+1937|Siguiente: el marco {@0} y {#0} monedas con {#1} ciudades de Campeón.
+1938|Todos sacan la llave de un piso al azar de la torre más alta de {#0}. El piso más alto abre la partida.
+1939|Ahora eres el anfitrión de esta partida
+1940|{@0} es ahora el anfitrión
+1941|{@0} se fue. La IA juega por él.
+1942|Todos los demás salieron de la partida, así que gana {@0}.
+1943|Parcela
+1944|Torre Skyline
+1945|Los nudos de transporte rinden más cuantos más reúnes, pero no se puede construir en ellos.
+1946|Los servicios rinden más si tienes ambos, pero no se puede construir en ellos.
+1947|Primero paga lo que debes.
+1948|Ten las {#0} calles de {@0} para construir ({#1}/{#2}).
+1949|Recupera esta calle antes de construir.
+1950|Recupera primero las calles hipotecadas de {@0}.
+1951|Totalmente edificada.
+1952|Construye de forma pareja: desarrolla primero las otras calles de {@0}.
+1953|Al banco no le quedan torres.
+1954|Al banco no le quedan casas.
+1955|Te faltan {#0} de dinero.
+1956|: cartera
+1957|Tu cartera
+1958|Bienes
+1959|más vendiendo edificios o hipotecando (hasta {#0} en total).
+1960|Se puede construir
+1961|Grupo completo
+1962|Propiedad de
+1963|Sin dueño todavía
+1964|No tienes suficiente dinero de partida para recuperar esta propiedad.
+1965|Nudo de transporte
+1966|Grupo
+1967|ninguno (hipotecada)
+1968|con una tirada de {#0}
+1969|Desarrollo
+1970|Siguiente construcción: {#0}
+1971|El alquiler sube a {#0}
+1972|Aquí no se puede construir
+1973|Dinero ahora
+1974|Coste de construcción
+1975|Dinero después
+1976|Alquiler ahora
+1977|Comprada por
+1978|Construir torre
+1979|Construir casa
+1980|Vender edificio {#0}
+1981|Vende primero los edificios de este distrito.
+1982|Ubicar en el tablero
+1983|El tablero ya se muestra en {#0}D
+1984|Vista {#0}D no disponible
+1985|Este dispositivo no pudo iniciar el tablero {#0}D (WebGL está desactivado o no es compatible). Puedes jugar la partida completa en un tablero {#1}D.
+1986|Reintentar
+1987|Usar vista {#0}D
+1988|Consejo: en {@0}, comprueba que la aceleración por hardware esté activada en Ajustes › Sistema.
+1989|Cambiando al tablero {#0}D…
+1990|Cambiando a la ciudad {#0}D…
+1991|{#0} segundos
+1992|← Atrás
+1993|Más reglas de la casa
+1994|Listo para construir
+1995|Reglas de la casa activas
+1996|Elige al menos dos jugadores
+1997|Elige al menos dos jugadores para continuar.
+1998|Aspecto
+1999|Tu color de jugador
+2000|Aura arcoíris y chispas
+2001|Carmesí con aura de brasas
+2002|{@0} con base brillante
+2003|Acabado morado
+2004|Acabado azul
+2005|Bono de día de cobro
+2006|Repeticiones por partida
+2007|{#0} por partida
+2008|Escudo de Alquiler
+2009|Oleada de Caos
+2010|Primer día de cobro triple
+2011|Monedas por partida
+2012|XP por partida
+2013|tienes {#0}
+2014|Gana {#0} partidas con esta ficha
+2015|Nivel de jugador {#0}
+2016|ahora nivel {#0}
+2017|ahora {@0}
+2018|Los niveles siguientes añaden: {#0}
+2019|faltan {#0}
+2020|Mejorar a {@0}
+2021|Consigue monedas para mejorar
+2022|Gana monedas para mejorar
+2023|Aún no está lista
+2024|La mejora requiere
+2025|Monedas tras mejorar
+2026| después
+2027|Esta ficha tiene todas las ventajas que existen.
+2028|Las mejoras dan un poco más de suerte, nunca una victoria segura. El anfitrión puede desactivar las ventajas de las fichas para jugar en igualdad.
+2029|Monedas después: {#0}
+2030|Ninguna ficha coincide.
+2031|✓ En uso
+2032|Recompensa
+2033|(solo cosmético)
+2034|Desbloquear ficha
+2035|Saldo después:
+2036|Ninguna aún
+2037|ⓘ Las ventajas solo se aplican cuando el anfitrión activa Ventajas de ficha.
+2038|Saldo tras mejorar:
+2039|↑ Mejorar a {@0}
+2040|Caótica: el nivel más alto. Esta ficha tiene todas las ventajas.
+2041|Usar esta ficha
+2042|Personaje
+2043|Ficha
+2044|Todas las fichas
+2045|⟳ Girar
+2046|◎ Restablecer vista
+2047|Combinación actual
+2048|Vista previa del gesto
+2049|{@0} es tu ficha
+2050|✓ Puesto
+2051|Tuyo · toca para ponértelo
+2052|Avatar sencillo
+2053|Hazte Campeón de una ciudad (los {#0} premios de una ciudad) para ganar su marco y el Skyline {@0}.
+2054|Acabado cosmético de ficha

@@ -1,0 +1,330 @@
+1725|Har gjort affärer i varje land på kartan.
+1726|Kaptenen
+1727|Skötte hamnen innan han köpte den.
+1728|Konstnären
+1729|Hennes galleri fyller varje torn hon bygger.
+1730|Piloten
+1731|Landar på varje transportnav.
+1732|Racerföraren
+1733|Stadens snabbaste pjäs.
+1734|Hennes portfölj är inte av denna värld.
+1735|Androiden
+1736|Räknar varje hyra på öret.
+1737|Magnaten
+1738|Äger skylinen. Hela.
+1739|Coachen
+1740|Sjuttiotvå, obesegrad, och blåser i visselpipan vid sen hyra.
+1741|Ikonen
+1742|Bara för dem som tar varje trofé.
+1743|Startkaraktär
+1744|Tjäna ”{@0}”: {#0}
+1745|Ny karaktär upplåst
+1746|🛡️ Hyressköld! {@0} betalar bara {#0}
+1747|Huvud
+1748|Populär
+1749|Bäst värde
+1750|Startpaket
+1751|Myntpaket
+1752|Köp är inte tillgängliga än. Vi kopplar in säkra spelarkonton så att köpta mynt följer med dig mellan enheter. Du kan fortfarande tjäna mynt genom att spela.
+1753|Du behöver {#0} mynt till.
+1754|{#0} Skyline-mynt
+1755|Anpassat spel
+1756|Laddar portfölj…
+1757|Mål är inte tillgängliga i den här versionen.
+1758|Skaffa fler
+1759|Så tjänar du fler
+1760|· Nivå {#0}
+1761|För få mynt
+1762|{@0} kostar {#0} Du har {#1}
+1763|Skaffa mynt
+1764|Så tjänar du
+1765|? Du har {#0}
+1766|Köp
+1767|Välj minst två spelare.
+1768|Tryck på en pjäs för att byta den. Dina uppgraderingar och ytbehandlingar gäller spelare {#0}
+1769|Spelläge
+1770|Husregler
+1771|Tryck för att slå på eller av
+1772|Tempo
+1773|{#0} i {@0}. Skicka runt: lämna över telefonen vid varje mänsklig tur.
+1774|Svår
+1775|Snabbt
+1776|{#0} s
+1777|Kräver:
+1778|Nu:
+1779|Din pjäs
+1780|Spela med den här
+1781|Uppgradera till {@0} {#0}
+1782|Kaotisk: den högsta nivån ✨
+1783|Lås upp {#0}
+1784|{#0} av {#1} upplåsta
+1785|Uppgraderingar ger lite extra tur: större lönedag, omslag och ett Lyckopass som håller dig borta från arresten en gång per spel. Värden kan stänga av pjäsfördelar för lika villkor.
+1786|En ytbehandling färgar din pjäs. Du ser den, och online gör alla i spelet det också.
+1787|Tryck för att använda
+1788|Inte än:
+1789|Uppgradera {#0} till {@0}
+1790|{#0} är nu {@0}!
+1791|{#0} av {@0} intjänade
+1792|Tjäna {#0} för brons, {#1} för silver, {#2} för {@0}
+1793|{#0} · medaljer ger {#1} och {#2}
+1794|Ditt gratissnurr är redo!
+1795|Snurra hjulet
+1796|Nivå {#0}: {@0}
+1797|Nya länder att spela i.
+1798|Dagens uppdrag
+1799|{#0} XP {#1} vardera · bonus för alla tre
+1800|Nivå {#0} · {#1} · varje nivå ger mynt
+1801|Vem börjar
+1802|Bli den sista hyresvärden kvar. Alla andra går i konkurs, eller så är du rikast när spelet tar slut.
+1803|Köpa fastigheter
+1804|Landa på en gata, ett transportnav eller ett verk som ingen äger för att köpa det. Avstår du går det på auktion och vem som helst kan bjuda.
+1805|Äg en hel färggrupp utan inteckningar för att bygga hus jämnt, och sedan ett torn efter fyra hus. Banken har {#0} hus och {#1} torn.
+1806|Under din tur kan du byta gator, kontanter och Fripass med vilken spelare som helst. Du kan tacka ja, nej eller skicka ett motbud.
+1807|Landa på de här rutorna för att dra ett kort: pengar, förflyttningar, reparationer och ibland ett Fripass.
+1808|Kan du inte betala säljer du byggnader och tar inteckningar. Räcker det ändå inte är du ute, och dina tillgångar går till den du var skyldig.
+1809|▶ Nybörjarguide
+1810|Valfritt: {#0} sekunder per tur. När tiden tar slut avslutar spelet den spelarens tur.
+1811|Ett klassiskt bräde med kända gator från Nairobi, Lagos, Mumbai, Brasilien, London, Paris, Tokyo och New York, plus egna {#0} brädutmärkelser.
+1812|Tjäna mynt på vinster, nivåer, prestationer, uppdrag, säsongsnivåer och ligauppflyttningar. Lägg dem på pjäser, uppgraderingar, ytbehandlingar, tärningar, brädmiljöer och tidiga upplåsningar.
+1813|Pjäsuppgraderingar
+1814|Var {#0}:e dag börjar en ny säsong med {#1} belöningsnivåer och veckoutmaningar. All XP räknas mot säsongen.
+1815|Vinn troféer för att klättra från Brons till Legend och få uppflyttningsbelöningar. Den globala rankningen visar varje säsongs bästa spelare.
+1816|Dagliga uppdrag
+1817|Varje dag ger tre nya uppdrag XP och mynt, med bonus om du klarar alla tre. Uppdrag flera dagar i rad bygger en svit.
+1818|Brädmästare och ramar
+1819|Ta alla {#0} utmärkelser på brädet för att bli dess mästare: mynt, XP, en animerad avatarram och Skyline {@0}. Säsongsramar kommer från premiumspåret.
+1820|Samling och utseende
+1821|Karaktärer, pjäser, ramar, brädstilar, tärningar och ytbehandlingar ändrar ditt utseende, aldrig reglerna. Ytbehandlingar färgar om pjäsen, brädstilar ändrar landskapet runt brädet och tärningsset ändrar tärningarna du slår.
+1822|Nya spelare
+1823|Första starten ger en välkomstgåva på {#0} mynt, den här guiden och några tips under ditt första spel. Se guiden igen när du vill med knappen högst upp på sidan.
+1824|Visar varje spelares karaktär ridande på sin pjäs. Stäng av på långsammare telefoner.
+1825|Realistiska karaktärer med gester från motion capture. Var och en laddas ner en gång (cirka {#0} MB). Stäng av för att spara data.
+1826|Tärningar, mynt och pjäsrörelser.
+1827|En station på varje bräde som spelar en slumpad mix av {#0} låtar av Kenstylez.
+1828|Blockerad: {@0}
+1829|Du har inte blockerat någon.
+1830|Avblockera alla
+1831|webb · version {#0}
+1832|Support:
+1833|Utseende
+1834|Färgtema
+1835|{@0} är mörk marinblå och guld. Dagsljus är vitt och guld för ljusa miljöer.
+1836|Spelhastighet
+1837|Kampanjkod
+1838|Lös in
+1839|Koder delas ut vid evenemang och av Skyline Estates-teamet.
+1840|Säkerhet online
+1841|Namn filtreras. Du kan anmäla eller blockera en spelare från onlinelobbyn eller under ett spel. {@0}
+1842|Om
+1843|Skyline Estates {#0} · ett fastighetsspel.
+1844|Radiomusik av Kenstylez.
+1845|⭐ Betygsätt i App Store
+1846|Integritetspolicy
+1847|Återställ framsteg
+1848|Återställa alla framsteg?
+1849|Det här raderar din XP, nivåer, mynt, föremål, pjäsuppgraderingar, prestationer, upplåsta städer och pjäser, säsongsframsteg, troféer, daglig svit och sparat spel på den här enheten. Det går inte att ångra.
+1850|Behåll framsteg
+1851|Återställ allt
+1852|Aj!
+1853|På riktigt?
+1854|Min plånbok!
+1855|Tack! 😎
+1856|Kaching!
+1857|Betala!
+1858|Välkommen till Skyline Estates!
+1859|Välj ett användarnamn. Det syns på din profil, i onlinespel och i rankningen. Du kan ändra det när du vill under Karaktärer.
+1860|Senare
+1861|Spara
+1862|✅ Upplåst
+1863|Åker med dig
+1864|Åk med
+1865|Din
+1866|{#0} · {#1} · {#2} · {#3} · Nivå {#4} · {#5} {@0}
+1867|Karaktärer rider på din pjäs och reagerar på spelet: de vinkar på sin tur, jublar när de köper, passerar Start eller tar in hyra, surar när de betalar och dansar när de vinner. Lås upp fler genom att vinna spel, gå upp i nivå och ta troféer.
+1868|Användarnamn sparat
+1869|{#0} mynt och {#1} XP
+1870|Ange en kod.
+1871|Den koden är inte giltig.
+1872|Din sparade profil kunde inte läsas. Försök igen.
+1873|Belöningen sparades inte. Kontrollera enhetens lagring och försök igen.
+1874|Kampanjkod:
+1875|tillagd!
+1876|lagt till i ditt saldo.
+1877|Miljö
+1878|Gratis på nivå {#0}
+1879|Gratis i {@0}-ligan
+1880|Säsongsspår, nivå {#0}
+1881|Gratis med {@0}
+1882|Ändrar pjäsens färg och glans på brädet.
+1883|Ändrar hur dina tärningar ser ut vid varje slag.
+1884|Ändrar marken, vattnet och sockeln runt brädet.
+1885|Du äger den och den används.
+1886|Du äger den. Tryck på Använd för att byta.
+1887|Du behöver
+1888|Efter köpet
+1889|Pris
+1890|Endast utseende. Ändrar aldrig hyror, tärningar eller vem som vinner.
+1891|{@0} är din och används nu.
+1892|Skyline startpaket
+1893|Pjäsytbehandling {@0}
+1894|{#0} Så tjänar du mynt
+1895|{#0} spel kvar
+1896|{#0} spel kvar
+1897|Säsong {@0} premium
+1898|Premiumpass för säsong {@0}
+1899|Låser upp premiumbelöningen på alla {#0} nivåer den här säsongen, även dem du redan har nått.
+1900|Myntpaket
+1901|Köp hanteras av App Store och sparas på ditt Skyline-konto.
+1902|Myntpaket säljs i Skyline Estates-appen för iPhone och Android.
+1903|{#0} Du tjänar också mynt på vinster, nivåer, uppdrag, säsongsnivåer och ligauppflyttningar.
+1904|{#0} Smideskärna
+1905|Skyline Gala-ram
+1906|Premium upplåst
+1907|{#0} dag
+1908|Hämta
+1909|Hämta nivå {#0}: {@0}
+1910|Belöning hämtad!
+1911|{#0}-belöning hämtad!
+1912|Välj
+1913|Slå / avsluta tur
+1914|Datorapp
+1915|Handkontroll: A välj · B tillbaka · X slå eller avsluta tur · Y fastigheter · LB/RB flikar · höger spak vrider kameran · avtryckare zoomar · Visa öppnar kartan · Meny öppnar menyn.
+1916|Växla helskärm
+1917|Avsluta spelet
+1918|Skriv
+1919|Aa
+1920|Mellanslag
+1921|A skriv · X radera · Y mellanslag · Meny klar · B avbryt
+1922|Bli mästare i {@0}
+1923|Ta alla {#0} utmärkelser i {@0}
+1924|{#0} Mästare
+1925|{@0}-ram
+1926|Du tog alla utmärkelser i {@0}. {#0} mynt och {#1} XP.
+1927|{#0} mynt.
+1928|Bär den
+1929|Ingen ram
+1930|Bärs
+1931|Avatarram
+1932|Bli stadsmästare (alla {#0} utmärkelser i en stad) för att få dess ram
+1933|{#0} utmärkelse kvar
+1934|{#0} utmärkelser kvar
+1935|Bär
+1936|{#0} mynt · {#1} XP · utöver medaljerna
+1937|Nästa: {@0}-ramen och {#0} mynt vid {#1} mästarstäder.
+1938|Alla drar en nyckel till en slumpad våning i {#0}s högsta torn. Högsta våningen börjar spelet.
+1939|Du är nu värd för det här spelet
+1940|{@0} är nu värd
+1941|{@0} lämnade. AI spelar i deras ställe.
+1942|Alla andra lämnade spelet, så {@0} vinner.
+1943|Tomt
+1944|Skyline Tower
+1945|Transportnav ger mer ju fler du samlar, men det går inte att bygga på dem.
+1946|Verk ger mer när du äger båda, men det går inte att bygga på dem.
+1947|Betala det du är skyldig först.
+1948|Äg alla {#0} gator i {@0} för att bygga ({#1}/{#2}).
+1949|Lös inteckningen på gatan innan du bygger.
+1950|Lös först de intecknade gatorna i {@0}.
+1951|Fullt utbyggd.
+1952|Bygg jämnt: utveckla de andra gatorna i {@0} först.
+1953|Banken har inga torn kvar.
+1954|Banken har inga hus kvar.
+1955|Du behöver {#0} till.
+1956|: portfölj
+1957|Din portfölj
+1958|Tillgångar
+1959|mer genom att sälja byggnader eller ta inteckningar (upp till {#0} totalt).
+1960|Byggbar
+1961|Hel grupp
+1962|Ägs av
+1963|Ännu utan ägare
+1964|För lite spelkontanter för att lösa inteckningen på fastigheten.
+1965|Transportnav
+1966|Grupp
+1967|ingen (intecknad)
+1968|vid slag {#0}
+1969|Utbyggnad
+1970|Nästa bygge: {#0}
+1971|Hyran stiger till {#0}
+1972|Det går inte att bygga här
+1973|Kontanter nu
+1974|Byggkostnad
+1975|Kontanter efter
+1976|Hyra nu
+1977|Köpt för
+1978|Bygg torn
+1979|Bygg hus
+1980|Sälj byggnad {#0}
+1981|Sälj byggnaderna i det här området först.
+1982|Visa på brädet
+1983|Brädet visas redan i {#0}D
+1984|{#0}D-vy inte tillgänglig
+1985|Den här enheten kunde inte starta {#0}D-brädet (WebGL är avstängt eller stöds inte). Du kan fortfarande spela hela spelet på ett {#1}D-bräde.
+1986|Försök igen
+1987|Använd {#0}D-vy
+1988|Tips: i {@0}, kontrollera att maskinvaruacceleration är på under Inställningar › System.
+1989|Byter till {#0}D-brädet…
+1990|Byter till {#0}D-staden…
+1991|{#0} sekunder
+1992|← Tillbaka
+1993|Fler husregler
+1994|Redo att bygga
+1995|Aktiva husregler
+1996|Välj minst två spelare
+1997|Välj minst två spelare för att fortsätta.
+1998|Utseende
+1999|Din spelarfärg
+2000|Regnbågsaura och gnistor
+2001|Karmosin med glödaura
+2002|{@0} med lysande sockel
+2003|Lila ytbehandling
+2004|Blå ytbehandling
+2005|Lönedagsbonus
+2006|Omslag per spel
+2007|{#0} per spel
+2008|Hyressköld
+2009|Kaosvåg
+2010|Trippel första lönedag
+2011|Mynt från spel
+2012|XP från spel
+2013|du har {#0}
+2014|Vinn {#0} spel med den här pjäsen
+2015|Spelarnivå {#0}
+2016|nu nivå {#0}
+2017|nu {@0}
+2018|Högre nivåer lägger till: {#0}
+2019|{#0} kvar
+2020|Uppgradera till {@0}
+2021|Skaffa mynt för att uppgradera
+2022|Tjäna mynt för att uppgradera
+2023|Inte redo än
+2024|Uppgraderingen kräver
+2025|Mynt efter uppgradering
+2026| efter
+2027|Den här pjäsen har alla fördelar som finns.
+2028|Uppgraderingar ger lite extra tur, aldrig en säker vinst. Värden kan stänga av pjäsfördelar för lika villkor.
+2029|Mynt efter: {#0}
+2030|Inga pjäser matchar.
+2031|✓ Används
+2032|Belöning
+2033|(endast utseende)
+2034|Lås upp pjäs
+2035|Saldo efter:
+2036|Inga än
+2037|ⓘ Fördelar gäller bara när värden slår på Pjäsfördelar.
+2038|Saldo efter uppgradering:
+2039|↑ Uppgradera till {@0}
+2040|Kaotisk: den högsta nivån. Den här pjäsen har alla fördelar.
+2041|Använd den här pjäsen
+2042|Karaktär
+2043|Pjäs
+2044|Alla pjäser
+2045|⟳ Rotera
+2046|◎ Återställ vy
+2047|Nuvarande kombination
+2048|Förhandsvisa gest
+2049|{@0} är din pjäs
+2050|✓ Bärs
+2051|Ägd · tryck för att bära
+2052|Enkel avatar
+2053|Bli stadsmästare (alla {#0} utmärkelser i en stad) för att få dess ram och Skyline {@0}.
+2054|Kosmetisk pjäsytbehandling
