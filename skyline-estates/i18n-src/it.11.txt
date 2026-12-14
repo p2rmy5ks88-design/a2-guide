@@ -1,0 +1,330 @@
+3045|Importo di saldo non valido.
+3046|Tira i dadi
+3047|Costruisci sul tuo gruppo di colore completo da Proprietà, poi termina il turno
+3048|Gruppo {@0} completo!
+3049|{@0} ora può costruire qui
+3050|{@0} è in bancarotta
+3051|Tutto va a {@0}
+3052|La banca prende le vie
+3053|skylinePrefs.backup.
+3054|Impossibile salvare un backup sul dispositivo. Controlla la memoria.
+3055|Impossibile ripristinare il salvataggio del dispositivo. Nessun progresso è stato sostituito.
+3056|Disconnesso dall’account di prova. I tuoi progressi sono tornati.
+3057|Salvataggio di Skyline Estates
+3058|Copia del salvataggio condivisa.
+3059|Salvataggio copiato. Incollalo in Note o File per conservarlo.
+3060|Impossibile copiare il salvataggio.
+3061|La condivisione non è disponibile qui.
+3062|Bearer
+3063|Salvare i tuoi progressi nel tuo account?
+3064|Le tue monete (fino a {#0}), XP e collezione su questo dispositivo passano al tuo account, così restano al sicuro e ti seguono sugli altri dispositivi. Una copia completa del salvataggio resta su questo dispositivo.
+3065|Sposta i miei progressi
+3066|Non ora
+3067|Il tuo account ha già dei progressi
+3068|Account:
+3069|monete,
+3070|Questo dispositivo:
+3071|aggiunte, perché un saldo può stare in un solo posto. Restano in un backup su questo dispositivo.
+3072|Aggiungi la collezione di questo dispositivo
+3073|Usa solo i progressi dell’account
+3074|Account di prova
+3075|Questo è un account di prova per verificare acquisti e salvataggi cloud. I tuoi progressi su questo dispositivo
+3076|vengono aggiunti. Restano salvati su questo dispositivo e tornano automaticamente quando esci dall’account di prova.
+3077|Usa account di prova
+3078|Questo dispositivo è collegato a un altro account
+3079|I progressi di questo dispositivo appartengono all’account usato prima, quindi non si possono aggiungere a questo. Usare qui i progressi di questo account? Il salvataggio attuale resta come backup su questo dispositivo e l’altro account non cambia.
+3080|Usa questo account
+3081|Raggiunto il limite giornaliero di guadagni cloud. Le monete extra di oggi non sono state aggiunte al tuo account.
+3082|Raggiunto il limite giornaliero di XP cloud.
+3083|Questo codice promozionale è già stato usato sul tuo account.
+3084|Il server non ha potuto confermare questo codice promozionale.
+3085|Il saldo del tuo account era più basso di quanto mostrato qui. Il saldo è stato corretto.
+3086|Un acquisto rimborsato ha portato il tuo account sotto zero. Le nuove monete lo ripagano per prime.
+3087|Le monete di questo dispositivo restano nel suo backup.
+3088|Le monete oltre {#0} restano nel backup di questo dispositivo.
+3089|La tua collezione è piena.
+3090|I tuoi progressi ora sono salvati nel tuo account.
+3091|I progressi del tuo account ora sono su questo dispositivo.
+3092|Questo account è stato rimosso. I tuoi progressi restano su questo dispositivo.
+3093|Una modifica non è stata salvata nel tuo account.
+3094|Verifica la tua email per usare i salvataggi cloud.
+3095|Questo è un account di prova chiuso. Le sue monete di prova non si possono usare. Accedi con il tuo account.
+3096|/v1/store/purchase
+3097|/v1/wallet/history
+3098|/v1/store/binding
+3099|L’acquisto di monete è momentaneamente sospeso. Non è stato addebitato nulla. Riprova più tardi.
+3100|Accedi al tuo account Skyline prima di comprare monete.
+3101|Gli acquisti sono disattivati su questo dispositivo (Tempo di utilizzo o restrizioni).
+3102|L’App Store non è raggiungibile ora. Riprova quando sei connesso.
+3103|Questo pacchetto di monete non è disponibile ora.
+3104|C’è già un acquisto in corso.
+3105|Impossibile raggiungere il servizio Skyline. Controlla la connessione e riprova. Non è stato addebitato nulla.
+3106|L’acquisto non è ancora stato completato. Se ti è stato addebitato, le monete arriveranno automaticamente alla prossima connessione dell’app.
+3107|Il tuo backup locale è attivo. Gli acquisti in sospeso appartengono al portafoglio del tuo account e verranno controllati quando sceglierai i progressi dell’account. Le tue risorse locali non sono cambiate.
+3108|Configura il portafoglio dell’account connesso per controllarne gli acquisti. Il salvataggio locale non è cambiato.
+3109|I test di acquisto privati gratuiti richiedono un account di prova Skyline dedicato. Il tuo normale account Apple può restare sull’iPhone.
+3110|L’account di gioco connesso è cambiato. Accedi di nuovo all’account che ha fatto l’acquisto per recuperarne le monete.
+3111|Stato dell’acquisto
+3112|Lo stato dell’acquisto è salvato, ma il saldo dell’account non si è aggiornato. Prova Sincronizza ora in Account e recupero quando sei connesso. Non ricomprare solo per ritentare la consegna.
+3113|Prima verifica la tua email
+3114|Acquisti e salvataggio cloud richiedono un’email verificata. Apri Account e recupero, tocca
+3115|, apri il link, poi tocca
+3116|Apri account
+3117|Vedi prezzo
+3118|Apertura dell’App Store…
+3119|Accedi per comprare monete
+3120|Le monete che compri vengono salvate nel tuo account Skyline. Prima accedi o crea un account.
+3121|Pacchetto di monete non disponibile
+3122|L’App Store non ha restituito questo pacchetto di monete. Controlla la connessione e riprova tra qualche minuto. Non è stato addebitato nulla.
+3123|Consegna dell’acquisto in sospeso
+3124|Acquisto in attesa di approvazione
+3125|L’acquisto è ancora in verifica. L’app ritenterà la consegna automaticamente. Non ricomprare per ritentare.
+3126|Le monete arrivano automaticamente quando l’acquisto viene approvato.
+3127|Acquisto salvato
+3128|Il tuo acquisto è stato verificato, ma il saldo dell’account non si è aggiornato. Prova Sincronizza ora in Account e recupero quando sei connesso. Non ricomprare solo per ritentare la consegna.
+3129|Monete aggiunte
+3130|Le tue monete sono state aggiunte al tuo account Skyline.
+3131|Acquisto rimborsato
+3132|Questa transazione è stata rimborsata. Non sono state aggiunte monete.
+3133|Controllo dello stato dell’acquisto
+3134|Il tuo salvataggio locale ripristinato è attivo. Le monete acquistate appartengono a un portafoglio di account. Tieni questo salvataggio come backup e scegli i progressi dell’account prima di acquistare. Non è stato addebitato nulla.
+3135|Configura il salvataggio cloud per l’account Skyline connesso prima di comprare monete. Non è stato addebitato nulla.
+3136|Serve il portafoglio dell’account
+3137|Acquisto non completato
+3138|/v1/account
+3139|Salvataggio di questo dispositivo
+3140|Prima di provare, conserva una tua copia dei progressi di questo dispositivo (monete, collezione e impostazioni).
+3141|Salva una copia dei miei progressi
+3142|Salvataggio cloud
+3143|Usa i progressi dell’account
+3144|Scelta dei progressi salvata.
+3145|{#0} modifica in attesa di sincronizzazione. Nel frattempo i tuoi progressi sono al sicuro su questo dispositivo.
+3146|{#0} modifiche in attesa di sincronizzazione. Nel frattempo i tuoi progressi sono al sicuro su questo dispositivo.
+3147|Le tue monete, XP e collezione sono salvate in questo account.
+3148|Un acquisto rimborsato ha lasciato {#0} monete da restituire. Le nuove monete ripagano questo per primo.
+3149|Sincronizza ora
+3150|Questo dispositivo non salva ancora nel tuo account.
+3151|Configura salvataggio cloud
+3152|Salvataggio cloud aggiornato.
+3153|Backup del dispositivo (solo su questo dispositivo):
+3154|{#0} · {#1} monete
+3155|Ripristina
+3156|Ancora nessun acquisto dall’App Store su questo dispositivo.
+3157|Problemi con un acquisto? Apple esamina le richieste di rimborso. Se un rimborso viene approvato, quelle monete vengono tolte dal tuo account.
+3158|Richiedi un rimborso
+3159|Richiesta di rimborso inviata ad Apple. Le monete cambiano solo se Apple la approva.
+3160|La cronologia acquisti non è disponibile ora.
+3161|Ripristinare questo backup?
+3162|Questo dispositivo torna alla copia salvata e smette di salvare nel tuo account finché non riconfiguri il salvataggio cloud. Il tuo account non cambia.
+3163|Ripristina backup
+3164|Impossibile ripristinare quel backup. I progressi attuali e il backup non sono cambiati.
+3165|skylineCloud.v1.
+3166|/v1/profile/sync
+3167|/v1/profile
+3168|/v1/profile/migrate
+3169|Prima sblocca
+3170|Equipaggia
+3171|Rarità massima raggiunta ✨
+3172|{@0} Reale
+3173|👑 {@0} si prende il Caveau di {@1}! {#0}
+3174|Aurora: {#0}{@0} ×{#1}
+3175|Monsone: lato {#0} {#1}
+3176|· tu {#0}/{#1}
+3177|👑 Caveau {#0}
+3178|📜 Decreto · {#0}
+3179|{@0} Brace
+3180|, {#0} protetta da una stazione
+3181|🌋 Eruzione! La lava colpisce il lato {#0}
+3182|· tue {#0}
+3183|🌋 Eruzione tra {#0} round ·
+3184|🌋 Eruzione tra {#0} round ·
+3185|lato {#0}
+3186|🚉 Possiedi la stazione di quel lato per proteggerlo
+3187|💎 Gemme sul tabellone {#0}
+3188|💎 Gemma di brace! {#0}
+3189|Ritiro extra
+3190|{#0} ritiro dei dadi per partita (massimo {#1} in totale)
+3191|Evita la cella ancora una volta (massimo {#0})
+3192|Giorno di paga {#0}
+3193|{#0} a ogni giorno di paga sul Via (massimo {#1} dagli atti)
+3194|Barone dello Skyline
+3195|Tenuta completa
+3196|vie sono Mitiche. Ogni partita inizia con il bonus completo della tua tenuta.
+3197|Ogni via collezionata è Mitica
+3198|Possiedi le altre
+3199|vie in una partita per collezionarle e migliorarle.
+3200|Prossimo:
+3201|Non ancora pronto.
+3202|La mia tenuta {@0}
+3203|Miglior prossimo miglioramento
+3204|{#0} → {#1} · Affitto {#2} →
+3205|· Affitto con torre {#0} →
+3206|{#0} miglioramento pronto
+3207|{#0} miglioramenti pronti
+3208|Tenuta
+3209|Vedi {@0}
+3210|Porta al massimo ogni via collezionata:
+3211|· servono {#0} vittorie in Carriera (ne hai {#1}) · dà fino a
+3212|su ciascuna.
+3213|{@0} · {#0} monete
+3214|Bonus gruppo ✓
+3215|Bonus gruppo a Epico
+3216|Miglioramento pronto
+3217|Non ancora collezionata
+3218|Affitto {#0} · torre {#1}
+3219|Partita in corso · round {#0}
+3220|{#0} contanti · {#1} patrimonio netto · {#2} proprietà
+3221|Gestisci edifici della partita ↗
+3222|Dettagli della partita
+3223|Affitto incassato
+3224|Bonus rarità e maestria
+3225|Miglior guadagno
+3226|Riscatta ricompensa
+3227|✓ Riscattata — nuova sfida la prossima settimana
+3228|Incassa affitto su {@0} {#0} volte
+3229|Non pronto
+3230|, e possederla sblocca gli extra Mitici e la tua scelta di vantaggio Mitico
+3231|Migliorare {@0} a {@1}?
+3232|di Skyline Cash salvato (ne hai {#0}). L’affitto su questa via diventa
+3233|{@0} ora è {@1}!
+3234|Traguardo della tenuta:
+3235|{@0}! {#0} monete
+3236|Sfida settimanale della tenuta completata! {#0} monete
+3237|scelto. Si applica dalla tua prossima partita.
+3238|ep2Sheet
+3239|Livello iniziale
+3240|% affitto
+3241|Affitto base
+3242|{#0} ritiro · Scudo affitto · vantaggio Mitico
+3243|Torre {#0}
+3244|Vantaggio Mitico di questa via
+3245|Scegline uno. Funziona nelle partite finché possiedi questa via senza ipoteca, e si somma alle tue altre vie Mitiche.
+3246|Rimuovi da
+3247|Aggiungi a
+3248|Possiedi questa via in una partita per collezionarla. Poi potrai migliorarla qui.
+3249|Pronta da migliorare
+3250|· affitto +
+3251|% in ogni partita futura
+3252|Rarità massima ♛
+3253|{#0} di affitto, {#1} ritiro e Scudo affitto in ogni partita in cui la possiedi
+3254|Maestria massima raggiunta.
+3255|Maestria {@0} {#0}
+3256|Posseduta alla fine di
+3257|partita. Argento {@0} aggiunge {#0} di affitto, {@1} {#1}, oltre alla rarità.
+3258|partite. Argento {@0} aggiunge {#0} di affitto, {@1} {#1}, oltre alla rarità.
+3259|Rarità, maestria e vantaggi funzionano nelle nuove partite con i Vantaggi della collezione attivi (la regola della casa predefinita).
+3260|I miglioramenti sono permanenti. Gli edifici in partita usano comunque il denaro della partita.
+3261|Tutti i dettagli della proprietà →
+3262|Impossibile creare l’immagine.
+3263|La mia tenuta Skyline in Skyline Estates.
+3264|Immagine della tenuta salvata.
+3265|La condivisione non è disponibile ora.
+3266|← Torna a La mia tenuta
+3267|% di affitto medio sulle tue
+3268|vie collezionate
+3269|bonus gruppo del quartiere
+3270|Extra Mitici ({#0} ritiro, Scudo affitto)
+3271|Vantaggio Mitico
+3272|La tua tenuta
+3273|I Vantaggi della collezione sono disattivati, quindi i bonus della tua tenuta riposano in questa partita.
+3274|Primo affitto dimezzato
+3275|Primo giorno di paga sul Via triplicato
+3276|Monete di gioco +
+3277|XP giocatore +
+3278|(ora
+3279|finitura e badge di rarità
+3280|Sblocca prima questa pedina
+3281|Rarità massima raggiunta
+3282|Servono {#0} vittorie con questa pedina (ne hai {#1})
+3283|Mancano {#0} SC salvati
+3284|Affitto {#0} nelle prossime partite con Vantaggi della collezione (ora {#1})
+3285|Prima possiedi questa proprietà in una partita conclusa
+3286|Serve {#0} vittoria in Carriera (ne hai {#1}). L’allenamento assistito non conta
+3287|Servono {#0} vittorie in Carriera (ne hai {#1}). L’allenamento assistito non conta
+3288|token-upgrade:
+3289|estate-upgrade:
+3290|Miglioramento rarità pedina
+3291|Miglioramento rarità edificio
+3292|Recupero miglioramento collezione:
+3293|Nelle prime partite appariranno brevi suggerimenti quando entrano in gioco carte, denaro o la cella.
+3294|per costruire case: l’affitto sale in fretta.
+3295|sul tabellone è denaro di partita solo per questa partita. Finire le partite fa guadagnare anche
+3296|SC salvati
+3297|per i miglioramenti della collezione e
+3298|per il negozio.
+3299|le carte possono pagarti, spostarti o addebitarti riparazioni sui tuoi edifici.
+3300|Le caselle tasse costano l’importo indicato. Tieni un po’ di contanti da parte.
+3301|Nella
+3302|: paga la cauzione per uscire subito o prova a fare un doppio. Intanto continui a incassare gli affitti.
+3303|A corto di contanti? Apri
+3304|per ipotecare una via a metà prezzo o vendere edifici. Puoi anche scambiare.
+3305|Suggerimenti disattivati. Riattivali in Menu › Come si gioca.
+3306|Giorno di paga
+3307|Evento cittadino
+3308|Ufficio permessi
+3309|Traghetto
+3310|Ora di punta
+3311|Tassa portuale
+3312|Riprese sulla tua via
+3313|Contributo polo tecnologico
+3314|Folla del festival
+3315|Lavori stradali
+3316|Riparazioni dopo l’alluvione
+3317|Multe per divieto di sosta
+3318|Via
+3319|Rivale
+3320|{@0} ha venduto {@1} alla banca
+3321|{@0} ha completato un giro: stipendio {#0}
+3322|{@0} ha pagato {#0} di affitto su {@1}
+3323|{@0} si è fermato su Giorno di paga {#0}
+3324|{@0}: nessun quartiere su cui costruire
+3325|Ora di punta: affitti di {@0} {#0} fino al suo prossimo turno
+3326|{@0} ha pagato {#0} di tassa portuale
+3327|Evento cittadino · {#0}: {#1}
+3328|{@0} va a offerta segreta
+3329|(offerte pari)
+3330|Nessuna vendita per {@0}{#0}
+3331|{@0} ha vinto {@1} con offerta segreta: {#0} contro {#1}
+3332|{@0} ha comprato {@1} per {#0}{@2}
+3333|una torre
+3334|{@0} ha costruito {#0} su {@1}
+3335|{@0} ha rilevato {@1}: {@2} ha ricevuto {#0}
+3336|Ufficio permessi: {#0} gratis su {@0}
+3337|{@0} ha preso il traghetto per {@1}
+3338|Lars
+3339|Vittoria all’Harbour Ring
+3340|Partita all’Harbour Ring
+3341|Offerta segreta
+3342|Costruisci {#0}
+3343|La tua via
+3344|Affitto {#0}
+3345|Costruzione gratis
+3346|Scambia vie
+3347|Naviga verso un angolo
+3348|Stipendio ·
+3349|Partita finita
+3350|sta facendo un’offerta segreta…
+3351|sta pensando…
+3352|Muovi {#0}
+3353|Offerta segreta per
+3354|· listino {#0}
+3355|Offri
+3356|per rilevare
+3357|? {@0} può bloccarlo per {#0}
+3358|Fai un’offerta
+3359|No
+3360|Prendi {#0}
+3361|Paga {#0} · blocca {#1} round
+3362|Ufficio permessi:
+3363|una costruzione gratis.
+3364|Casa
+3365|Scambio:
+3366|scambia una delle tue vie.
+3367|Scegli lo scambio
+3368|{#0} opzione
+3369|{#0} opzioni
+3370|Traghetto:
+3371|naviga verso un angolo.
+3372|Finale
+3373|Campana finale
+3374|Campana finale tra {#0}
