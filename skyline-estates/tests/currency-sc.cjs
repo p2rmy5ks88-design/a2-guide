@@ -61,12 +61,12 @@ assert.equal(sandbox.fmt(30),'$30','online wire format stays intact');
 sandbox.drawBoard();assert.equal(sandbox.paintCash,'SC 30M');assert.equal(sandbox.fmt(30),'$30');
 const root=path.join(__dirname,'..');
 for(const name of ['index','web-play','web-correction','web-follow','web-board','web-menus']){
- const page=fs.readFileSync(path.join(root,name+'.html'),'utf8'),boot=page.indexOf('try{const h=window.claude?.hot;');
+ const page=fs.readFileSync(path.join(root,name+'.html'),'utf8'),boot=page.indexOf('try{boot({})}');
  for(const file of ['skyline-sc-wallet','skyline-currency','skyline-earned-cash']){
   const tag='src="./lib/'+file+'.js"';assert.equal(page.split(tag).length,2);assert.ok(page.indexOf(tag)<boot);
  }
 }
 // game.html is the single game source (build patches folded in on 9 Nov 2026); the wallet scripts load once, before boot.
-{const g=fs.readFileSync(path.join(root,'game.html'),'utf8');assert.equal(g.split('src="./lib/skyline-earned-cash.js"').length,2);assert.ok(g.indexOf('src="./lib/skyline-earned-cash.js"')<g.indexOf('try{const h=window.claude?.hot;'))}
+{const g=fs.readFileSync(path.join(root,'game.html'),'utf8');assert.equal(g.split('src="./lib/skyline-earned-cash.js"').length,2);assert.ok(g.indexOf('src="./lib/skyline-earned-cash.js"')<g.indexOf('try{boot({})}'))}
 require('./sc-wallet.cjs');
 console.log('SC formatter, generated startup and wallet checks passed');

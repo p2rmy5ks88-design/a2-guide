@@ -5,7 +5,7 @@ const {execFileSync}=require('node:child_process');
 const root=path.resolve(__dirname,'../..');
 const source=process.env.SOURCE_REF?execFileSync('git',['show',`${process.env.SOURCE_REF}:skyline-estates/game.html`],{cwd:root,encoding:'utf8',maxBuffer:4e6}):fs.readFileSync(path.join(root,'skyline-estates/game.html'),'utf8');
 const section=(start,end)=>source.slice(source.indexOf(start),source.indexOf(end,source.indexOf(start)));
-const functions=section('async function playTurnInner(p){','async function run(){')+section("const SKEY='skylineSave'",'try{window.claude?.hot');
+const functions=section('async function playTurnInner(p){','async function run(){')+section("const SKEY='skylineSave'",'/* ================= CONFETTI');
 const results=[];
 async function test(name,fn){await fn();results.push(name);console.log('PASS',name)}
 function fixture(phase='post',ai=false,dice=[[2,3]]){
