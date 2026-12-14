@@ -114,9 +114,12 @@
  @keyframes tfBurst{0%{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(26)}}
  @keyframes tfIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
  @media (prefers-reduced-motion:reduce){.tf-reveal .tf-a,.tf-reveal .tf-b,.tf-burst,.tf-title{animation-duration:.01s;animation-delay:0s}}
- .pt.asc{position:relative;background:var(--asc)!important;box-shadow:0 0 0 2px #fff,0 0 0 4px rgba(111,198,255,.7),0 0 16px rgba(155,107,255,.8)!important}
- .tag.asc{background:linear-gradient(90deg,#dfe4ea,#6fc6ff,#9b6bff);color:#10182a;font-weight:800}
- .pt.asc .ptfx{position:absolute;right:-7px;top:-7px;z-index:2;font-style:normal;font-size:12px;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;background:#0e1626;border:1px solid rgba(255,255,255,.4)}`;
+ .pt.asc{position:relative;isolation:isolate}
+ .pt.asc::before{content:'';position:absolute;inset:-4px;border-radius:50%;z-index:-1;background:conic-gradient(from var(--asc-a,0deg),#ff3f6c,#ffb02e,#f6e05e,#3fd0a0,#2fd6c3,#6fc6ff,#9b6bff,#ff3f6c);animation:ascSpin 6s linear infinite;-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3.5px));mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3.5px));filter:drop-shadow(0 0 5px rgba(155,107,255,.7))}
+ .pt.asc .ptfx{position:absolute;right:-7px;top:-7px;z-index:2;font-style:normal;font-size:12px;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;background:#0e1626;border:1px solid rgba(255,255,255,.4)}
+ @property --asc-a{syntax:'<angle>';inherits:false;initial-value:0deg}
+ @keyframes ascSpin{to{--asc-a:360deg}}
+ @media (prefers-reduced-motion:reduce){.pt.asc::before{animation:none}}`;
  document.head.append(css);
  let raf=0;const mo=new MutationObserver(()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;try{paint(false)}catch(e){}})});
  const start=()=>{const T=document.getElementById('title');if(T)mo.observe(T,{childList:true,subtree:true,attributes:true,attributeFilter:['class']})};
