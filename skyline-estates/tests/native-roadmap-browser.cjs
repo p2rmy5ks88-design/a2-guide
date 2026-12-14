@@ -21,6 +21,7 @@ const BASE='https://europe-west1-eko-estates.cloudfunctions.net/skylineCompetiti
   else if(name==='me')data={protocol:1,publicId:'native-fixture',publish:false,shareName:false,community:false,name:'SkylineGuest',badges:{}};
   else if(name==='rankings')data={protocol:1,verified:true,mode:'timed-10-two-human-v1',rows:[],myPosition:null,ends:Date.UTC(2026,11,9)};
   else if(name==='community')data={protocol:1,verified:true,title:'Skyline Bridge',total:0,goal:1000,contributed:0,claimed:false,ends:Date.UTC(2026,11,9)};
+  else if(name==='leaderboard')data={season:1001,endsAt:Date.UTC(2026,11,18),top:[],you:null,players:0,active:0};
   else throw Error('Unexpected native API request');return r.fulfill({contentType:'application/json',headers:{'Access-Control-Allow-Origin':'*'},body:JSON.stringify(data)});
  }
  return r.abort();});
