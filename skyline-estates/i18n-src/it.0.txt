@@ -1,0 +1,260 @@
+0|(IA) gestisce le proprietà…
+1|(IA) sta giocando…
+2|(IA) tira i dadi…
+3|, tocca a te.
+4|/ {#0} monumenti
+5|/ {#0} pedine
+6|/ {#0} · {#1} all’Argento
+7|: lì la prima casa costa metà prezzo in ogni partita.
+8|Una torre a Parigi
+9|Un punto d’appoggio a Mumbai
+10|Un punto d’appoggio a Parigi
+11|Un punto d’appoggio a Tokyo
+12|Un ambiente in marmo lucido con intarsi d’oro.
+13|Una seconda ricompensa su tutti i {#0} livelli
+14|Un investimento solido.
+15|Un viaggio attraverso le otto città del tabellone mondiale
+16|Un turno dura {#0} secondi; se scade, il gioco gioca per te. Tre scadenze di fila fanno perdere la partita.
+17|IA
+18|L’IA STA GIOCANDO
+19|Livello dell’IA
+20|IA · Costruttrice
+21|IA · Investitrice
+22|IA · Commerciante
+23|Accetta / confronta i risultati
+24|Accetta gli inviti amichevoli
+25|Accessibilità
+26|Account e recupero
+27|Ricevuto.
+28|Su tutte le partite di questa settimana
+29|Avanzato
+30|Dopo il turno {#0} vince il Punteggio campionato più alto. La Campana finale suona negli ultimi cinque turni.
+31|Dopo il turno {#0} vince il patrimonio più alto; ogni torre aggiunge un bonus. La Campana finale alza gli affitti degli ultimi tre turni.
+32|Agente del caos
+33|Tutti ({#0})
+34|Punto tutto su questa!
+35|Sempre attivi in Skyline Duel. Nelle altre partite offline attivali in Altre regole della casa (restano disattivati nelle stanze online amichevoli). Pescare una carta {@0} o {@1} può darti anche un potenziamento, mostrato accanto a Tira: ⚡ Fulmine abbassa di un livello un edificio avversario (il proprietario recupera metà del costo), 🔎 Ispettore blocca l’affitto di una via avversaria in questo turno e nel prossimo, 🛡️ Scudo blocca il prossimo attacco contro di te. Chi è in testa non può attaccare.
+36|Sempre attivi nel Duello. Una carta {@0} o {@1} può dartene uno: ⚡ Fulmine abbassa di un livello un edificio avversario (il proprietario recupera metà del costo), 🔎 Ispettore blocca l’affitto di una via avversaria in questo turno e nel prossimo, 🛡️ Scudo blocca il prossimo attacco. Tocca il potenziamento accanto a Tira nel tuo turno. Chi è in testa non può attaccare. Il server controlla ogni mossa, quindi nessuno può barare.
+37|Una voce facoltativa annuncia acquisti, carte ed eventi cittadini. Disattivata di default; attivala in Impostazioni.
+38|Un’altra per la mia collezione.
+39|Rispondi correttamente a {#0} domande del Quiz mondiale.
+40|Qualsiasi città
+41|Aspetto e telecamera
+42|Aiuto per questo turno
+43|Casa d’aste
+44|Audio
+45|Modalità aiuto: suggerimenti
+46|Disponibile · salvato su questo dispositivo
+47|Avatar e nome
+48|Avatar {#0}
+49|Gli avatar sono gratuiti e cambiano solo il tuo aspetto. Le pedine e i loro poteri restano uguali.
+50|Bonus affitto medio
+51|Premi
+52|COSTRUISCI · INVESTI · CRESCI
+53|Indietro
+54|Saldo mentre giochi: {#0} monete.
+55|Manda in bancarotta un altro giocatore.
+56|Manda in bancarotta {#0} giocatori in una partita.
+57|Cacciatore di affari
+58|Aspetto base
+59|Contro il tempo
+60|Offerte e acquisizioni
+61|Grande collezione
+62|Basalto nero e lava incandescente.
+63|Campione del tabellone: {#0} su {#1}
+64|Tabellone e costruzione
+65|Vista tabellone
+66|Tabellone {#0}
+67|Bronzo
+68|Trofeo corona di bronzo
+69|Lega Bronzo, {#0} trofei
+70|Distintivo stemma di bronzo
+71|Bronzo ·
+72|Bronzo · {#0}
+73|Costruisci Mumbai
+74|Costruite una città portuale condivisa
+75|Costruisci una torre.
+76|Costruisci senza possedere tutto il gruppo di colore (costruzione libera).
+77|Costruisci {#0} case in partite valide
+78|Costruisci {#0} case in una partita conclusa
+79|In viaggio verso Lagos
+80|In viaggio verso Londra
+81|In viaggio verso Nairobi
+82|In viaggio verso Tokyo
+83|Miglioramenti degli edifici
+84|Edifici
+85|Compra un oggetto con le monete.
+86|Compra vie in qualsiasi partita {@0}. Ogni via che possiedi entra per sempre nella tua tenuta.
+87|Compra vie, completa i gruppi, costruisci il tuo skyline.
+88|Compra vie. Costruisci torri. Conquista lo skyline.
+89|Compra la via, oppure passa ed entrambi fate un’offerta segreta. Vince l’offerta più alta; in caso di parità, nessuna vendita.
+90|Compra {@0} per {#0} monete
+91|Compra
+92|CITTÀ IN PRIMO PIANO · QUESTA SETTIMANA
+93|Telecamera
+94|Telecamera: segui la pedina
+95|Asso delle carte
+96|Carte e cella
+97|Carriera
+98|Tabelloni carriera
+99|I tabelloni carriera moltiplicano queste monete e SC di partita: City Ventures ×{#0} After Hours ×{#1} Tramline ×{#2} Apex ×{#3} Aurora ×{#4} Monsoon ×{#5} Ember Isle ×{#6} Orbit ×{#7} e {@0} ×{#8} Una vittoria a City Ventures vale {#9} monete; una vittoria a Skyline {@1} vale {#10}
+100|Modalità carriera, {#0} tabelloni su {#1} sbloccati
+101|Festa della compagnia
+102|Le stanze online amichevoli e tra amici usano i vantaggi della tua pedina, compresi i poteri combinati di una pedina Ascesa; il gioco ti chiede online quando puoi ritirare. Gli Skyline Duel classificati tengono i vantaggi disattivati.
+103|Afferra {#0} banconote in un round di Afferra i soldi.
+104|Esulta
+105|Sfida un amico
+106|Sfida un amico: crea una stanza e scegli Skyline Duel.
+107|Campione
+108|Campione di {@0}
+109|Finitura pedina da campione · {#0}× XP doppia
+110|Campionato · Turno {#0}/{#1}
+111|Cambia la pedina del giocatore {#0}: {@0}
+112|Caotica
+113|Personaggi
+114|Personaggi e profilo
+115|I personaggi reagiscono durante la partita.
+116|I personaggi cavalcano le pedine modello {#0}D.
+117|Personaggi, pedine e le cornici che guadagni giocando.
+118|Scegli il tuo avatar
+119|Scegli la tua mossa
+120|City Forge
+121|Città in primo piano · Skyline International
+122|City Ventures
+123|Predefinita della città
+124|Evento cittadino · 🏗️ Boom edilizio
+125|Evento cittadino: Boom edilizio: case e torri costano {#0} in meno in tutte le vie · ultimo turno
+126|Evento cittadino: Expo mondiale: affitto nelle vie del Brasile {#0} · ultimo turno
+127|Evento cittadino: Expo mondiale: affitto nelle vie del Brasile {#0} · ancora {#1} turni
+128|Eventi cittadini
+129|Eventi cittadini: prossimo evento al turno {#0}
+130|Obiettivi cittadini
+131|Completare una città per la prima volta dà monete: da {#0} a Nairobi fino a {#1} a New York.
+132|Chiudi
+133|Chiudi modalità di gioco
+134|Coach e suggerimenti
+135|Monete
+136|Le monete si guadagnano giocando. Niente pubblicità, nessun acquisto necessario. Spendile in pedine, finiture, dadi, ambienti e miglioramenti. Sono separate dal denaro con cui compri le vie in partita.
+137|Incassa affitto in Brasile {#0} volte
+138|Incassa {#0} o più con un solo affitto.
+139|Incassa {#0} di affitti in una partita
+140|Raccolto
+141|Raccogli la rete
+142|Collezione
+143|Categorie della collezione
+144|Vantaggi della collezione
+145|Re della rimonta
+146|Comune
+147|Completato
+148|Concludi uno scambio
+149|Completa il tutorial di Skyline Origins
+150|Completa gli obiettivi di oggi per un bonus.
+151|Completa {#0} sfida della vetta in Skyline Apex
+152|Completa {#0} sfida della corrente in Skyline Monsoon
+153|Completa {#0} sfide di quartiere in City Ventures
+154|Completa {#0} sfida delle gemme in Skyline Ember Isle
+155|Completa {#0} sfide dei monumenti in Skyline After Hours
+156|Completa {#0} sfida di trattativa in Skyline Tramline
+157|Completa {#0} sfida orbitale in Skyline Orbit
+158|Concludi {#0} scambi.
+159|Completa {#0} sfida dei desideri in Skyline Aurora
+160|Partite concluse
+161|Sfida settimanale completata: {#0}.
+162|Collega la competizione verificata
+163|Continua la partita
+164|Continua →
+165|Contratto · Investitore {@0}
+166|Angoli
+167|Finitura estetica
+168|Impossibile raggiungere il servizio online. Controlla la connessione internet e riprova.
+169|Impossibile caricare la classifica. Controlla la connessione e tocca Aggiorna.
+170|Crea una partita e condividi il codice breve della stanza, oppure tocca Invita amici. Gli amici entrano dall’app o dal link web.
+171|Crea sfida
+172|Crea stanza
+173|Attuale
+174|Vantaggi attuali
+175|Livello attuale
+176|Livello attuale · attivo quando i vantaggi della collezione sono attivi
+177|Partita personalizzata
+178|Giornaliero
+179|Sfide giornaliere
+180|Evento del giorno
+181|Evento del giorno · Giornata dei costruttori
+182|Obiettivi giornalieri
+183|Scelta del giorno
+184|Giorno {#0}
+185|Affarista
+186|Dettagli: non disponibili · offline
+187|Sviluppa {#0} proprietà a Mumbai
+188|Costruttore
+189|Boom edilizio
+190|Commerciante fidato
+191|Diamante
+192|Dadi
+193|I dadi rotolano, rimbalzano e si scontrano con una fisica reale, e gli affitti fanno piovere monete. Ogni tiro lo decide comunque il gioco.
+194|Dadi · Comune
+195|Dadi · Epico
+196|Dadi · Leggendario
+197|Dadi · Raro
+198|Piedistallo espositivo
+199|Bonus gruppo del quartiere
+200|Quartieri
+201|Fatto
+202|Non mostrare più
+203|XP doppia × {#0}
+204|La prossima volta, raddoppio o niente!
+205|Doppio! Tira di nuovo
+206|Pesca {#0} carte {@0} o {@1}.
+207|Percorre la via con un leggero dondolio e il rombo del motore.
+208|Ogni colore è sparso sul tabellone. Collega le tue vie con una catena elettrica.
+209|Ogni quartiere ha due vie reali di una città del gioco. Possiedile entrambe per costruire; dopo il turno {#0} vince il più ricco.
+210|Tutti iniziano con tre vie di valore simile e lo stesso denaro.
+211|Ottieni una medaglia cittadina di bronzo.
+212|Ottieni una medaglia cittadina {@0}.
+213|Ottieni tutti gli altri trofei.
+214|Ottieni il monumento di bronzo ({#0} vittoria sul tabellone International) →
+215|Ottieni “Viaggiatore abituale”: completa {#0} partite.
+216|Ottieni “Timbri sul passaporto”: completa {#0} partite.
+217|Ottieni “Skyline Platino”: ottieni tutti gli altri trofei.
+218|Ottenuti ({#0})
+219|Portafoglio SC guadagnati: {#0}
+220|Premi obiettivi stagione/città ottenuti:
+221|Guadagnato in questa stagione
+222|Facile
+223|Missione giornaliera valida: {#0}; fino a tre al giorno.
+224|Anche le missioni valide completate danno {#0} ciascuna; massimo tre al giorno. Salvato su questo dispositivo.
+225|Cornice profilo élite · {#0}× XP doppia
+226|Termina tra
+227|Epico
+228|Equipaggiato
+229|Equipaggiato ✓
+230|Traguardi della tenuta
+231|Progressi della tenuta: {#0} su {#1} punti rarità
+232|Tutta la XP guadagnata conta anche qui. Le sfide settimanali danno {#0} XP stagionale e {#1} monete ciascuna. Ciò che riscatti è tuo, e gli oggetti che possiedi già vengono convertiti in monete.
+233|Tutta la XP guadagnata ti fa avanzare nella stagione. I livelli gratuiti danno {#0}–{#1} monete, più {#2} SC ogni cinque livelli.
+234|Ogni capitolo ha il suo obiettivo: possedere le vie di una città, costruire case, incassare affitti, erigere una torre o vincere la partita. Raggiungilo per completare la città e sbloccare la successiva.
+235|Il paesaggio unico di ogni città
+236|Ogni via che aggiungi viene dal tabellone: comprala, vincila all’asta o costruisci su ciò che hai.
+237|Ogni {#0} turni il vulcano erutta su un lato.
+238|Tutti
+239|Tutti pescano la chiave di un piano a caso della torre più alta di {@0}. Il piano più alto apre la partita.
+240|Livelli di evoluzione
+241|Prezzo eccellente.
+242|Ciò che hai già sbloccato resta tuo. I miglioramenti valgono per le partite future e sono salvati su questo dispositivo.
+243|Esperto
+244|PIANO
+245|Venti favorevoli
+246|Permessi rapidi e credito economico in tutta la città. Nelle partite {@0} con
+247|Mi sento fortunato!
+248|Fan dei festival
+249|Trova partita
+250|Ricerca partita
+251|Completa un obiettivo giornaliero ogni giorno per mantenerla
+252|Concludi una partita con {#0} o più regole della casa facoltative attive.
+253|Completa tutti e tre gli obiettivi
+254|Concludi una partita online.
+255|Concludi partite da tavolo
+256|Concludi la tua prima partita.
+257|Concludi {#0} partite valide
+258|Concludi {#0} partite
+259|Concludi {#0} partite.

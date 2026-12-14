@@ -1,0 +1,260 @@
+520|{@0} önizlemesi
+521|Önizleme.
+522|Önceki piyon
+523|Profil menüsü
+524|İlerleme
+525|İlerleme tek bir oyunda sayılır.
+526|İlerleme, yenilikler
+527|Mülkler
+528|Emlak kodamanı
+529|Eski cihaz sezon puanlarını yayımla (doğrulanmamış)
+530|Geçerli yerel oyun: galibiyet başına {#0} {#1}; günde en fazla üç. En az {#2} tur, {#3} dakika ve {#4} kayıtlı işlem. Çevrimiçi sonuçlar bu ödül için doğrulanmaz.
+531|Hızlı
+532|Çevik parmaklar
+533|ZAR AT
+534|Radyo kapalı
+535|Rütbeler
+536|Nadir
+537|Nadirlik
+538|Nadirlik ve ustalık
+539|Bu piyonu başka bir Kaotik Yol ve Ray piyonuyla birleştirmek için Kaotik’e ulaş.
+540|{#0} günlük günlük seriye ulaş
+541|{#0} günlük günlük seriye ulaş.
+542|{#0}. seviyeye ulaş
+543|{@0} Ligine ulaş
+544|{@0} Ligine ulaş.
+545|Bir sezonda {#0}. seviyeye ulaş.
+546|Bir oyunda {#0} servete ulaş.
+547|Tepkiler
+548|Çevrimdışı oynamaya hazır
+549|Gerçekçi biniciler
+550|Son hareketler
+551|Yenileme başarısız · tekrar dene
+552|Normal
+553|Güvenilir rota
+554|Eski sistemdeki sezon satırımı kaldır
+555|Brezilya sokaklarında kira {#0} · {#1}–{#2}. turlar
+556|Burada şu andan itibaren topladığın kirayı ve bunun ne kadarının mülk bonusundan geldiğini görürsün.
+557|Turu tekrar izle
+558|Aşağıdaki düğmeyle {#0} slaytlık turu tekrar izle.
+559|İpuçlarını tekrar göster
+560|Gereken XP
+561|Yedek fon
+562|Sıfırlama Paz {#0} Ara {#1}:{#2} UTC
+563|{#0} sa {#1} dk sonra sıfırlanır · {#2}:{#3} UTC
+564|İncele
+565|Gümüşte ödül
+566|Ödül:
+567|Ödüller
+568|Ödüller önerilmiştir, henüz verilmiyor. Etkinleştiğinde yalnızca doğrulanmış dereceli sonuçlar sayılır (antrenman veya yalnızca cihaz puanları asla), ve her oyuncu sezon {#0}/{#1}/{#2} tarihinde bittikten sonra bir kez talep eder
+569|Akıntıya kapıl: fırtınalar seni ileri iter.
+570|İstediğin sokağa tramvayla git.
+571|{@0} ile bin
+572|Piyonlarda biniciler
+573|Rio ve São Paulo
+574|Yükselen yıldız
+575|Nehir rehberi
+576|Yol ve Ray
+577|Zar at
+578|Turbo zarda yıldızı at.
+579|Üst üste üç çift at.
+580|İki zar at ve bir zar ya da toplam kadar ilerle. Maaş, kendi başlangıcından itibaren her tam turda gelir.
+581|İki zar at ve ilerle. {@0}’dan geçmek maaşını öder. Boş bir sokağı satın al ya da müzayedeye gönder.
+582|İki zar at, sonra bir zar ya da toplam kadar ilerle. Ulaşabileceğin kareler yanar.
+583|Çatı bahçesi
+584|Oda kodu
+585|Tur sınırı: {#0} turdan sonra en zengin kazanır.
+586|Tur {#0}
+587|Tur {#0} · sıra {@0}’da
+588|Tur {#0} · 🏠 {#1} · 🏙️ {#2} · 🏷️ {#3}
+589|Tur {#0}/{#1} · 🏠 {#2} · 🏙️ {#3} · 🏷️ {#4}
+590|Kraliyet temettüsü
+591|Kurallar
+592|Yönetim kurulunu ve tahtayı yönetir.
+593|SC
+594|SEZON {#0}
+595|SKYLINE ESTATES
+596|SKYLINE FM {#0}
+597|Güvenli geçiş
+598|Aynı Skyline Cash, yeni bir inşa yolu. Ücretsiz oyna ya da jeton yatır: harcanmayan jetonlar geri gelir, galibiyet bonus ekler.
+599|Adı kaydet
+600|{#0} tasarruf et
+601|Kayıtlı SC kilometre taşları: ilk kule {#0} · üç kule {#1} · tüm Şehir Ödülleri {#2}. Yalnızca yeni geçerli yerel başarılar; her biri bir kez.
+602|Kayıtlı kazanılmış Skyline Cash · oyun parasından ayrı
+603|Sezon
+604|Sezon ve şehir hedefleri
+605|Sezon ve şehir hedefleri · {#0} hazır · Hedefleri gör
+606|Sezon / haftalık
+607|Sezon tırmanıcısı
+608|Sezon geliştiricisi
+609|Sezon geliştiricisi ilerlemesi
+610|Sezon yatırımcısı
+611|Sezon yatırımcısı ilerlemesi
+612|Sonraki seviyeye sezon XP’si
+613|Sezon ve şehir hedefleri
+614|Sezon ödülleri
+615|Sezon yolu
+616|Sezon yolu, seviye {#0} (ücretsiz)
+617|Sezon {#0} premium
+618|Sezon {#0} sıralaması
+619|Sezon {#0} · Liman Işıkları sıralama ödülleri
+620|İkinci şans
+621|Hareket halinde gör
+622|Sunucunun yönettiği maçlar {#0}, {#1} tur, iki insan oyuncu, birinci seviye piyonlar kullanır; avantaj, etkinlik, yardım veya mini oyun yoktur. Yalnızca en az beş tur ve iki dakika süren bitmiş maçlar sayılır. Oyuncu başına UTC günü başına en fazla üç sonuç sayılır. Yerel veya dostça puanlar bu sıralamaya asla girmez. Cüzdan aktarımı, jeton veya satın alınmış avantaj yok.
+623|Grup koleksiyoncusu
+624|Her arkadaşı İnsan yap, sonra Oyunu başlat’a dokun
+625|Oyununu kur
+626|Kullanıcı adını belirle.
+627|Ayarlar
+628|Ayar kategorileri
+629|Ayarlar → Erişilebilirlik: metin boyutu (Normal, Büyük, Çok büyük), renk körlüğüne uygun sokaklar (her şeritte bir şekil olan güvenli renkler) ve hareketi azalt.
+630|Yedi günlük seri
+631|Mülkümü paylaş
+632|Paylaş ↗
+633|Mağaza
+634|Nakit sıkıntısı
+635|İlk oyunlarında bir şey ilk kez olduğunda kısa ipuçları çıkar. İstediğin zaman geç ya da buradan tekrar izle.
+636|Kısayol inşaatçısı
+637|Tahta haritasını göster
+638|Tahtada piyon resimlerini gösterir. Binicili {#0}B modeller için kapat. Sonraki oyundan itibaren geçerli.
+639|Çevrimiçi oynamak için giriş yap ya da internete bağlan.
+640|Gümüş
+641|Gümüş taç kupası
+642|Gümüş arma rozeti
+643|Başta altı sokak dağıtılır, her birine üç tane; iki tarafın değeri aşağı yukarı aynı olur. İki oyuncu da aynı parayla başlar.
+644|Altı sokak dağıtıldı
+645|İpuçlarını geç
+646|Skyline After Hours
+647|Skyline Apex
+648|Skyline Aurora
+649|Skyline baronu · {#0} jeton
+650|Skyline Career
+651|Skyline Cash
+652|Skyline Cash, oyun sırasında mülk işlemleri için kullanılır. Kazanılan SC ödülleri ayrı kaydedilir. Bunları Portföy’de kalıcı bina nadirlik geliştirmelerine ya da isteğe bağlı tek kişilik antrenman güçlendirmelerine harca.
+653|Skyline Cash cüzdanı: {#0}. Kazançları, geçmişi ve kullanımları gör.
+654|Skyline Coach
+655|Skyline jetonları
+656|Skyline jetonları · mağaza, kozmetikler ve premium kilit açmalar
+657|Skyline Duel
+658|Skyline Ember Isle
+659|Skyline Estates
+660|Skyline Gala çerçevesi + {@0} {#0} jeton
+661|Skyline Gala çerçevesi + {@0} {#0} jeton. Kilitli
+662|Skyline merkezi
+663|Skyline ikonu
+664|Skyline International
+665|Skyline efsanesi
+666|Skyline efsanesi · {#0} jeton
+667|Skyline yapıcısı
+668|Skyline Monsoon
+669|Skyline Orbit
+670|Skyline Origins
+671|Skyline Platin
+672|Skyline Tramline
+673|Skyline {@0}
+674|Sıvışma
+675|Sosyal gizlilik
+676|Satıldı!
+677|Tek kişilik antrenman isteğe bağlıdır: başlangıç parasının {#0} ve {#1} kadarı. Yardımlı oyunlar profili normal şekilde ilerletmez.
+678|YZ’ye karşı tek başına
+679|Sırala
+680|Piyonları sırala
+681|Hızlı tüccar
+682|Kayıtlı SC’yi Portföy’de kalıcı bina geliştirmelerine harca. Oyun parası ayrıdır; antrenman güçlendirmeleri ilerletmez.
+683|Çevir
+684|Öne çıkan
+685|Öne çıkan: Bahçe kaidesi, {#1} oyundan {#0}, ödül Bahçe kaidesi
+686|Öne çıkan: Çatı bahçesi, {#1} oyundan {#0}, ödül Çatı bahçesi
+687|Standart
+688|Standart oyun
+689|Yıldızlar
+690|Koleksiyonuna başla
+691|Başlangıç
+692|Başlangıç parası
+693|Sadık tencere
+694|Çıkartmalar
+695|Taş
+696|Hikâye · {#0} / {#1} şehir
+697|Stratejik şehir etkinlikleri
+698|Seri
+699|Ortam · Destansı
+700|Ortam · Efsanevi
+701|Ortam · Nadir
+702|Ortamlar
+703|Devralma
+704|Devralmalar
+705|Skyline Duel’e, sonra Çevrimiçi maç bul’a dokun. Seninle aynı seviyedeki biriyle eşleşirsin; ne kadar beklersen arama o kadar genişler. YZ’ye karşı antrenman aynı kuralları çevrimdışı oynar.
+706|Sokaklarını görmek için bir bölgeye dokun. Her sokakta Destansı veya üstü =
+707|Tapusunu görmek için tahtadaki bir kareye dokun.
+708|Atmak için dokun ya da sallamak için basılı tut
+709|Değiştirmek için dokun: İpuçları → Otomatik (her hamleyi oynar) → Kapalı
+710|Çıkartma göndermek için 💬’e (sağ üst) dokun: piyonunun üstünde beliren kısa, hazır bir mesaj. Yazman gerekmez ve diğerlerinin çıkartmalarını sessize alabilirsin.
+711|Kiracı
+712|Astronot
+713|Müteahhit · Nakit yastığı tutar, bölgeleri tamamlar ve üstüne inşa eder. Nadiren takas yapar.
+714|Müteahhit, YZ · Müteahhit
+715|Geliştirici
+716|Yönetici
+717|Büyük Oynayan · Hızlı büyümek için cesurca harcar ve geldiği neredeyse her sokağı alır.
+718|Büyük Oynayan, YZ · Yatırımcı
+719|Londra sınavı
+720|Yapımcı
+721|Köpekbalığı · Rakip bölgeleri engeller, ulaşım merkezlerini ve kamu hizmetlerini toplar, takas kollar.
+722|Köpekbalığı, YZ · Tüccar
+723|Tahta
+724|Dağıtım
+725|Final: kasayı doldur, tacı al.
+726|Hedef
+727|Ev sahibi tahtayı seçer, {@0} ya da City Ventures (her renk farklı kenarlara dağılmış, elektrikli sokaklarla), ve inşaat kuralını: renk grupları ya da serbest inşaat (herhangi {#0} sokağa sahip olur olmaz her sokağa inşa et).
+728|Yolculuk
+729|Tur
+730|{#0}B tahta çok daha az pil kullanır ve her cihazda çalışır. Değiştirmek oyun ekranını yeniden başlatır; ilerlemen korunur.
+731|{@0} tahta ortamı.
+732|Tema
+733|Düşünüyor
+734|Bu hafta
+735|Seviye
+736|Seviye {#0}
+737|İpuçları
+738|Bugünkü hedefler
+739|Piyon Ocağı
+740|Piyon ilerlemesi
+741|Piyon koleksiyonu
+742|Piyon evrim aşamaları
+743|Piyon avantajları
+744|Çevrimiçi piyon avantajları
+745|Piyon galibiyetleri
+746|Piyon atölyesi →
+747|Piyonlar
+748|Piyonlar hareket yapar, avatarlar tahtada belirip tepki verir: satın alma, kira, maaş günü, çiftler, hücre ve galibiyet. Tahta çubuğunda da.
+749|Düelloda piyonlar
+750|Tokyo ışıkları
+751|Çok hızlı
+752|Siluetin zirvesi
+753|Toplam sezon XP’si: {#0}
+754|Kule inşaatçısı
+755|Takas
+756|Takas yap, bir sokağı yarı fiyatına ipotek et ya da binaları yarı fiyatına geri sat. Yine de ödeyemiyorsan oyun dışı kalırsın.
+757|Takas kapalı. Sokaklar tahtadan, müzayedelerden ve kendi inşaatından gelir.
+758|Aktarma merkezi
+759|Ulaşım kodamanı
+760|Dünyayı şehir şehir dolaş. Sonrakini açmak için bir şehrin hedefine ulaş. {#0} / {#1} ★
+761|Kupalar ve sıralama
+762|Kupa puanı
+763|İnce ayarlı
+764|Radyoyu aç ya da kapat
+765|Hamle süresi
+766|En iyi görünüm için telefonunu yan çevir.
+767|Bir bölgede iki veya daha fazla sokak: kira {#0}. Tüm bölge: Alçak, Orta ve Yüksek inşa et ve bir Simge Yapı seç; Gökdelen olabilen tek sokak.
+768|Kodaman
+769|Premium’u aç
+770|Efsane hariç tüm karakterleri aç.
+771|{@0} piyonunu aç.
+772|{#0} karakter aç.
+773|Açıldı
+774|Harcanmayan jetonlar + kazanırsan bonus
+775|Her oyunda kirasını artırmak için Portföy’de bir sokağı geliştir: Mitik’te {#0}’e kadar, artı ustalıktan {#1}’e kadar.
+776|Bir piyonu Kaotik’e yükselt.
+777|Bir piyonu Destansı’ya yükselt.
+778|Bir piyonu Efsanevi’ye yükselt.
+779|Bir piyonu Mitik’e yükselt.

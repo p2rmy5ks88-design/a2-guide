@@ -1,0 +1,285 @@
+780|Upgrade-Kosten
+781|Verbessern für {#0}
+782|Upgrades
+783|Nutzen
+784|SC im Solotraining nutzen
+785|Im Solotraining genutzt
+786|Üblicher Verdächtiger
+787|Verifizierter Wettbewerb
+788|Verifiziert · Skyline Duel
+789|Sieg
+790|Glücksrad ansehen
+791|Darstellung
+792|SIEGBONUS
+793|Geldbörse und Verlauf
+794|Winken
+795|So verdienst du
+796|Wochenend-Cup
+797|Wochenherausforderungen
+798|Wochenverträge
+799|Wöchentliche Anwesen-Herausforderung
+800|Wochenreset: Di., {#0}. Dez. {#1}:{#2}:{#3} GMT · Erreichte Wochenbelohnungen werden nach Abschluss automatisch gutgeschrieben.
+801|Woche {#0}/{#1}
+802|Willkommen bei Skyline Estates. Wer zuerst alle anderen in den Bankrott treibt, gewinnt.
+803|Willkommen bei {@0}! Ich bin Ada. Wir fangen dort an, wo jede große Skyline anfängt: klein, klug und in Nairobi.
+804|Was dein Anwesen eingebracht hat
+805|Wenn Skyline FM läuft, leuchten die Fenster der Stadt im Takt.
+806|Wo
+807|Ganzes Brett
+808|Wer spielt?
+809|Warum nicht!
+810|Siegen
+811|Gewinne ein Spiel mit Schnellverteilung.
+812|Gewinne ein Spiel mit Rundenlimit.
+813|Gewinne ein Spiel mit freiem Bauen.
+814|Gewinne ein Spiel, ohne ein einziges Haus zu bauen.
+815|Gewinne ein Spiel.
+816|Gewinne eine Etappe des Großen Apex bei den Bürgerwerken.
+817|Gewinne ein {@0}-Spiel in weniger als {#0} Runden.
+818|Gewinne, nachdem dein Geld unter {#0} gefallen ist.
+819|Gewinne eine Auktion
+820|Gewinne eine Auktion für weniger als den halben Preis.
+821|Gewinne ein Online-Spiel.
+822|Gewinne auf jedem Brett, um das nächste freizuschalten.
+823|Gewinne {#0} Spiele in Skyline Origins ({#1}/{#2}) → schaltet City Ventures frei
+824|Gewinne {#0} Auktionen.
+825|Gewinne {#0} Spiele
+826|Gewinne {#0} Spiele ({#1}/{#2})
+827|Gewinne {#0} Spiele.
+828|Gewinne {#0} gültige Spiele in City Ventures
+829|Gewinne {#0} gültige Spiele in Skyline After Hours
+830|Gewinne {#0} gültige Spiele in Skyline Apex
+831|Gewinne {#0} gültige Spiele in Skyline Aurora
+832|Gewinne {#0} gültige Spiele in Skyline Ember Isle
+833|Gewinne {#0} gültige Spiele in Skyline Monsoon
+834|Gewinne {#0} gültige Spiele in Skyline Orbit
+835|Gewinne {#0} gültige Spiele in Skyline Origins
+836|Gewinne {#0} gültige Spiele in Skyline Tramline
+837|Sieg {#0}, zweiter Platz {#1}, andere Plätze {#2}. Figurenmeisterschaft kann bis zu {#3} mehr bringen.
+838|Schaufensterbummler
+839|Siegen
+840|Siegesschritt
+841|Mit einer vollen Gruppe kannst du bauen. Jedes Haus erhöht die Miete stark; nach vier Häusern ist Platz für einen Turm.
+842|Wunder
+843|Weltausstellung
+844|EP
+845|DU BIST HIER
+846|DU BEKOMMST ZURÜCK
+847|DU INVESTIERST
+848|DEINE LIGA · SAISON {#0}
+849|DU BIST DRAN
+850|Ja!
+851|Du gegen den Computer
+852|Du wählst Computerspieler und Modus vor dem Start.
+853|Du und {#0} Freund
+854|Du und {#0} Freunde
+855|Deine Münzen
+856|Deine Sammlung
+857|Deine Investition wird dein Spielbudget: Sie deckt jeden Bau und Kauf im ganzen Spiel, und sonst wird nichts von deinen gespeicherten Münzen genommen. Am Ende kommt jede nicht ausgegebene Spielmünze zu dir zurück, und ein Sieg bringt den Bonus. Mehr Gegner und eine höhere Stufe bedeuten einen größeren Bonus. Wer früher aufhört, bekommt seine nicht ausgegebenen Münzen ohne Bonus zurück. Gegner und Freunde spielen mit gleichen Budgets nur für das Spiel. Training kostet nichts und bringt nichts.
+858|Dein Zug
+859|Deine nächsten {#0} Spiele
+860|Dein Spielerabzeichen leuchtet golden.
+861|Dein Profil und deine Charaktere
+862|Deine Grundstücke
+863|Deine gespeicherten SC
+864|Deine Figur steht auf einem goldenen Ring.
+865|Deine Figur, ihre Seltenheit und eine Aufgestiegene Fusion werden vollständig gezeigt, aber Figurenvorteile sind in gewerteten Duellen aus, damit jedes Spiel Können gegen Können ist. Jeder gewertete Sieg bringt außerdem einen Schmiedekern (bis zu {#0} pro Tag).
+866|Du bist dran
+867|Du bist dran! Tippe
+868|Dein Benutzername
+869|Du hast heute schon gedreht. Komm morgen wieder.
+870|und das {@0}-Figurenfinish.
+871|Münzen
+872|Häuser und Türme kosten in allen Straßen {#0} weniger · letzte Runde
+873|normal
+874|von {#0}
+875|an, ist es das erste Ereignis (Runde {#0}): Bauen kostet eine Runde lang {#1} weniger. Standardspiele bleiben unverändert.
+876|eröffnet das Spiel auf Stockwerk {#0}. Von dort geht es reihum weiter. {@0} spielt zuletzt und bekommt einen Spätstartbonus von {#1}.
+877|gespielt · St
+878|Miete in brasilianischen Straßen {#0} · letzte Runde
+879|Miete in brasilianischen Straßen {#0} · noch {#1} Runden
+880|Gruppenbonus
+881|der Ring
+882|der Ring, {@0}, Silber, benötigt {#0} Siege
+883|diese Woche (du musst nicht gewinnen). Ein Spiel zählt einmal, wenn es endet, für Spieler {#0} auf diesem Gerät. Solo- und Weitergabespiele zählen; Online-Spiele und unbeendete Spiele (noch) nicht.
+884|drei {@0}-Spiele
+885|, um zu würfeln und zu ziehen.
+886|Siege ·
+887|{#0} + {@0} ✈️ + {@1}-Umgebung
+888|{#0} / {#1} EP
+889|{#0} / {#1} Spiele
+890|{#0} / {#1} Seltenheitspunkte bis zu einer komplett Mythischen Stadt
+891|{#0} / {#1} diese Woche · {#2} Münzen
+892|{#0} / {#1} · Läuft
+893|{#0} Münzen
+894|{#0} Schmiedekern {#1} Münzen
+895|{#0} Schmiedekern {#1} Münzen+{#2}. Gesperrt
+896|{#0} Schmiedekern {#1} Münzen. Gesperrt
+897|{#0} Glückspass
+898|{#0} Glückspass · erste Miete halbiert
+899|{#0} Glückspässe
+900|{#0} Glückspässe · erste Miete halbiert
+901|{#0} Mythisch
+902|{#0} GEGEN {#1} · {#2} RUNDEN
+903|{#0} EP
+904|{#0} EP bis Stufe {#1} · danach: {#2} Münzen
+905|{#0} EP · {#1} Münzen · {#2}
+906|{#0} Avatare
+907|{#0} Städte in jedem Spiel
+908|{#0} Münzen
+909|{#0} Münzen und {#1} Saison-EP für jede Wochenherausforderung.
+910|{#0} Münzen für jedes der drei heutigen Ziele, {#1} Bonus für alle drei und ein Serienbonus von bis zu {#2}
+911|{#0} Münzen {#1}× doppelte EP
+912|{#0} Münzen {#1}× doppelte EP+{#2}. Gesperrt
+913|{#0} Münzen {#1}× doppelte EP. Gesperrt
+914|{#0} Münzen. So verdienst du mehr
+915|{#0} Münzen. Gesperrt
+916|{#0} beendete Spiele · {#1} Figurensiege. EP zeichnen das Spielen auf; Upgrades erfordern gespeicherte SC und Siege.
+917|{#0} Tage
+918|{#0} von {#1} erledigt · neue Ziele um {#2}:{#3} UTC
+919|{#0} von {#1} verdient
+920|{#0} von {#1} Wahrzeichen gesammelt
+921|{#0} von {#1} Figuren gesammelt
+922|{#0} Spieler
+923|{#0} Gegner
+924|{#0} Gegner
+925|{#0} Runden
+926|{#0} Runden · ~{#1} Min.
+927|{#0} Runden. Die höchste Meisterschaftswertung gewinnt; die Schlussglocke deckt die letzten fünf Runden ab.
+928|{#0} gespart
+929|{#0} gespart · {#1} Münzen · {#2} EP
+930|{#0} gespart · {#1} Münzen · {#2} EP · {@0}-Würfel
+931|{#0} gespart · {#1} Münzen · {#2} EP · {@0}-Finish
+932|{#0} Saison-EP {#1} Münzen
+933|{#0} Saison-EP · {#1} Münzen
+934|{#0} Felder: {#1} Bezirke aus je zwei echten Straßen aus {#2} verschiedenen Städten, {#3} Ecken und {#4} Spezialfelder. Die Städte wechseln in jedem Spiel.
+935|{#0} bis St {#1}
+936|{#0} gegen {#1} · {#2} Runden · etwa {#3} Minuten. {#4} Sekunden pro Zug.
+937|{#0} gegen {#1} · neues Brett
+938|{#0}-Tage-Serie
+939|{#0}/{#1} Stadtauszeichnungen
+940|{#0}/{#1} gesammelt
+941|{#0}/{#1} Tagesmissionen
+942|{#0}/{#1} Sieg
+943|{#0}/{#1} Siege
+944|{#0}D-Brett
+945|{#0}D-Stadt
+946|{#0}D-Spielbrett
+947|{#0}× doppelte EP
+948|{#0}× doppelte EP
+949|{#0}–{#1} Spieler auf diesem Gerät
+950|{@0} Cash
+951|Chaotische Illustration: {@0}
+952|Gewöhnliche Illustration: {@0}
+953|{@0}-Ausdauer
+954|Epische Illustration: {@0}
+955|{@0}-Auge
+956|Legendäre Illustration: {@0}
+957|Mythische Illustration: {@0}
+958|{@0}-Pavillon
+959|{@0}-Pavillon, Wunder, {@1}, benötigt Champion von {@2}
+960|Seltene Illustration: {@0}
+961|{@0} Standard
+962|{@0} und {@1} lassen Karten ziehen. {@2} schickt dich in den Arrest: Zahle Kaution oder würfle einen Pasch, um rauszukommen.
+963|Brettstil {@0}
+964|{@0} hat {@1} gekauft
+965|{@0} hat {@1} für {#0} gekauft
+966|{@0} hat {#0} kassiert
+967|{@0}-Sammelobjekt
+968|{@0}-Kronentrophäe
+969|{@0}-Würfel
+970|{@0}-Würfel. Gesperrt
+971|{@0} zog „Weltausstellung sponsern“ und wählte: Freiwillig · {#0}
+972|{@0} zog: Kautionsschein: erledigt sofort eine Bürgerprüfung. Behalte diese Karte.
+973|{@0} zog: Verspätungsgebühr für Genehmigung. Zahle {#0}.
+974|{@0}-Finish
+975|{@0}-Finish+{#0}. Gesperrt
+976|{@0}-Finish. Gesperrt
+977|{@0}-Wahrzeichenset
+978|Modus {@0}: Sei der letzte Vermieter im Spiel. Rundenlimit: Der Reichste nach den festgelegten Runden gewinnt. Schnellverteilung: Alle starten mit zwei Straßen.
+979|{@0} hat {#0} gezahlt
+980|{@0} hat {@1} {#0} gezahlt
+981|{@0} ist über Los gezogen, {#0}
+982|{@0}-Wappenabzeichen
+983|{@0} · Kapitel {#0} von {#1}
+984|{@0} · Belohnung
+985|{@0} · Runde {#0} · {@1}
+986|{@0} · {#0} Münzen
+987|{@0} · {@1}: Kautionsschein: erledigt sofort eine Bürgerprüfung. Behalte diese Karte.
+988|{@0} · {@1}: Verspätungsgebühr für Genehmigung. Zahle {#0}.
+989|{@0} · {@1}: Die Weltausstellung sucht Sponsoren. Unterstütze sie für einen kurzen Mietschub in deinem stärksten Bezirk oder hilf freiwillig für ein kleines Taschengeld. → Freiwillig · {#0}
+990|{@0}, {@1}, Bronze, benötigt {#0} Sieg
+991|{@0}, {@1}, {@2}, benötigt Stadtchampion
+992|{@0}. Gesperrt
+993|{@0}: Details
+994|{@0}: zahle {#0}
+995|{@0}: Miete {#0} an {@1}
+996|{@0}{#0}. Gesperrt
+997|{@0} ist dran
+998|· Wird einmal bei Spielende vergeben
+999|· Letzter
+1000|· Stufe {#0} Mogul
+1001|· Zweiter von {#0}+
+1002|· Reset So., {#0}. Dez. {#1}:{#2} UTC
+1003| ist dran
+1004|← Spielen
+1005|↑ Verbessern für {#0}
+1006|⌄ Navigation ausblenden
+1007|▶ Spielen
+1008|▶ {@0} spielen
+1009|★ Erreiche das Stadtziel. ★ Gewinne das Spiel. ★ Erreiche das Ziel früh. Spiele eine abgeschlossene Stadt erneut, um fehlende Sterne zu holen.
+1010|✓ Ausgerüstet
+1011|✦ Hilfe
+1012|⟳ Aktualisieren
+1013|🏗️ Der Bauboom ist vorbei.
+1014|🏗️ Bauboom: Häuser und Türme kosten in allen Straßen {#0} weniger, nur Runde {#1}.
+1015|🏷️ {#0} zu verkaufen · 🏠 {#1} · 🏙️ {#2}
+1016|🔒 Gesperrt
+1017|🗝️ Skyline-Schlüssel
+1018|🗝️ {@0} hat das oberste Stockwerk ({#0}) gezogen und eröffnet das Spiel. {@1} bekommt einen Spätstartbonus von {#1}.
+1019|🥁 Die Weltausstellung ist vorbei.
+1020|🥁 Weltausstellung: Miete in brasilianischen Straßen {#0}, Runden {#1}–{#2}
+1021|🪙 So verdienst du Münzen
+1022|🪙 Skyline-Münzen
+1023|🪙 {#0} + {@0} ✈️ + {@1}-Umgebung
+1024|Alle
+1025|Blitz
+1026|Boosts
+1027|Stadt
+1028|Code
+1029|Nacht
+1030|Tag
+1031|Trommelschlag
+1032|Zugabe
+1033|Finish
+1034|Mittel
+1035|Beitreten
+1036|Wahrzeichen
+1037|Rangliste
+1038|Ziel
+1039|Würfeln
+1040|Überspringen
+1041|Einsatz
+1042|Benutzername
+1043|Sprache
+1044|Menüs, Regeln und Spieltexte. Straßen- und Städtenamen bleiben, wie sie sind.
+1045|System
+1046|Verschmelzen
+1047|Trennen
+1048|Behalten
+1049|Abbrechen
+1050|Großartig!
+1051|Fusion verwalten
+1052|Figurenschmiede öffnen
+1053|Aufgestiegen
+1054|Schmiedeverlauf:
+1055|Gerade keine Nachrichten. Neuigkeiten, Updates und Events von Skyline Estates erscheinen hier.
+1056|Neuigkeiten
+1057|Update
+1058|Event
+1059|Wartung
+1060|Angeheftet
+1061|Posteingang, {#0} neu
+1062|Beende zuerst dein Spiel.
+1063|Wähle zwei Figuren.
+1064|Wähle zwei verschiedene Figuren.

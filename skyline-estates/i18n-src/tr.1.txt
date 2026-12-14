@@ -1,0 +1,260 @@
+260|Strateji Etkinliği ile {#0} geçerli oyun bitir
+261|Kaplama · Sıradan
+262|Kaplama · Destansı
+263|Kaplama · Efsanevi
+264|Kaplama · Nadir
+265|Kaplamalar
+266|İlk anahtarlar
+267|İlk galibiyet
+268|İlk kira yarı fiyatına
+269|İlk kule {#0}; üç kule {#1}; bir Şehir Ödülleri koleksiyonunu tamamla {#2}, her biri bir kez.
+270|Uçuş planı
+271|Kutup ışıklarını izle: aydınlatılmış sokaklar ×{#0} kira öder.
+272|Piyonu takip et
+273|Çerçeveler
+274|Ücretsiz
+275|Ücretsiz sezon seviyeleri
+276|Ücretsiz sezon seviyeleri {#0}…{#1}: her biri {#2}.
+277|Ücretsiz ve premium sezon ödülleri. Seviyeler arasında gezinmek için kaydır ya da ok tuşlarını kullan.
+278|Platin Ligde ücretsiz
+279|Ücretsiz seviye {#0} {#1}: Kilitli
+280|Ücretsiz · ödül yok
+281|Serbest inşaat şampiyonu
+282|Sık Uçan Yolcu
+283|Arkadaşlar ve ekipler
+284|Kendi cihazlarındaki arkadaşlar
+285|Bu cihazdaki arkadaşlar
+286|{#0}. turdan itibaren her {#1} turda bir Şehir Etkinliği bir bölgeyi değiştirir. Belediye Denetimi hücrenin yerini alır: Hızlı İzin öde, Serbest Geçiş kullan ya da bir tur bekle. Köşeler bonus, hibe ve kısayol verir.
+287|Tam kadro
+288|Tam grup
+289|Tam renk grupları
+290|Tüm kurallar
+291|Tam donanımlı
+292|Aynı aileden (Yol ve Ray, Deniz ve Gökyüzü, Kültür ve Talih) iki Kaotik piyonu tek bir Yükselmiş piyonda birleştir: taban şeklini korur, iki güç de aktif kalır ve aynı avantajlar her biri en fazla {#0} olacak şekilde toplanır. {#1} jeton ve {#2} Ocak Çekirdeği tutar; iki piyon da senin kalır ve her biri aynı anda yalnızca bir birleşimde olabilir. Oyun dışında istediğin zaman ayırıp {#3} Çekirdeği ve jetonların yarısını geri al. Koleksiyon › Piyonlar’da bulunur.
+293|Aynı aileden (Yol ve Ray, Deniz ve Gökyüzü, Kültür ve Talih) iki Kaotik piyonu tek bir Yükselmiş piyonda birleştir: taban şeklini korur, iki güç de aktif kalır ve aynı avantajlar her biri en fazla {#0} olacak şekilde toplanır. {#1} jeton ve {#2} Ocak Çekirdeği tutar; iki piyon da senin kalır ve her biri aynı anda yalnızca bir birleşimde olabilir. Bir birleşimi bir saat içinde geri alabilirsin; sonrasında en az {#3} gün kalır, ardından Ayır (oyun dışında) {#4} Çekirdeği ve jetonların yarısını geri verir. Koleksiyon › Piyonlar’da bulunur.
+294|Gala Kulesi
+295|Gala Kulesi, Harika, {@0}, Premium sezon kartı gerekir, seviye {#0}
+296|Oyun modları
+297|Oyun modları → {@0}.
+298|Oyun günlüğü
+299|Oynanış
+300|Bahçe kaidesi
+301|Hareketler ve tepkiler
+302|Hareketler ve tepkiler
+303|Hareketler açık. Hareketleri ve tepkileri kapat
+304|Hareketler: açık
+305|Portföy’de bir bölgenin her sokağını Destansı veya üstüne çıkar: her oyunda oradaki ilk ev fiyatının yarısını geri öder.
+306|Bir oyunda {#0} kez hücreye gir.
+307|Küresel beyin
+308|Altın Lig
+309|Altın zarlar.
+310|Anladım
+311|Harika anlaşma!
+312|Portföyü büyüt
+313|Liman ışıkları
+314|Liman kralı · {#0} jeton
+315|Harbour Ring
+316|Hasat
+317|Çit halkaları, gül tarhları ve çeşmeler.
+318|Yardım ve veriler
+319|Oynarken yardım
+320|Büyük oynayan
+321|En yüksek servet
+322|İpuçları
+323|Ev sahibi
+324|Bir oda aç
+325|Düşmanca devralma
+326|Ev kuralı hayranı
+327|Evler ve kuleler tüm sokaklarda {#0} daha ucuz · yalnızca {#1}. tur
+328|Önce evler, sonra kule
+329|Bahis nasıl işler
+330|Hedefler nasıl sayılır
+331|Puanlama nasıl yapılır ›
+332|Ödüller nasıl kazanılır ve kullanılır
+333|Jeton nasıl kazanılır
+334|Nasıl oynanır
+335|İnsan
+336|İnsan oyuncular bu cihazı paylaşıyor. Değiştirmek için bir piyona dokun.
+337|Resimli piyonlar
+338|Gelen kutusu
+339|Paylaşımlarda görünen adımı göster
+340|Faiz tahsil edildi.
+341|Uluslararası geliştirici
+342|Uluslararası geliştirici ilerlemesi
+343|Uluslararası kule inşaatçısı
+344|Uluslararası kule inşaatçısı ilerlemesi
+345|{#0} yatır ve oyna
+346|Yatırımcı forumu
+347|Davet bağlantısı veya sonuç kodu
+348|Odaya katıl
+349|Sadece küçük bir bahis.
+350|Oynamaya devam et
+351|Her şeyi bilen
+352|SEVİYE
+353|Talih bana âşık!
+354|Lagos akını
+355|Arazi kapma
+356|Rakibin tek başına duran bir sokağına gelip fiyatının {#0}× katını teklif et. Sahibi parayı alır ya da {#1} tur kilitlemek için fiyatın yarısını öder. Tam bölgeler korunur.
+357|Ayın altına gel, kütle çekimi seni çeksin.
+358|Mülk sahibi
+359|Fırlatma hızı
+360|Ligler
+361|Efsane
+362|Efsanevi
+363|Süre
+364|Bu hamleyi YZ senin yerine oynasın
+365|Haydi başlayalım
+366|Seviye
+367|Seviye ödülleri
+368|Seviye atlamak, lig yükselmeleri, başarımlar, şehir madalyaları ve Şehir Şampiyonu çerçevelerinin hepsi jeton kazandırır.
+369|Seviye {#0}
+370|Seviye {#0} · Kodaman · her seviye jeton kazandırır
+371|Seviye {#0}: altın rozet
+372|Seviye {#0}: altın kaide
+373|Seviye {#0}: {@0} zarları
+374|Seviye {#0}: {@0} ortamı
+375|Seviye {#0}: {@0} piyonu
+376|Seviyeler, ligler ve ödüller
+377|Gerçekçi karakterler, her biri yaklaşık {#0} MB. Veri ve pil tasarrufu için kapat.
+378|Işıklar radyoyla nabız gibi atar
+379|Living City çevrimiçi
+380|Canlı Şehir
+381|Yükleniyor…
+382|Kilitli
+383|Kilitli ({#0})
+384|Kilitli · Sv {#0} / {#1}
+385|Pansiyoner
+386|Uzun
+387|Çark çevirme
+388|Şans yıldızı
+389|Sv {#0}
+390|Sv {#0} / {#1}
+391|Sv {#0} · Sıradan
+392|Sv {#0} · Nadir
+393|Sv {#0}
+394|Patron
+395|Ana
+396|Ana bölümler
+397|Büyük kilometre taşları
+398|Oyunu cihazında rahat hale getir.
+399|Harita
+400|Usta
+401|Maç ve ayrıntı görünümleri →
+402|Maç {#0}
+403|Madalyalı
+404|Menü
+405|Taksimetre bonusu
+406|Artık benim!
+407|Artık benim. Alış bakalım.
+408|Minimalist
+409|Mod
+410|Kodaman
+411|Bir oyunda {#0} mülkü ipotek et.
+412|Çok naziksin.
+413|En değerli portföy
+414|Taşınma
+415|Mülküm
+416|Mülküm · {@0}
+417|Benim sokağım, benim kurallarım.
+418|Sıra bende!
+419|Gerçek olan efsane
+420|Mitik
+421|Mitik yatırımcı · {#0} jeton
+422|YENİ TAHTA · {#0}’A KARŞI {#1} · {#2} TUR
+423|Nairobi, Lagos, Mumbai, Rio ve São Paulo, Londra, Paris, Tokyo ve New York. Skyline Estates rehberin Ada, her şehirde yeni bir rakiple seni karşılar.
+424|Ad
+425|Adın ışıklı harflerle
+426|Bu piyonla {#0} galibiyet gerekir (sende {#1})
+427|Önemsiz.
+428|Müzakereci
+429|Yeni tek kişilik oyun
+430|New York
+431|Yeni tahta · bilgisayara karşı {#0} · önizleme
+432|Yenilikler:
+433|Yalnızca yeni geçerli yerel oyunlar: {#0} tur, {#1} dakika, {#2} işlem. Yalnızca profil sahibi; çevrimiçi oyun, simülasyon ya da yardımlı antrenman yok. Tarihler ve ilerleme cihazda kayıtlı. Şehir hedefleri her sezon yenilenir; bölge hedefleri sonunda birlikte tutulmalıdır. Zaten sahip olunan kozmetikler standart jeton telafisi verir. Bitiş: Cum {#3} Ara {#4}:{#5}:{#6} GMT.
+434|İleri
+435|Sonraki etkinlik {#0}. turda
+436|Sonraki hedef
+437|Sonraki piyon
+438|Sonraki aşama avantajları
+439|Sırada: {#1} Şampiyon şehirde Skyline {@0} çerçevesi ve {#0} jeton.
+440|Sıradan’da avantaj yok
+441|Henüz avantaj yok
+442|Sıradan’da güç yok. Bu piyonun yolunu görmek için yukarıdan bir aşama seç.
+443|Hazır ödül yok · ilerlemek için oynamaya devam et · sezon {#0} g {#1} sa sonra bitiyor
+444|Takas yok
+445|Henüz hareket yok. Kayıtlı SC kazanmak için meydan okumaları tamamla.
+446|Yok · oyun geçmişi
+447|Normal
+448|Tur sınırlı bir oyunda normal kurallar. Kariyer’deki gibi, herhangi {#0} sokağa sahip olur olmaz inşa edebilirsin.
+449|Anlaşıldı.
+450|Mağazada hiçbir şey rastgele değil: ne alacağını her zaman tam olarak görürsün.
+451|Tamam
+452|Hedefler
+453|Kapalı
+454|Açık
+455|Seri yakaladı
+456|Tam gruba bir adım daha yakın.
+457|Çevrimiçi şampiyon
+458|Çevrimiçi ilk adım
+459|Çevrimiçi Düellolar beceri puanı ve sezonlar kullanır. Galibiyetler kupa (Ana ekranda gösterilir) ve Düello sıralamasında yer kazandırır; yenilgiler birkaç kupaya mal olabilir.
+460|Çevrimiçi ve klasik kurallar
+461|Çevrimiçi odalar
+462|Çevrimiçi odalar ve Canlı Şehir kapalı çevrimdışı oyunlar
+463|Çevrimiçi {#0}’a karşı {#1} gerçek oyuncularla · bilgisayara karşı antrenman
+464|Çevrimiçi {#0}’a karşı {#1} · güçlendirmeler
+465|Profil menüsünü aç
+466|Açılış rezervi: {#0}. Kaynağa göre toplamlar bu cüzdan güncellemesinden beri kaydedilen ödülleri kapsar; eski rezerv geçmişi eksik olabilir. Bu, cihazda kayıtlı ilerlemedir; kurcalanamaz bir çevrimiçi cüzdan değildir. Cihazlar arasında eşitlenmez ve jeton, mağaza eşyası veya hak satın almaz. Kira ve maaş günü oyunun içinde kalır.
+467|Çıkmak eski sistemin gelecekteki gönderimlerini durdurur. Yayımlanmış satırlar sen kaldırmayı seçene kadar kalır.
+468|İsteğe bağlı
+469|Tam bir renk grubuna sahip ol.
+470|Sonunda bir kuleye sahip ol
+471|Dört ulaşım merkezinin hepsine sahip ol.
+472|İki kamu hizmetine de sahip ol.
+473|Bir rengin tüm sokaklarına sahip ol, kira ikiye katlanır. Evleri eşit inşa et, dört evden sonra kule dik.
+474|Yandaki sokağa sahip ol ve bir Gece Pazarı aç.
+475|Tüm renk grubuna sahip ol
+476|Aynı anda {#0} tam renk grubuna sahip ol.
+477|Aynı anda {#0} mülke sahip ol.
+478|Bir oyunda {#0} kuleye sahip ol.
+479|Sahip olunan
+480|Sahip olunan ({#0})
+481|Sahiplik
+482|Bir rengin tüm sokaklarına sahip olmak, inşaattan önce bile kirayı ikiye katlar.
+483|AVANTAJ MERDİVENİ
+484|Kâğıt üstünde zengin
+485|Katılım kurdelesi
+486|Elden ele oyna
+487|Bir sokağı geç, ikiniz de gizli teklif verin. Rakibin tek başına duran bir sokağına gelip fiyatın {#0}× katını teklif et; rakip kabul eder ya da kilitlemek için öder.
+488|Pasaport Damgaları
+489|Maaş günü, İzin Bürosu (ücretsiz inşa), Takas (farkı ödeyerek sokak takas et), Yoğun Saat (kiraların bir sonraki sırana kadar {#0}). Özeller: Feribot, Liman Vergisi, Şehir Etkinlikleri.
+490|Kalıcı çatı · yalnızca görünüm
+491|Fizikli zarlar
+492|İmar dairesi
+493|Platin
+494|Oyna
+495|Çevrimiçi oyna
+496|Tek başına oyna
+497|Tek başına oyun {#0} turluk bir Şampiyonluktur: son turdan sonra en yüksek Şampiyonluk Puanı kazanır (para, sokaklar, binalar, tam bölge ve Simge Yapı bonusları). Son Zil son beş turu işaretler. Daha erken kazanmak için herkesi iflas ettir.
+498|Tek başına, Elden ele ve Özel · Canlı Şehir kuralları
+499|Aynı koşullarda sırayla oynayın. Dostça sonuçları cihaz bildirir; asla doğrulanmış sıralama puanı değildir. Rekabet veya profil ödülü yok.
+500|Çevrimiçi oyna
+501|Bilgisayara karşı oyna
+502|Yeni kuralları arkadaşlarınla oyna. Oyunu sunucu yönetir, bu yüzden her hamle kontrol edilir. Arkadaş odaları gündeliktir; eşleştirmeyle bulunan Düellolar açık olduğunda kendi sıralamasına sahiptir.
+503|Bir şehir festivali sırasında oyna.
+504|Oyuncu rengi
+505|Oyuncu rengi kaplaması
+506|{#0}. oyuncunun adı
+507|Oyuncular
+508|Oyuncular, kurallar ve süre
+509|Bozuk para.
+510|Portföy
+511|Elektrik ve su
+512|Güçlendirmeler
+513|Güç:
+514|Antrenman
+515|Antrenman güçlendirmesi (ödül yok)
+516|Premium
+517|Premium sezon kartı, seviye {#0}
+518|Premium sezon, seviye {#0}
+519|Önizleme

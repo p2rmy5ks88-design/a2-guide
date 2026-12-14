@@ -1,0 +1,260 @@
+0|(KI) verwaltet Grundstücke…
+1|(KI) spielt…
+2|(KI) würfelt…
+3|, du bist dran.
+4|/ {#0} Wahrzeichen
+5|/ {#0} Spielfiguren
+6|/ {#0} · noch {#1} bis Silber
+7|: Das erste Haus dort kostet in jedem Spiel die Hälfte.
+8|Ein Turm in Paris
+9|Fuß fassen in Mumbai
+10|Fuß fassen in Paris
+11|Fuß fassen in Tokio
+12|Eine polierte Marmorumgebung mit Goldeinlagen.
+13|Eine zweite Belohnung auf allen {#0} Stufen
+14|Eine solide Investition.
+15|Eine Reise durch die acht Städte des Weltspielbretts
+16|Ein Zug dauert {#0} Sekunden; läuft die Zeit ab, spielt das Spiel für dich. Dreimal hintereinander Zeit überschritten heißt: Spiel verloren.
+17|KI
+18|KI SPIELT
+19|KI-Stärke
+20|KI · Bauherrin
+21|KI · Investorin
+22|KI · Händlerin
+23|Ergebnisse annehmen / vergleichen
+24|Freundliche Einladungen annehmen
+25|Barrierefreiheit
+26|Konto und Wiederherstellung
+27|Notiert.
+28|Über alle Spiele dieser Woche
+29|Fortgeschritten
+30|Nach Runde {#0} gewinnt die höchste Meisterschaftswertung. Die Schlussglocke läutet für die letzten fünf Runden.
+31|Nach Runde {#0} gewinnt das höchste Vermögen; jeder Turm gibt einen Bonus. Die Schlussglocke erhöht die Mieten der letzten drei Runden.
+32|Agent des Chaos
+33|Alle ({#0})
+34|Hier setze ich alles!
+35|Im Skyline Duel immer aktiv. In anderen Offline-Spielen unter Weitere Hausregeln einschalten (in lockeren Online-Räumen bleiben sie aus). Eine {@0}- oder {@1}-Karte kann dir auch ein Power-up geben, das neben Würfeln erscheint: ⚡ Blitz senkt ein gegnerisches Gebäude um eine Stufe (der Besitzer bekommt die Hälfte der Baukosten zurück), 🔎 Prüfer stoppt die Miete einer gegnerischen Straße in dieser und der nächsten Runde, 🛡️ Schild blockt den nächsten Angriff auf dich. Wer vorn liegt, kann nicht angreifen.
+36|Im Duell immer aktiv. Eine {@0}- oder {@1}-Karte kann dir auch eins geben: ⚡ Blitz senkt ein gegnerisches Gebäude um eine Stufe (der Besitzer bekommt die Hälfte der Baukosten zurück), 🔎 Prüfer stoppt die Miete einer gegnerischen Straße in dieser und der nächsten Runde, 🛡️ Schild blockt den nächsten Angriff. Tippe in deinem Zug auf das Power-up neben Würfeln. Wer führt, kann nicht angreifen. Der Server prüft jeden Zug, niemand kann schummeln.
+37|Eine optionale Stimme kündigt Käufe, Karten und Stadtereignisse an. Standardmäßig aus; in den Einstellungen einschalten.
+38|Noch eine für meine Sammlung.
+39|Beantworte {#0} Fragen im Weltquiz richtig.
+40|Beliebige Stadt
+41|Aussehen und Kamera
+42|Hilfe für diesen Zug
+43|Auktionshaus
+44|Audio
+45|Hilfemodus: Tipps
+46|Verfügbar · auf diesem Gerät gespeichert
+47|Avatar und Name
+48|Avatar {#0}
+49|Avatare sind kostenlos und ändern nur dein Aussehen. Spielfiguren und ihre Kräfte bleiben gleich.
+50|Ø Mietbonus
+51|Auszeichnungen
+52|BAUEN · INVESTIEREN · WACHSEN
+53|Zurück
+54|Guthaben beim Spielen: {#0} Münzen.
+55|Treibe einen anderen Spieler in den Bankrott.
+56|Treibe {#0} Spieler in einem Spiel in den Bankrott.
+57|Schnäppchenjäger
+58|Grundlook
+59|Gegen die Uhr
+60|Gebote und Übernahmen
+61|Große Sammlung
+62|Schwarzer Basalt und glühende Lava.
+63|Brettchampion: {#0} von {#1}
+64|Brett und Bauen
+65|Brettansicht
+66|Brett {#0}
+67|Bronze
+68|Bronze-Kronentrophäe
+69|Bronzeliga, {#0} Trophäen
+70|Bronze-Wappenabzeichen
+71|Bronze ·
+72|Bronze · {#0}
+73|Bau Mumbai
+74|Baut gemeinsam eine Hafenstadt
+75|Baue einen Turm.
+76|Baue, ohne die ganze Farbgruppe zu besitzen (freies Bauen).
+77|Baue {#0} Häuser in gültigen Spielen
+78|Baue {#0} Häuser in einem beendeten Spiel
+79|Unterwegs nach Lagos
+80|Unterwegs nach London
+81|Unterwegs nach Nairobi
+82|Unterwegs nach Tokio
+83|Gebäude-Upgrades
+84|Gebäude
+85|Kaufe einen Gegenstand mit Münzen.
+86|Kaufe Straßen in jedem {@0}-Spiel. Jede Straße, die du besitzt, gehört für immer zu deinem Anwesen.
+87|Straßen kaufen, Gruppen vervollständigen, deine Skyline bauen.
+88|Straßen kaufen. Türme bauen. Die Skyline besitzen.
+89|Kaufe die Straße oder passe, dann bieten beide geheim. Das höchste Gebot gewinnt; bei Gleichstand kein Verkauf.
+90|{@0} für {#0} Münzen kaufen
+91|Kaufen
+92|STADT IM FOKUS · DIESE WOCHE
+93|Kamera
+94|Kamera: Figur folgen
+95|Kartenass
+96|Karten und Arrest
+97|Karriere
+98|Karrierebretter
+99|Karrierebretter vervielfachen diese Spielmünzen und SC: City Ventures ×{#0} After Hours ×{#1} Tramline ×{#2} Apex ×{#3} Aurora ×{#4} Monsoon ×{#5} Ember Isle ×{#6} Orbit ×{#7} und {@0} ×{#8} Ein Sieg in City Ventures bringt {#9} Münzen; ein Sieg in Skyline {@1} bringt {#10}
+100|Karrieremodus, {#0} von {#1} Brettern freigeschaltet
+101|Ensemble-Party
+102|Lockere Online-Räume und Freundesräume nutzen die Vorteile deiner Figur, auch die kombinierten Kräfte einer Aufgestiegenen Figur; das Spiel fragt dich online, wenn ein Neuwurf möglich ist. In gewerteten Skyline Duels bleiben Vorteile aus.
+103|Fange {#0} Scheine in einer Runde „Fang das Geld“.
+104|Jubeln
+105|Fordere einen Freund heraus
+106|Fordere einen Freund heraus: Erstelle einen Raum und wähle Skyline Duel.
+107|Champion
+108|Champion von {@0}
+109|Champion-Figurenfinish · {#0}× doppelte EP
+110|Meisterschaft · Runde {#0}/{#1}
+111|Figur von Spieler {#0} ändern: {@0}
+112|Chaotisch
+113|Charaktere
+114|Charaktere und Profil
+115|Charaktere reagieren während des Spiels.
+116|Charaktere reiten auf den {#0}D-Modellfiguren.
+117|Charaktere, Figuren und die Rahmen, die du beim Spielen verdienst.
+118|Wähle deinen Avatar
+119|Wähle deinen Zug
+120|City Forge
+121|Stadt im Fokus · Skyline International
+122|City Ventures
+123|Stadtstandard
+124|Stadtereignis · 🏗️ Bauboom
+125|Stadtereignis: Bauboom: Häuser und Türme kosten in allen Straßen {#0} weniger · letzte Runde
+126|Stadtereignis: Weltausstellung: Miete in brasilianischen Straßen {#0} · letzte Runde
+127|Stadtereignis: Weltausstellung: Miete in brasilianischen Straßen {#0} · noch {#1} Runden
+128|Stadtereignisse
+129|Stadtereignisse: nächstes Ereignis in Runde {#0}
+130|Stadtziele
+131|Eine Stadt zum ersten Mal abzuschließen bringt Münzen: von {#0} in Nairobi bis {#1} in New York.
+132|Schließen
+133|Spielmodi schließen
+134|Coach und Tipps
+135|Münzen
+136|Münzen verdienst du beim Spielen. Keine Werbung, keine Käufe nötig. Gib sie für Figuren, Finishes, Würfel, Umgebungen und Upgrades aus. Sie sind getrennt vom Geld, mit dem du im Spiel Straßen kaufst.
+137|Kassiere {#0}-mal Miete in Brasilien
+138|Kassiere {#0} oder mehr mit einer einzigen Miete.
+139|Kassiere {#0} Miete in einem Spiel
+140|Gesammelt
+141|Das Netz sammeln
+142|Sammlung
+143|Sammlungskategorien
+144|Sammlungsvorteile
+145|Comeback-König
+146|Gewöhnlich
+147|Abgeschlossen
+148|Schließe einen Tausch ab
+149|Schließe das Tutorial von Skyline Origins ab
+150|Erfülle die heutigen Ziele für einen Bonus.
+151|Schaffe {#0} Gipfel-Herausforderung in Skyline Apex
+152|Schaffe {#0} Strömungs-Herausforderung in Skyline Monsoon
+153|Schaffe {#0} Bezirks-Herausforderungen in City Ventures
+154|Schaffe {#0} Edelstein-Herausforderung in Skyline Ember Isle
+155|Schaffe {#0} Wahrzeichen-Herausforderungen in Skyline After Hours
+156|Schaffe {#0} Verhandlungs-Herausforderung in Skyline Tramline
+157|Schaffe {#0} Orbit-Herausforderung in Skyline Orbit
+158|Schließe {#0} Tauschgeschäfte ab.
+159|Schaffe {#0} Wunsch-Herausforderung in Skyline Aurora
+160|Beendete Spiele
+161|Wochenherausforderung geschafft: {#0}.
+162|Verifizierten Wettbewerb verbinden
+163|Spiel fortsetzen
+164|Weiter →
+165|Vertrag · {@0}-Investor
+166|Ecken
+167|Kosmetisches Finish
+168|Keine Verbindung zum Online-Dienst. Prüfe deine Internetverbindung und versuche es erneut.
+169|Rangliste konnte nicht geladen werden. Prüfe deine Verbindung und tippe auf Aktualisieren.
+170|Erstelle ein Spiel und teile den kurzen Raumcode oder tippe auf Freunde einladen. Freunde treten über die App oder den Weblink bei.
+171|Herausforderung erstellen
+172|Raum erstellen
+173|Aktuell
+174|Aktuelle Vorteile
+175|Aktuelle Stufe
+176|Aktuelle Stufe · aktiv, wenn Sammlungsvorteile eingeschaltet sind
+177|Eigenes Spiel
+178|Täglich
+179|Tägliche Herausforderungen
+180|Tagesereignis
+181|Tagesereignis · Tag der Bauherren
+182|Tagesziele
+183|Tagesauswahl
+184|Tag {#0}
+185|Dealmaker
+186|Details: nicht verfügbar · offline
+187|Entwickle {#0} Grundstücke in Mumbai
+188|Bauträger
+189|Bauboom
+190|Treuer Händler
+191|Diamant
+192|Würfel
+193|Würfel rollen, springen und stoßen mit echter Physik, und Miete lässt Münzen regnen. Das Spiel entscheidet trotzdem jeden Wurf.
+194|Würfel · Gewöhnlich
+195|Würfel · Episch
+196|Würfel · Legendär
+197|Würfel · Selten
+198|Ausstellungssockel
+199|Bezirks-Gruppenbonus
+200|Bezirke
+201|Fertig
+202|Nicht mehr anzeigen
+203|Doppelte EP × {#0}
+204|Nächstes Mal doppelt oder nichts!
+205|Pasch! Noch mal würfeln
+206|Ziehe {#0} {@0}- oder {@1}-Karten.
+207|Fährt mit sanftem Schaukeln und Motorbrummen die Straße entlang.
+208|Jede Farbe ist über das Brett verteilt. Verbinde deine Straßen mit einer elektrischen Kette.
+209|Jeder Bezirk besteht aus zwei echten Straßen einer Stadt im Spiel. Besitze beide, um zu bauen; nach Runde {#0} gewinnt der Reichste.
+210|Jeder startet mit drei Straßen von ähnlichem Wert und gleich viel Geld.
+211|Verdiene eine Bronze-Stadtmedaille.
+212|Verdiene eine {@0}-Stadtmedaille.
+213|Verdiene alle anderen Trophäen.
+214|Verdiene das Bronze-Wahrzeichen ({#0} Sieg auf dem International-Brett) →
+215|Verdiene „Vielflieger“: Beende {#0} Spiele.
+216|Verdiene „Passstempel“: Beende {#0} Spiele.
+217|Verdiene „Skyline Platin“: Verdiene alle anderen Trophäen.
+218|Verdient ({#0})
+219|Verdiente-SC-Geldbörse: {#0}
+220|Verdiente Saison-/Stadtziel-Auszeichnungen:
+221|In dieser Saison verdient
+222|Leicht
+223|Gültige Tagesmission: {#0}; bis zu drei pro Tag.
+224|Gültige abgeschlossene Missionen bringen auch je {#0}; höchstens drei pro Tag. Auf diesem Gerät gespeichert.
+225|Elite-Profilrahmen · {#0}× doppelte EP
+226|Endet in
+227|Episch
+228|Ausgerüstet
+229|Ausgerüstet ✓
+230|Anwesen-Meilensteine
+231|Anwesen-Fortschritt {#0} von {#1} Seltenheitspunkten
+232|Jede verdiente EP zählt auch hier. Wochenherausforderungen bringen je {#0} Saison-EP und {#1} Münzen. Was du einforderst, gehört dir, und Gegenstände, die du schon hast, werden in Münzen ausgezahlt.
+233|Jede verdiente EP bringt dich in der Saison voran. Kostenlose Stufen zahlen {#0}–{#1} Münzen, plus {#2} SC jede fünfte Stufe.
+234|Jedes Kapitel hat ein eigenes Ziel: die Straßen einer Stadt besitzen, Häuser bauen, Miete kassieren, einen Turm errichten oder den Tisch gewinnen. Erreiche das Ziel, um die Stadt abzuschließen und die nächste freizuschalten.
+235|Die eigene Landschaft jeder Stadt
+236|Jede neue Straße kommt vom Brett: Kaufe sie, ersteigere sie oder baue auf dem, was du hast.
+237|Alle {#0} Runden bricht der Vulkan auf einer Seite aus.
+238|Alle
+239|Alle ziehen einen Schlüssel zu einem zufälligen Stockwerk des höchsten Turms von {@0}. Das höchste Stockwerk eröffnet das Spiel.
+240|Entwicklungsstufen
+241|Ausgezeichneter Preis.
+242|Bereits Freigeschaltetes bleibt dir. Upgrades gelten für künftige Spiele und werden auf diesem Gerät gespeichert.
+243|Experte
+244|STOCK
+245|Günstige Winde
+246|Schnelle Genehmigungen und günstige Kredite in der ganzen Stadt. In {@0}-Spielen mit
+247|Ich fühle mich glücklich!
+248|Festivalfan
+249|Spiel finden
+250|Spiel wird gesucht
+251|Erfülle jeden Tag ein Tagesziel, um sie zu halten
+252|Beende ein Spiel mit {#0} oder mehr optionalen Hausregeln.
+253|Erfülle alle drei Ziele
+254|Beende ein Online-Spiel.
+255|Brettspiele beenden
+256|Beende dein erstes Spiel.
+257|Beende {#0} gültige Spiele
+258|Beende {#0} Spiele
+259|Beende {#0} Spiele.

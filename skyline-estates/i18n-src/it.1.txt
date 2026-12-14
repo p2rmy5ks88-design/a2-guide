@@ -1,0 +1,260 @@
+260|Concludi {#0} partite valide con Evento strategico
+261|Finitura · Comune
+262|Finitura · Epico
+263|Finitura · Leggendario
+264|Finitura · Raro
+265|Finiture
+266|Prime chiavi
+267|Prima vittoria
+268|Primo affitto a metà
+269|Prima torre {#0}; tre torri {#1}; completa una collezione di Premi cittadini {#2}, una volta ciascuno.
+270|Piano di volo
+271|Segui l’aurora: le vie illuminate pagano ×{#0} di affitto.
+272|Segui la pedina
+273|Cornici
+274|Gratis
+275|Livelli stagionali gratuiti
+276|Livelli stagionali gratuiti {#0}…{#1}: {#2} ciascuno.
+277|Ricompense stagionali gratuite e premium. Scorri o usa i tasti freccia per sfogliare i livelli.
+278|Gratis in Lega Platino
+279|Livello gratuito {#0} {#1}: Bloccato
+280|Gratis · nessuna ricompensa
+281|Campione della costruzione libera
+282|Viaggiatore abituale
+283|Amici e squadre
+284|Amici sui loro dispositivi
+285|Amici su questo dispositivo
+286|Dal turno {#0}, ogni {#1} turni un Evento cittadino cambia un quartiere. La Revisione civica sostituisce la cella: paga un Permesso rapido, usa un Lasciapassare o salta un turno. Gli angoli danno bonus, sovvenzioni e scorciatoie.
+287|Compagnia completa
+288|Gruppo completo
+289|Gruppi di colore completi
+290|Regole complete
+291|Al completo
+292|Fondi due pedine Caotiche della stessa famiglia (Strada e Rotaia, Mare e Cielo, Cultura e Fortuna) in una pedina Ascesa: la base mantiene la sua forma, entrambi i poteri restano attivi e i vantaggi uguali si sommano, fino a {#0} per ciascuno. Costa {#1} monete e {#2} Nuclei della forgia; entrambe le pedine restano tue e ognuna può stare in una sola fusione alla volta. Separala quando vuoi fuori da una partita per riavere i {#3} Nuclei e metà delle monete. Si trova in Collezione › Pedine.
+293|Fondi due pedine Caotiche della stessa famiglia (Strada e Rotaia, Mare e Cielo, Cultura e Fortuna) in una pedina Ascesa: la base mantiene la sua forma, entrambi i poteri restano attivi e i vantaggi uguali si sommano, fino a {#0} per ciascuno. Costa {#1} monete e {#2} Nuclei della forgia; entrambe le pedine restano tue e ognuna può stare in una sola fusione alla volta. Puoi annullare una fusione entro un’ora; poi resta almeno {#3} giorni, dopodiché Separa (fuori da una partita) restituisce i {#4} Nuclei e metà delle monete. Si trova in Collezione › Pedine.
+294|Torre del Gala
+295|Torre del Gala, Meraviglia, {@0}, richiede il pass stagionale Premium, livello {#0}
+296|Modalità di gioco
+297|Modalità di gioco → {@0}.
+298|Registro di gioco
+299|Gioco
+300|Piedistallo giardino
+301|Gesti e reazioni
+302|Gesti e reazioni
+303|Gesti attivi. Disattiva gesti e reazioni
+304|Gesti: attivi
+305|Porta ogni via di un quartiere a Epico o superiore in Portafoglio: in ogni partita la prima casa lì ti restituisce metà del prezzo.
+306|Finisci in cella {#0} volte in una partita.
+307|Cervellone globale
+308|Lega Oro
+309|Dadi dorati.
+310|Capito
+311|Ottimo affare!
+312|Il portafoglio cresce
+313|Luci del porto
+314|Magnate del porto · {#0} monete
+315|Harbour Ring
+316|Raccolto
+317|Siepi ad anello, roseti e fontane.
+318|Aiuto e dati
+319|Aiuto mentre giochi
+320|Spendaccione
+321|Patrimonio più alto
+322|Suggerimenti
+323|Proprietario di casa
+324|Apri una stanza
+325|Acquisizione ostile
+326|Fan delle regole della casa
+327|Case e torri costano {#0} in meno in tutte le vie · solo turno {#1}
+328|Prima le case, poi una torre
+329|Come funziona una puntata
+330|Come contano gli obiettivi
+331|Come si calcola il punteggio ›
+332|Come guadagnare e usare le ricompense
+333|Come guadagnare monete
+334|Come si gioca
+335|Umano
+336|I giocatori umani condividono questo dispositivo. Tocca una pedina per cambiarla.
+337|Pedine illustrate
+338|Posta in arrivo
+339|Includi il mio nome visualizzato nelle condivisioni
+340|Interessi incassati.
+341|Costruttore internazionale
+342|Progressi Costruttore internazionale
+343|Costruttore di torri internazionale
+344|Progressi Costruttore di torri internazionale
+345|Investi {#0} e gioca
+346|Forum degli investitori
+347|Link d’invito o codice risultato
+348|Entra in una stanza
+349|Solo una piccola scommessa.
+350|Continua a giocare
+351|Sapientone
+352|LIVELLO
+353|La fortuna mi ama!
+354|Corsa a Lagos
+355|Accaparramento
+356|Finisci su una via avversaria isolata per offrire {#0}× il suo prezzo. Il proprietario prende i soldi o paga metà prezzo per bloccarla per {#1} turni. I quartieri completi sono protetti.
+357|Finisci sotto la luna e la sua gravità ti attira.
+358|Padrone di casa
+359|Spinta al decollo
+360|Leghe
+361|Leggenda
+362|Leggendario
+363|Durata
+364|Lascia che l’IA giochi questo turno per te
+365|Iniziamo
+366|Livello
+367|Ricompense di livello
+368|Salire di livello, le promozioni di lega, gli obiettivi, le medaglie cittadine e le cornici di Campione cittadino danno tutti monete.
+369|Livello {#0}
+370|Livello {#0} · Magnate · ogni livello dà monete
+371|Livello {#0}: distintivo dorato
+372|Livello {#0}: piedistallo dorato
+373|Livello {#0}: dadi {@0}
+374|Livello {#0}: ambiente {@0}
+375|Livello {#0}: pedina {@0}
+376|Livelli, leghe e premi
+377|Personaggi realistici, circa {#0} MB ciascuno. Disattiva per risparmiare dati e batteria.
+378|Le luci pulsano con la radio
+379|Living City online
+380|Città viva
+381|Caricamento…
+382|Bloccato
+383|Bloccati ({#0})
+384|Bloccato · Liv {#0} / {#1}
+385|Inquilino
+386|Lunga
+387|Giro di ruota
+388|Stella fortunata
+389|Liv {#0}
+390|Liv {#0} / {#1}
+391|Liv {#0} · Comune
+392|Liv {#0} · Raro
+393|Liv {#0}
+394|Magnate
+395|Principale
+396|Sezioni principali
+397|Grandi traguardi
+398|Rendi il gioco comodo sul tuo dispositivo.
+399|Mappa
+400|Maestro
+401|Viste della partita e dettagli →
+402|Partita {#0}
+403|Medagliato
+404|Menu
+405|Bonus del tassametro
+406|Adesso è mia!
+407|Adesso è mia. Fattene una ragione.
+408|Minimalista
+409|Modalità
+410|Magnate
+411|Ipoteca {#0} proprietà in una partita.
+412|Molto gentile.
+413|Portafoglio più prezioso
+414|Trasloco
+415|La mia tenuta
+416|La mia tenuta · {@0}
+417|Via mia, regole mie.
+418|Tocca a me!
+419|Il mito diventa realtà
+420|Mitico
+421|Investitore mitico · {#0} monete
+422|NUOVO TABELLONE · {#0} CONTRO {#1} · {#2} TURNI
+423|Nairobi, Lagos, Mumbai, Rio e San Paolo, Londra, Parigi, Tokyo e New York. Ada, la tua guida di Skyline Estates, ti aspetta in ogni città con un nuovo rivale.
+424|Nome
+425|Il tuo nome a lettere luminose
+426|Serve {#0} vittoria con questa pedina (ne hai {#1})
+427|Trascurabile.
+428|Negoziatore
+429|Nuova partita in solitario
+430|New York
+431|Nuovo tabellone · {#0} contro il computer · anteprima
+432|Novità in
+433|Solo nuove partite locali valide: {#0} turni, {#1} minuti, {#2} azioni. Solo il titolare del profilo; niente partite online, simulazioni o allenamento assistito. Date e progressi salvati sul dispositivo. Gli obiettivi cittadini si rinnovano ogni stagione; quelli di quartiere vanno tenuti insieme alla fine. Gli oggetti estetici già posseduti danno la normale compensazione in monete. Termina ven {#3} dic {#4}:{#5}:{#6} GMT.
+434|Avanti
+435|Prossimo evento al turno {#0}
+436|Prossimo obiettivo
+437|Pedina successiva
+438|Vantaggi del livello successivo
+439|Poi: la cornice Skyline {@0} e {#0} monete con {#1} città da Campione.
+440|Nessun vantaggio a Comune
+441|Ancora nessun vantaggio
+442|Nessun potere a Comune. Scegli un livello sopra per vedere il percorso di questa pedina.
+443|Nessuna ricompensa pronta · continua a giocare per avanzare · la stagione termina tra {#0} g {#1} h
+444|Niente scambi
+445|Ancora nessun movimento. Completa le sfide per guadagnare SC salvati.
+446|Nessuno · cronologia di gioco
+447|Normale
+448|Regole di gioco normali in una partita a turni limitati. Puoi costruire appena possiedi {#0} vie qualsiasi, come in Carriera.
+449|Ricevuto.
+450|Nel negozio niente è casuale: vedi sempre esattamente cosa ottieni.
+451|OK
+452|Obiettivi
+453|No
+454|Sì
+455|In serie positiva
+456|Un passo più vicino al gruppo completo.
+457|Campione online
+458|Debutto online
+459|I Duelli online usano un punteggio di abilità e le stagioni. Le vittorie danno trofei (mostrati nella Home) e posizioni nella classifica dei Duelli; le sconfitte possono costarne qualcuno.
+460|Regole online e classiche
+461|Stanze online
+462|Stanze online e partite offline con Città viva disattivata
+463|Online {#0} contro {#1} contro giocatori reali · allenamento contro il computer
+464|Online {#0} contro {#1} · potenziamenti
+465|Apri il menu del profilo
+466|Riserva iniziale: {#0}. I totali per origine coprono le ricompense registrate da questo aggiornamento del portafoglio; la cronologia precedente può essere incompleta. È un progresso salvato sul dispositivo, non un portafoglio online a prova di manomissione. Non si sincronizza tra dispositivi e non compra monete, oggetti del negozio o diritti. Affitti e giorno di paga restano nella partita.
+467|Disattivando si fermano i futuri invii del vecchio sistema. Le righe già pubblicate restano finché non scegli di rimuoverle.
+468|Facoltativo
+469|Possiedi un gruppo di colore completo.
+470|Possiedi una torre alla fine
+471|Possiedi tutti e quattro i nodi di trasporto.
+472|Possiedi entrambe le utenze.
+473|Possiedi tutte le vie di un colore e l’affitto raddoppia. Costruisci le case in modo uniforme, poi una torre dopo quattro case.
+474|Possiedi la via accanto e apri un Mercato notturno.
+475|Possiedi tutto il gruppo di colore
+476|Possiedi {#0} gruppi di colore completi contemporaneamente.
+477|Possiedi {#0} proprietà contemporaneamente.
+478|Possiedi {#0} torri in una partita.
+479|Possedute
+480|Possedute ({#0})
+481|Proprietà
+482|Possedere tutte le vie di un colore raddoppia l’affitto, anche prima di costruire.
+483|SCALA DEI VANTAGGI
+484|Ricco sulla carta
+485|Nastro di partecipazione
+486|Passa e gioca
+487|Passa una via ed entrambi fate un’offerta segreta. Finisci su una via avversaria isolata per offrire {#0}× il prezzo; l’avversario accetta o paga per bloccarla.
+488|Timbri sul passaporto
+489|Giorno di paga, Ufficio permessi (costruisci gratis), Scambio (scambia una via pagando la differenza), Ora di punta (i tuoi affitti {#0} fino al tuo prossimo turno). Speciali: Traghetto, Tassa portuale, Eventi cittadini.
+490|Tetto permanente · solo estetico
+491|Dadi fisici
+492|Ufficio urbanistico
+493|Platino
+494|Gioca
+495|Gioca online
+496|Gioca in solitario
+497|Il gioco in solitario è un Campionato di {#0} turni: dopo l’ultimo turno vince il Punteggio campionato più alto (denaro, vie, edifici, bonus per quartieri completi e Monumenti). La Campana finale segna gli ultimi cinque turni. Manda tutti in bancarotta per vincere prima.
+498|Solitario, Passa e gioca e Personalizzata · regole di Città viva
+499|Gioca a turni differiti alle stesse condizioni. I risultati amichevoli sono dichiarati dal dispositivo, mai punteggi di classifica verificati. Niente ricompense competitive o di profilo.
+500|Gioca online
+501|Gioca contro il computer
+502|Gioca alle nuove regole con gli amici. Il server gestisce la partita, quindi ogni mossa è verificata. Le stanze tra amici sono amichevoli; i Duelli con matchmaking hanno una classifica propria quando attivata.
+503|Gioca durante un festival cittadino.
+504|Colore del giocatore
+505|Finitura colore giocatore
+506|Nome del giocatore {#0}
+507|Giocatori
+508|Giocatori, regole e durata
+509|Spiccioli.
+510|Portafoglio
+511|Elettricità e acqua
+512|Potenziamenti
+513|Potere:
+514|Allenamento
+515|Potenziamento d’allenamento (nessuna ricompensa)
+516|Premium
+517|Pass stagionale Premium, livello {#0}
+518|Stagione premium, livello {#0}
+519|Anteprima

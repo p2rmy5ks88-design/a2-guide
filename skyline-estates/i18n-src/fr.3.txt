@@ -1,0 +1,285 @@
+780|Coût de l’amélioration
+781|Améliorer pour {#0}
+782|Améliorations
+783|Utiliser
+784|Utiliser des SC en entraînement solo
+785|Utilisé en entraînement solo
+786|Suspect habituel
+787|Compétition vérifiée
+788|Vérifié · Skyline Duel
+789|Victoire
+790|Voir la roue
+791|Affichage
+792|BONUS DE VICTOIRE
+793|Portefeuille et historique
+794|Saluer
+795|Comment gagner
+796|Coupe du week-end
+797|Défis hebdomadaires
+798|Contrats hebdomadaires
+799|Défi hebdomadaire du patrimoine
+800|Réinitialisation hebdo : mar. {#0} déc. {#1}:{#2}:{#3} GMT · Les récompenses hebdomadaires obtenues sont créditées automatiquement une fois terminées.
+801|Hebdo {#0}/{#1}
+802|Bienvenue dans Skyline Estates. Le premier à ruiner les autres gagne.
+803|Bienvenue dans {@0} ! Je suis Ada. On commence là où commence toute grande skyline : petit, malin et à Nairobi.
+804|Ce que ton patrimoine a rapporté
+805|Quand Skyline FM joue, les fenêtres de la ville brillent en rythme.
+806|Où
+807|Tout le plateau
+808|Qui joue ?
+809|Pourquoi pas !
+810|Gagner
+811|Gagne une partie en Donne rapide.
+812|Gagne une partie à tours limités.
+813|Gagne une partie avec la construction libre activée.
+814|Gagne une partie sans construire une seule maison.
+815|Gagne une partie.
+816|Gagne une étape du Grand Apex aux Travaux civiques.
+817|Gagne une partie {@0} en moins de {#0} tours.
+818|Gagne après que ton argent est passé sous {#0}.
+819|Remporte une enchère
+820|Remporte une enchère à moins de la moitié du prix.
+821|Gagne une partie en ligne.
+822|Gagne sur chaque plateau pour débloquer le suivant.
+823|Gagne {#0} parties de Skyline Origins ({#1}/{#2}) → débloque City Ventures
+824|Remporte {#0} enchères.
+825|Gagne {#0} parties
+826|Gagne {#0} parties ({#1}/{#2})
+827|Gagne {#0} parties.
+828|Gagne {#0} parties éligibles de City Ventures
+829|Gagne {#0} parties éligibles de Skyline After Hours
+830|Gagne {#0} parties éligibles de Skyline Apex
+831|Gagne {#0} parties éligibles de Skyline Aurora
+832|Gagne {#0} parties éligibles de Skyline Ember Isle
+833|Gagne {#0} parties éligibles de Skyline Monsoon
+834|Gagne {#0} parties éligibles de Skyline Orbit
+835|Gagne {#0} parties éligibles de Skyline Origins
+836|Gagne {#0} parties éligibles de Skyline Tramline
+837|Victoire {#0}, deuxième place {#1}, autres places {#2}. La maîtrise du pion peut ajouter jusqu’à {#3} de plus.
+838|Lèche-vitrines
+839|Victoire
+840|Foulée gagnante
+841|Avec un groupe complet, tu peux construire. Chaque maison augmente beaucoup le loyer ; quatre maisons laissent place à une tour.
+842|Merveille
+843|Expo universelle
+844|XP
+845|TU ES ICI
+846|TU RÉCUPÈRES
+847|TU INVESTIS
+848|TA LIGUE · SAISON {#0}
+849|À TOI DE JOUER
+850|Oui !
+851|Toi contre l’ordinateur
+852|Tu choisis les joueurs ordinateur et le mode avant de commencer.
+853|Toi et {#0} ami
+854|Toi et {#0} amis
+855|Tes pièces
+856|Ta collection
+857|Ton investissement devient ton budget de partie : il couvre chaque construction et chaque achat pendant toute la partie, et rien d’autre n’est pris sur tes pièces enregistrées. À la fin, chaque pièce de partie non dépensée te revient, et une victoire ajoute le bonus. Plus d’adversaires et un niveau plus élevé donnent un bonus plus gros. Quitter plus tôt rend tes pièces non dépensées sans bonus. Adversaires et amis jouent avec des budgets égaux, valables seulement pour la partie. L’entraînement ne coûte rien et ne rapporte rien.
+858|Ton coup
+859|Tes {#0} prochaines parties
+860|Ton badge de joueur brille d’or.
+861|Ton profil et tes personnages
+862|Tes propriétés
+863|Tes SC enregistrés
+864|Ton pion repose sur un anneau doré.
+865|Ton pion, sa rareté et une fusion Ascendante s’affichent en entier, mais les avantages des pions sont désactivés en Duel classé : chaque partie oppose talent contre talent. Chaque victoire classée rapporte aussi un Noyau de forge (jusqu’à {#0} par jour).
+866|À toi de jouer
+867|À toi ! Touche
+868|Ton pseudo
+869|Tu as déjà tourné la roue aujourd’hui. Reviens demain.
+870|et la finition de pion {@0}.
+871|pièces
+872|maisons et tours coûtent {#0} de moins dans toutes les rues · dernier tour
+873|normal
+874|sur {#0}
+875|activé, c’est le premier événement (tour {#0}) : construire coûte {#1} de moins pendant un tour. Les parties standard ne changent pas.
+876|ouvre la partie à l’étage {#0}. Le jeu continue dans l’ordre à partir de là. {@0} joue en dernier et reçoit un bonus de départ tardif de {#1}.
+877|jouées · Niv
+878|loyer des rues du Brésil {#0} · dernier tour
+879|loyer des rues du Brésil {#0} · encore {#1} tours
+880|bonus de groupe
+881|le Périphérique
+882|le Périphérique, {@0}, Argent, nécessite {#0} victoires
+883|cette semaine (pas besoin de gagner). Une partie compte une fois, à sa fin, pour le joueur {#0} sur cet appareil. Les parties solo et Passe et joue comptent ; les parties en ligne et non terminées ne comptent pas (encore).
+884|trois parties {@0}
+885|pour lancer les dés et avancer.
+886|victoires ·
+887|{#0} + {@0} ✈️ + décor {@1}
+888|{#0} / {#1} XP
+889|{#0} / {#1} parties
+890|{#0} / {#1} points de rareté vers une ville entièrement Mythique
+891|{#0} / {#1} cette semaine · {#2} pièces
+892|{#0} / {#1} · En cours
+893|{#0} pièces
+894|{#0} Noyau de forge {#1} pièces
+895|{#0} Noyau de forge {#1} pièces+{#2}. Verrouillé
+896|{#0} Noyau de forge {#1} pièces. Verrouillé
+897|{#0} Passe chance
+898|{#0} Passe chance · premier loyer à moitié prix
+899|{#0} Passes chance
+900|{#0} Passes chance · premier loyer à moitié prix
+901|{#0} Mythique
+902|{#0} CONTRE {#1} · {#2} TOURS
+903|{#0} XP
+904|{#0} XP avant le palier {#1} · ensuite : {#2} pièces
+905|{#0} XP · {#1} pièces · {#2}
+906|{#0} avatars
+907|{#0} villes à chaque partie
+908|{#0} pièces
+909|{#0} pièces et {#1} XP de saison pour chaque défi hebdomadaire.
+910|{#0} pièces pour chacun des trois objectifs du jour, {#1} de bonus pour les trois, et un bonus de série jusqu’à {#2}
+911|{#0} pièces {#1}× XP doublée
+912|{#0} pièces {#1}× XP doublée+{#2}. Verrouillé
+913|{#0} pièces {#1}× XP doublée. Verrouillé
+914|{#0} pièces. Comment en gagner plus
+915|{#0} pièces. Verrouillé
+916|{#0} parties terminées · {#1} victoires avec des pions. L’XP enregistre le jeu ; les améliorations demandent des SC enregistrés et des victoires.
+917|{#0} jours
+918|{#0} sur {#1} terminés · nouveaux objectifs à {#2}:{#3} UTC
+919|{#0} sur {#1} obtenus
+920|{#0} monuments sur {#1} collectés
+921|{#0} pions sur {#1} collectés
+922|{#0} joueurs
+923|{#0} adversaire
+924|{#0} adversaires
+925|{#0} tours
+926|{#0} tours · ~{#1} min
+927|{#0} tours. Le meilleur Score de championnat gagne ; la Cloche finale couvre les cinq derniers tours.
+928|{#0} enregistrés
+929|{#0} enregistrés · {#1} pièces · {#2} XP
+930|{#0} enregistrés · {#1} pièces · {#2} XP · dés {@0}
+931|{#0} enregistrés · {#1} pièces · {#2} XP · finition {@0}
+932|{#0} XP de saison {#1} pièces
+933|{#0} XP de saison · {#1} pièces
+934|{#0} cases : {#1} quartiers de deux vraies rues de {#2} villes différentes, {#3} coins et {#4} cases spéciales. Les villes changent à chaque partie.
+935|{#0} avant Niv {#1}
+936|{#0} contre {#1} · {#2} tours · environ {#3} minutes. {#4} secondes par coup.
+937|{#0} contre {#1} · nouveau plateau
+938|Série de {#0} jours
+939|{#0}/{#1} Prix de ville
+940|{#0}/{#1} collectés
+941|{#0}/{#1} missions du jour
+942|{#0}/{#1} victoire
+943|{#0}/{#1} victoires
+944|Plateau {#0}D
+945|Ville {#0}D
+946|Plateau de jeu {#0}D
+947|{#0}× XP doublée
+948|{#0}× XP doublée
+949|{#0}–{#1} joueurs sur cet appareil
+950|{@0} Cash
+951|Illustration Chaotique de {@0}
+952|Illustration Commune de {@0}
+953|Endurance de {@0}
+954|Illustration Épique de {@0}
+955|Œil de {@0}
+956|Illustration Légendaire de {@0}
+957|Illustration Mythique de {@0}
+958|Pavillon de {@0}
+959|Pavillon de {@0}, Merveille, {@1}, nécessite Champion de {@2}
+960|Illustration Rare de {@0}
+961|{@0} Standard
+962|{@0} et {@1} font tirer des cartes. {@2} t’envoie en cellule : paie la caution ou fais un double pour sortir.
+963|Style de plateau {@0}
+964|{@0} a acheté {@1}
+965|{@0} a acheté {@1} pour {#0}
+966|{@0} a encaissé {#0}
+967|Objet de collection {@0}
+968|Trophée couronne {@0}
+969|Dés {@0}
+970|Dés {@0}. Verrouillé
+971|{@0} a tiré Parrainer l’Expo universelle et a choisi : Bénévole · {#0}
+972|{@0} a tiré : Laissez-passer : règle une Revue civique immédiatement. Garde cette carte.
+973|{@0} a tiré : Frais de permis en retard. Paie {#0}.
+974|Finition {@0}
+975|Finition {@0}+{#0}. Verrouillé
+976|Finition {@0}. Verrouillé
+977|Ensemble de monuments {@0}
+978|Mode {@0} : sois le dernier propriétaire debout. Tours limités : le plus riche après le nombre de tours fixé gagne. Donne rapide : chacun commence avec deux rues.
+979|{@0} a payé {#0}
+980|{@0} a payé {#0} à {@1}
+981|{@0} est passé par le Départ, {#0}
+982|Badge écusson {@0}
+983|{@0} · Chapitre {#0} sur {#1}
+984|{@0} · Récompense
+985|{@0} · Tour {#0} · {@1}
+986|{@0} · {#0} pièces
+987|{@0} · {@1} : Laissez-passer : règle une Revue civique immédiatement. Garde cette carte.
+988|{@0} · {@1} : Frais de permis en retard. Paie {#0}.
+989|{@0} · {@1} : L’Expo universelle cherche des sponsors. Soutiens-la pour une courte hausse de loyer dans ton meilleur quartier, ou deviens bénévole contre une petite indemnité. → Bénévole · {#0}
+990|{@0}, {@1}, Bronze, nécessite {#0} victoire
+991|{@0}, {@1}, {@2}, nécessite Champion de la ville
+992|{@0}. Verrouillé
+993|{@0} : détails
+994|{@0} : paie {#0}
+995|{@0} : loyer {#0} à {@1}
+996|{@0}{#0}. Verrouillé
+997|À {@0} de jouer
+998|· Attribué une fois à la fin d’une partie
+999|· Dernier
+1000|· Niveau {#0} Magnat
+1001|· Deuxième sur {#0}+
+1002|· réinitialisation dim. {#0} déc. {#1}:{#2} UTC
+1003| : à son tour
+1004|← Jouer
+1005|↑ Améliorer pour {#0}
+1006|⌄ Masquer la navigation
+1007|▶ Jouer
+1008|▶ Jouer {@0}
+1009|★ Atteins l’objectif de la ville. ★ Gagne la partie. ★ Atteins l’objectif tôt. Rejoue une ville terminée pour récupérer les étoiles manquantes.
+1010|✓ Équipé
+1011|✦ Aide
+1012|⟳ Actualiser
+1013|🏗️ Le Boom de la construction est terminé.
+1014|🏗️ Boom de la construction : maisons et tours coûtent {#0} de moins dans toutes les rues, tour {#1} seulement.
+1015|🏷️ {#0} à vendre · 🏠 {#1} · 🏙️ {#2}
+1016|🔒 Verrouillé
+1017|🗝️ Clés de la Skyline
+1018|🗝️ {@0} a tiré le dernier étage ({#0}) et ouvre la partie. {@1} reçoit un bonus de départ tardif de {#1}.
+1019|🥁 L’Expo universelle est terminée.
+1020|🥁 Expo universelle : loyer des rues du Brésil {#0}, tours {#1}–{#2}
+1021|🪙 Comment gagner des pièces
+1022|🪙 Pièces Skyline
+1023|🪙 {#0} + {@0} ✈️ + décor {@1}
+1024|Tout
+1025|Éclair
+1026|Bonus
+1027|Ville
+1028|Code
+1029|Nuit
+1030|Jour
+1031|Roulement
+1032|Rappel
+1033|Finition
+1034|Intermédiaire
+1035|Rejoindre
+1036|Monuments
+1037|Classement
+1038|Objectif
+1039|Lancer
+1040|Passer
+1041|Mise
+1042|Pseudo
+1043|Langue
+1044|Menus, règles et textes du jeu. Les noms de rues et de villes ne changent pas.
+1045|Système
+1046|Fusionner
+1047|Séparer
+1048|Garder
+1049|Annuler
+1050|Génial !
+1051|Gérer la fusion
+1052|Ouvrir la Forge de pions
+1053|Ascendant
+1054|Historique de la forge :
+1055|Aucun message pour l’instant. Les actualités, mises à jour et événements de Skyline Estates s’affichent ici.
+1056|Actualités
+1057|Mise à jour
+1058|Événement
+1059|Maintenance
+1060|Épinglé
+1061|Messagerie, {#0} nouveaux
+1062|Termine d’abord ta partie.
+1063|Choisis deux pions.
+1064|Choisis deux pions différents.
