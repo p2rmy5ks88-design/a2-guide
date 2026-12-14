@@ -138,10 +138,12 @@ async function duelClaim(r){const g=r&&r.game;if(!g||!g.over||!g.G||!g.G.set||g.
   try{const c=await api('/v3/duel/claim',{code:r.code});claimed.add(r.code);const rw=c.reward||{};if(rw.coins)addCoins(rw.coins,'Skyline Duel');if(rw.xp)addXP(rw.xp,'Skyline Duel');
     const me=await api('/v3/duel/me',{}).catch(()=>null);const d=c.rated?` · rating ${c.before} → ${c.after}`:' · unrated rematch';
     toast(`${c.draw?'Duel drawn':c.won?'Duel won':'Duel lost'}${rw.coins?` · +${rw.coins} coins · +${rw.xp} XP`:rw.capped?' · daily reward limit reached':''}${d}${me&&me.rec?` · ${me.rec.tier}`:''}`)}catch(e){}}
+// Verified ranking data for other screens (Leagues): the server's ladder and your own record.
+async function duelRanking(){const [board,me]=await Promise.all([api('/v3/duel/leaderboard',{}),api('/v3/duel/me',{})]);return{board,me}}
 async function duelBoardShow(){let b=null,me=null;try{[b,me]=await Promise.all([api('/v3/duel/leaderboard',{}),api('/v3/duel/me',{})])}catch(e){toast(T(e.code));return}
   const row=x=>`<div class="olitem${x.you?' on':''}"><b>${x.rank}. ${esc(x.name)}</b><span>${esc(x.tier)} · ${x.rating} · ${x.wins} wins</span></div>`;
   const days=Math.max(0,Math.ceil((b.endsAt-Date.now())/864e5)),r=me&&me.rec;
-  await modal({cls:'wide',html:`<div class="mh">Skyline Duel · Season ${b.season}</div><div class="mtxt muted">Ends in ${days} day${days===1?'':'s'} · ${b.players} ranked player${b.players===1?'':'s'}</div>
+  await modal({cls:'wide',html:`<div class="mh">Skyline Duel · Season ${b.season>1000?b.season-1000:b.season}</div><div class="mtxt muted">Ends in ${days} day${days===1?'':'s'} · ${b.players} ranked player${b.players===1?'':'s'}</div>
     <div class="mtxt">${r&&r.games?`You: <b>${esc(r.tier)}</b>${r.placementLeft?` · ${r.placementLeft} placement game${r.placementLeft===1?'':'s'} left`:` · ${r.wins}–${r.losses}`}`:'Play 5 ranked Duels to get your tier.'}</div>
     <div class="ollist">${b.top.length?b.top.map(row).join(''):'<div class="mtxt muted">No ranked players yet this season.</div>'}${b.you&&!b.top.some(x=>x.you)?row(b.you):''}</div>`,btns:[{k:'x',label:'Close',primary:true}]})}
 
@@ -184,5 +186,5 @@ function duelRing(on){if(!on){if(DT.el){DT.el.remove();DT.el=null}clearInterval(
     if(left<=0&&DT.asked!==DT.rev){DT.asked=DT.rev;api('/v3/lc/timeout',{code:S.code,revision:DT.rev}).then(r=>{if(r.forfeit!=null)toast('A player ran out of time three times: the Duel is over.');S.queue=S.queue.then(()=>refresh())}).catch(()=>{})}},250)}
 // Power-ups (Skyline Duel): sent like building or selling; the server re-checks and applies them (shared puCanUse/puApply).
 function sendAsset(kind,i){if(!live())return false;if(!myActions()){toast('You can use it on your turn.');return false}send({assets:[{kind,square:i}]},true);return true}
-window.SkylineLivingCityOnline={version:1,client:CLIENT,available,join,menu,duelQueue,duelPractice,duelBoardShow,weekendShow,socialShow,sendAsset,_state:S};
+window.SkylineLivingCityOnline={version:1,client:CLIENT,available,join,menu,duelQueue,duelPractice,duelBoardShow,duelRanking,weekendShow,socialShow,sendAsset,_state:S};
 })();
