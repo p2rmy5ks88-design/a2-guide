@@ -1,0 +1,31 @@
+3375|UNE NOUVELLE FAÇON DE JOUER À SKYLINE ESTATES
+3376|Une ville bâtie ensemble
+3377|Un nouveau skyline vous attend
+3378|ASSEMBLÉE
+3379|BÂTISSEZ UNE VILLE À PARTAGER
+3380|Plateau 3D du front de mer de City Forge
+3381|Réservez une parcelle, développez-la, échangez ou collectez des fournitures. Tout le monde produit entre les tours. Personne n’est éliminé.
+3382|Fermer les détails
+3383|DÉVELOPPEMENT DES QUARTIERS
+3384|À chaque tour : lancez, puis faites deux actions.
+3385|PORT
+3386|Classement en direct
+3387|Première édition locale · sauvegarde indépendante · sans achats ni récompenses du profil
+3388|Longue · {#0} tours
+3389|Durée du match
+3390|Ouvrir le menu du jeu
+3391|Style de jeu
+3392|Rapide · {#0} tours
+3393|Reprendre votre ville
+3394|Retour à Skyline Estates
+3395|Façonnez une ville portuaire. Échangez des matériaux, remportez des contrats publics et créez des quartiers pleins de caractère.
+3396|Vitesse : normale
+3397|Standard · {#0} tours
+3398|Commencer à construire
+3399|LE PROJET DU FRONT DE MER
+3400|Vue d’ensemble du plateau
+3401|← Retour à Skyline Estates
+3402|▤ Contrats
+3403|▥ Fournitures
+3404|◈ Vue
+3405|✧ Projet civique

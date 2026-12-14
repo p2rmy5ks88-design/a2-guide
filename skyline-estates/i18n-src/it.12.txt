@@ -1,0 +1,31 @@
+3375|UN NUOVO MODO DI GIOCARE A SKYLINE ESTATES
+3376|Una città costruita insieme
+3377|Ti aspetta un nuovo skyline
+3378|ASSEMBLEA
+3379|COSTRUISCI UNA CITTÀ DA MOSTRARE
+3380|Tabellone 3D del lungomare di City Forge
+3381|Assicura un lotto, sviluppalo, scambia o raccogli forniture. Tutti producono tra un round e l’altro. Nessuno viene eliminato.
+3382|Chiudi dettagli
+3383|SVILUPPO DEI QUARTIERI
+3384|Ogni turno: tira, poi fai due azioni.
+3385|PORTO
+3386|Classifica dal vivo
+3387|Prima edizione locale · salvataggio separato · niente acquisti né ricompense del profilo
+3388|Lunga · {#0} round
+3389|Durata della partita
+3390|Apri menu di gioco
+3391|Stile di gioco
+3392|Rapida · {#0} round
+3393|Riprendi la tua città
+3394|Torna a Skyline Estates
+3395|Dai forma a una città sul mare. Scambia materiali, vinci appalti pubblici e crea quartieri con carattere.
+3396|Velocità: normale
+3397|Standard · {#0} round
+3398|Inizia a costruire
+3399|IL PROGETTO DEL LUNGOMARE
+3400|Panoramica del tabellone
+3401|← Torna a Skyline Estates
+3402|▤ Contratti
+3403|▥ Forniture
+3404|◈ Vista
+3405|✧ Progetto civico

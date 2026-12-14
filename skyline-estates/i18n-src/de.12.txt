@@ -1,0 +1,31 @@
+3375|EINE NEUE ART, SKYLINE ESTATES ZU SPIELEN
+3376|Eine gemeinsam gebaute Stadt
+3377|Eine neue Skyline wartet
+3378|VERSAMMLUNG
+3379|BAU EINE STADT, DIE SICH SEHEN LASSEN KANN
+3380|3D-Uferbrett von City Forge
+3381|Sichere eine Parzelle, bau sie aus, tausche oder sammle Vorräte. Zwischen den Runden produzieren alle. Niemand scheidet aus.
+3382|Details schließen
+3383|VIERTELENTWICKLUNG
+3384|Jeder Zug: würfeln, dann zwei Aktionen.
+3385|HAFEN
+3386|Live-Wertung
+3387|Lokale Erstausgabe · eigener Spielstand · keine Käufe oder Profilbelohnungen
+3388|Lang · {#0} Runden
+3389|Matchlänge
+3390|Spielmenü öffnen
+3391|Spielstil
+3392|Schnell · {#0} Runden
+3393|Deine Stadt fortsetzen
+3394|Zurück zu Skyline Estates
+3395|Gestalte eine Hafenstadt. Tausche Materialien, gewinne öffentliche Aufträge und baue Viertel mit Charakter.
+3396|Tempo: normal
+3397|Standard · {#0} Runden
+3398|Losbauen
+3399|DAS UFERPROJEKT
+3400|Brettübersicht umschalten
+3401|← Zurück zu Skyline Estates
+3402|▤ Verträge
+3403|▥ Vorräte
+3404|◈ Ansicht
+3405|✧ Bürgerprojekt

@@ -1,0 +1,31 @@
+3375|SKYLINE ESTATES’İ OYNAMANIN YENİ BİR YOLU
+3376|Birlikte kurulan bir şehir
+3377|Yeni bir siluet seni bekliyor
+3378|MECLİS
+3379|PAYLAŞMAYA DEĞER BİR ŞEHİR KUR
+3380|City Forge 3B sahil tahtası
+3381|Bir arsa al, geliştir, takas yap veya malzeme topla. Turlar arasında herkes üretir. Kimse elenmez.
+3382|Ayrıntıları kapat
+3383|BÖLGE GELİŞİMİ
+3384|Her tur: zar at, sonra iki eylem yap.
+3385|LİMAN
+3386|Canlı sıralama
+3387|Yerel ilk sürüm · ayrı kayıt · satın alma veya profil ödülü yok
+3388|Uzun · {#0} tur
+3389|Maç süresi
+3390|Oyun menüsünü aç
+3391|Oyun tarzı
+3392|Hızlı · {#0} tur
+3393|Şehrine devam et
+3394|Skyline Estates’e dön
+3395|Bir sahil şehri şekillendir. Malzeme takas et, kamu ihaleleri kazan ve karakterli mahalleler kur.
+3396|Hız: normal
+3397|Standart · {#0} tur
+3398|İnşaata başla
+3399|SAHİL PROJESİ
+3400|Tahta genel görünümü
+3401|← Skyline Estates’e dön
+3402|▤ Sözleşmeler
+3403|▥ Malzemeler
+3404|◈ Görünüm
+3405|✧ Kamu projesi

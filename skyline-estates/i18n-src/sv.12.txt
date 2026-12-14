@@ -1,0 +1,31 @@
+3375|ETT NYTT SÄTT ATT SPELA SKYLINE ESTATES
+3376|En stad som byggs tillsammans
+3377|En ny skyline väntar
+3378|FÖRSAMLING
+3379|BYGG EN STAD VÄRD ATT VISA UPP
+3380|City Forges 3D-bräde vid vattnet
+3381|Säkra en tomt, bygg ut den, byt eller samla förråd. Alla producerar mellan rundorna. Ingen åker ut.
+3382|Stäng detaljer
+3383|OMRÅDESUTVECKLING
+3384|Varje tur: slå och gör sedan två åtgärder.
+3385|HAMN
+3386|Ställning i realtid
+3387|Lokal första utgåva · separat sparning · inga köp eller profilbelöningar
+3388|Lång · {#0} rundor
+3389|Matchlängd
+3390|Öppna spelmenyn
+3391|Spelstil
+3392|Snabb · {#0} rundor
+3393|Fortsätt din stad
+3394|Tillbaka till Skyline Estates
+3395|Forma en stad vid vattnet. Byt material, vinn offentliga kontrakt och bygg kvarter med karaktär.
+3396|Hastighet: normal
+3397|Standard · {#0} rundor
+3398|Börja bygga
+3399|VATTENFRONTSPROJEKTET
+3400|Växla brädöversikt
+3401|← Tillbaka till Skyline Estates
+3402|▤ Kontrakt
+3403|▥ Förråd
+3404|◈ Vy
+3405|✧ Medborgarprojekt

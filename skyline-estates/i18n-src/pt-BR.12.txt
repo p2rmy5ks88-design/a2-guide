@@ -1,0 +1,31 @@
+3375|UM NOVO JEITO DE JOGAR SKYLINE ESTATES
+3376|Uma cidade construída em conjunto
+3377|Um novo skyline espera por você
+3378|ASSEMBLEIA
+3379|CONSTRUA UMA CIDADE QUE VALHA A PENA MOSTRAR
+3380|Tabuleiro 3D da orla do City Forge
+3381|Garanta um lote, desenvolva, troque ou colete suprimentos. Todos produzem entre as rodadas. Ninguém é eliminado.
+3382|Fechar detalhes
+3383|DESENVOLVIMENTO DE BAIRROS
+3384|A cada vez: role e faça duas ações.
+3385|PORTO
+3386|Classificação ao vivo
+3387|Primeira edição local · salvamento independente · sem compras ou recompensas do perfil
+3388|Longa · {#0} rodadas
+3389|Duração da partida
+3390|Abrir menu do jogo
+3391|Estilo de jogo
+3392|Rápida · {#0} rodadas
+3393|Retomar sua cidade
+3394|Voltar ao Skyline Estates
+3395|Molde uma cidade à beira-mar. Troque materiais, vença contratos públicos e crie bairros com personalidade.
+3396|Velocidade: normal
+3397|Padrão · {#0} rodadas
+3398|Começar a construir
+3399|O PROJETO DA ORLA
+3400|Visão geral do tabuleiro
+3401|← Voltar ao Skyline Estates
+3402|▤ Contratos
+3403|▥ Suprimentos
+3404|◈ Visão
+3405|✧ Projeto cívico
