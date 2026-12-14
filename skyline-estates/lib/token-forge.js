@@ -40,6 +40,8 @@
   F.cores+=n;savePref();return n}
  const preview=(base,donor)=>{try{return fusedPower(base,donor)}catch(e){return null}};
  const perkList=R=>R?String(R.txt||'').split(' · ').slice(1).join(' · '):'';
+ const art=(a,b)=>{const A=typeof ascArt==='function'?ascArt(a,b):null;return A?{...A,src:'items/forge/asc-'+A.slug+'.webp'}:null};
+ const title=(a,b)=>typeof ascName==='function'?ascName(a,b):'Ascendant '+nm(a);
  const img=t=>{const c=document.querySelector(`.rf-token-card[data-token="${CSS.escape(t)}"] img`);return c&&c.src?`<img src="${esc(c.src)}" alt="">`:`<span class="tf-emo">${esc(t)}</span>`};
 
  /* ---- Forge flow ---- */
@@ -54,33 +56,34 @@
   if(!k||k==='x')return;return confirmFuse(base,k.slice(1))}
  async function confirmFuse(base,donor){const R=preview(base,donor),F=fam(base);
   const k=await modal({cls:'wide tf-modal',html:`<div class="mh">Fuse ${esc(nm(base))} + ${esc(nm(donor))}?</div>
-   <div class="tf-pair"><span class="tf-ic big">${img(base)}</span><span class="tf-plus">+</span><span class="tf-ic big">${img(donor)}</span><span class="tf-plus">→</span><span class="tf-asc" style="--tf:${F.ui}">Ascendant<br><b>${esc(nm(base))}</b></span></div>
+   <div class="tf-pair"><span class="tf-ic big">${img(base)}</span><span class="tf-plus">+</span><span class="tf-ic big">${img(donor)}</span><span class="tf-plus">→</span>${art(base,donor)?`<span class="tf-ic big tf-art"><img src="${esc(art(base,donor).src)}" alt=""></span>`:''}<span class="tf-asc" style="--tf:${F.ui}">Ascendant<br><b>${esc(title(base,donor))}</b></span></div>
    <p class="tf-perks"><b>${esc(R.powerName)}</b><br>${esc(perkList(R))}</p><p class="tf-cost">${nf(COST.coins)} coins + ${COST.cores} Forge Cores. You can unfuse later and get back ${REFUND.cores} Cores and ${nf(REFUND.coins)} coins.</p>`,
    btns:[{k:'go',label:'Fuse',primary:true},{k:'x',label:'Cancel'}]});
   if(k!=='go')return;const r=fuse(base,donor);if(!r.ok){toast(r.reason);return}return reveal(base,donor)}
  async function reveal(base,donor){const F=fam(base),R=preview(base,donor);try{sfx('win')}catch(e){}
-  await modal({cls:'wide tf-modal tf-reveal-m',html:`<div class="tf-reveal" style="--tf:${F.ui};--tfe:${F.edge}"><span class="tf-a">${img(base)}</span><span class="tf-b">${img(donor)}</span><span class="tf-burst"></span></div>
-   <div class="mh tf-title">Ascendant ${esc(nm(base))}</div><p class="tf-perks"><b>${esc(R.powerName)}</b><br>${esc(perkList(R))}</p><p class="tf-cost">Equip ${esc(nm(base))} to play as the Ascendant. ${esc(nm(donor))} now orbits it on the board.</p>`,btns:[{k:'ok',label:'Brilliant',primary:true}]});
+  await modal({cls:'wide tf-modal tf-reveal-m',html:`<div class="tf-reveal" style="--tf:${F.ui};--tfe:${F.edge}"><span class="tf-a">${img(base)}</span><span class="tf-b">${img(donor)}</span><span class="tf-burst"></span>${art(base,donor)?`<span class="tf-final"><img src="${esc(art(base,donor).src)}" alt=""></span>`:''}</div>
+   <div class="mh tf-title">${esc(title(base,donor))}</div><p class="tf-perks"><b>${esc(R.powerName)}</b><br>${esc(perkList(R))}</p><p class="tf-cost">Equip ${esc(nm(base))} to play as ${esc(title(base,donor))}.${art(base,donor)?'':` ${esc(nm(donor))} orbits it on the board.`}</p>`,btns:[{k:'ok',label:'Brilliant',primary:true}]});
   paint(true)}
  async function manage(f){const R=preview(f.base,f.donor),F=fam(f.base);
-  const k=await modal({cls:'wide tf-modal',html:`<div class="mh">Ascendant ${esc(nm(f.base))}</div><div class="tf-pair"><span class="tf-ic big">${img(f.base)}</span><span class="tf-plus">+</span><span class="tf-ic big">${img(f.donor)}</span><span class="tf-asc" style="--tf:${F.ui}">${esc(F.name)}</span></div>
+  const k=await modal({cls:'wide tf-modal',html:`<div class="mh">${esc(title(f.base,f.donor))}</div><div class="tf-pair">${art(f.base,f.donor)?`<span class="tf-ic big tf-art"><img src="${esc(art(f.base,f.donor).src)}" alt=""></span>`:''}<span class="tf-ic big">${img(f.base)}</span><span class="tf-plus">+</span><span class="tf-ic big">${img(f.donor)}</span><span class="tf-asc" style="--tf:${F.ui}">${esc(F.name)}</span></div>
    <p class="tf-perks"><b>${esc(R.powerName)}</b><br>${esc(perkList(R))}</p><p class="tf-cost">Unfuse to free both tokens for another fusion. You get back ${REFUND.cores} Forge Cores and ${nf(REFUND.coins)} coins; this fusion stays in your Forge history.</p>`,
    btns:[{k:'x',label:'Close',primary:true},{k:'un',label:'Unfuse',danger:true}]});
-  if(k!=='un')return;const c=await modal({html:`<div class="mh">Unfuse ${esc(nm(f.base))} + ${esc(nm(f.donor))}?</div><div class="mtxt">The Ascendant token goes away. You get back ${REFUND.cores} Forge Cores and ${nf(REFUND.coins)} coins (half the coin cost).</div>`,btns:[{k:'y',label:'Unfuse',danger:true},{k:'x',label:'Keep it',primary:true}]});
+  if(k!=='un')return;const c=await modal({html:`<div class="mh">Unfuse ${esc(title(f.base,f.donor))}?</div><div class="mtxt">${esc(title(f.base,f.donor))} goes away and ${esc(nm(f.base))} and ${esc(nm(f.donor))} are free again. You get back ${REFUND.cores} Forge Cores and ${nf(REFUND.coins)} coins (half the coin cost).</div>`,btns:[{k:'y',label:'Unfuse',danger:true},{k:'x',label:'Keep it',primary:true}]});
   if(c!=='y')return;const r=unfuse(f.base);toast(r.ok?`Unfused · +${REFUND.cores} Forge Cores · +${nf(REFUND.coins)} coins`:r.reason);paint(true)}
 
  /* ---- Collection decoration: Ascendant pill on cards and a Forge box in the token panel ---- */
  function paint(force){const T=document.getElementById('title'),root=T&&T.querySelector('.rf-token.rf-collection-grid');if(!root)return;
   root.querySelectorAll('.rf-token-card').forEach(c=>{const t=c.dataset.token,f=fusionOf(t),key=f?f.base+'|'+f.donor:'';if(!force&&c.dataset.tf===key)return;c.dataset.tf=key;
    c.classList.toggle('tf-asc-card',!!f&&f.base===t&&!!fusedDonor(t));c.querySelector('.tf-badge')?.remove();
+   const pic=c.querySelector('img'),A=f&&f.base===t&&fusedDonor(t)?art(f.base,f.donor):null;if(pic){if(!pic.dataset.tfOrig)pic.dataset.tfOrig=pic.getAttribute('src')||'';const want=A?A.src:pic.dataset.tfOrig;if(want&&pic.getAttribute('src')!==want){pic.setAttribute('src',want);pic.removeAttribute('srcset')}}
    if(f&&f.base===t&&fusedDonor(t)){const pill=c.querySelector('.rf-rarity');if(pill){pill.textContent='Ascendant';pill.style.setProperty('--cl-rarbg',fam(t).ui)}const b=document.createElement('i');b.className='tf-badge';b.title='Fused with '+nm(f.donor);b.textContent=f.donor;c.append(b)}
    else if(f&&f.donor===t){const b=document.createElement('i');b.className='tf-badge in';b.title='Fused into '+nm(f.base);b.textContent='⬢';c.append(b)}});
   const det=root.querySelector('.rf-token-detail'),sel=root.querySelector('.rf-token-card.selected'),lad=det&&det.querySelector('.cl-ladder');if(!lad||!sel)return;
   const t=sel.dataset.token,f=fusionOf(t),F=fam(t);if(!F)return;const key=[t,f&&f.base,f&&f.donor,tokLv(t),st().cores].join('|');let box=lad.querySelector('.tf-box');
   if(box&&box.dataset.k===key&&!force)return;if(!box){box=document.createElement('div');box.className='tf-box';lad.append(box)}box.dataset.k=key;
   const fam$=`<span class="tf-fam" style="--tf:${F.ui}">${esc(F.name)}</span>`;
-  if(f&&f.base===t&&fusedDonor(t)){const R=preview(t,f.donor);box.innerHTML=`<div class="tf-h">${fam$}<b>Ascendant · fused with ${esc(nm(f.donor))}</b></div><small>${esc(perkList(R))}</small><button type="button" class="tf-btn">Manage fusion</button>`}
-  else if(f){box.innerHTML=`<div class="tf-h">${fam$}<b>Fused into Ascendant ${esc(nm(f.base))}</b></div><button type="button" class="tf-btn">Manage fusion</button>`}
+  if(f&&f.base===t&&fusedDonor(t)){const R=preview(t,f.donor);box.innerHTML=`<div class="tf-h">${fam$}<b>${esc(title(t,f.donor))} · ${esc(nm(t))} + ${esc(nm(f.donor))}</b></div><small>${esc(perkList(R))}</small><button type="button" class="tf-btn">Manage fusion</button>`}
+  else if(f){box.innerHTML=`<div class="tf-h">${fam$}<b>Fused into ${esc(title(f.base,f.donor))}</b></div><button type="button" class="tf-btn">Manage fusion</button>`}
   else if(chaotic(t)){box.innerHTML=`<div class="tf-h">${fam$}<b>Token Forge</b></div><small>Fuse with another Chaotic ${esc(F.name)} token to make an Ascendant token with both powers. ⬢ ${nf(st().cores)} Forge Core${st().cores===1?'':'s'}</small><button type="button" class="tf-btn go">Open Token Forge</button>`}
   else box.innerHTML=`<div class="tf-h">${fam$}<b>Token Forge</b></div><small>Reach Chaotic to fuse this token with another Chaotic ${esc(F.name)} token.</small>`;
   box.querySelector('.tf-btn')?.addEventListener('click',()=>open(f?f.base:t))}
@@ -104,6 +107,8 @@
  .tf-reveal .tf-a{left:0;animation:tfA 1.4s cubic-bezier(.5,0,.2,1) forwards}.tf-reveal .tf-b{right:0;animation:tfB 1.4s cubic-bezier(.5,0,.2,1) forwards}
  .tf-burst{position:absolute;left:50%;top:75px;width:10px;height:10px;margin:-5px;border-radius:50%;background:var(--tf);opacity:0;animation:tfBurst 1.1s .95s ease-out forwards}
  .tf-title{animation:tfIn .5s 1.3s both}
+ .tf-art{border:2px solid #9b6bff;box-shadow:0 0 0 2px #2fd6c3}
+ .tf-final{position:absolute;left:calc(50% - 70px);top:5px;width:140px;height:140px;border-radius:24px;overflow:hidden;opacity:0;animation:tfIn .6s 1.25s both;box-shadow:0 0 0 3px #2fd6c3,0 0 30px #9b6bff}.tf-final img{width:100%;height:100%;object-fit:cover}
  @keyframes tfA{to{left:calc(50% - 45px);box-shadow:0 0 0 3px var(--tfe),0 0 40px var(--tfe)}}
  @keyframes tfB{60%{right:calc(50% - 45px);opacity:1;transform:scale(1)}to{right:calc(50% - 45px);opacity:0;transform:scale(.4)}}
  @keyframes tfBurst{0%{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(26)}}

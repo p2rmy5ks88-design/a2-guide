@@ -42,11 +42,12 @@ const TYPES={'.html':'text/html','.js':'text/javascript','.css':'text/css','.png
 
  await p.evaluate(()=>{document.querySelectorAll('#modals .ov').forEach(o=>o.remove());setup.tab='tokens';showTitle()});await p.waitForTimeout(900);
  await p.locator('#title .rf-token-card[data-token="🚌"]').click();await p.waitForTimeout(600);
- const ui=await p.evaluate(()=>{const b=document.querySelector('#title .cl-ladder .tf-box');const c=document.querySelector('#title .rf-token-card[data-token="🚌"]');return{box:b&&b.textContent,pill:c.querySelector('.rf-rarity')?.textContent,badge:c.querySelector('.tf-badge')?.textContent,donor:!!document.querySelector('#title .rf-token-card[data-token="🛺"] .tf-badge.in')}});
- check('the Collection panel shows the fusion and its family',/Road & Rail/.test(ui.box)&&/Ascendant · fused with Tuk-tuk/.test(ui.box));
+ const ui=await p.evaluate(()=>{const b=document.querySelector('#title .cl-ladder .tf-box');const c=document.querySelector('#title .rf-token-card[data-token="🚌"]');return{box:b&&b.textContent,pill:c.querySelector('.rf-rarity')?.textContent,badge:c.querySelector('.tf-badge')?.textContent,pic:c.querySelector('img')?.getAttribute('src'),donor:!!document.querySelector('#title .rf-token-card[data-token="🛺"] .tf-badge.in')}});
+ check('the Collection panel shows the fusion and its family',/Road & Rail/.test(ui.box)&&/Tuk-Tuk Express · City Bus \+ Tuk-tuk/.test(ui.box)&&/asc-tuk-tuk-express/.test(ui.pic));
  check('the token card says Ascendant and shows the donor',ui.pill==='Ascendant'&&ui.badge==='🛺'&&ui.donor);
 
  const u=await p.evaluate(()=>{const c0=PREF.coins,res=SkylineTokenForge.unfuse('🚌');return{res,coins:PREF.coins-c0,cores:SkylineTokenForge.cores(),fx:fusedDonor('🚌'),seen:Object.keys(PREF.forge.seen).includes('🚌|🛺')}});
+ check('pairs without their own art get the Ascendant name',await p.evaluate(()=>ascName('✈️','🦅')==='Ascendant Plane'||/^Ascendant /.test(ascName('✈️','🦅'))&&ascName('🦅','⛵')==='Tidewing'&&ascName('👑','🥁')==='Crownbeat'));
  check('Unfuse returns 3 Cores and half the coins',u.res.ok&&u.coins===25000&&u.cores===3&&u.fx===null);
  check('the fusion stays in your Forge history',u.seen);
 
