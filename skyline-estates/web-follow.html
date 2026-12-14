@@ -4602,7 +4602,7 @@ function xpFloat(n){if(FAST)return;const f=el('div','xpfloat',`+${n} XP`);docume
 const SEASON_BASE=1000;const seasonDisplay=n=>n>SEASON_BASE?n-SEASON_BASE:n;const SEASON_EPOCH=Date.UTC(2026,10,3),SEASON_LEN=45*864e5,TIER_XP=250,TIERS=40,SEASON_DAYS=45;
 const SEASON_NAMES=['Harbour Lights','Skyline Gala','Neon Nights','Golden Hour','Festival Fever','Winter Lights','Summer Skylines'];
 const seasonNo=()=>SEASON_BASE+Math.max(1,Math.floor((Date.now()-SEASON_EPOCH)/SEASON_LEN)+1);
-const seasonName=n=>SEASON_NAMES[(seasonDisplay(n)-1)%SEASON_NAMES.length];
+const seasonName=n=>{try{const L=window.SkylineSeasonLive&&SkylineSeasonLive.name(n);if(L)return L}catch(e){}return SEASON_NAMES[(seasonDisplay(n)-1)%SEASON_NAMES.length]};
 const seasonEnds=()=>SEASON_EPOCH+(seasonNo()-SEASON_BASE)*SEASON_LEN;
 const PREM_PRICE=1200;
 function season(){const n=seasonNo();let S=PREF.season;
@@ -4621,7 +4621,7 @@ const GALA_PREM={1:{coins:500},4:{dice:'candy'},7:{coins:400,boost:2},10:{fin:'n
 /* Season track coins were raised 15× on 21 Nov 2026 (owner decision); items and boosters are unchanged. */
 const SEASON_REWARD_X=15;
 function tierRewardBase(i,prem){const T=prem?GALA_PREM:GALA_FREE;if(T[i])return T[i];if(prem)return i%5===0?{coins:250}:{coins:100};return i%5===0?{coins:190,boost:1}:{coins:75}}
-function tierReward(i,prem){const r=tierRewardBase(i,prem);return r.coins?{...r,coins:r.coins*SEASON_REWARD_X}:r}
+function tierReward(i,prem){try{const L=window.SkylineSeasonLive&&SkylineSeasonLive.reward(seasonNo(),i,prem);if(L)return L}catch(e){}const r=tierRewardBase(i,prem);return r.coins?{...r,coins:r.coins*SEASON_REWARD_X}:r}
 function claimTier(i,prem){const S=season(),box=prem?S.cp:S.cf;if(box[i]||seasonTierNow()<i||(prem&&!S.prem))return false;box[i]=1;const r=tierReward(i,prem);
   if(r.coins)addCoins(r.coins,`Season tier ${i}`);if(r.boost)PREF.boostGames+=r.boost;[['fin',r.fin],['dice',r.dice],['surr',r.surr]].forEach(([k,id])=>{if(!id)return;if(itemOwned(k,id)){const it=itemOf(k,id);addCoins(Math.max(150,Math.round((it.price||600)/2)),`${it.name} (already owned)`)}else grantItem(k,id)});if(r.frame){PREF.inv.frame=PREF.inv.frame||{};PREF.inv.frame[r.frame]=Date.now();PREF.frameNew.push(r.frame)}savePref();return true}
 function seasonClaimable(){const S=season(),t=seasonTierNow();let n=0;for(let i=1;i<=t;i++){if(!S.cf[i])n++;if(S.prem&&!S.cp[i])n++}return n}
@@ -6325,16 +6325,26 @@ paneLeagues=function(T){const i=leagueIdx(),L=LEAGUES[i],N=LEAGUES[i+1],S=season
         <span class="lg3t">🏆 <b>${nfmt(PREF.trophies)}</b>${N?` / ${nfmt(N.min)} · ${nfmt(N.min-PREF.trophies)} to ${esc(N.name)}`:' · top league'}</span></div>
       ${N&&i+1<=PREF.leagueBest?`<div class="lg3next"><small>${esc(N.name)} reward</small><b>✓ Already earned</b></div>`:N?`<div class="lg3next"><small>Reward at ${esc(N.name)}</small><b>${COIN_I}${nfmt(N.coins)} coins</b>${LG_REWARD[N.id]?`<span>+ ${esc(LG_REWARD[N.id])}</span>`:''}</div>`:''}</section>
     <div class="lg3row">${LEAGUES.map((x,k)=>`<div class="lg3l${k<i?' past':k===i?' cur':''}">${lgGem(x.id,34)}<b>${x.name}</b><small>${nfmt(x.min)} 🏆</small></div>`).join('')}</div>
-    <section class="lg3rank card"><div class="lg3rh"><h3>Season ${seasonDisplay(S.n)} rankings</h3><small id="lbUpdated" aria-live="polite">Device-reported scores</small><button class="sm" id="lbR">⟳ Refresh</button></div><div id="lb"><div class="small">${FIRE?'Loading…':'Rankings need an internet connection.'}</div></div></section>
+    <section class="lg3rank card"><div class="lg3rh"><h3>Season ${seasonDisplay(S.n)} rankings</h3><small id="lbUpdated" aria-live="polite">Verified · Skyline Duel</small><button class="sm" id="lbR">⟳ Refresh</button></div><div id="lb"><div class="small">${FIRE?'Loading…':'Rankings need an internet connection.'}</div></div></section>
     <div class="lg3sc">Win <b class="up">+30</b> · Second of 3+ <b class="up">+12</b> · Last <b class="dn">−8</b> 🏆 <button class="lg3how" id="lgHow">How scoring works ›</button></div></div>`;
   const av=r=>{const c=r.c&&CHARS.find(x=>x.id===r.c);return c?charSVG(c.id,34):`<span class="lgini">${esc((cleanName(r.n)||'?').slice(0,1).toUpperCase())}</span>`};
   const row=(r,k,me)=>`<div class="lg3r${me?' me':''}${k<3?' top':''}"><em>${k<3?['🥇','🥈','🥉'][k]:k+1}</em><span class="lgav">${av(r)}</span><b>${esc(cleanName(r.n))}${me?' <small>(you)</small>':''}</b><small>Lv ${+r.l||1}</small><span>${nfmt(+r.t)} 🏆</span></div>`;
-  let loading=false;const load=async()=>{if(loading)return;const E=T.querySelector('#lb'),button=T.querySelector('#lbR'),updated=T.querySelector('#lbUpdated');if(!FIRE){E.innerHTML=`<div class="small">Your season so far: ${nfmt(S.tr||0)} 🏆. Connect to load rankings.</div>`;return}loading=true;button.disabled=true;E.innerHTML='<div class="small">Loading…</div>';
-    try{await lbSubmit();const rows=await lbFetch()||[],u=FIRE.uid();const own=rows.find(r=>r.u===u);if(own){own.t=S.tr||0;own.l=lvlOf(PREF.xp);own.n=myName()||'You';own.c=myChar();rows.sort((a,b)=>b.t-a.t||a.u.localeCompare(b.u))}if(!E.isConnected||seasonNo()!==S.n)return;updated.textContent='Device-reported · Updated '+new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});if(!rows.length){E.innerHTML='<div class="small">No published scores yet. Your current Season score: '+nfmt(S.tr||0)+' 🏆.</div>';return}
-      const mi=rows.findIndex(r=>r.u===u);if(mi<0){rows.push({u,n:myName()||'You',l:lvlOf(PREF.xp),t:S.tr||0,c:myChar()});rows.sort((a,b)=>b.t-a.t||String(a.u).localeCompare(String(b.u)))}E.innerHTML=rows.map((r,k)=>row(r,k,r.u===u)).join('')+(mi<0?`<div class="small lg3note">${PREF.social&&PREF.social.rankings?'Your score is shown here from this device and will appear for others once it publishes.':'Only you can see your score. To appear for others, turn on “Publish legacy device-reported Season scores” in Social privacy below.'}</div>`:'')}
+  /* Public ranking = the server-checked Skyline Duel ladder: every ranked Duel player appears automatically, and no
+     device can edit its own score. Trophies above still come from every game you play. */
+  let loading=false;const load=async()=>{if(loading)return;const E=T.querySelector('#lb'),button=T.querySelector('#lbR'),updated=T.querySelector('#lbUpdated'),O=window.SkylineLivingCityOnline;
+    if(!O||typeof O.duelRanking!=='function'||!navigator.onLine){E.innerHTML=`<div class="small">Rankings need an internet connection. Your trophies this season: ${nfmt(S.tr||0)} 🏆.</div>`;return}
+    loading=true;button.disabled=true;E.innerHTML='<div class="small">Loading…</div>';
+    try{const {board:b,me}=await O.duelRanking();if(!E.isConnected||seasonNo()!==S.n)return;const rec=me&&me.rec||{games:0,placementLeft:5};
+      updated.textContent='Verified · Skyline Duel · Updated '+new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});
+      const vrow=(x,me)=>`<div class="lg3r${me?' me':''}${x.rank<=3?' top':''}"><em>${x.rank<=3?['🥇','🥈','🥉'][x.rank-1]:x.rank}</em><span class="lgav"><span class="lgini">${esc((cleanName(x.name)||'?').slice(0,1).toUpperCase())}</span></span><b>${esc(cleanName(x.name))}${me?' <small>(you)</small>':''}</b><small>${esc(x.tier)} · ${nfmt(x.wins)} win${x.wins===1?'':'s'}</small><span>${nfmt(x.rating)}</span></div>`;
+      const top=Array.isArray(b&&b.top)?b.top:[],mine=b&&b.you&&!top.some(x=>x.you)?vrow(b.you,true):'';
+      const you=rec.games?(rec.placementLeft?`You: ${rec.placementLeft} placement Duel${rec.placementLeft===1?'':'s'} left before you appear here.`:`You: ${esc(rec.tier)} · ${nfmt(rec.wins)}–${nfmt(rec.losses)}.`):'Play 5 ranked Duels (Home › Skyline Duel › Find an online match) to appear here.';
+      const count=+(b&&b.active)||0;
+      E.innerHTML=(top.length?top.map(x=>vrow(x,x.you)).join('')+mine:'<div class="small">No ranked players yet this season. Be the first!</div>')
+        +`<div class="small lg3note">${count?`${nfmt(count)} player${count===1?'':'s'} in ranked Duels this season. `:''}${you} Only server-checked online Duels count here.</div>`}
     catch(e){if(E.isConnected){E.innerHTML='<div class="small">Couldn’t load the rankings. Check your connection and tap Refresh.</div>';updated.textContent='Refresh failed · try again'}}finally{loading=false;button.disabled=false}};
   T.querySelector('#lbR').onclick=load;
-  T.querySelector('#lgHow').onclick=()=>modal({html:`<div class="mh">How scoring works</div><div class="mtxt">Win a game: <b>+30</b> trophies. Second in a game of 3 or more: <b>+12</b>. Last: <b>−8</b>.<br><br>Hard AI games count <b>1.5×</b>, easy AI games <b>0.5×</b> and online games <b>2×</b> (losses are never multiplied).<br><br>Each new season, trophies above 800 are cut in half. Reaching a new league pays its reward once.</div>`,btns:[{k:'x',label:'Got it',primary:true}]});
+  T.querySelector('#lgHow').onclick=()=>modal({html:`<div class="mh">How scoring works</div><div class="mtxt">Win a game: <b>+30</b> trophies. Second in a game of 3 or more: <b>+12</b>. Last: <b>−8</b>.<br><br>Hard AI games count <b>1.5×</b>, easy AI games <b>0.5×</b> and online games <b>2×</b> (losses are never multiplied).<br><br>Each new season, trophies above 800 are cut in half. Reaching a new league pays its reward once.<br><br>The public rankings list uses ranked Skyline Duel results checked by our server, so every score there is real.</div>`,btns:[{k:'x',label:'Got it',primary:true}]});
   load()};
 
 /* ================= MODEL PICTURES (from the Revision 2 redesign) ================= */
@@ -7360,7 +7370,7 @@ setTimeout(()=>{try{const c=(new URLSearchParams(location.search).get('join')||'
 <script src="./lib/tour-boards.js"></script>
 <script src="./lib/tour-skins.js"></script><script src="./lib/classic-fx.js"></script><script src="./lib/hub-design.js"></script>
 <script src="./lib/collection-ladder.js"></script>
-<script src="./lib/season-design.js"></script>
+<script src="./lib/season-live.js"></script><script src="./lib/season-design.js"></script>
 <script src="./lib/power-ups.js"></script><script src="./lib/career.js"></script><script src="./lib/landmarks.js"></script><script src="./lib/collection-tokens.js"></script>
 <script src="./lib/cloud-config.js"></script>
 <script src="./lib/account-controller.js"></script>

@@ -7,7 +7,7 @@ const copy=x=>JSON.parse(JSON.stringify(x));
 const day=t=>new Date(t).toISOString().slice(0,10);
 const ladder=(root,test,season)=>{root.duel??={};const pool=root.duel[test?'test':'live']??={};return pool['s'+season]??={r:{},m:{},p:{}}};
 function record(root,test,uid,at){const season=DR.seasonOf(at),s=ladder(root,test,season);s.r??={};
- return s.r[uid]||{...DR.carry(season>1?ladder(root,test,season-1).r?.[uid]:null),games:0,wins:0,losses:0,draws:0,streak:0,day:{date:day(at),n:0}}}
+ return s.r[uid]||{...DR.carry(season>DR.BASE+1?ladder(root,test,season-1).r?.[uid]:null),games:0,wins:0,losses:0,draws:0,streak:0,day:{date:day(at),n:0}}}
 // Polls refresh only the heartbeat; they never reset accumulated queue time.
 function candidate(q,uid,rating,at){return Object.entries(q.wait||{}).filter(([u,w])=>u!==uid&&at-w.seen<60000&&
  Math.abs(w.rating-rating)<=Math.min(600,150+Math.floor((at-w.at)/15000)*75))

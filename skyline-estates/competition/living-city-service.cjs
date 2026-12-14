@@ -10,6 +10,7 @@ const {ServiceError,identityVerifier}=require('../security/service/admission.cjs
 // expires by itself at 'until' (max 24 h after it is set). The list is never exposed; capabilities say only test:true.
 const {createEngine,EngineError}=require('../online/lc-engine.cjs');
 const DR=require('./duel-rating.cjs');
+const SC=require('./season-content.cjs');
 const {createRankedDuel}=require('./ranked-duel.cjs');
 const fail=(s,c)=>{throw new ServiceError(s,c)};
 const CODE=/^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{5}$/,LC_CLIENT_MIN=1,MAX_SEATS=4;
@@ -22,7 +23,7 @@ function createLivingCityService({db,verifyIdToken,root=path.resolve(__dirname,'
   const identity=identityVerifier(verifyIdToken);
   async function claims(token){const uid=await identity(token);let c={};try{c=await verifyIdToken(token,true)||{}}catch{}return{uid,c}}
   const emailHash=c=>{const prov=c.firebase&&c.firebase.sign_in_provider;if(!c.email||prov==='anonymous'||prov==='custom')return null;if(prov==='password'&&c.email_verified!==true)return null;return crypto.createHash('sha256').update(String(c.email).trim().toLowerCase()).digest('hex')};let engine=null;const eng=()=>{if(engine)return engine;const raw=createEngine(root);let tail=Promise.resolve();engine={...raw};for(const key of ['create','act','timeout','result'])engine[key]=(...args)=>{const task=tail.then(()=>raw[key](...args));tail=task.catch(()=>{});return task};return engine};
-  let flagCache={at:-1e12,on:false,test:null,ranked:false};
+  let flagCache={at:-1e12,on:false,test:null,ranked:false};let seasonCache={at:-1e12,v:null};
   async function read(p){let v=null;await db.ref('skylineV2').transaction(cur=>{v=p.split('/').slice(1).reduce((a,k)=>a&&a[k],cur)||null;return cur});return v}
   async function flags(){if(clock()-flagCache.at<flagTtlMs)return flagCache;let on=false,test=null,ranked=false;try{const f=await read('skylineV2/flags');on=!!(f&&f.lcOnline===true);ranked=!!(f&&f.duelRanked===true);const t=f&&f.lcTest;
       if(plain(t)&&t.on===true&&Number.isSafeInteger(t.until)&&t.until>clock()&&t.until-clock()<=864e5&&plain(t.testers))test={until:t.until,testers:Object.keys(t.testers).filter(k=>t.testers[k]===true&&/^[0-9a-f]{64}$/.test(k))}}catch{on=false;test=null}
@@ -44,6 +45,9 @@ function createLivingCityService({db,verifyIdToken,root=path.resolve(__dirname,'
   const ranked=createRankedDuel({db,clock,engine:eng,code5,admit,identity,cleanName,requireClient,fail,turnMs:DUEL_TURN_MS});
   const settleDuel=(room,st)=>ranked.settle(room,st);
   return{
+    // Owner-edited Season content (skylineV2/seasons/s<N>), checked and cached for a minute. Never blocks the app.
+    async seasonContent(){if(clock()-seasonCache.at<60000)return seasonCache.v;let all=null;try{all=await read('skylineV2/seasons')}catch{}
+      seasonCache={at:clock(),v:SC.content(all,clock())};return seasonCache.v},
     async capabilities(){const f=await flags();return{livingCity:{version:2,online:f.on,test:!!f.test,minClient:LC_CLIENT_MIN,ranked:false,rankedOnline:f.on&&f.ranked}}},
     async me(token){const f=await flags();if(!f.test)return{tester:false,on:f.on};const {c}=await claims(token);const h=emailHash(c);return{tester:!!(h&&f.test.testers.includes(h)),on:f.on}},
     async audit(token,b){const {uid}=await claims(token);const r=await member(b&&b.code,uid);if(!r.test)fail(403,'not-a-test-room');const m=r.match?JSON.parse(r.match):null,G=m&&m.G;
@@ -80,7 +84,7 @@ function createLivingCityService({db,verifyIdToken,root=path.resolve(__dirname,'
     async duelBoard(token){const {uid,test}=await admit(token,false);const season=DR.seasonOf(clock()),all=await read(duelBase(test,season)+'/r')||{};
       const rows=Object.entries(all).filter(([,v])=>v&&v.games>=DR.PLACEMENT).map(([u,v])=>({u,name:v.name,r:v.r,wins:v.wins,games:v.games,tier:DR.tierOf(v)})).sort((a,b)=>b.r-a.r||b.wins-a.wins);
       const view=(x,i)=>({rank:i+1,name:x.name,tier:x.tier,rating:Math.round(x.r/25)*25,wins:x.wins,games:x.games,you:x.u===uid});const mine=rows.findIndex(x=>x.u===uid);
-      return{season,endsAt:DR.seasonEnds(season),top:rows.slice(0,50).map(view),you:mine>=0?view(rows[mine],mine):null,players:rows.length}},
+      return{season,endsAt:DR.seasonEnds(season),top:rows.slice(0,50).map(view),you:mine>=0?view(rows[mine],mine):null,players:rows.length,active:Object.values(all).filter(v=>v&&v.games>0).length}},
     async duelClaim(token,b){const {uid,test}=await admit(token,false);if(typeof b.code!=='string'||!CODE.test(b.code))fail(400,'invalid-code');
       const r=await read(roomPath(b.code));if(!r||!r.queued||!r.seats.some(s=>s.uid===uid))fail(404,'not-a-ranked-duel');const path=duelBase(!!r.test,DR.seasonOf(r.created||clock()))+'/m/'+b.code;
       await settleDuel(r,JSON.parse(r.match));
