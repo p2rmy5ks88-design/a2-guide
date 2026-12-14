@@ -1,0 +1,330 @@
+1395|Spelljud
+1396|Tärningar, mynt och steg på brädet.
+1397|Gatuljud
+1398|Sorl, trafik, fåglar eller regn som passar staden.
+1399|Skyline FM
+1400|En kanal på varje bräde: en slumpad, DJ-mixad blandning av {#0} låtar av Kenstylez.
+1401|Vibration
+1402|Lätta vibrationer på iPhone vid tärningsslag, köp, bygge, hyra och vinst.
+1403|Volym
+1404|Nästa låt
+1405|På iPhone: slå av ljudlöst läge och höj volymen.
+1406|Tiden är ute! Avslutar {@0}s tur
+1407|Stjärna
+1408|★ Lyckostjärna! {@0} drar ett {@1}
+1409|🚕 Turbotaxi! {@0} åker till {@1}
+1410|Ett bräde, världens bästa gator
+1411|Paris
+1412|Brasilien
+1413|Terminal {#0}
+1414|Trafikpolis
+1415|stadens sjukhus
+1416|Gungar från sida till sida som en trehjuling på en guppig väg.
+1417|Studsar från ruta till ruta med en duns när den landar.
+1418|Vaggar fram medan locket skramlar.
+1419|Lyfter, flyger över brädet och glider ner till landning.
+1420|Susar runt hörnen och tutar.
+1421|Gungar fram medan paddlaren ror.
+1422|Tuffar fram och puffar rök.
+1423|Snurrar och hoppar som en karnevalsdansare.
+1424|Lyfter och flyger till nästa ruta.
+1425|Skjuter i väg och svävar ner vid landning.
+1426|Svävar och vänder sig som en kunglighet.
+1427|Rullar fram på sidan.
+1428|Inga förmåner än. Spelar i din spelarfärg.
+1429|Blå finish · Lönedag {#0} · {#1} omslag per spel
+1430|Lila finish · Lönedag {#0} · {#1} omslag · Lyckopass
+1431|{@0}-finish med lysande sockel · Lönedag {#0} · {#1} omslag · Lyckopass
+1432|Karmosinröd finish med pulserande glöd-aura · Lönedag {#0} · {#1} omslag · Lyckopass · Hyressköld (din första hyra varje spel halveras) · {#2} mynt från varje spel med den här pjäsen · Mytisk titel
+1433|Skiftande regnbågsaura med kretsande gnistor · Lönedag {#0} · {#1} omslag · {#2} Lyckopass · Hyressköld · Kaosvåg (din första passering av Start varje spel ger tredubbelt) · {#3} mynt och {#4} XP från varje spel med den här pjäsen · Kaotisk titel
+1434|Lönedag +
+1435|Lyckopass
+1436|första hyran halverad
+1437|första lönedagen vid Start tredubblad
+1438|spelmynt +
+1439|spelar-XP +
+1440|Ingen kraft
+1441|Ingen kraft på Vanlig. Utveckla pjäsen för att låsa upp den.
+1442|Hav & Himmel
+1443|Kultur & Lycka
+1444|hyror halverade
+1445|Vinn {#0} spel med den här pjäsen ({#1}/{#2})
+1446|Nå spelarnivå {#0} (nu {#1})
+1447|Pjäsens framsteg kunde inte sparas. Kontrollera enhetens lagring.
+1448|Trafiknav
+1449|Bank
+1450|Polerad guldfinish för din spelpjäs.
+1451|Spegelkrom. Gratis på säsongsvägen på nivå {#0}
+1452|Djupt juvelrött.
+1453|Blankt vulkansvart.
+1454|Lysande cyan. Premium-säsongspass, nivå {#0}
+1455|Iskristallklart. Premium-säsongspass, nivå {#0}
+1456|Nå nivå {#0} eller lås upp {@0} för {@1}
+1457|Avsluta {#0} spel i {@0} ({#1}/{#2}) eller lås upp för {@1}
+1458|Avsluta {#0} spel i {@0} ({#1}/{#2}) eller lås upp för {@1}
+1459|Märke
+1460|Ny nivå
+1461|Stadsmedalj
+1462|Prestation upplåst
+1463|Polerad vit marmor med guldinlägg och förgylld sockel.
+1464|En lysande rutnätsstad vid midnatt. Ljuslinjer ända till horisonten.
+1465|Ditt bräde svävar på ett glasdäck ovanför molnen.
+1466|Svart basalt sprucken av glödande lavafloder.
+1467|Frusna kristallslätter med en glittrande issockel.
+1468|Turkosa grund, vita sandrevlar och korallträdgårdar.
+1469|Ett helt brädtema: kant i marinblått och silver, isblå gator och en marina med fyr och segelbåtar i mitten.
+1470|Ett helt brädtema: kant i smaragd och guld, mintgröna gator och formella trädgårdar kring en paviljong med gyllene kupol i mitten.
+1471|Färgglada festplattor täckta av konfetti.
+1472|Välkommen till {@0}
+1473|Vinnare i {@0}
+1474|Mästare i {@0}
+1475|Nybörjare i {@0}
+1476|Ägare i {@0}
+1477|Toppgata
+1478|Torn i {@0}
+1479|Transportmästare
+1480|Hyresdag
+1481|{#0}-löpare
+1482|Stamgäst i arresten
+1483|Handlare i {@0}
+1484|Auktionsproffs
+1485|Magnat i {@0}
+1486|Guldmärke
+1487|{@0}-pjäs
+1488|Guldsockel
+1489|{@0}-omgivning
+1490|Nivå {#0}: {#1}
+1491|Upplåst: {#0}
+1492|Nytt:
+1493|Skyline Gala
+1494|Nätter i {@0}
+1495|Gyllene timmen
+1496|Festivalfeber
+1497|Säsongsnivå {#0}
+1498|{@0} (redan ägd)
+1499|Bygg {#0} hus
+1500|Genomför {#0} byten
+1501|Vinn {#0} auktioner
+1502|Bygg {#0} torn
+1503|Avsluta {#0} onlinespel
+1504|Veckans:
+1505|Veckoutmaning
+1506|{@0}-ligan!
+1507|{@0}-ligan
+1508|{#0} {@0}-medalj
+1509|{#0} medalj
+1510|Fastighetsdagen
+1511|Köp {#0} fastigheter i ett avslutat spel
+1512|Hyresrally
+1513|✓ Belöning sparad
+1514|Delas ut en gång när ett spel avslutas
+1515|Dagens händelse · {@0}
+1516|Köp {#0} fastigheter i ett spel
+1517|Bygg {#0} hus i ett spel
+1518|Avsluta ett spel
+1519|Vinn ett spel
+1520|Passera Start {#0} gånger i ett spel
+1521|Bygg ett torn
+1522|Dagens uppdrag:
+1523|Dagligen:
+1524|Alla dagens uppdrag klara!
+1525|Dagens bonus
+1526|{#0} dagars svit 🔥
+1527|Kom tillbaka i morgon
+1528|Ett gratissnurr varje dag. Varje pris har samma chans: {#0} på {#1}.
+1529|Ditt nästa avslutade spel ger dubbel XP.
+1530|Du vann {#0}!
+1531|Verken tar inte in hyra den här omgången.
+1532|🎉 Festhelg!
+1533|Hyran på alla gator höjs med {#0} den här omgången.
+1534|⛽ Bränslebrist!
+1535|Transporthyran dubblas den här omgången.
+1536|🧾 Skattelov!
+1537|Ingen skatt eller avgift att betala den här omgången.
+1538|💰 {@0}-bonus!
+1539|🌧️ Stormsäsong!
+1540|Dåligt väder: hyran på de två billigaste färggrupperna halveras den här omgången.
+1541|🏗️ Byggboom!
+1542|Hus och torn kostar halva priset den här omgången.
+1543|🎁 Startbidrag!
+1544|🎟️ Utlottning!
+1545|🎟️ {@0} vinner utlottningen!
+1546|🏖️ Helgdag!
+1547|Att passera Start ger dubbelt den här omgången.
+1548|Trafiknaven tar inte in hyra den här omgången.
+1549|🛒 Marknadsdag!
+1550|Hyran på {@0}- och {@1}-gatorna höjs med {#0} den här omgången.
+1551|🚆 Tågstrejk!
+1552|Tågen står still: trafiknaven tar inte in hyra den här omgången.
+1553|Hyran på {@0}-gatorna dubblas den här omgången, och alla får {#0} för att fira.
+1554|Snyggt!
+1555|Aj!
+1556|Wow!
+1557|Nu kör vi!
+1558|Åh nej!
+1559|Vad heter Japans huvudstad?
+1560|Vad heter Australiens huvudstad?
+1561|Canberra
+1562|Vad heter Kanadas huvudstad?
+1563|Ottawa
+1564|Vad heter Nigerias huvudstad?
+1565|Vad heter Brasiliens huvudstad?
+1566|Vad heter Kenyas huvudstad?
+1567|Vad heter Ghanas huvudstad?
+1568|Tamale
+1569|Cape Coast
+1570|Vilken valuta har Japan?
+1571|Yen
+1572|Won
+1573|Yuan
+1574|Rupie
+1575|Vilken valuta har Storbritannien?
+1576|Brittiskt pund
+1577|Dollar
+1578|Krona
+1579|Vilken valuta har Sverige?
+1580|Franc
+1581|Peso
+1582|Vilken valuta har Sydafrika?
+1583|Rand
+1584|Shilling
+1585|Vilken valuta har Förenade Arabemiraten?
+1586|Rial
+1587|Dinar
+1588|Vilken flod rinner genom Paris?
+1589|Seine
+1590|Rhen
+1591|Donau
+1592|Spree
+1593|Vilken flod rinner genom Rom?
+1594|Po
+1595|Vilket land är störst till ytan?
+1596|Ryssland
+1597|Kanada
+1598|Kina
+1599|Vilket är det största havet?
+1600|Stilla havet
+1601|Atlanten
+1602|Indiska oceanen
+1603|Norra ishavet
+1604|I vilket land ligger Fuji?
+1605|Japan
+1606|Nepal
+1607|Över vilken stad tornar Taffelberget upp sig?
+1608|Kapstaden
+1609|Durban
+1610|Över vilken stad reser sig Sockertoppen?
+1611|Lissabon
+1612|Lima
+1613|I vilken stad ligger Colosseum?
+1614|Rom
+1615|Aten
+1616|Milano
+1617|I vilken stad står Brandenburger Tor?
+1618|Berlin
+1619|München
+1620|Wien
+1621|Vilket land kallas den uppgående solens land?
+1622|Mumbais hindispråkiga filmindustri kallas…
+1623|Hollywood
+1624|Nigerias filmindustri kallas…
+1625|På vilken aztekisk stad byggdes Mexico City?
+1626|Tenochtitlan
+1627|Vilken är Afrikas längsta flod?
+1628|Nilen
+1629|Kongo
+1630|Vilken öken täcker stora delar av Nordafrika?
+1631|Sahara
+1632|Gobi
+1633|I vilket land ligger Kilimanjaro?
+1634|Etiopien
+1635|Vilket är Brasiliens huvudspråk?
+1636|Portugisiska
+1637|Spanska
+1638|Franska
+1639|Italienska
+1640|Vilket land har ett rött lönnlöv i flaggan?
+1641|Österrike
+1642|Danmark
+1643|Vilken stad kallas ”the Big Apple”?
+1644|Boston
+1645|I vilken stad står Gateway of India?
+1646|Delhi
+1647|Vilken stads hamnbro kallas ”Klädhängaren”?
+1648|Vilken är Kanadas största stad?
+1649|Hur många huvudöar ligger Stockholm på?
+1650|I vilken stad står Eiffeltornet?
+1651|Lyon
+1652|Bryssel
+1653|Genève
+1654|Vilken stad har en berömd karneval med sambaskolor?
+1655|Madrid
+1656|Havanna
+1657|Hur många rutor har ett Skyline Estates-bräde?
+1658|Vad betalar hyresgäster till hyresvärden?
+1659|Skatt
+1660|Ränta
+1661|I vilken världsdel ligger Ghana?
+1662|Sydamerika
+1663|I vilket land ligger Barcelona?
+1664|Portugal
+1665|I vilket land ligger Manchester?
+1666|I vilket land ligger Uppsala?
+1667|Norge
+1668|Finland
+1669|Medelhavet
+1670|Röda havet
+1671|Östersjön
+1672|Nordsjön
+1673|Var på {@0}-brädet ligger {#0}?
+1674|🧠 {@0}-quiz
+1675|Svara rätt för att vinna
+1676|Rätt! {#0} 🎉
+1677|Inte riktigt. Svaret är {#0}
+1678|💸 Fånga pengarna!
+1679|Tryck på sedlarna innan de flyger i väg. {#0} styck, {#1} sekunder.
+1680|Du fångade {#0} sedlar: {#1}!
+1681|Inga sedlar fångade den här gången!
+1682|🍀 {@0}s Lyckopass! Ingen arrest den här gången.
+1683|🌀 Kaosvåg! {@0} tar in tredubbel lönedag
+1684|Skattelov! Inget att betala.
+1685|slog {#0} {#1}{@0}.
+1686|Din pjäsförmån låter dig slå om {#0} gång till i det här spelet.
+1687|Din pjäsförmån låter dig slå om {#0} gånger till i det här spelet.
+1688|Behåll slaget
+1689|🎲 Slå om ({#0} kvar)
+1690|Boost för dubbel XP
+1691|Vinst + spel-XP
+1692|Spel-XP
+1693|Spel
+1694|Största hyran
+1695|{@0} tog in {#0} på en gång
+1696|Storköpare
+1697|Byggmästare
+1698|och färdigställde {#0} skyskrapa
+1699|och färdigställde {#0} skyskrapor
+1700|{@0} gjorde {#0} byggnadsuppgradering
+1701|{@0} gjorde {#0} byggnadsuppgraderingar
+1702|Stamgäst i arresten
+1703|{@0} hamnade i arresten {#0} gång
+1704|{@0} hamnade i arresten {#0} gånger
+1705|Affärsmakare
+1706|{@0} genomförde {#0} byte
+1707|{@0} genomförde {#0} byten
+1708|Spelet är slut.
+1709|Slutlig mästerskapspoäng
+1710|Slutställning
+1711|· i konkurs
+1712|· Utvecklades till {@0}!
+1713|· belöningar att hämta!
+1714|🏆 pokaler
+1715|Nivå {#0} · {#1}
+1716|{@0} är hyresvärd för {@1}!
+1717|Hem
+1718|Nytt spel
+1719|Spela igen
+1720|· {#0}× XP i {#1} spel
+1721|Snurra!
+1722|Krögaren
+1723|Äger varje hörnkafé i stan.
+1724|Upptäcktsresanden

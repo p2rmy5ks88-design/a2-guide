@@ -1,0 +1,330 @@
+1395|Suara permainan
+1396|Dadu, koin, dan langkah di papan.
+1397|Suasana jalan
+1398|Riuh orang, lalu lintas, burung, atau hujan sesuai kotanya.
+1399|Skyline FM
+1400|Satu stasiun di setiap papan: campuran acak racikan DJ dari {#0} lagu Kenstylez.
+1401|Getaran
+1402|Getaran ringan di iPhone saat melempar dadu, membeli, membangun, menagih sewa, dan menang.
+1403|Volume
+1404|Lagu berikutnya
+1405|Di iPhone, matikan sakelar senyap dan besarkan volumenya.
+1406|Waktu habis! Menyelesaikan giliran {@0}
+1407|Bintang
+1408|★ Bintang keberuntungan! {@0} mengambil {@1}
+1409|🚕 Taksi turbo! {@0} naik ke {@1}
+1410|Satu papan, jalan-jalan terbaik dunia
+1411|Paris
+1412|Brasil
+1413|Terminal {#0}
+1414|Polisi lalu lintas
+1415|rumah sakit kota
+1416|Bergoyang kiri-kanan seperti bajaj di jalan berlubang.
+1417|Melompat dari petak ke petak dengan dentuman saat mendarat.
+1418|Berjalan megal-megol sementara tutupnya berderak.
+1419|Lepas landas, terbang di atas papan, lalu meluncur turun.
+1420|Melesat di tikungan sambil membunyikan klakson.
+1421|Bergoyang saat pendayungnya mendayung.
+1422|Berjalan sambil mengepulkan asap.
+1423|Berputar dan melompat seperti penari karnaval.
+1424|Lepas landas dan terbang ke petak berikutnya.
+1425|Meluncur kencang lalu melayang turun saat mendarat.
+1426|Melayang dan berputar bak bangsawan.
+1427|Menggelinding miring.
+1428|Belum ada keunggulan. Bermain dengan warna pemainmu.
+1429|Lapisan biru · Hari gajian {#0} · {#1} lemparan ulang per permainan
+1430|Lapisan ungu · Hari gajian {#0} · {#1} lemparan ulang · Tiket Keberuntungan
+1431|Lapisan {@0} dengan alas bercahaya · Hari gajian {#0} · {#1} lemparan ulang · Tiket Keberuntungan
+1432|Lapisan merah tua dengan aura bara yang berdenyut · Hari gajian {#0} · {#1} lemparan ulang · Tiket Keberuntungan · Perisai Sewa (tagihan sewa pertamamu di tiap permainan jadi setengah) · {#2} koin dari setiap permainan dengan token ini · Gelar Mitis
+1433|Aura pelangi berubah-ubah dengan percikan yang mengorbit · Hari gajian {#0} · {#1} lemparan ulang · {#2} Tiket Keberuntungan · Perisai Sewa · Gelombang Kaos (lewat Mulai pertama di tiap permainan dibayar tiga kali lipat) · {#3} koin dan {#4} XP dari setiap permainan dengan token ini · Gelar Kaotis
+1434|Hari gajian +
+1435|Tiket Keberuntungan
+1436|tagihan sewa pertama setengah
+1437|hari gajian pertama di Mulai tiga kali lipat
+1438|koin permainan +
+1439|XP pemain +
+1440|Tanpa kekuatan
+1441|Tidak ada kekuatan di Biasa. Kembangkan token untuk membukanya.
+1442|Laut & Langit
+1443|Budaya & Keberuntungan
+1444|tagihan sewa jadi setengah
+1445|Menangkan {#0} permainan dengan token ini ({#1}/{#2})
+1446|Capai level pemain {#0} (sekarang {#1})
+1447|Kemajuan token tidak bisa disimpan. Periksa penyimpanan perangkat.
+1448|Pusat transportasi
+1449|Bank
+1450|Lapisan emas mengilap untuk tokenmu.
+1451|Krom cermin. Gratis di jalur musim pada tingkat {#0}
+1452|Merah permata pekat.
+1453|Hitam vulkanik mengilap.
+1454|Sian bercahaya. Tiket Musim Premium, tingkat {#0}
+1455|Kristal sebening es. Tiket Musim Premium, tingkat {#0}
+1456|Capai level {#0} atau buka {@0} seharga {@1}
+1457|Selesaikan {#0} permainan di {@0} ({#1}/{#2}) atau buka seharga {@1}
+1458|Selesaikan {#0} permainan di {@0} ({#1}/{#2}) atau buka seharga {@1}
+1459|Lencana
+1460|Naik level
+1461|Medali kota
+1462|Pencapaian terbuka
+1463|Marmer putih mengilap bertatahkan emas dengan alas bersepuh.
+1464|Kota berpola kisi yang bercahaya di tengah malam. Garis cahaya sampai ke cakrawala.
+1465|Papanmu melayang di atas dek kaca di atas awan.
+1466|Basal hitam retak dengan sungai lava menyala.
+1467|Dataran kristal beku dengan alas es berkilauan.
+1468|Perairan dangkal pirus, gosong pasir putih, dan taman karang.
+1469|Tampilan papan lengkap: tepi biru laut dan perak, jalan biru es, dan marina dengan mercusuar serta perahu layar di tengah.
+1470|Tampilan papan lengkap: tepi zamrud dan emas, jalan hijau mint, dan taman formal mengelilingi paviliun berkubah emas di tengah.
+1471|Ubin pesta cerah bertabur konfeti.
+1472|Selamat datang di {@0}
+1473|Pemenang {@0}
+1474|Juara {@0}
+1475|Pemula {@0}
+1476|Pemilik di {@0}
+1477|Jalan unggulan
+1478|Menara {@0}
+1479|Master transportasi
+1480|Hari sewa
+1481|Pelari {#0}
+1482|Langganan sel
+1483|Pedagang {@0}
+1484|Jagoan lelang
+1485|Taipan {@0}
+1486|Lencana emas
+1487|Token {@0}
+1488|Alas emas
+1489|Latar {@0}
+1490|Level {#0}: {#1}
+1491|Terbuka: {#0}
+1492|Baru:
+1493|Gala Skyline
+1494|Malam {@0}
+1495|Jam emas
+1496|Demam festival
+1497|Tingkat musim {#0}
+1498|{@0} (sudah dimiliki)
+1499|Bangun {#0} rumah
+1500|Selesaikan {#0} tukar
+1501|Menangkan {#0} lelang
+1502|Bangun {#0} menara
+1503|Selesaikan {#0} permainan online
+1504|Mingguan:
+1505|Tantangan mingguan
+1506|Liga {@0}!
+1507|Liga {@0}
+1508|{#0} medali {@0}
+1509|{#0} medali
+1510|Hari properti
+1511|Beli {#0} properti dalam satu permainan yang selesai
+1512|Reli sewa
+1513|✓ Hadiah tersimpan
+1514|Diberikan sekali saat permainan selesai
+1515|Acara harian · {@0}
+1516|Beli {#0} properti dalam satu permainan
+1517|Bangun {#0} rumah dalam satu permainan
+1518|Selesaikan satu permainan
+1519|Menangkan satu permainan
+1520|Lewati Mulai {#0} kali dalam satu permainan
+1521|Bangun satu menara
+1522|Misi harian:
+1523|Harian:
+1524|Semua misi harian selesai!
+1525|Bonus harian
+1526|Rentetan {#0} hari 🔥
+1527|Kembali besok
+1528|Satu putaran gratis setiap hari. Setiap hadiah punya peluang sama: {#0} dari {#1}.
+1529|Permainanmu yang selesai berikutnya memberi XP ganda.
+1530|Kamu menang {#0}!
+1531|Utilitas tidak menagih sewa ronde ini.
+1532|🎉 Akhir pekan pesta!
+1533|Sewa semua jalan naik {#0} ronde ini.
+1534|⛽ Kelangkaan BBM!
+1535|Sewa transportasi jadi dua kali lipat ronde ini.
+1536|🧾 Libur pajak!
+1537|Tidak ada pajak atau biaya ronde ini.
+1538|💰 Bonus {@0}!
+1539|🌧️ Musim badai!
+1540|Cuaca buruk: sewa dua grup warna termurah jadi setengah ronde ini.
+1541|🏗️ Ledakan pembangunan!
+1542|Rumah dan menara setengah harga ronde ini.
+1543|🎁 Hibah usaha!
+1544|🎟️ Undian!
+1545|🎟️ {@0} memenangkan undian!
+1546|🏖️ Hari libur!
+1547|Melewati Mulai dibayar dua kali lipat ronde ini.
+1548|Pusat transportasi tidak menagih sewa ronde ini.
+1549|🛒 Hari pasar!
+1550|Sewa jalan {@0} dan {@1} naik {#0} ronde ini.
+1551|🚆 Mogok kereta!
+1552|Kereta berhenti: pusat transportasi tidak menagih sewa ronde ini.
+1553|Sewa jalan {@0} jadi dua kali lipat ronde ini, dan semua orang mendapat {#0} untuk merayakan.
+1554|Mantap!
+1555|Aduh!
+1556|Wah!
+1557|Ayo!
+1558|Oh tidak!
+1559|Apa ibu kota Jepang?
+1560|Apa ibu kota Australia?
+1561|Canberra
+1562|Apa ibu kota Kanada?
+1563|Ottawa
+1564|Apa ibu kota Nigeria?
+1565|Apa ibu kota Brasil?
+1566|Apa ibu kota Kenya?
+1567|Apa ibu kota Ghana?
+1568|Tamale
+1569|Cape Coast
+1570|Apa mata uang Jepang?
+1571|Yen
+1572|Won
+1573|Yuan
+1574|Rupee
+1575|Apa mata uang Britania Raya?
+1576|Pound sterling
+1577|Dolar
+1578|Krona
+1579|Apa mata uang Swedia?
+1580|Franc
+1581|Peso
+1582|Apa mata uang Afrika Selatan?
+1583|Rand
+1584|Shilling
+1585|Apa mata uang Uni Emirat Arab?
+1586|Riyal
+1587|Dinar
+1588|Sungai apa yang mengalir melewati Paris?
+1589|Seine
+1590|Rhein
+1591|Donau
+1592|Spree
+1593|Sungai apa yang mengalir melewati Roma?
+1594|Po
+1595|Negara mana yang wilayahnya terluas?
+1596|Rusia
+1597|Kanada
+1598|Tiongkok
+1599|Samudra mana yang terbesar?
+1600|Pasifik
+1601|Atlantik
+1602|Hindia
+1603|Arktik
+1604|Gunung Fuji ada di negara mana?
+1605|Jepang
+1606|Nepal
+1607|Table Mountain menghadap kota mana?
+1608|Cape Town
+1609|Durban
+1610|Gunung Sugarloaf menjulang di atas kota mana?
+1611|Lisboa
+1612|Lima
+1613|Colosseum ada di kota mana?
+1614|Roma
+1615|Athena
+1616|Milan
+1617|Gerbang Brandenburg ada di kota mana?
+1618|Berlin
+1619|München
+1620|Wina
+1621|Negara mana yang disebut Negeri Matahari Terbit?
+1622|Industri film Hindi di Mumbai dijuluki…
+1623|Hollywood
+1624|Industri film Nigeria dijuluki…
+1625|Kota Meksiko dibangun di atas kota Aztek yang mana?
+1626|Tenochtitlan
+1627|Apa sungai terpanjang di Afrika?
+1628|Nil
+1629|Kongo
+1630|Gurun apa yang menutupi sebagian besar Afrika Utara?
+1631|Sahara
+1632|Gobi
+1633|Gunung Kilimanjaro ada di negara mana?
+1634|Etiopia
+1635|Apa bahasa utama Brasil?
+1636|Portugis
+1637|Spanyol
+1638|Prancis
+1639|Italia
+1640|Bendera negara mana yang bergambar daun maple merah?
+1641|Austria
+1642|Denmark
+1643|Kota mana yang dijuluki “Apel Besar”?
+1644|Boston
+1645|Gerbang India berdiri di kota mana?
+1646|Delhi
+1647|Jembatan pelabuhan kota mana yang dijuluki “Gantungan Baju”?
+1648|Apa kota terbesar di Kanada?
+1649|Stockholm tersebar di berapa pulau utama?
+1650|Menara Eiffel ada di kota mana?
+1651|Lyon
+1652|Brussel
+1653|Jenewa
+1654|Kota mana yang punya karnaval terkenal dengan sekolah samba?
+1655|Madrid
+1656|Havana
+1657|Berapa petak di papan Skyline Estates?
+1658|Apa yang dibayar penyewa kepada pemilik rumah?
+1659|Pajak
+1660|Bunga
+1661|Ghana ada di benua apa?
+1662|Amerika Selatan
+1663|Barcelona ada di negara mana?
+1664|Portugal
+1665|Manchester ada di negara mana?
+1666|Uppsala ada di negara mana?
+1667|Norwegia
+1668|Finlandia
+1669|Laut Tengah
+1670|Laut Merah
+1671|Laut Baltik
+1672|Laut Utara
+1673|Di papan {@0}, di mana {#0}?
+1674|🧠 Kuis {@0}
+1675|Jawab benar untuk menang
+1676|Benar! {#0} 🎉
+1677|Belum tepat. Jawabannya {#0}
+1678|💸 Tangkap Uang!
+1679|Ketuk uang kertas sebelum terbang. {#0} per lembar, {#1} detik.
+1680|Kamu menangkap {#0} lembar: {#1}!
+1681|Tidak ada uang yang tertangkap kali ini!
+1682|🍀 Tiket Keberuntungan {@0}! Tidak masuk sel kali ini.
+1683|🌀 Gelombang Kaos! {@0} mendapat hari gajian tiga kali lipat
+1684|Libur pajak! Tidak ada yang perlu dibayar.
+1685|melempar {#0} {#1}{@0}.
+1686|Keunggulan tokenmu memberimu {#0} lemparan ulang lagi di permainan ini.
+1687|Keunggulan tokenmu memberimu {#0} lemparan ulang lagi di permainan ini.
+1688|Pakai lemparan ini
+1689|🎲 Lempar ulang (sisa {#0})
+1690|Penguat XP ganda
+1691|Menang + XP permainan
+1692|XP permainan
+1693|Permainan
+1694|Sewa terbesar
+1695|{@0} menagih {#0} sekaligus
+1696|Pembeli teratas
+1697|Pembangun ulung
+1698|dan menyelesaikan {#0} pencakar langit
+1699|dan menyelesaikan {#0} pencakar langit
+1700|{@0} melakukan {#0} peningkatan bangunan
+1701|{@0} melakukan {#0} peningkatan bangunan
+1702|Langganan sel
+1703|{@0} masuk sel {#0} kali
+1704|{@0} masuk sel {#0} kali
+1705|Jago transaksi
+1706|{@0} menyelesaikan {#0} tukar
+1707|{@0} menyelesaikan {#0} tukar
+1708|Permainan selesai.
+1709|Skor Kejuaraan akhir
+1710|Klasemen akhir
+1711|· bangkrut
+1712|· Berevolusi menjadi {@0}!
+1713|· ada hadiah untuk diklaim!
+1714|🏆 piala
+1715|Level {#0} · {#1}
+1716|{@0} adalah pemilik {@1}!
+1717|Beranda
+1718|Permainan baru
+1719|Main lagi
+1720|· {#0}× XP untuk {#1} permainan
+1721|Putar!
+1722|Sang Pemilik Restoran
+1723|Memiliki setiap kafe di sudut kota.
+1724|Sang Penjelajah

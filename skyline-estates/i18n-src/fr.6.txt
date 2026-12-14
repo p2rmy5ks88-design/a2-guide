@@ -1,0 +1,330 @@
+1395|Sons du jeu
+1396|Dés, pièces et pas sur le plateau.
+1397|Ambiance de rue
+1398|Brouhaha, circulation, oiseaux ou pluie selon la ville.
+1399|Skyline FM
+1400|Une station sur chaque plateau : un mélange aléatoire mixé par un DJ de {#0} morceaux de Kenstylez.
+1401|Vibration
+1402|Légères vibrations sur iPhone pour les dés, les achats, la construction, les loyers et la victoire.
+1403|Volume
+1404|Morceau suivant
+1405|Sur iPhone, désactive le mode silencieux et monte le volume.
+1406|Temps écoulé ! Fin du tour de {@0}
+1407|Étoile
+1408|★ Étoile porte-bonheur ! {@0} tire une {@1}
+1409|🚕 Taxi turbo ! {@0} file jusqu’à {@1}
+1410|Un plateau, les plus belles rues du monde
+1411|Paris
+1412|Brésil
+1413|Terminal {#0}
+1414|Police de la circulation
+1415|l’hôpital de la ville
+1416|Se balance de gauche à droite comme un tricycle sur une route cahoteuse.
+1417|Bondit de case en case avec un battement à l’atterrissage.
+1418|Se dandine pendant que son couvercle tremble.
+1419|Décolle, survole le plateau et plane jusqu’à l’atterrissage.
+1420|File dans les virages en klaxonnant.
+1421|Se balance au rythme du pagayeur.
+1422|Avance en crachant de la fumée.
+1423|Tourne et sautille comme un danseur de carnaval.
+1424|Décolle et vole jusqu’à la case suivante.
+1425|Décolle en trombe et redescend en flottant.
+1426|Flotte et pivote avec majesté.
+1427|Roule sur le côté.
+1428|Pas encore d’avantages. Joue dans ta couleur de joueur.
+1429|Finition bleue · Jour de paie {#0} · {#1} relance par partie
+1430|Finition violette · Jour de paie {#0} · {#1} relance · Passe chance
+1431|Finition {@0} avec socle lumineux · Jour de paie {#0} · {#1} relances · Passe chance
+1432|Finition cramoisie avec aura de braises pulsante · Jour de paie {#0} · {#1} relances · Passe chance · Bouclier de loyer (ton premier loyer de chaque partie est divisé par deux) · {#2} pièces à chaque partie avec ce pion · Titre Mythique
+1433|Aura arc-en-ciel changeante avec étincelles en orbite · Jour de paie {#0} · {#1} relances · {#2} Passes chance · Bouclier de loyer · Déferlante du chaos (ton premier passage par le Départ de chaque partie rapporte le triple) · {#3} pièces et {#4} XP à chaque partie avec ce pion · Titre Chaotique
+1434|Jour de paie +
+1435|Passe chance
+1436|premier loyer divisé par deux
+1437|premier jour de paie au Départ triplé
+1438|pièces de partie +
+1439|XP du joueur +
+1440|Aucun pouvoir
+1441|Aucun pouvoir en Commun. Fais-le évoluer pour le débloquer.
+1442|Mer et Ciel
+1443|Culture et Fortune
+1444|loyers divisés par deux
+1445|Gagne {#0} parties avec ce pion ({#1}/{#2})
+1446|Atteins le niveau de joueur {#0} (actuellement {#1})
+1447|Impossible d’enregistrer la progression du pion. Vérifie le stockage de l’appareil.
+1448|Pôles de transport
+1449|Banque
+1450|Finition or poli pour ton pion.
+1451|Chrome miroir. Gratuit sur le parcours de saison au palier {#0}
+1452|Rouge rubis profond.
+1453|Noir volcanique brillant.
+1454|Cyan lumineux. Passe de saison Premium, palier {#0}
+1455|Cristal limpide comme la glace. Passe de saison Premium, palier {#0}
+1456|Atteins le niveau {#0} ou débloque {@0} pour {@1}
+1457|Termine {#0} partie à {@0} ({#1}/{#2}) ou débloque pour {@1}
+1458|Termine {#0} parties à {@0} ({#1}/{#2}) ou débloque pour {@1}
+1459|Badge
+1460|Niveau supérieur
+1461|Médaille de ville
+1462|Succès débloqué
+1463|Marbre blanc poli incrusté d’or, avec un socle doré.
+1464|Une ville quadrillée qui brille à minuit. Des lignes de lumière jusqu’à l’horizon.
+1465|Ton plateau flotte sur un pont de verre au-dessus des nuages.
+1466|Basalte noir fendu de rivières de lave incandescente.
+1467|Plaines de cristal gelé avec un socle de glace scintillant.
+1468|Hauts-fonds turquoise, bancs de sable blanc et jardins de corail.
+1469|Un habillage complet du plateau : bordure bleu marine et argent, rues bleu glacier et une marina avec phare et voiliers au centre.
+1470|Un habillage complet du plateau : bordure émeraude et or, rues vert menthe et jardins à la française autour d’un pavillon à dôme doré au centre.
+1471|Dalles de fête éclatantes couvertes de confettis.
+1472|Bienvenue à {@0}
+1473|Vainqueur à {@0}
+1474|Champion de {@0}
+1475|Débutant à {@0}
+1476|Propriétaire à {@0}
+1477|Rue phare
+1478|Tour à {@0}
+1479|Maître des transports
+1480|Jour de loyer
+1481|Coureur de {#0}
+1482|Habitué de la cellule
+1483|Négociant à {@0}
+1484|As des enchères
+1485|Magnat de {@0}
+1486|Badge doré
+1487|Pion {@0}
+1488|Socle doré
+1489|Décor {@0}
+1490|Niveau {#0} : {#1}
+1491|Débloqué : {#0}
+1492|Nouveau :
+1493|Gala Skyline
+1494|Nuits de {@0}
+1495|Heure dorée
+1496|Fièvre du festival
+1497|Palier de saison {#0}
+1498|{@0} (déjà possédé)
+1499|Construis {#0} maisons
+1500|Conclus {#0} échanges
+1501|Remporte {#0} enchères
+1502|Construis {#0} tours
+1503|Termine {#0} parties en ligne
+1504|Hebdo :
+1505|Défi hebdomadaire
+1506|Ligue {@0} !
+1507|Ligue {@0}
+1508|{#0} médaille {@0}
+1509|{#0} médaille
+1510|Journée de la propriété
+1511|Achète {#0} propriétés dans une partie terminée
+1512|Rallye des loyers
+1513|✓ Récompense enregistrée
+1514|Attribuée une fois à la fin d’une partie
+1515|Événement du jour · {@0}
+1516|Achète {#0} propriétés dans une partie
+1517|Construis {#0} maisons dans une partie
+1518|Termine une partie
+1519|Gagne une partie
+1520|Passe {#0} fois par le Départ dans une partie
+1521|Construis une tour
+1522|Mission du jour :
+1523|Quotidien :
+1524|Toutes les missions du jour sont faites !
+1525|Bonus du jour
+1526|Série de {#0} jours 🔥
+1527|Reviens demain
+1528|Un tour de roue gratuit par jour. Chaque lot a la même chance : {#0} sur {#1}.
+1529|Ta prochaine partie terminée rapporte double XP.
+1530|Tu as gagné {#0} !
+1531|Les services publics ne touchent pas de loyer ce tour-ci.
+1532|🎉 Week-end de fête !
+1533|Le loyer de toutes les rues augmente de {#0} ce tour-ci.
+1534|⛽ Pénurie de carburant !
+1535|Le loyer des transports double ce tour-ci.
+1536|🧾 Trêve fiscale !
+1537|Aucun impôt ni frais à payer ce tour-ci.
+1538|💰 Bonus {@0} !
+1539|🌧️ Saison des tempêtes !
+1540|Mauvais temps : le loyer des deux groupes de couleur les moins chers est divisé par deux ce tour-ci.
+1541|🏗️ Boom de la construction !
+1542|Maisons et tours à moitié prix ce tour-ci.
+1543|🎁 Aide au démarrage !
+1544|🎟️ Tirage au sort !
+1545|🎟️ {@0} gagne le tirage au sort !
+1546|🏖️ Jour férié !
+1547|Passer par le Départ rapporte le double ce tour-ci.
+1548|Les pôles de transport ne touchent pas de loyer ce tour-ci.
+1549|🛒 Jour de marché !
+1550|Le loyer des rues {@0} et {@1} augmente de {#0} ce tour-ci.
+1551|🚆 Grève des trains !
+1552|Les trains s’arrêtent : les pôles de transport ne touchent pas de loyer ce tour-ci.
+1553|Le loyer des rues {@0} double ce tour-ci, et chacun reçoit {#0} pour fêter ça.
+1554|Bien joué !
+1555|Aïe !
+1556|Waouh !
+1557|C’est parti !
+1558|Oh non !
+1559|Quelle est la capitale du Japon ?
+1560|Quelle est la capitale de l’Australie ?
+1561|Canberra
+1562|Quelle est la capitale du Canada ?
+1563|Ottawa
+1564|Quelle est la capitale du Nigeria ?
+1565|Quelle est la capitale du Brésil ?
+1566|Quelle est la capitale du Kenya ?
+1567|Quelle est la capitale du Ghana ?
+1568|Tamale
+1569|Cape Coast
+1570|Quelle est la monnaie du Japon ?
+1571|Yen
+1572|Won
+1573|Yuan
+1574|Roupie
+1575|Quelle est la monnaie du Royaume-Uni ?
+1576|Livre sterling
+1577|Dollar
+1578|Couronne
+1579|Quelle est la monnaie de la Suède ?
+1580|Franc
+1581|Peso
+1582|Quelle est la monnaie de l’Afrique du Sud ?
+1583|Rand
+1584|Shilling
+1585|Quelle est la monnaie des Émirats arabes unis ?
+1586|Riyal
+1587|Dinar
+1588|Quel fleuve traverse Paris ?
+1589|Seine
+1590|Rhin
+1591|Danube
+1592|Spree
+1593|Quel fleuve traverse Rome ?
+1594|Pô
+1595|Quel est le plus grand pays par sa superficie ?
+1596|Russie
+1597|Canada
+1598|Chine
+1599|Quel est le plus grand océan ?
+1600|Pacifique
+1601|Atlantique
+1602|Indien
+1603|Arctique
+1604|Dans quel pays se trouve le mont Fuji ?
+1605|Japon
+1606|Népal
+1607|La montagne de la Table domine quelle ville ?
+1608|Le Cap
+1609|Durban
+1610|Le Pain de Sucre s’élève au-dessus de quelle ville ?
+1611|Lisbonne
+1612|Lima
+1613|Dans quelle ville se trouve le Colisée ?
+1614|Rome
+1615|Athènes
+1616|Milan
+1617|Dans quelle ville se trouve la porte de Brandebourg ?
+1618|Berlin
+1619|Munich
+1620|Vienne
+1621|Quel pays est appelé le pays du Soleil-Levant ?
+1622|L’industrie du cinéma hindi de Mumbai est surnommée…
+1623|Hollywood
+1624|L’industrie du cinéma nigériane est surnommée…
+1625|Mexico a été bâtie sur le site de quelle cité aztèque ?
+1626|Tenochtitlan
+1627|Quel est le plus long fleuve d’Afrique ?
+1628|Nil
+1629|Congo
+1630|Quel désert couvre une grande partie de l’Afrique du Nord ?
+1631|Sahara
+1632|Gobi
+1633|Dans quel pays se trouve le Kilimandjaro ?
+1634|Éthiopie
+1635|Quelle est la langue principale du Brésil ?
+1636|Portugais
+1637|Espagnol
+1638|Français
+1639|Italien
+1640|Le drapeau de quel pays porte une feuille d’érable rouge ?
+1641|Autriche
+1642|Danemark
+1643|Quelle ville est surnommée « la Grosse Pomme » ?
+1644|Boston
+1645|Dans quelle ville se dresse la Porte de l’Inde ?
+1646|Delhi
+1647|Le pont du port de quelle ville est surnommé « le Cintre » ?
+1648|Quelle est la plus grande ville du Canada ?
+1649|Stockholm s’étend sur combien d’îles principales ?
+1650|Dans quelle ville se trouve la tour Eiffel ?
+1651|Lyon
+1652|Bruxelles
+1653|Genève
+1654|Quelle ville accueille un célèbre carnaval avec des écoles de samba ?
+1655|Madrid
+1656|La Havane
+1657|Combien de cases compte un plateau Skyline Estates ?
+1658|Que paient les locataires au propriétaire ?
+1659|Impôt
+1660|Intérêts
+1661|Sur quel continent se trouve le Ghana ?
+1662|Amérique du Sud
+1663|Dans quel pays se trouve Barcelone ?
+1664|Portugal
+1665|Dans quel pays se trouve Manchester ?
+1666|Dans quel pays se trouve Uppsala ?
+1667|Norvège
+1668|Finlande
+1669|Mer Méditerranée
+1670|Mer Rouge
+1671|Mer Baltique
+1672|Mer du Nord
+1673|Sur le plateau {@0}, où se trouve {#0} ?
+1674|🧠 Quiz {@0}
+1675|Réponds juste pour gagner
+1676|Bonne réponse ! {#0} 🎉
+1677|Pas tout à fait. La réponse est {#0}
+1678|💸 Attrape l’argent !
+1679|Touche les billets avant qu’ils s’envolent. {#0} chacun, {#1} secondes.
+1680|Tu as attrapé {#0} billets : {#1} !
+1681|Aucun billet attrapé cette fois !
+1682|🍀 Passe chance de {@0} ! Pas de cellule cette fois.
+1683|🌀 Déferlante du chaos ! {@0} touche un triple jour de paie
+1684|Trêve fiscale ! Rien à payer.
+1685|a fait {#0} {#1}{@0}.
+1686|L’avantage de ton pion te permet de relancer encore {#0} fois dans cette partie.
+1687|L’avantage de ton pion te permet de relancer encore {#0} fois dans cette partie.
+1688|Garder ce lancer
+1689|🎲 Relancer ({#0} restantes)
+1690|Boost double XP
+1691|Victoire + XP de partie
+1692|XP de partie
+1693|Partie
+1694|Plus gros loyer
+1695|{@0} a encaissé {#0} d’un coup
+1696|Meilleur acheteur
+1697|Maître bâtisseur
+1698|et a achevé {#0} gratte-ciel
+1699|et a achevé {#0} gratte-ciel
+1700|{@0} a fait {#0} amélioration de bâtiment
+1701|{@0} a fait {#0} améliorations de bâtiments
+1702|Habitué de la cellule
+1703|{@0} est allé en cellule {#0} fois
+1704|{@0} est allé en cellule {#0} fois
+1705|Roi des affaires
+1706|{@0} a conclu {#0} échange
+1707|{@0} a conclu {#0} échanges
+1708|Partie terminée.
+1709|Score de championnat final
+1710|Classement final
+1711|· en faillite
+1712|· A évolué en {@0} !
+1713|· récompenses à récupérer !
+1714|🏆 trophées
+1715|Niveau {#0} · {#1}
+1716|{@0} est le propriétaire de {@1} !
+1717|Accueil
+1718|Nouvelle partie
+1719|Rejouer
+1720|· {#0}× XP pendant {#1} partie
+1721|Tourner !
+1722|Le Restaurateur
+1723|Possède tous les cafés de quartier de la ville.
+1724|L’Exploratrice
