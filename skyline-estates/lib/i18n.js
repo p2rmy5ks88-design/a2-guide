@@ -30,7 +30,8 @@
   function refreshNames(){if(names&&Date.now()-namesAt<4000)return;names=nameList();namesAt=Date.now();const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');nameRe=names.length?new RegExp('(?<![\\p{L}])(?:'+names.map(esc).join('|')+')(?![\\p{L}])','gu'):null}
   function mask(s){const vals={n:[],a:[]};let k=s;if(nameRe)k=k.replace(nameRe,m=>{vals.a.push(m);return'{@'+(vals.a.length-1)+'}'});
     k=k.replace(NUM,m=>{if(!/\d/.test(m))return m;const t=m.trim(),lead=m.slice(0,m.indexOf(t)),tail=m.slice(m.indexOf(t)+t.length);vals.n.push(t);return lead+'{#'+(vals.n.length-1)+'}'+tail});return{key:k,vals}}
-  const unmask=(t,v)=>t.replace(/\{#(\d+)\}/g,(_,i)=>v.n[+i]??'').replace(/\{@(\d+)\}/g,(_,i)=>v.a[+i]??'');
+  // A number can carry the sentence's own full stop or comma ("floor 68."); don't double it when the translation has one too.
+  const unmask=(t,v)=>t.replace(/\{#(\d+)\}([.,]?)/g,(_,i,p)=>{const x=v.n[+i]??'';return p&&x.endsWith(p)?x:x+p}).replace(/\{@(\d+)\}/g,(_,i)=>v.a[+i]??'');
   const keyOf=s=>{refreshNames();return mask(String(s).replace(/\s+/g,' ').trim()).key};
   let dict=null,lang='en';const cache=new Map();
   function tr(raw){if(!dict||typeof raw!=='string')return raw;const s=raw.replace(/\s+/g,' ').trim();if(!s||!/[A-Za-z]/.test(s))return raw;
@@ -55,11 +56,14 @@
     const btns=LANGS.map(([c,n])=>({k:c,label:(c===cur?'✓ ':'')+n,primary:c===cur}));
     Promise.resolve(modal({cls:'wide i18n-pick',html:'<div class="mh" data-no-i18n>Language</div><p class="small">'+(cur==='system'?'Following your device language.':'')+'</p>',btns:[...btns,{k:'x',label:'Close'}]})).then(k=>{if(!k||k==='x'||k===cur)return;
       try{PREF.lang=k;savePref()}catch(e){try{const p=JSON.parse(localStorage.getItem('skylinePrefs')||'{}');p.lang=k;localStorage.setItem('skylinePrefs',JSON.stringify(p))}catch(_){}}location.reload()})}
-  function settingsRow(){const T=document.getElementById('title');if(!T)return;const host=T.querySelector('.pane-settings, #pane.sec-settings, #pane');if(!host||!/Settings/i.test((T.querySelector('#pane')||{}).className||'')&&!host.querySelector('#sUi'))return;if(host.querySelector('#sLang'))return;
-    const ui=host.querySelector('#sUi');const card=(ui&&ui.closest('.card'))||host.querySelector('.card');if(!card)return;
-    const cur=LANGS.find(l=>l[0]===pref())||LANGS[0];const row=document.createElement('div');row.className='card';row.id='sLang';
-    row.innerHTML='<div class="ch">🌐 Language</div><button type="button" class="sm" id="sLangB" data-no-i18n>'+cur[1]+(cur[0]==='system'?' · '+((LANGS.find(l=>l[0]===device())||[0,'English'])[1]):'')+' ›</button>';card.before(row);row.querySelector('#sLangB').onclick=picker}
-  const T=document.getElementById('title');if(T)new MutationObserver(()=>{if(T.querySelector('#sUi')&&!T.querySelector('#sLang'))settingsRow()}).observe(T,{childList:true,subtree:true});
+  function settingsRow(){const T=document.getElementById('title');if(!T||T.querySelector('#sLang'))return;const ui=T.querySelector('#stUi, #sUi');if(!ui)return;
+    const cur=LANGS.find(l=>l[0]===pref())||LANGS[0],label=cur[1]+(cur[0]==='system'?' · '+((LANGS.find(l=>l[0]===device())||[0,'English'])[1]):'');
+    const strow=ui.closest('.strow');let row;
+    if(strow){row=document.createElement('div');row.className='strow';row.id='sLang';row.innerHTML='<div><b>Language</b><small>Menus, rules and game text. Street and city names stay as they are.</small></div><div class="stctl"><button type="button" class="seg-btn sm" id="sLangB" data-no-i18n>🌐 '+label+' ›</button></div>';strow.before(row)}
+    else{const card=ui.closest('.card');if(!card)return;row=document.createElement('div');row.className='card';row.id='sLang';row.innerHTML='<div class="ch">🌐 Language</div><button type="button" class="sm" id="sLangB" data-no-i18n>'+label+' ›</button>';card.before(row)}
+    row.querySelector('#sLangB').onclick=picker}
+  const css=document.createElement('style');css.textContent='#sLangB{border-radius:999px;padding:8px 14px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:inherit;font-weight:700;white-space:nowrap}';document.head.append(css);
+  const T=document.getElementById('title');if(T)new MutationObserver(()=>{if(T.querySelector('#stUi, #sUi')&&!T.querySelector('#sLang'))settingsRow()}).observe(T,{childList:true,subtree:true});
   window.SkylineI18n=Object.freeze({version:1,LANGS,active,pref,device,keyOf,tr:s=>tr(s),picker,_load:load});
   const want=active();if(want!=='en'){if(document.body)load(want);else document.addEventListener('DOMContentLoaded',()=>load(want))}
 })();

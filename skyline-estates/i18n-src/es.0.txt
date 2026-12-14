@@ -1,0 +1,260 @@
+0|(IA) está gestionando propiedades…
+1|(IA) está jugando…
+2|(IA) está tirando…
+3|, es tu turno.
+4|/ {#0} monumentos
+5|/ {#0} fichas
+6|/ {#0} · {#1} para Plata
+7|: la primera casa allí cuesta la mitad en cada partida.
+8|Una torre en París
+9|Un pie en Bombay
+10|Un pie en París
+11|Un pie en Tokio
+12|Un marco de mármol pulido con incrustaciones de oro.
+13|Una segunda recompensa en los {#0} niveles
+14|Una inversión sólida.
+15|Una historia por las ocho ciudades del tablero mundial
+16|Un turno dura {#0} segundos; si se acaba, el juego lo juega por ti. Tres tiempos agotados seguidos pierden la partida.
+17|IA
+18|JUEGA LA IA
+19|Nivel de la IA
+20|IA · Constructora
+21|IA · Inversora
+22|IA · Negociante
+23|Aceptar / comparar resultados
+24|Aceptar invitaciones amistosas
+25|Accesibilidad
+26|Cuenta y recuperación
+27|Anotado.
+28|En todas las partidas de esta semana
+29|Avanzado
+30|Tras la ronda {#0} gana la mayor Puntuación de Campeonato. La Campana Final suena en las últimas cinco rondas.
+31|Tras la ronda {#0} gana el mayor patrimonio; cada torre suma un bonus. La Campana Final sube los alquileres en las últimas tres rondas.
+32|Agente del Caos
+33|Todo ({#0})
+34|¡Voy con todo en esta!
+35|Siempre activos en Skyline Duel. En otras partidas sin conexión, actívalos en Más reglas de la casa (siguen desactivados en las salas online informales). Sacar una carta {@0} o {@1} también puede darte un potenciador, que aparece junto a Tirar: ⚡ Rayo quita un nivel a un edificio rival (recupera la mitad del coste), 🔎 Inspector bloquea el alquiler de una propiedad rival esta ronda y la siguiente, 🛡️ Escudo bloquea el siguiente ataque contra ti. Quien va primero no puede atacar.
+36|Siempre activos en un Duelo. Una carta {@0} o {@1} también puede darte uno: ⚡ Rayo baja un nivel a un edificio rival (recupera la mitad del coste), 🔎 Inspector bloquea el alquiler de una propiedad rival esta ronda y la siguiente, 🛡️ Escudo bloquea el siguiente ataque. Toca el potenciador junto a Tirar en tu turno. Quien va en cabeza no puede atacar. El servidor comprueba cada jugada, así que nadie puede hacer trampa.
+37|Una voz opcional que anuncia compras, cartas y eventos de la ciudad. Desactivada por defecto; actívala en Ajustes.
+38|Otra más para mi colección.
+39|Responde bien {#0} preguntas del Quiz Mundial.
+40|Cualquier ciudad
+41|Aspecto y cámara
+42|Ayuda en este turno
+43|Casa de subastas
+44|Audio
+45|Modo de ayuda: pistas
+46|Disponible · guardado en este dispositivo
+47|Avatar y nombre
+48|Avatar {#0}
+49|Los avatares son gratis y solo cambian tu aspecto. Las fichas y sus poderes no cambian.
+50|Bonus medio de alquiler
+51|Premios
+52|CONSTRUYE · INVIERTE · CRECE
+53|Atrás
+54|Saldo mientras juegas: {#0} monedas.
+55|Lleva a la bancarrota a otro jugador.
+56|Lleva a la bancarrota a {#0} jugadores en una partida.
+57|Cazagangas
+58|Aspecto básico
+59|Contra el reloj
+60|Pujas y adquisiciones
+61|Gran colección
+62|Basalto negro y lava incandescente.
+63|Campeón del tablero: {#0} de {#1}
+64|Tablero y construcción
+65|Vista del tablero
+66|Tablero {#0}
+67|Bronce
+68|Trofeo corona de bronce
+69|Liga Bronce, {#0} trofeos
+70|Insignia escudo de bronce
+71|Bronce ·
+72|Bronce · {#0}
+73|Construye Bombay
+74|Construye una ciudad costera compartida
+75|Construye una torre.
+76|Construye sin tener el grupo de color completo (construcción libre).
+77|Construye {#0} casas en partidas válidas
+78|Construye {#0} casas en una partida completada
+79|Rumbo a Lagos
+80|Rumbo a Londres
+81|Rumbo a Nairobi
+82|Rumbo a Tokio
+83|Mejoras de edificios
+84|Edificios
+85|Compra un objeto con monedas.
+86|Compra calles en cualquier partida de {@0}. Cada calle que posees se une a tu patrimonio para siempre.
+87|Compra calles, completa grupos, construye tu skyline.
+88|Compra calles. Construye torres. Domina el skyline.
+89|Compra la calle, o pasa y ambos jugadores pujan en secreto. Gana la puja más alta; un empate significa que no hay venta.
+90|Comprar {@0} por {#0} monedas
+91|Comprar
+92|CIUDAD DESTACADA · ESTA SEMANA
+93|Cámara
+94|Cámara: seguir la ficha
+95|Maestro de cartas
+96|Cartas y calabozo
+97|Carrera
+98|Tableros de carrera
+99|Los tableros de carrera multiplican esas monedas y SC de partida: City Ventures ×{#0} After Hours ×{#1} Tramline ×{#2} Apex ×{#3} Aurora ×{#4} Monsoon ×{#5} Ember Isle ×{#6} Orbit ×{#7} y {@0} ×{#8} Una victoria en City Ventures paga {#9} monedas; una victoria en Skyline {@1} paga {#10}
+100|Modo carrera, {#0} de {#1} tableros desbloqueados
+101|Fiesta del reparto
+102|Las salas online informales y de amigos usan las ventajas de tu ficha, incluidos los poderes combinados de una ficha Ascendente; el juego te pregunta online cuando hay una nueva tirada disponible. Los Skyline Duels clasificatorios mantienen las ventajas desactivadas.
+103|Atrapa {#0} billetes en una ronda de Atrapa el Dinero.
+104|Celebrar
+105|Reta a un amigo
+106|Reta a un amigo: crea una sala y elige Skyline Duel.
+107|Campeón
+108|Campeón de {@0}
+109|Acabado de ficha de campeón · {#0}× XP doble
+110|Campeonato · Ronda {#0}/{#1}
+111|Cambiar ficha del jugador {#0}: {@0}
+112|Caótico
+113|Personajes
+114|Personajes y perfil
+115|Los personajes reaccionan durante la partida.
+116|Los personajes montan en las fichas de modelo {#0}D.
+117|Personajes, fichas y los marcos que ganas jugando.
+118|Elige tu avatar
+119|Elige tu jugada
+120|City Forge
+121|Ciudad destacada · Skyline International
+122|City Ventures
+123|Predeterminado de la ciudad
+124|Evento de ciudad · 🏗️ Auge de la construcción
+125|Evento de ciudad: Auge de la construcción: casas y torres en todas las calles cuestan {#0} menos · última ronda
+126|Evento de ciudad: Expo Mundial: alquiler en calles de Brasil {#0} · última ronda
+127|Evento de ciudad: Expo Mundial: alquiler en calles de Brasil {#0} · quedan {#1} rondas
+128|Eventos de ciudad
+129|Eventos de ciudad: próximo evento en la ronda {#0}
+130|Objetivos de la ciudad
+131|Completar una ciudad por primera vez paga monedas: desde {#0} en Nairobi hasta {#1} en Nueva York.
+132|Cerrar
+133|Cerrar modos de juego
+134|Entrenador y consejos
+135|Monedas
+136|Las monedas se ganan jugando. Sin anuncios ni compras. Gástalas en fichas, acabados, dados, entornos y mejoras. Son distintas del dinero con el que compras calles durante una partida.
+137|Cobra alquiler en Brasil {#0} veces
+138|Cobra {#0} o más en un solo pago de alquiler.
+139|Cobra {#0} de alquiler en una partida
+140|Conseguido
+141|Reuniendo la red
+142|Colección
+143|Categorías de la colección
+144|Ventajas de colección
+145|El gran remontador
+146|Común
+147|Completado
+148|Completa un intercambio
+149|Completa el tutorial de Skyline Origins
+150|Completa los objetivos de hoy para ganar un bonus.
+151|Completa {#0} desafío ápice en Skyline Apex
+152|Completa {#0} desafío de corriente en Skyline Monsoon
+153|Completa {#0} desafíos de distrito en City Ventures
+154|Completa {#0} desafío de gemas en Skyline Ember Isle
+155|Completa {#0} desafíos de monumento en Skyline After Hours
+156|Completa {#0} desafío de negociación en Skyline Tramline
+157|Completa {#0} desafío de órbita en Skyline Orbit
+158|Completa {#0} intercambios.
+159|Completa {#0} desafío de deseos en Skyline Aurora
+160|Partidas completadas
+161|Desafío semanal completado: {#0}.
+162|Conectar competición verificada
+163|Continuar partida
+164|Continuar →
+165|Contrato · Inversor de {@0}
+166|Esquinas
+167|Acabado decorativo
+168|No se pudo conectar con el servicio online. Comprueba tu conexión a internet e inténtalo de nuevo.
+169|No se pudo cargar la clasificación. Comprueba tu conexión y toca Actualizar.
+170|Crea una partida y comparte el código corto de la sala, o toca Invitar amigos. Tus amigos se unen desde la app o el enlace web.
+171|Crear reto
+172|Crear sala
+173|Actual
+174|Ventajas actuales
+175|Fase actual
+176|Fase actual · activa cuando las ventajas de colección están activadas
+177|Partida personalizada
+178|Diario
+179|Desafíos diarios
+180|Evento diario
+181|Evento diario · Día de los constructores
+182|Objetivos diarios
+183|Selección del día
+184|Día {#0}
+185|Negociador nato
+186|Detalles: no disponibles · sin conexión
+187|Desarrolla {#0} propiedades en Bombay
+188|Promotor
+189|Auge de la construcción
+190|Comerciante devoto
+191|Diamante
+192|Dados
+193|Los dados ruedan, rebotan y chocan con física real, y el alquiler derrama monedas. El juego sigue decidiendo cada tirada.
+194|Dados · Común
+195|Dados · Épico
+196|Dados · Legendario
+197|Dados · Raro
+198|Pedestal de exhibición
+199|Bonus de grupo del distrito
+200|Distritos
+201|Hecho
+202|No volver a mostrar
+203|XP doble × {#0}
+204|¡Doble o nada la próxima vez!
+205|¡Dobles! Tira otra vez
+206|Saca {#0} cartas de {@0} o {@1}.
+207|Recorre la calle con un suave vaivén y el rugido del motor.
+208|Cada color está repartido por el tablero. Une tus calles con una cadena eléctrica.
+209|Cada distrito son dos calles reales de una ciudad del juego. Ten ambas para construir; gana el más rico tras la ronda {#0}.
+210|Cada uno empieza con tres calles de valor parecido y el mismo dinero.
+211|Gana una medalla de bronce de ciudad.
+212|Gana una medalla de ciudad {@0}.
+213|Consigue todos los demás trofeos.
+214|Gana el monumento de bronce ({#0} victoria en el tablero International) →
+215|Consigue «Viajero frecuente»: termina {#0} partidas.
+216|Consigue «Sellos del pasaporte»: termina {#0} partidas.
+217|Consigue «Skyline Platino»: consigue todos los demás trofeos.
+218|Conseguidos ({#0})
+219|Monedero de SC ganado: {#0}
+220|Premios de objetivos de temporada/ciudad conseguidos:
+221|Ganado esta temporada
+222|Fácil
+223|Misión diaria válida: {#0}; hasta tres al día.
+224|Las misiones completadas válidas también dan {#0} cada una; máximo tres al día. Guardado en este dispositivo.
+225|Marco de perfil élite · {#0}× XP doble
+226|Termina en
+227|Épico
+228|Equipado
+229|Equipado ✓
+230|Hitos del patrimonio
+231|Progreso del patrimonio: {#0} de {#1} puntos de rareza
+232|Toda la XP que ganas también cuenta aquí. Los desafíos semanales dan {#0} XP de temporada y {#1} monedas cada uno. Lo que reclamas es tuyo, y los objetos que ya tienes se pagan en monedas.
+233|Toda la XP que ganas te hace subir en la temporada. Los niveles gratis pagan {#0}–{#1} monedas, más {#2} SC cada cinco niveles.
+234|Cada capítulo tiene su propio objetivo: poseer las calles de una ciudad, construir casas, cobrar alquiler, levantar una torre o ganar la mesa. Alcanza el objetivo para completar la ciudad y desbloquear la siguiente.
+235|El paisaje propio de cada ciudad
+236|Cada calle que sumas sale del tablero: cómprala, gánala en subasta o construye sobre lo que tienes.
+237|Cada {#0} rondas el volcán entra en erupción sobre un lado.
+238|Todos
+239|Todos sacan una llave de un piso al azar de la torre más alta de {@0}. El piso más alto abre la partida.
+240|Fases de evolución
+241|Excelente precio.
+242|Lo que ya desbloqueaste sigue siendo tuyo. Las mejoras se aplican a partidas futuras y se guardan en este dispositivo.
+243|Experto
+244|PISO
+245|Vientos favorables
+246|Permisos rápidos y crédito barato en toda la ciudad. En partidas de {@0} con
+247|¡Me siento con suerte!
+248|Fan de los festivales
+249|Buscar partida
+250|Buscando partida
+251|Completa un objetivo diario cada día para mantenerla
+252|Termina una partida con {#0} o más reglas de la casa opcionales activadas.
+253|Completa los tres objetivos
+254|Termina una partida online.
+255|Termina partidas de tablero
+256|Termina tu primera partida.
+257|Termina {#0} partidas válidas
+258|Termina {#0} partidas
+259|Termina {#0} partidas.

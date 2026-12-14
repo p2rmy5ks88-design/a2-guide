@@ -1,0 +1,41 @@
+1024|Todo
+1025|Relámpago
+1026|Potenciadores
+1027|Ciudad
+1028|Código
+1029|Noche
+1030|Día
+1031|Redoble
+1032|Bis
+1033|Acabado
+1034|Intermedio
+1035|Unirse
+1036|Monumentos
+1037|Clasificación
+1038|Objetivo
+1039|Tirar
+1040|Saltar
+1041|Apuesta
+1042|Nombre de usuario
+1043|Idioma
+1044|Menús, reglas y textos del juego. Los nombres de calles y ciudades no cambian.
+1045|Sistema
+1046|Fusionar
+1047|Separar
+1048|Conservarla
+1049|Cancelar
+1050|¡Genial!
+1051|Gestionar fusión
+1052|Abrir la Forja de Fichas
+1053|Ascendente
+1054|Historial de la forja:
+1055|No hay mensajes ahora mismo. Aquí aparecerán noticias, actualizaciones y eventos de Skyline Estates.
+1056|Noticias
+1057|Actualización
+1058|Evento
+1059|Mantenimiento
+1060|Fijado
+1061|Buzón, {#0} nuevos
+1062|Termina tu partida primero.
+1063|Elige dos fichas.
+1064|Elige dos fichas distintas.
