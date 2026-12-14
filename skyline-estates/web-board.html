@@ -2633,7 +2633,7 @@ function sharers(p){return (G&&G.players||[]).filter(q=>!q.bankrupt&&q.pos===p.p
 function tokenXY(p){const r=rect(p.pos);let cx=r.x+r.w/2,cy=r.y+r.h/2;
   if(p.pos===10){if(p.inJail){cx=r.x+r.w-48;cy=r.y+48}else{cx=r.x+40;cy=r.y+r.h-36}}
   else if(p.pos%10){const sd=sideOf(p.pos);const push=[[0,18],[-18,0],[0,-18],[18,0]][sd];cx+=push[0];cy+=push[1]}
-  const on=sharers(p),n=Math.max(1,Math.min(6,on.length)),i=Math.max(0,on.indexOf(p))%n,[u,v0]=SPOTS[n-1][i],v=v0-(n>2?3:0),k=p.pos===10?.75:1;
+  const on=sharers(p),n=Math.max(1,Math.min(6,on.length)),i=Math.max(0,on.indexOf(p))%n,[u,v0]=SPOTS[n-1][i],v=v0-(n>2?3:0),k=p.pos===10?.75:p.pos%10?1:1.7;
   const sd=p.pos%10?sideOf(p.pos):0,o=[[u,v],[-v,u],[u,-v],[v,u]][sd];return[cx+o[0]*k,cy+o[1]*k]}
 /* After a token settles, everyone else slides to their spot for the new head count (arrivals and departures). */
 function regroupTokens(skip){if(FAST||!S3||!G)return;for(const q of G.players){if(q===skip||q.bankrupt)continue;const t=tok3[q.id];if(!t||t.moving)continue;

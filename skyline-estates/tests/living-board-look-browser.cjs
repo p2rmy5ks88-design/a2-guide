@@ -39,7 +39,7 @@ let n=0;const ok=m=>{n++;console.log('PASS',m)};
   assert.ok(sym,'every district gets its own symbol');
   const px=await p.evaluate(()=>{const c=S3.boardCanvas.getContext('2d'),i=GROUPS[Object.keys(GROUPS)[0]][0],r=rect(i),S=S3.boardCanvas.width/1100,d=c.getImageData(Math.round((r.x+r.w/2)*S)-2,Math.round((r.y+16)*S)-2,4,4).data;let white=0;for(let k=0;k<d.length;k+=4)if(d[k]>230&&d[k+1]>230&&d[k+2]>230)white++;return white});
   assert.ok(px>=8,'district symbol is painted in the colour band ('+px+' white px)');ok('district symbols are distinct and painted on the board');
-  const spread=await p.evaluate(()=>{const a=tokenXY({id:0,pos:0}),b=tokenXY({id:1,pos:0});const c=tokenXY({id:0,pos:5}),d=tokenXY({id:1,pos:5});return [Math.hypot(a[0]-b[0],a[1]-b[1]),Math.hypot(c[0]-d[0],c[1]-d[1])]});
+  const spread=await p.evaluate(()=>{const A=G.players[0],B=G.players[1],pa=A.pos,pb=B.pos;A.pos=B.pos=0;const a=tokenXY(A),b=tokenXY(B);A.pos=B.pos=5;const c=tokenXY(A),d=tokenXY(B);A.pos=pa;B.pos=pb;return [Math.hypot(a[0]-b[0],a[1]-b[1]),Math.hypot(c[0]-d[0],c[1]-d[1])]});
   assert.ok(spread[0]>spread[1]*1.6,'corner tokens spread further than on streets '+spread);ok('tokens on a corner square spread out');
   const fr=await p.evaluate(()=>{camOverview(P(G.turn).pos,0);drawScene(0);const cv=$('#gl'),cw=cv.clientWidth,ch=cv.clientHeight,m=CAMM.vp;
     const scr=(x,y)=>{const v=[wx(x),0,wz(y)];const c=[0,1,3].map(r=>m[r]*v[0]+m[4+r]*v[1]+m[8+r]*v[2]+m[12+r]);return[(c[0]/c[2]*.5+.5)*cw,(.5-c[1]/c[2]*.5)*ch]};
