@@ -15,6 +15,8 @@ async function idToken(){
   try{const A=window.SkylineAccounts;if(A&&(typeof A.enabled!=='function'||A.enabled())){const pl=await A.player();if(pl&&pl.token)return pl.token}}catch(e){}
   if(typeof FIRE!=='undefined'&&FIRE){try{const t=await FIRE.token();if(t)return t}catch(e){}}
   const e=Error('sign-in');e.code='sign-in';throw e}
+// Your equipped token, its rarity and (Token Forge) its fused donor. Casual rooms play these perks; ranked Duels show the look.
+function myLook(){try{const tok=(setup.slots[0]&&setup.slots[0].tok)||PREF.tok||TOKENS[0];const fx=typeof fusedDonor==='function'?fusedDonor(tok):null;return fx?{tok,tl:tokLv(tok),fx}:{tok,tl:tokLv(tok)}}catch(e){return null}}
 async function api(path,body){const tok=await idToken();let r;
   try{r=await fetch(SVC+path,{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+tok},body:JSON.stringify(body)})}catch(x){const e=Error('network');e.code='network';throw e}
   let j=null;try{j=await r.json()}catch(x){}if(!r.ok){const e=Error((j&&j.error)||'http-'+r.status);e.code=(j&&j.error)||'http';e.status=r.status;throw e}return j}
@@ -111,7 +113,7 @@ async function lobby(code,first){let room=first,timer=0;S.test=!!first.test;
   clearInterval(timer);return k}
 async function join(code){try{const r=await api('/v3/lc/state',{code}).catch(()=>null);
     if(r)S.test=!!r.test;if(r&&r.status!=='lobby'&&r.game){if(r.game.over){forget();toast('That game has finished.');return}return enter(code,r.game)}
-    const j=r&&r.status==='lobby'?r:await api('/v3/lc/join',{code,name:cleanName(myName()||PREF.nick||'Player'),client:CLIENT});return lobby(code,j)}
+    const j=r&&r.status==='lobby'?r:await api('/v3/lc/join',{code,name:cleanName(myName()||PREF.nick||'Player'),client:CLIENT,look:myLook()});return lobby(code,j)}
   catch(e){if(e.code==='not-a-member'||e.code==='room-not-found')forget();toast(T(e.code))}}
 async function menu(){const last=PREF.lcRoom&&Date.now()-PREF.lcRoom.at<2*864e5?PREF.lcRoom.code:null;
   const k=await modal({cls:'wide',html:`<div class="mh">Living City online</div><div class="mtxt muted">Play the new rules with friends. The server runs the game, so every move is checked. Friend rooms are casual; matchmade Duels have a separate ranked ladder when enabled.</div>
@@ -119,7 +121,7 @@ async function menu(){const last=PREF.lcRoom&&Date.now()-PREF.lcRoom.at<2*864e5?
     <div class="olcard"><h4>Skyline Duel</h4><div class="mtxt muted">1 v 1 · 15 rounds · about 12 minutes. 25 seconds per move.</div><div class="olrow"><button class="btn pri" id="lcDuelQ">Find a match</button><button class="btn" id="lcDuelP">Practice</button><button class="btn" id="lcDuelB">Leaderboard</button><button class="btn" id="lcWeekend">Weekend Cup</button><button class="btn" id="lcSocial">Friends &amp; crews</button></div><div class="mtxt muted">Challenge a friend: create a room and choose Skyline Duel.</div></div><div class="olcard"><h4>Join a room</h4><div class="olrow"><input id="lcCode" maxlength="5" placeholder="Code" aria-label="Room code" autocapitalize="characters"><button class="btn" id="lcJoin">Join</button></div>${last?`<h4>Your last room</h4><div class="olrow"><b>${esc(last)}</b><button class="btn" id="lcRe">Rejoin</button></div>`:''}<div class="mtxt muted" id="lcErr"></div></div></div>`,
     btns:[{k:'x',label:'Close'}],onMount:(pn,close)=>{const err=pn.querySelector('#lcErr');
       const need=()=>{if((myName()||'').trim())return true;err.textContent='Set your player name in Play online first.';return false};
-      pn.querySelector('#lcNew').onclick=async()=>{if(!need())return;try{const r=await api('/v3/lc/create',{name:cleanName(myName()),city:setup.city,client:CLIENT,test:S.cap==='test'});close('x');remember(r.code);lobby(r.code,r)}catch(e){err.textContent=T(e.code)}};
+      pn.querySelector('#lcNew').onclick=async()=>{if(!need())return;try{const r=await api('/v3/lc/create',{name:cleanName(myName()),city:setup.city,client:CLIENT,test:S.cap==='test',look:myLook()});close('x');remember(r.code);lobby(r.code,r)}catch(e){err.textContent=T(e.code)}};
       pn.querySelector('#lcJoin').onclick=()=>{const c=(pn.querySelector('#lcCode').value||'').trim().toUpperCase();if(!/^[A-Z0-9]{5}$/.test(c)){err.textContent='Enter the 5-character room code.';return}if(!need())return;close('x');join(c)};
       const re=pn.querySelector('#lcRe');if(re)re.onclick=()=>{close('x');join(last)};
       pn.querySelector('#lcSocial').onclick=()=>{close('x');socialShow()};
@@ -135,9 +137,9 @@ async function menu(){const last=PREF.lcRoom&&Date.now()-PREF.lcRoom.at<2*864e5?
 // Ranked Duel rewards are granted by the server and claimed once per match (friend rooms return nothing).
 const claimed=new Set();
 async function duelClaim(r){const g=r&&r.game;if(!g||!g.over||!g.G||!g.G.set||g.G.set.duel!==1||claimed.has(r.code))return;
-  try{const c=await api('/v3/duel/claim',{code:r.code});claimed.add(r.code);const rw=c.reward||{};if(rw.coins)addCoins(rw.coins,'Skyline Duel');if(rw.xp)addXP(rw.xp,'Skyline Duel');
+  try{const c=await api('/v3/duel/claim',{code:r.code});claimed.add(r.code);const rw=c.reward||{};if(rw.coins)addCoins(rw.coins,'Skyline Duel');if(rw.xp)addXP(rw.xp,'Skyline Duel');const core=c.won&&!c.alreadyClaimed&&window.SkylineTokenForge?SkylineTokenForge.earnCore('duel',1):0;
     const me=await api('/v3/duel/me',{}).catch(()=>null);const d=c.rated?` · rating ${c.before} → ${c.after}`:' · unrated rematch';
-    toast(`${c.draw?'Duel drawn':c.won?'Duel won':'Duel lost'}${rw.coins?` · +${rw.coins} coins · +${rw.xp} XP`:rw.capped?' · daily reward limit reached':''}${d}${me&&me.rec?` · ${me.rec.tier}`:''}`)}catch(e){}}
+    toast(`${c.draw?'Duel drawn':c.won?'Duel won':'Duel lost'}${rw.coins?` · +${rw.coins} coins · +${rw.xp} XP`:rw.capped?' · daily reward limit reached':''}${core?' · +1 Forge Core':''}${d}${me&&me.rec?` · ${me.rec.tier}`:''}`)}catch(e){}}
 // Verified ranking data for other screens (Leagues): the server's ladder and your own record.
 async function duelRanking(){const [board,me]=await Promise.all([api('/v3/duel/leaderboard',{}),api('/v3/duel/me',{})]);return{board,me}}
 async function duelBoardShow(){let b=null,me=null;try{[b,me]=await Promise.all([api('/v3/duel/leaderboard',{}),api('/v3/duel/me',{})])}catch(e){toast(T(e.code));return}
@@ -173,7 +175,7 @@ async function duelQueue(){let t0=Date.now(),timer=0,stop=false;
   const k=await modal({html:`<div class="mh">Skyline Duel</div><div class="mtxt">Finding a rival… <b id="dqS">0 s</b></div><div class="mtxt muted" id="dqMsg">Searching near your skill rating. The range widens as you wait.</div><div class="mtxt muted" id="lcErr"></div>`,
     btns:[{k:'practice',label:'Practice instead'},{k:'x',label:'Cancel'}],onMount:(pn,close)=>{let busy=false;const tick=async()=>{if(stop||busy||!pn.isConnected)return;busy=true;const s=Math.round((Date.now()-t0)/1000);pn.querySelector('#dqS').textContent=s+' s';
         if(s>=45)pn.querySelector('#dqMsg').textContent='Nobody else is searching right now. Keep waiting, or practise against the computer.';
-        try{const r=await api('/v3/lc/queue',{name:cleanName(myName()||PREF.nick||'Player'),client:CLIENT});if(r.matched){stop=true;clearInterval(timer);close('go');const st=await api('/v3/lc/state',{code:r.code});remember(r.code);enter(r.code,st.game);duelClock(st)}}
+        try{const r=await api('/v3/lc/queue',{name:cleanName(myName()||PREF.nick||'Player'),client:CLIENT,look:myLook()});if(r.matched){stop=true;clearInterval(timer);close('go');const st=await api('/v3/lc/state',{code:r.code});remember(r.code);enter(r.code,st.game);duelClock(st)}}
         catch(e){pn.querySelector('#lcErr').textContent=T(e.code)}finally{busy=false}};tick();timer=setInterval(tick,3000)}}).catch(()=>'x');
   stop=true;clearInterval(timer);if(k!=='go')api('/v3/lc/queue-cancel',{}).catch(()=>{});if(k==='practice')duelPractice()}
 // A small ring shows the seconds left for the current move. When it runs out, the server lets the AI play that turn.

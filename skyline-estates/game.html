@@ -2221,7 +2221,7 @@ const unmCost=i=>G&&G.set&&G.set.interest===false?SQ[i].p/2:Math.ceil(SQ[i].p/2*
 const lvl=()=>LV[G.set.ai]||LV.normal;
 
 function newGame(cfg){
-  G={v:1,tokenPowerVersion:3,players:cfg.players.map((c,i)=>({id:i,uid:c.uid||null,name:c.name,tok:c.tok,col:c.col,ai:c.ai,cash:cfg.cash,pos:0,inJail:false,jailTurns:0,goojf:[],tl:c.tl||1,estate:{...(c.estate||{})},ep:{...(c.ep||{})},fin:c.fin||null,ch:c.ch||null,bankrupt:false,lastOffer:-9,declined:{}})),
+  G={v:1,tokenPowerVersion:3,players:cfg.players.map((c,i)=>({id:i,uid:c.uid||null,name:c.name,tok:c.tok,col:c.col,ai:c.ai,cash:cfg.cash,pos:0,inJail:false,jailTurns:0,goojf:[],tl:c.tl||1,fx:c.fx&&(c.tl||1)===6&&fuseOk(c.tok,c.fx)?c.fx:null,estate:{...(c.estate||{})},ep:{...(c.ep||{})},fin:c.fin||null,ch:c.ch||null,bankrupt:false,lastOffer:-9,declined:{}})),
     own:SQ.map(()=>({o:-1,h:0,m:false})),turn:0,round:1,chance:shuffle([...Array(16).keys()]),esusu:shuffle([...Array(16).keys()]),
     pot:0,houses:36,hotels:12,set:cfg.set,cash0:cfg.cash,log:[],logN:0,over:false,phase:'busy'};
   if(cfg.set.mode==='quick'){const pool=shuffle(SQ.map((_,i)=>i).filter(buyable));G.players.forEach(p=>{for(let k=0;k<2;k++){const i=pool.pop();G.own[i].o=p.id}})}
@@ -2589,7 +2589,7 @@ function buildBoard(){
     const strip=N(geo.box,mat('#fff'),wx(st.x+st.w/2),.012,wz(st.y+st.h/2)).sc(st.w*U,.024,st.h*U);strip.visible=false;S3.dyn.add(strip);S3.strips[i]=strip;
     const mo=N(geo.plane,S3.mortMat,wx(r.x+r.w/2),.006,wz(r.y+r.h/2)).sc(r.w*U,1,r.h*U);mo.visible=false;S3.dyn.add(mo);S3.morts[i]=mo;
     if(SQ[i].t==='prop'){const pt=[[r.x+r.w/2,r.y+15],[r.x+r.w-15,r.y+r.h/2],[r.x+r.w/2,r.y+r.h-15],[r.x+15,r.y+r.h/2]][s];const hn=new Node().at(wx(pt[0]),0,wz(pt[1])).rot(0,OUTYAW(s),0);S3.dyn.add(hn);S3.houses[i]=hn}}
-  tok3=G.players.map(p=>{const fc=p.fin&&FINISHES.find(f=>f.id===p.fin);const rc=rarityOf(p.tl).col;const t=tokenModel(p.tok,fc?fc.col:rc||p.col);attachRider(p,t);if(fc||rc)t.add(N(S3.geo.torus,mat(p.col,{spec:.5,em:.2}),0,.03,0).sc(.23,.23,.1).rot(Math.PI/2,0,0));addAura(t,p.tl);if(p.tl>=4||(isLocalHuman(p)&&hasLvl(5)))t.add(N(S3.geo.torus,mat('#f2b632',{spec:.95,em:.15}),0,.012,0).sc(.25,.25,.12).rot(Math.PI/2,0,0));t.sc(.82);S3.dyn.add(t);return t});
+  tok3=G.players.map(p=>{const fc=p.fin&&FINISHES.find(f=>f.id===p.fin);const asc=p.fx&&p.tl===6&&fuseOk(p.tok,p.fx)?TOKEN_FAMILIES[TOKEN_FAMILY[p.tok]]:null;const rc=asc?asc.body:rarityOf(p.tl).col;const t=tokenModel(p.tok,asc?asc.body:fc?fc.col:rc||p.col);attachRider(p,t);if(fc||rc)t.add(N(S3.geo.torus,mat(p.col,{spec:.5,em:.2}),0,.03,0).sc(.23,.23,.1).rot(Math.PI/2,0,0));addAura(t,p.tl,asc?p.fx:null,p.tok);if(p.tl>=4||(isLocalHuman(p)&&hasLvl(5)))t.add(N(S3.geo.torus,mat('#f2b632',{spec:.95,em:.15}),0,.012,0).sc(.25,.25,.12).rot(Math.PI/2,0,0));t.sc(.82);S3.dyn.add(t);return t});
   cellState=SQ.map(()=>({o:-1,h:0,m:false}));
   SQ.forEach((_,i)=>updateCell(i,false));G.players.forEach(p=>placeToken(p));
 }
@@ -2657,7 +2657,7 @@ function frame(now){
     S3.buses.forEach(b=>{b.t=(b.t+dt*.018)%1;const p=roadPt(b.t),q=roadPt((b.t+.002)%1);b.n.at(wx(p[0]),.0,wz(p[1]));b.n.r=[0,Math.atan2(-(q[1]-p[1]),q[0]-p[0]),0]});
     S3.boats.forEach(b=>{b.n.p[0]=b.x0+Math.sin(time*b.sp*6)*.7;b.n.p[1]=-.01+Math.sin(time*2+b.x0)*.012;b.n.r=[0,Math.cos(time*b.sp*6)>0?0:Math.PI,Math.sin(time*1.7)*.05]});
     S3.clouds.forEach(c=>{c.p[0]+=dt*.35;if(c.p[0]>34)c.p[0]=-34});
-    S3.palms.forEach((p,k)=>{p.crown.r=[Math.sin(time*1.2+k)*.05,0,Math.cos(time*.9+k)*.05]});updateCity(dt,time);if(S3.figs)updateFigs(dt,time);
+    S3.palms.forEach((p,k)=>{p.crown.r=[Math.sin(time*1.2+k)*.05,0,Math.cos(time*.9+k)*.05]});updateCity(dt,time);if(S3.figs||S3.auras)updateFigs(dt,time);
     S3.plots.forEach(o=>{if(o&&o.flag)o.flag.cloth.r=[0,Math.sin(time*4+o.node.p[0])*.35,0]});
     if(G&&!G.over&&tok3[G.turn]&&$('#title').hidden){const t=tok3[G.turn];S3.marker.visible=t.visible;S3.marker.p=[t.p[0],t.p[1]+.62+Math.sin(time*3)*.06,t.p[2]];S3.marker.r=[0,time*2,0];const rc=P(G.turn).col;if(S3.ring.col!==rc){S3.ring.mat=mat(rc,{em:.6,spec:.4});S3.markMat.c=hex(rc);S3.ring.col=rc}S3.ring.visible=t.visible;const ps=.34+Math.sin(time*4)*.035;S3.ring.p=[t.p[0],.03,t.p[2]];S3.ring.s=[ps,ps,ps*.55]}else{S3.marker.visible=false;S3.ring.visible=false}
     if(!$('#title').hidden){const tc=TITLE_CAM;if(tc){const yw=camS.yaw,dx=tc.dx||0;camT.yaw+=dt*(tc.spin||0);camT.rate=3;camT.L=tc.L;camT.pitch=tc.pitch;camT.look=[tc.look[0]-Math.cos(yw)*dx,tc.look[1],tc.look[2]+Math.sin(yw)*dx]}else{camT.yaw+=dt*.06;camT.rate=2;camT.L=Math.max(21,7.4/(Math.tan(19*Math.PI/180)*aspect())*1.3);camT.pitch=.62;camT.look=[0,0,0]}}
@@ -3267,7 +3267,7 @@ function renderRoster(){
     const cur=p.id===G.turn&&!G.over;const lh=isLocalHuman(p);const d=el('button','pcard'+(cur?' cur':'')+(p.bankrupt?' out':'')+(lh&&hasLvl(3)?' gold':''));d.id='pc'+p.id;d.style.setProperty('--pc',p.col);
     const props=propsOf(p.id).map(i=>{const o=G.own[i];return `<i class="pp${o.h===5?' hot':''}${o.m?' mo':''}" style="--g:${SQ[i].g?GC[SQ[i].g]:'#9aa6b4'}">${o.h===5?'H':o.h||''}</i>`}).join('');
     const me=G.online&&p.uid&&p.uid===NET.me;
-    d.innerHTML=`${cur?'<span class="nowtag">PLAYING</span>':''}<div class="pt">${p.tok}</div><div class="pinfo"><div class="pn">${esc(p.name)}${me?'<span class="tag you">You</span>':''}${lh?`<span class="tag lv">Lv ${lvlOf(PREF.xp)}</span>`:''}${p.ai?'<span class="tag">AI</span>':''}${p.inJail?'<span class="tag jail">Lockup</span>':''}${p.bankrupt?'<span class="tag">Out</span>':''}</div><div class="pc">${fmt(p.cash)}</div>${props?`<div class="pg">${props}</div>`:''}</div>`;
+    d.innerHTML=`${cur?'<span class="nowtag">PLAYING</span>':''}<div class="pt${p.fx?' asc':''}"${p.fx?` style="--asc:${TOKEN_FAMILIES[TOKEN_FAMILY[p.tok]].ui}" title="Ascendant: fused with ${esc((TOKEN_INFO[p.fx]||[p.fx])[0])}"`:''}>${p.tok}${p.fx?`<i class="ptfx">${p.fx}</i>`:''}</div><div class="pinfo"><div class="pn">${esc(p.name)}${me?'<span class="tag you">You</span>':''}${p.fx?'<span class="tag asc" title="Ascendant" aria-label="Ascendant">ASC</span>':''}${lh?`<span class="tag lv">Lv ${lvlOf(PREF.xp)}</span>`:''}${p.ai?'<span class="tag">AI</span>':''}${p.inJail?'<span class="tag jail">Lockup</span>':''}${p.bankrupt?'<span class="tag">Out</span>':''}</div><div class="pc">${fmt(p.cash)}</div>${props?`<div class="pg">${props}</div>`:''}</div>`;
     d.onclick=()=>badgeTap(p);R.append(d)});
   {const e=evDef();$('#round').textContent='Round '+(skylineChampionshipActive()?Math.min(G.round,G.set.rounds):G.round)+(G.set.mode==='timed'?(skylineChampionshipActive()?'/':' of ')+G.set.rounds+(skylineChampionshipActive()&&G.round<=G.set.rounds&&G.set.rounds-G.round<5?' · 🔔'+(G.set.rounds-G.round+1)+' left':''):'')+(skylineChampionshipActive()&&innerWidth<760?'':(G.set.pot&&G.pot?' · Jackpot '+fmt(G.pot):'')+` · 🏠 ${G.houses} · 🏙️ ${G.hotels} · 🏷️ ${forSale()}`)+(e?' · '+evText(e,'t'):'')}
   tok3.forEach((t,i)=>{t.visible=!P(i).bankrupt});
@@ -3584,7 +3584,7 @@ function lobby(code,ref){
     draw()},()=>{pn.innerHTML='<div class="mh">Connection lost</div>';}));
 }
 async function hostStart(ref,d){
-  const set=d.set||cfgSetOnline();const players=d.seats.map((s,i)=>({name:cleanName(s.name),tok:s.tok,col:s.col,ai:s.ai,uid:s.uid,tl:Math.max(1,Math.min(TL_MAX,+s.tl||1)),fin:FINISHES.some(f=>f.id===s.fin)?s.fin:null,ch:CHARS.some(c=>c.id===s.ch)?s.ch:null}));
+  const set=d.set||cfgSetOnline();const players=d.seats.map((s,i)=>({name:cleanName(s.name),tok:s.tok,col:s.col,ai:s.ai,uid:s.uid,tl:Math.max(1,Math.min(TL_MAX,+s.tl||1)),fx:+s.tl===6&&fuseOk(s.tok,s.fx)?s.fx:null,fin:FINISHES.some(f=>f.id===s.fin)?s.fin:null,ch:CHARS.some(c=>c.id===s.ch)?s.ch:null}));
   newGame({cash:set.cash||1600,set:Object.assign({},set),players});G.online=true;G.code=d.code;G.seq=1;
   try{await ref.update({status:'playing',s:JSON.stringify(G),seq:1,at:Date.now()})}catch(e){toast('Couldn’t start the game. Try again.')}
 }
@@ -4038,6 +4038,16 @@ const TOKEN_POWER={
 };
 function tokenPower(t,level){const lv=Number.isInteger(level)?Math.max(1,Math.min(6,level)):1,F=TOKEN_POWER[t],R={...TOKEN_LV[lv],pay:0,rr:0,pass:0,shield:0,coinX:0,xpX:0,surge:0};for(const k of ['pay','rr','pass','shield','coinX','xpX','surge'])R[k]=F?.[k]?.[lv-1]||0;const e=[];if(R.pay)e.push('Payday +'+Math.round(R.pay*100)+'%');if(R.rr)e.push(R.rr+' re-roll'+(R.rr>1?'s':'')+' per game');if(R.pass)e.push(R.pass+' Lucky Pass'+(R.pass>1?'es':''));if(R.shield)e.push('first rent bill halved');if(R.surge)e.push('first Start payday tripled');if(R.coinX)e.push('game coins +'+Math.round(R.coinX*100)+'%');if(R.xpX)e.push('player XP +'+Math.round(R.xpX*100)+'%');R.powerName=F?.name||'No power';R.txt=R.powerName+' · '+(e.join(' · ')||'No power at Common. Evolve to unlock it.');return R}
 
+/* ---- Token Forge: two Chaotic tokens from the same family fuse into one Ascendant token. Both powers stay active and
+   matching perks add up, capped so no fusion wins a game on its own. Each token can be in one fusion at a time. ---- */
+const TOKEN_FAMILY={'🚌':'road','🛺':'road','🏍️':'road','🚕':'road','🚂':'road','⛵':'sky','🛶':'sky','🦅':'sky','✈️':'sky','🚀':'sky','🥁':'culture','🍲':'culture','🐎':'culture','🎭':'culture','👑':'culture','🛢️':'culture'};
+const TOKEN_FAMILIES={road:{name:'Road & Rail',body:'#dfe4ea',edge:'#2fd6c3',ui:'linear-gradient(90deg,#dfe4ea,#2fd6c3)'},sky:{name:'Sea & Sky',body:'#f3eee3',edge:'#6fc6ff',ui:'linear-gradient(90deg,#f3eee3,#6fc6ff)'},culture:{name:'Culture & Fortune',body:'#f0d68e',edge:'#9b6bff',ui:'linear-gradient(90deg,#f0d68e,#9b6bff)'}};
+const FUSE_CAP={rr:3,pass:3,shield:3,surge:3,pay:.4,coinX:.75,xpX:.5};
+const fuseOk=(a,b)=>!!a&&!!b&&a!==b&&!!TOKEN_FAMILY[a]&&TOKEN_FAMILY[a]===TOKEN_FAMILY[b];
+function perkLine(R){const e=[];if(R.pay)e.push('Payday +'+Math.round(R.pay*100)+'%');if(R.rr)e.push(R.rr+' re-roll'+(R.rr>1?'s':'')+' per game');if(R.pass)e.push(R.pass+' Lucky Pass'+(R.pass>1?'es':''));if(R.shield)e.push(R.shield>1?R.shield+' rent bills halved':'first rent bill halved');if(R.surge)e.push(R.surge>1?'first '+R.surge+' Start paydays tripled':'first Start payday tripled');if(R.coinX)e.push('game coins +'+Math.round(R.coinX*100)+'%');if(R.xpX)e.push('player XP +'+Math.round(R.xpX*100)+'%');return e.join(' · ')}
+function fusedPower(t,fx){const A=tokenPower(t,6),B=tokenPower(fx,6),R={...A};for(const k of Object.keys(FUSE_CAP))R[k]=Math.min(FUSE_CAP[k],Math.round(((A[k]||0)+(B[k]||0))*100)/100);
+  const F=TOKEN_FAMILIES[TOKEN_FAMILY[t]];R.name='Ascendant';R.ascendant=1;R.fx=fx;R.family=TOKEN_FAMILY[t];R.ui=F.ui;R.col=F.body;R.aura='ascend';R.powerName=A.powerName+' + '+B.powerName;R.txt=R.powerName+' · '+perkLine(R);return R}
+
 const TL_MAX=6;
 PREF.tokWins=PREF.tokWins||{};
 function tierReqText(t,lv){const R=TOKEN_LV[lv];if(!R||!R.req)return'';const q=R.req,o=[];if(q.wins)o.push(`Win ${q.wins} games with this token (${Math.min(q.wins,PREF.tokWins[t]||0)}/${q.wins})`);if(q.lvl)o.push(`Reach player level ${q.lvl} (now ${lvlOf(PREF.xp)})`);if(q.league){const L=LEAGUES.find(l=>l.id===q.league);o.push(`Reach the ${L.name} league`)}return o.join(' · ')}
@@ -4045,6 +4055,8 @@ function tierReqMet(t,lv){const R=TOKEN_LV[lv];if(!R||!R.req)return true;const q
 if(!PREF.tokTierV){Object.keys(PREF.tokLv).forEach(k=>{PREF.tokLv[k]=[1,1,2,2,3,4][Math.min(5,PREF.tokLv[k]||1)]});PREF.tokTierV=1}
 const tokLv=t=>Math.max(1,Math.min(TL_MAX,PREF.tokLv[t]||1));
 const rarityOf=l=>TOKEN_LV[Math.max(1,Math.min(TL_MAX,l||1))];
+// The donor fused into token t, when that fusion is still valid (both Chaotic, same family).
+const fusedDonor=t=>{const f=PREF.forge&&PREF.forge.fused&&PREF.forge.fused[t];const d=f&&f.donor;return d&&tokLv(t)===6&&tokLv(d)===6&&fuseOk(t,d)?d:null};
 
 /* ================= TOKEN MASTERY: DEVICE PROFILE ================= */
 // Completed games only. Existing owned tiers are retained; future games use the earned tier.
@@ -4119,7 +4131,7 @@ function captureEstate(g,me){const city=CITY_DATA[g.set?.city]?g.set.city:'skyli
 
 
 const perksOn=()=>!G||G.set.perks!==false;
-const perkOf=p=>{const lv=perksOn()&&p&&Number.isInteger(p.tl)?Math.max(1,Math.min(TL_MAX,p.tl)):1;if(G&&G.tokenPowerVersion!==2&&G.tokenPowerVersion!==3)return TOKEN_LV[lv];const R=tokenPower(p?.tok,lv);return estatePerks(p,R)};
+const perkOf=p=>{const lv=perksOn()&&p&&Number.isInteger(p.tl)?Math.max(1,Math.min(TL_MAX,p.tl)):1;if(G&&G.tokenPowerVersion!==2&&G.tokenPowerVersion!==3)return TOKEN_LV[lv];const R=p&&p.fx&&lv===6&&fuseOk(p.tok,p.fx)?fusedPower(p.tok,p.fx):tokenPower(p?.tok,lv);return estatePerks(p,R)};
 function payday(p){return Math.round(PAYDAY*(1+perkOf(p).pay))}
 
 /* ---- premium cosmetics ---- */
@@ -4620,10 +4632,10 @@ const GALA_FREE={3:{coins:250},6:{dice:'mint'},9:{coins:300,boost:2},12:{fin:'ru
 const GALA_PREM={1:{coins:500},4:{dice:'candy'},7:{coins:400,boost:2},10:{fin:'neon'},13:{surr:'garden'},16:{coins:600,boost:3},19:{dice:'marble'},22:{surr:'ice'},25:{fin:'crystal'},28:{surr:'confetti'},31:{fin:'gold'},34:{surr:'lava'},37:{coins:2000,boost:5},40:{surr:'skydeck',frame:'gala',coins:2500}};
 /* Season track coins were raised 15× on 21 Nov 2026 (owner decision); items and boosters are unchanged. */
 const SEASON_REWARD_X=15;
-function tierRewardBase(i,prem){const T=prem?GALA_PREM:GALA_FREE;if(T[i])return T[i];if(prem)return i%5===0?{coins:250}:{coins:100};return i%5===0?{coins:190,boost:1}:{coins:75}}
+function tierRewardBase(i,prem){const T=prem?GALA_PREM:GALA_FREE;if(T[i])return T[i];if(!prem&&(i===8||i===20||i===32))return{coins:75,cores:1};if(prem&&(i===14||i===28))return{coins:100,cores:1};if(prem)return i%5===0?{coins:250}:{coins:100};return i%5===0?{coins:190,boost:1}:{coins:75}}
 function tierReward(i,prem){try{const L=window.SkylineSeasonLive&&SkylineSeasonLive.reward(seasonNo(),i,prem);if(L)return L}catch(e){}const r=tierRewardBase(i,prem);return r.coins?{...r,coins:r.coins*SEASON_REWARD_X}:r}
 function claimTier(i,prem){const S=season(),box=prem?S.cp:S.cf;if(box[i]||seasonTierNow()<i||(prem&&!S.prem))return false;box[i]=1;const r=tierReward(i,prem);
-  if(r.coins)addCoins(r.coins,`Season tier ${i}`);if(r.boost)PREF.boostGames+=r.boost;[['fin',r.fin],['dice',r.dice],['surr',r.surr]].forEach(([k,id])=>{if(!id)return;if(itemOwned(k,id)){const it=itemOf(k,id);addCoins(Math.max(150,Math.round((it.price||600)/2)),`${it.name} (already owned)`)}else grantItem(k,id)});if(r.frame){PREF.inv.frame=PREF.inv.frame||{};PREF.inv.frame[r.frame]=Date.now();PREF.frameNew.push(r.frame)}savePref();return true}
+  if(r.coins)addCoins(r.coins,`Season tier ${i}`);if(r.cores&&window.SkylineTokenForge)SkylineTokenForge.earnCore('season',r.cores);if(r.boost)PREF.boostGames+=r.boost;[['fin',r.fin],['dice',r.dice],['surr',r.surr]].forEach(([k,id])=>{if(!id)return;if(itemOwned(k,id)){const it=itemOf(k,id);addCoins(Math.max(150,Math.round((it.price||600)/2)),`${it.name} (already owned)`)}else grantItem(k,id)});if(r.frame){PREF.inv.frame=PREF.inv.frame||{};PREF.inv.frame[r.frame]=Date.now();PREF.frameNew.push(r.frame)}savePref();return true}
 function seasonClaimable(){const S=season(),t=seasonTierNow();let n=0;for(let i=1;i<=t;i++){if(!S.cf[i])n++;if(S.prem&&!S.cp[i])n++}return n}
 /* weekly challenges inside the season */
 const WEEKLY=[
@@ -5027,20 +5039,32 @@ function updateFigs(dt,time){if(S3.preview)S3.preview.r=[0,time*.5,0];const L=S3
 /* character showcase on the home screen */
 let TITLE_CAM=null;
 function clearPreview(){if(S3&&S3.preview){ROOT.remove(S3.preview);S3.preview=null}TITLE_CAM=null}
-function previewChar(id,tok){if(!S3)return;clearPreview();const g=new Node().at(0,2.1,0);const t=tokenModel(tok,(myFinish()&&FINISHES.find(f=>f.id===myFinish()).col)||rarityOf(tokLv(tok)).col||PCOL[0]);
+function previewChar(id,tok){if(!S3)return;clearPreview();const g=new Node().at(0,2.1,0);const fxd=fusedDonor(tok),t=tokenModel(tok,fxd?TOKEN_FAMILIES[TOKEN_FAMILY[tok]].body:(myFinish()&&FINISHES.find(f=>f.id===myFinish()).col)||rarityOf(tokLv(tok)).col||PCOL[0]);
   const f=charModel(id);f.node.at(-.02,SEAT[tok]==null?.3:SEAT[tok],0).sc(1.25);(t.m||t).add(f.node);(S3.figs=S3.figs||[]).push(f);t.fig=f;
-  addAura(t,tokLv(tok));g.add(N(S3.geo.cyl,mat('#1c2333',{spec:.8}),0,-.03,0).sc(.34,.04,.34),N(S3.geo.torus,mat('#c9a24a',{spec:.95,em:.15}),0,-.01,0).sc(.34,.34,.08).rot(Math.PI/2,0,0),t);g.sc(3.9);ROOT.add(g);S3.preview=g;S3.previewFig=f;
+  addAura(t,tokLv(tok),fxd,tok);g.add(N(S3.geo.cyl,mat('#1c2333',{spec:.8}),0,-.03,0).sc(.34,.04,.34),N(S3.geo.torus,mat('#c9a24a',{spec:.95,em:.15}),0,-.01,0).sc(.34,.34,.08).rot(Math.PI/2,0,0),t);g.sc(3.9);ROOT.add(g);S3.preview=g;S3.previewFig=f;
   TITLE_CAM={look:[0,4.25,0],L:7.6,pitch:.16,spin:0,dx:3.6};f.g='wave';f.t0=performance.now()/1000;f.dur=1.6}
 function previewGesture(g){const f=S3&&S3.previewFig;if(!f)return;f.g=g;f.t0=performance.now()/1000;f.dur=g==='dance'?4:1.8}
 
 /* ---- Mythic and Chaotic: Rent Shield and token auras ---- */
 {const _ps=pay;pay=async function(p,amt,to,kind){if(kind==='rent'&&to&&amt>0&&perkOf(p).shield&&!p.shieldUsed){p.shieldUsed=1;const half=Math.ceil(amt/2);log(`${p.name}’s Rent Shield halves the bill to ${fmt(half)}`);if(!FAST)toast(`🛡️ Rent Shield! ${p.name} pays only ${fmt(half)}`);amt=half}return _ps(p,amt,to,kind)}}
-function addAura(t,tl){const R=rarityOf(tl);if(!R.aura||!S3)return;const geo=S3.geo,g=new Node();const ring=mat(R.aura==='mythic'?'#ff3a2a':'#ff3f6c',{em:.9,spec:.6,a:.85,blend:1}),ring2=mat(R.aura==='mythic'?'#ffb02e':'#3fd0ff',{em:.9,a:.6,blend:1});
+function addAura(t,tl,fx,tok){if(fx&&S3&&tl===6&&fuseOk(tok,fx))return addAscendAura(t,tok,fx);const R=rarityOf(tl);if(!R.aura||!S3)return;const geo=S3.geo,g=new Node();const ring=mat(R.aura==='mythic'?'#ff3a2a':'#ff3f6c',{em:.9,spec:.6,a:.85,blend:1}),ring2=mat(R.aura==='mythic'?'#ffb02e':'#3fd0ff',{em:.9,a:.6,blend:1});
   g.add(N(geo.torus,ring,0,.02,0).sc(.3,.3,.08).rot(Math.PI/2,0,0),N(geo.torus,ring2,0,.05,0).sc(.26,.26,.05).rot(Math.PI/2,0,0));const sparks=[];
   if(R.aura==='chaos')for(let k=0;k<5;k++){const s=N(geo.sph,mat(['#ff3f6c','#ffb02e','#3fd0ff','#8f3fd8','#6be38b'][k],{em:1}),0,.2,0).sc(.025);g.add(s);sparks.push(s)}
   t.add(g);(S3.auras=S3.auras||[]).push({g,ring,ring2,sparks,kind:R.aura,ph:Math.random()*6})}
+/* Ascendant (fused) look: family-coloured twin rings, a halo above the token, sparks, and the donor token orbiting as a
+   small satellite so everyone at the table can see which two tokens were joined. */
+function addAscendAura(t,tok,fx){const F=TOKEN_FAMILIES[TOKEN_FAMILY[tok]],geo=S3.geo,g=new Node();
+  const ring=mat(F.edge,{em:.95,spec:.7,a:.9,blend:1}),ring2=mat(F.body,{em:.6,spec:.95,a:.3,blend:1}),halo=mat(F.edge,{em:1,a:.85,blend:1});
+  const top=t.ill?.8:.7,haloN=N(geo.torus,halo,0,top,0).sc(.12,.12,.025).rot(Math.PI/2,0,0);
+  g.add(N(geo.torus,ring,0,.02,0).sc(.32,.32,.06).rot(Math.PI/2,0,0),N(geo.torus,ring2,0,.04,0).sc(.36,.36,.03).rot(Math.PI/2,0,0),haloN);
+  const sparks=[];for(let k=0;k<6;k++){const sp=N(geo.sph,mat(k%2?F.body:F.edge,{em:1}),0,.2,0).sc(.022);g.add(sp);sparks.push(sp)}
+  let sat=null;try{if(typeof illOn==='function'&&illOn(fx)){const mt=mat('#ffffff',{unlit:1,blend:1});sat=new Node();const q=N(bQuad(),mt,0,0,0).sc(.34);q.visible=false;sat.add(q);boardTex(TOK_SLUG[fx],tx=>{mt.tex=tx;q.visible=true});(S3.bills=S3.bills||new Set()).add(q)}else{sat=tokenModel(fx,F.edge);sat.sc(.42)}g.add(sat)}catch(e){sat=null}
+  t.add(g);(S3.auras=S3.auras||[]).push({g,ring,ring2,halo,haloN,top,sparks,sat,kind:'ascend',ph:Math.random()*6})}
 function hsl(h,s,l){const f=n=>{const k=(n+h*12)%12,a=s*Math.min(l,1-l);return l-a*Math.max(-1,Math.min(k-3,9-k,1))};return[f(0),f(8),f(4)]}
 {const _uf=updateFigs;updateFigs=function(dt,time){_uf(dt,time);const A=S3.auras;if(!A)return;for(let i=A.length-1;i>=0;i--){const a=A[i];if(!a.g.parent){A.splice(i,1);continue}
+  if(a.kind==='ascend'){const p=.5+.5*Math.sin(time*2.2+a.ph);a.ring.em=.6+p*.6;a.halo.em=.7+p*.5;a.haloN.p=[0,a.top+p*.05,0];
+    a.sparks.forEach((s,k)=>{const an=-time*1.6+k*1.0472;s.p=[Math.cos(an)*.34,.12+Math.sin(time*2.4+k)*.1,Math.sin(an)*.34]});
+    if(a.sat){const an=time*1.1+a.ph;a.sat.p=[Math.cos(an)*.48,.3+Math.sin(time*1.8)*.05,Math.sin(an)*.48]}continue}
   if(a.kind==='mythic'){const p=.5+.5*Math.sin(time*3+a.ph);a.ring.em=.5+p*.8;a.g.s=[1+p*.12,1,1+p*.12];a.g.r=[0,time*.6,0]}
   else{a.ring.c=hsl((time*.15+a.ph)%1,.85,.55);a.ring2.c=hsl((time*.15+a.ph+.5)%1,.85,.6);a.g.r=[0,time*1.2,0];a.sparks.forEach((s,k)=>{const an=time*2+k*1.2566;s.p=[Math.cos(an)*.3,.15+Math.sin(time*3+k)*.12,Math.sin(an)*.3]})}}}}
 
@@ -5190,7 +5214,7 @@ function requestGameFullscreen(){
 function startFromSetup(T,slots,overrideSet){const act=slotPlayers(slots||setup.slots);
   if(act.length<2){const m=T.querySelector('#tMsg');if(m)m.textContent='Pick at least two players.';return}
   const toks=new Set();act.forEach(s=>{if(toks.has(s.tok))s.tok=unlockedTokens().find(t=>!toks.has(t)&&!act.some(a=>a.tok===t))||s.tok;toks.add(s.tok)});
-  initAudio();const gameSet=Object.assign(cfgSet(),overrideSet||{});if(gameSet.mode==='timed')gameSet.championship=1;newGame({cash:setup.cash,set:gameSet,players:act.map(s=>({name:(s.name||'').trim()||NAMES[s.i],tok:s.tok,col:PCOL[s.i],ai:s.type==='ai',tl:s.i===0&&s.type==='human'?tokLv(s.tok):1,estate:s.i===0&&s.type==='human'?estateForCity(setup.city):{},ep:s.i===0&&s.type==='human'?estatePerkMap(setup.city):{},fin:s.i===0&&s.type==='human'?myFinish():null,roof:s.i===0&&s.type==='human'?myRoof():null,owner:s.i===0&&s.type==='human',ch:pickChar(s,act)}))});
+  initAudio();const gameSet=Object.assign(cfgSet(),overrideSet||{});if(gameSet.mode==='timed')gameSet.championship=1;newGame({cash:setup.cash,set:gameSet,players:act.map(s=>({name:(s.name||'').trim()||NAMES[s.i],tok:s.tok,col:PCOL[s.i],ai:s.type==='ai',tl:s.i===0&&s.type==='human'?tokLv(s.tok):1,fx:s.i===0&&s.type==='human'?fusedDonor(s.tok):null,estate:s.i===0&&s.type==='human'?estateForCity(setup.city):{},ep:s.i===0&&s.type==='human'?estatePerkMap(setup.city):{},fin:s.i===0&&s.type==='human'?myFinish():null,roof:s.i===0&&s.type==='human'?myRoof():null,owner:s.i===0&&s.type==='human',ch:pickChar(s,act)}))});
   requestGameFullscreen();
   startWith(G)}
 const myFinish=()=>PREF.eq.fin&&itemOwned('fin',PREF.eq.fin)?PREF.eq.fin:null;
@@ -5329,7 +5353,10 @@ function paneCast(T){let sel=setup.castSel||myChar();const tok=setup.slots[0].to
     const u=T.querySelector('#cUse');if(u)u.onclick=()=>{PREF.eq.char=sel;savePref();railProfile();draw()}};
   draw();previewChar(sel,tok)}
 
-/* ---- promo codes: only a hash of each code is stored here, so codes can't be read from the page ---- */
+/* ---- promo codes: only a hash of each code is stored here, so codes can't be read from the page.
+   A code can grant coins, xp, sc (earned-SC ledger units, as SkylineCurrency formats them) and cores (Forge Cores).
+   Add a code: sha256('skyline:'+CODE in capitals, letters and digits only), then add the same hash with its coins and xp
+   to PROMOS in security/service/profile.cjs so the cloud profile accepts the coins. ---- */
 const PROMOS=[{h:'3eb64b641a84925181c72446845c5e300a9e2d75cb27bd64276c2b74fe286ba5',coins:20000,until:Date.UTC(2026,9,27,20,13),label:'20,000 coins'},{h:'a1e5403bee438785a3c349ed76b096e3bf93bcbab1f76bc93ad4b7c73872a80d',coins:500000,xp:100000,until:Date.UTC(2026,10,4,11,15),label:'500,000 coins and 100,000 XP'},{h:'380742f9e4f5d16b8b2915a5d58640fbc57da83e35fd4b5f82b52e2a8906c019',coins:1000000,xp:500000,until:Date.UTC(2026,10,7,11,15),label:'1,000,000 coins and 500,000 XP'}];
 function sha256hex(str){const K=[],H=[];let p=2;for(let n=0;n<64;p++){let ok=true;for(let d=2;d*d<=p;d++)if(p%d===0){ok=false;break}if(ok){if(n<8)H[n]=(Math.pow(p,1/2)%1)*4294967296|0;K[n++]=(Math.pow(p,1/3)%1)*4294967296|0}}
   const b=unescape(encodeURIComponent(str)),w=[],l=b.length*8;for(let i=0;i<b.length;i++)w[i>>2]|=b.charCodeAt(i)<<(24-(i%4)*8);w[l>>5]|=0x80<<(24-l%32);w[((l+64>>9)<<4)+15]=l;
@@ -5342,8 +5369,10 @@ async function redeemPromo(raw){const n=String(raw||'').toUpperCase().replace(/[
   const grant=()=>{let fresh;try{const raw=localStorage.getItem(PKEY);fresh=raw?JSON.parse(raw):JSON.parse(JSON.stringify(PREF));if(!fresh||typeof fresh!=='object'||Array.isArray(fresh))throw Error('profile')}catch{return{ok:false,msg:'Your saved profile could not be read. Try again.'}}
     if(fresh.promos&&fresh.promos[h])return{ok:false,msg:'You’ve already redeemed this code.'};const now=Date.now();if(now>=P.until)return{ok:false,msg:'This code has expired.'};
     const next={...fresh,coins:(fresh.coins||0)+(P.coins||0),xp:(fresh.xp||0)+(P.xp||0),promos:{...fresh.promos,[h]:now}};
+    // Forge Cores (Token Forge) are saved with the profile; SC goes into the earned-SC ledger once per code.
+    if(P.cores){const f=fresh.forge&&fresh.forge.v===1?fresh.forge:{v:1,fused:{},seen:{},cores:0,day:null};next.forge={...f,cores:(Number.isSafeInteger(f.cores)?f.cores:0)+P.cores}}
     try{localStorage.setItem(PKEY,JSON.stringify(next))}catch{return{ok:false,msg:'Reward not saved. Check device storage and try again.'}}
-    Object.assign(PREF,next);refreshCoins();if(P.xp)xpFloat(P.xp);sfx('win');toast('🎁 '+P.label+' added!');return{ok:true,msg:'Redeemed: '+P.label+' added to your balance.'}};
+    Object.assign(PREF,next);if(P.sc){try{SkylineSCWallet.create(localStorage).record('promo:'+h,P.sc,'promo','Promo code: '+P.label)}catch(e){}try{window.dispatchEvent(new Event('skyline-sc-change'))}catch(e){}}refreshCoins();if(P.xp)xpFloat(P.xp);sfx('win');toast('🎁 '+P.label+' added!');return{ok:true,msg:'Redeemed: '+P.label+' added to your balance.'}};
   if(typeof navigator!=='undefined'&&navigator.locks?.request)return navigator.locks.request('skyline-collection-upgrade',grant);return grant()}
 
 /* ---- colour theme: Midnight (dark) or Daylight (light) ---- */
@@ -5442,7 +5471,7 @@ function paneShop(T){let tab=setup.shopTab||'daily';if(tab==='surr'&&!setup.shop
 /* ---- season: banner, two reward rows, weekly challenges ---- */
 function rewardArt(r){if(r.frame)return `<span class="iart gala">${framed(`<span class="pav">${charSVG(myChar(),56)}</span>`,frameDef('gala'))}</span>`;if(r.surr)return itemArt('surr',itemOf('surr',r.surr));if(r.fin)return itemArt('fin',itemOf('fin',r.fin));if(r.dice)return itemArt('dice',itemOf('dice',r.dice));
   if(r.boost&&!r.coins)return `<span class="iart glyph bolt">${SVG_BOLT}</span>`;return `<span class="iart coin1${r.boost?' plus':''}"></span>`}
-function rewardLabel(r){const o=[];if(r.surr)o.push(itemOf('surr',r.surr).name);if(r.fin)o.push(itemOf('fin',r.fin).name+' finish');if(r.dice)o.push(itemOf('dice',r.dice).name+' dice');if(r.coins)o.push(`${r.coins} coins`);if(r.boost)o.push(`${r.boost}× double XP`);if(r.frame)o.unshift('Skyline Gala frame');return o.join(' + ')}
+function rewardLabel(r){const o=[];if(r.cores)o.push(`${r.cores} Forge Core${r.cores>1?'s':''}`);if(r.surr)o.push(itemOf('surr',r.surr).name);if(r.fin)o.push(itemOf('fin',r.fin).name+' finish');if(r.dice)o.push(itemOf('dice',r.dice).name+' dice');if(r.coins)o.push(`${r.coins} coins`);if(r.boost)o.push(`${r.boost}× double XP`);if(r.frame)o.unshift('Skyline Gala frame');return o.join(' + ')}
 function paneSeason(T){const S=season(),t=seasonTierNow(),left=Math.max(0,Math.ceil((seasonEnds()-Date.now())/864e5)),into=S.sxp-t*TIER_XP,W=weekly(),ca=seasonClaimable();
   T.innerHTML=`<div class="sban"><div class="sbt"><small>SEASON ${seasonDisplay(S.n)}</small><h2>${esc(seasonName(S.n))}</h2><span>Ends in <b>${left} day${left===1?'':'s'}</b></span></div>
     <div class="sbp"><div class="sbl"><span>Tier <b>${t}</b> of ${TIERS}</span><span>${t>=TIERS?'All tiers reached':`${into} / ${TIER_XP} XP`}</span></div><span class="sbar" aria-hidden="true"><i style="width:${t>=TIERS?100:into/TIER_XP*100}%"></i></span></div>
@@ -7058,7 +7087,7 @@ document.addEventListener('focusout',e=>{if(e.target&&/^(INPUT|TEXTAREA)$/.test(
 function estatePerkMap(city,profile=PREF){const out={},m=profile.estateMastery?.[city]||{},k=profile.estatePerk?.[city]||{},r=estateForCity(city,profile);
  for(const i of PROP_IDX){const n=Number.isInteger(m[i])?m[i]:0,lv=n>=15?3:n>=8?2:n>=3?1:0,pk=r[i]===5&&[1,2,3].includes(k[i])?k[i]:0;if(lv||pk)out[i]=lv|pk<<2}return out}
 // Online seats carry rarity only until the trusted service with estate-perk support is redeployed; local matches carry ep.
-function seatExtras(tok,city=setup.city){return{tl:tokLv(tok),estate:estateForCity(city),fin:myFinish(),ch:myChar()}}
+function seatExtras(tok,city=setup.city){return{tl:tokLv(tok),fx:fusedDonor(tok),estate:estateForCity(city),fin:myFinish(),ch:myChar()}}
 const isBlocked=u=>!!u&&(PREF.blocked||[]).some(b=>b.u===u);
 async function reportPlayer(s,code){if(!s)return;const nm=cleanName(s.name);
   const k=await modal({html:`<div class="mh">${esc(nm)}</div><div class="mtxt">Report this player for an offensive name or behaviour, or block them. Blocked players’ games are hidden from your list and their name is hidden from you.</div>`,btns:[{k:'x',label:'Cancel'},{k:'block',label:isBlocked(s.uid)?'Unblock':'Block'},{k:'rep',label:'Report',primary:true}]});
@@ -7370,8 +7399,8 @@ setTimeout(()=>{try{const c=(new URLSearchParams(location.search).get('join')||'
 <script src="./lib/tour-boards.js"></script>
 <script src="./lib/tour-skins.js"></script><script src="./lib/classic-fx.js"></script><script src="./lib/hub-design.js"></script>
 <script src="./lib/collection-ladder.js"></script>
-<script src="./lib/season-live.js"></script><script src="./lib/season-design.js"></script>
-<script src="./lib/power-ups.js"></script><script src="./lib/career.js"></script><script src="./lib/landmarks.js"></script><script src="./lib/collection-tokens.js"></script>
+<script src="./lib/season-live.js"></script><script src="./lib/inbox.js"></script><script src="./lib/season-design.js"></script>
+<script src="./lib/power-ups.js"></script><script src="./lib/career.js"></script><script src="./lib/landmarks.js"></script><script src="./lib/collection-tokens.js"></script><script src="./lib/token-forge.js"></script>
 <script src="./lib/cloud-config.js"></script>
 <script src="./lib/account-controller.js"></script>
 <script src="./lib/account-firebase.js"></script>

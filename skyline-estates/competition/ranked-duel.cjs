@@ -1,4 +1,5 @@
 'use strict';
+const {look:tokenLook}=require('./token-look.cjs');
 const DR=require('./duel-rating.cjs');
 const crypto=require('node:crypto');
 const Weekend=require('./weekend-tournament.cjs');
@@ -31,7 +32,7 @@ function settle(root,room,result,at){at=room.finishedAt??at;if(!room.queued||roo
 function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requireClient,fail,turnMs}){
  const read=async()=>{let value;await db.ref('skylineV2').transaction(r=>{value=r||{};return r});return value};
  return{
-  async queue(token,b){requireClient(b?.client);const {uid,test}=await admit(token,false),name=cleanName(b.name);
+  async queue(token,b){requireClient(b?.client);const {uid,test}=await admit(token,false),name=cleanName(b.name),lk=tokenLook(b.look);
    for(let attempt=0;attempt<5;attempt++){
     const snapshot=await read(),at=clock(),q=queue(snapshot,test),active=q.matches[uid],r=record(snapshot,test,uid,at).r;
     if(active&&snapshot.lc?.[active]?.status==='playing')return{matched:true,code:active};
@@ -39,7 +40,7 @@ function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requir
      const result=await engine().result(JSON.parse(finished.match));await db.ref('skylineV2').transaction(root=>{const room=root?.lc?.[active];if(room?.status==='finished')settle(root,room,result,clock());return root});continue}
 
     const rival=candidate(q,uid,r,at),code=code5();let room;
-    if(rival){const seats=[{uid:rival[0],name:rival[1].name},{uid,name}],state=await engine().create({seats,set:{city:'skyline',mode:'timed',rounds:15,duel:1},seed:crypto.randomBytes(16).toString('hex')});
+    if(rival){const seats=[{uid:rival[0],name:rival[1].name,...(rival[1].look?{look:tokenLook(rival[1].look)}:{})},{uid,name,...(lk?{look:lk}:{})}],state=await engine().create({seats,set:{city:'skyline',mode:'timed',rounds:15,duel:1},seed:crypto.randomBytes(16).toString('hex')});
      room={v:1,rules:2,code,host:seats[0].uid,city:'skyline',status:'playing',seats,created:at,revision:2,duel:true,queued:true,
       ranked:test||snapshot.flags?.duelRanked===true,weekend:snapshot.flags?.weekendTournament===true,deadline:at+turnMs,match:JSON.stringify(state),...(test?{test:true}:{})}}
     let response=null;await db.ref('skylineV2').transaction(root=>{response=null;root??={};const live=queue(root,test),active=live.matches[uid];
@@ -51,7 +52,7 @@ function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requir
       room.ranked=test||root.flags?.duelRanked===true;room.weekend=root.flags?.weekendTournament===true;
       root.lc??={};root.lc[code]=room;delete live.wait[uid];delete live.wait[rival[0]];live.matches[uid]=live.matches[rival[0]]=code;response={matched:true,code};
      }else{if(best)return root;if(Object.keys(live.wait).length>=500&&!live.wait[uid])fail(503,'queue-full');
-      live.wait[uid]={uid,name,rating:r,at:live.wait[uid]?.at||at,seen:at};response={waiting:true,seconds:60}}
+      live.wait[uid]={uid,name,...(lk?{look:lk}:{}),rating:r,at:live.wait[uid]?.at||at,seen:at};response={waiting:true,seconds:60}}
      return root});if(response)return response;
    }fail(409,'queue-retry')},
   async cancel(token){const uid=await identity(token);await db.ref('skylineV2').transaction(root=>{if(!root)return root;for(const test of [false,true])delete queue(root,test).wait[uid];return root});return{ok:true}},

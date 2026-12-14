@@ -1,0 +1,120 @@
+/* Skyline Estates — Token Forge (owner decisions, 14 Dec 2026).
+   Two Chaotic tokens from the same family (Road & Rail, Sea & Sky, Culture & Fortune) fuse into one Ascendant token:
+   the base keeps its shape, both powers stay active and matching perks add up (capped, see FUSE_CAP in the game).
+   Cost: 50,000 coins + 3 Forge Cores. Both originals stay in the collection; each token can be in one fusion at a
+   time. Unfuse returns the 3 Cores and half the coins; a fusion you have made once stays in your Forge history.
+   Forge Cores: 1 per ranked Skyline Duel win (up to 3 a day) and from Season track tiers.
+   Perks apply in solo, Career and casual or friends' online games; ranked Duels show the look with equal perks. */
+(()=>{
+ 'use strict';
+ if(window.SkylineTokenForge)return;
+ const COST={coins:50000,cores:3},REFUND={coins:25000,cores:3},DAILY_DUEL_CORES=3;
+ const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+ const nm=t=>((typeof TOKEN_INFO!=='undefined'&&TOKEN_INFO[t])||[t])[0];
+ const nf=n=>{try{return nfmt(n)}catch(e){return String(n)}};
+ const fam=t=>TOKEN_FAMILY[t]?TOKEN_FAMILIES[TOKEN_FAMILY[t]]:null;
+ function st(){let f=PREF.forge;if(!f||f.v!==1||typeof f!=='object')f=PREF.forge={v:1,fused:{},seen:{},cores:0,day:null};
+  if(!f.fused||typeof f.fused!=='object')f.fused={};if(!f.seen||typeof f.seen!=='object')f.seen={};f.cores=Number.isSafeInteger(f.cores)&&f.cores>0?f.cores:0;return f}
+ const chaotic=t=>!!TOKEN_FAMILY[t]&&tokLv(t)===6;
+ function fusionOf(t){const F=st().fused;if(F[t]&&F[t].donor)return{base:t,donor:F[t].donor};for(const b of Object.keys(F))if(F[b]&&F[b].donor===t)return{base:b,donor:t};return null}
+ const inMatch=()=>typeof G!=='undefined'&&G&&!G.over&&!G.sim;
+ function reason(base,donor){
+  if(!TOKEN_FAMILY[base]||!TOKEN_FAMILY[donor])return'Choose two tokens.';
+  if(base===donor)return'Choose two different tokens.';
+  if(!fuseOk(base,donor))return`${nm(donor)} is in ${fam(donor).name}. Only tokens from the same family can fuse.`;
+  const a=fusionOf(base),b=fusionOf(donor);if(a)return`${nm(base)} is already in a fusion. Unfuse it first.`;if(b)return`${nm(donor)} is already in a fusion. Unfuse it first.`;
+  if(!chaotic(base))return`${nm(base)} needs to reach Chaotic first.`;
+  if(!chaotic(donor))return`${nm(donor)} needs to reach Chaotic first.`;
+  if(inMatch())return'Finish your match first.';
+  if(st().cores<COST.cores)return`You need ${COST.cores} Forge Cores (you have ${st().cores}). Win ranked Skyline Duels or reach Season track tiers to earn them.`;
+  if(PREF.coins<COST.coins)return`You need ${nf(COST.coins)} coins.`;
+  return''}
+ function fuse(base,donor){const why=reason(base,donor);if(why)return{ok:false,reason:why};
+  if(!spendCoins(COST.coins))return{ok:false,reason:`You need ${nf(COST.coins)} coins.`};
+  const F=st();F.cores-=COST.cores;F.fused[base]={donor,at:Date.now()};F.seen[base+'|'+donor]=F.seen[base+'|'+donor]||Date.now();savePref();
+  try{if(typeof refreshCoins==='function')refreshCoins()}catch(e){}return{ok:true}}
+ function unfuse(base){const f=fusionOf(base);if(!f)return{ok:false,reason:'This token is not in a fusion.'};if(inMatch())return{ok:false,reason:'Finish your match first.'};
+  const F=st();delete F.fused[f.base];F.cores+=REFUND.cores;savePref();addCoins(REFUND.coins,'Unfuse refund');return{ok:true,base:f.base,donor:f.donor}}
+ function earnCore(source,n){n=Number.isSafeInteger(n)&&n>0?Math.min(n,5):1;const F=st();
+  if(source==='duel'){const d=new Date().toISOString().slice(0,10);if(!F.day||F.day.d!==d)F.day={d,n:0};if(F.day.n>=DAILY_DUEL_CORES)return 0;F.day.n++;n=1}
+  F.cores+=n;savePref();return n}
+ const preview=(base,donor)=>{try{return fusedPower(base,donor)}catch(e){return null}};
+ const perkList=R=>R?String(R.txt||'').split(' · ').slice(1).join(' · '):'';
+ const img=t=>{const c=document.querySelector(`.rf-token-card[data-token="${CSS.escape(t)}"] img`);return c&&c.src?`<img src="${esc(c.src)}" alt="">`:`<span class="tf-emo">${esc(t)}</span>`};
+
+ /* ---- Forge flow ---- */
+ async function open(base){if(typeof modal!=='function')return;const F=fam(base);
+  if(!F)return;const fu=fusionOf(base);if(fu)return manage(fu);
+  const kin=Object.keys(TOKEN_FAMILY).filter(t=>t!==base&&TOKEN_FAMILY[t]===TOKEN_FAMILY[base]);
+  const list=kin.map(t=>{const r=reason(base,t);return`<li class="${r?'off':'on'}"><span class="tf-ic">${img(t)}</span><b>${esc(nm(t))}</b><small>${esc(r||perkList(preview(base,t)))}</small></li>`}).join('');
+  const btns=kin.filter(t=>!reason(base,t)).map(t=>({k:'d'+t,label:'Fuse with '+nm(t)}));
+  const k=await modal({cls:'wide tf-modal',html:`<div class="mh">Token Forge</div><div class="tf-top"><span class="tf-fam" style="--tf:${F.ui}">${esc(F.name)}</span><span class="tf-res">⬢ ${nf(st().cores)} Forge Core${st().cores===1?'':'s'} · ${nf(PREF.coins)} coins</span></div>
+   <p class="tf-lead">${esc(nm(base))} is the base: it keeps its shape and powers. Pick a donor from ${esc(F.name)}: its powers join in and its colour trims the new token. Both tokens stay in your collection.</p>
+   <ul class="tf-list">${list}</ul>${Object.keys(st().seen).length?`<p class="tf-cost">Forge history: ${Object.keys(st().seen).map(k=>k.split('|').map(nm).join(' + ')).map(esc).join(' · ')}</p>`:''}<p class="tf-cost">Cost: ${nf(COST.coins)} coins + ${COST.cores} Forge Cores. Perks work in solo, Career and casual online games; ranked Duels show the look with equal perks.</p>`,btns:[...btns,{k:'x',label:'Close',primary:!btns.length}]});
+  if(!k||k==='x')return;return confirmFuse(base,k.slice(1))}
+ async function confirmFuse(base,donor){const R=preview(base,donor),F=fam(base);
+  const k=await modal({cls:'wide tf-modal',html:`<div class="mh">Fuse ${esc(nm(base))} + ${esc(nm(donor))}?</div>
+   <div class="tf-pair"><span class="tf-ic big">${img(base)}</span><span class="tf-plus">+</span><span class="tf-ic big">${img(donor)}</span><span class="tf-plus">→</span><span class="tf-asc" style="--tf:${F.ui}">Ascendant<br><b>${esc(nm(base))}</b></span></div>
+   <p class="tf-perks"><b>${esc(R.powerName)}</b><br>${esc(perkList(R))}</p><p class="tf-cost">${nf(COST.coins)} coins + ${COST.cores} Forge Cores. You can unfuse later and get back ${REFUND.cores} Cores and ${nf(REFUND.coins)} coins.</p>`,
+   btns:[{k:'go',label:'Fuse',primary:true},{k:'x',label:'Cancel'}]});
+  if(k!=='go')return;const r=fuse(base,donor);if(!r.ok){toast(r.reason);return}return reveal(base,donor)}
+ async function reveal(base,donor){const F=fam(base),R=preview(base,donor);try{sfx('win')}catch(e){}
+  await modal({cls:'wide tf-modal tf-reveal-m',html:`<div class="tf-reveal" style="--tf:${F.ui};--tfe:${F.edge}"><span class="tf-a">${img(base)}</span><span class="tf-b">${img(donor)}</span><span class="tf-burst"></span></div>
+   <div class="mh tf-title">Ascendant ${esc(nm(base))}</div><p class="tf-perks"><b>${esc(R.powerName)}</b><br>${esc(perkList(R))}</p><p class="tf-cost">Equip ${esc(nm(base))} to play as the Ascendant. ${esc(nm(donor))} now orbits it on the board.</p>`,btns:[{k:'ok',label:'Brilliant',primary:true}]});
+  paint(true)}
+ async function manage(f){const R=preview(f.base,f.donor),F=fam(f.base);
+  const k=await modal({cls:'wide tf-modal',html:`<div class="mh">Ascendant ${esc(nm(f.base))}</div><div class="tf-pair"><span class="tf-ic big">${img(f.base)}</span><span class="tf-plus">+</span><span class="tf-ic big">${img(f.donor)}</span><span class="tf-asc" style="--tf:${F.ui}">${esc(F.name)}</span></div>
+   <p class="tf-perks"><b>${esc(R.powerName)}</b><br>${esc(perkList(R))}</p><p class="tf-cost">Unfuse to free both tokens for another fusion. You get back ${REFUND.cores} Forge Cores and ${nf(REFUND.coins)} coins; this fusion stays in your Forge history.</p>`,
+   btns:[{k:'x',label:'Close',primary:true},{k:'un',label:'Unfuse',danger:true}]});
+  if(k!=='un')return;const c=await modal({html:`<div class="mh">Unfuse ${esc(nm(f.base))} + ${esc(nm(f.donor))}?</div><div class="mtxt">The Ascendant token goes away. You get back ${REFUND.cores} Forge Cores and ${nf(REFUND.coins)} coins (half the coin cost).</div>`,btns:[{k:'y',label:'Unfuse',danger:true},{k:'x',label:'Keep it',primary:true}]});
+  if(c!=='y')return;const r=unfuse(f.base);toast(r.ok?`Unfused · +${REFUND.cores} Forge Cores · +${nf(REFUND.coins)} coins`:r.reason);paint(true)}
+
+ /* ---- Collection decoration: Ascendant pill on cards and a Forge box in the token panel ---- */
+ function paint(force){const T=document.getElementById('title'),root=T&&T.querySelector('.rf-token.rf-collection-grid');if(!root)return;
+  root.querySelectorAll('.rf-token-card').forEach(c=>{const t=c.dataset.token,f=fusionOf(t),key=f?f.base+'|'+f.donor:'';if(!force&&c.dataset.tf===key)return;c.dataset.tf=key;
+   c.classList.toggle('tf-asc-card',!!f&&f.base===t&&!!fusedDonor(t));c.querySelector('.tf-badge')?.remove();
+   if(f&&f.base===t&&fusedDonor(t)){const pill=c.querySelector('.rf-rarity');if(pill){pill.textContent='Ascendant';pill.style.setProperty('--cl-rarbg',fam(t).ui)}const b=document.createElement('i');b.className='tf-badge';b.title='Fused with '+nm(f.donor);b.textContent=f.donor;c.append(b)}
+   else if(f&&f.donor===t){const b=document.createElement('i');b.className='tf-badge in';b.title='Fused into '+nm(f.base);b.textContent='⬢';c.append(b)}});
+  const det=root.querySelector('.rf-token-detail'),sel=root.querySelector('.rf-token-card.selected'),lad=det&&det.querySelector('.cl-ladder');if(!lad||!sel)return;
+  const t=sel.dataset.token,f=fusionOf(t),F=fam(t);if(!F)return;const key=[t,f&&f.base,f&&f.donor,tokLv(t),st().cores].join('|');let box=lad.querySelector('.tf-box');
+  if(box&&box.dataset.k===key&&!force)return;if(!box){box=document.createElement('div');box.className='tf-box';lad.append(box)}box.dataset.k=key;
+  const fam$=`<span class="tf-fam" style="--tf:${F.ui}">${esc(F.name)}</span>`;
+  if(f&&f.base===t&&fusedDonor(t)){const R=preview(t,f.donor);box.innerHTML=`<div class="tf-h">${fam$}<b>Ascendant · fused with ${esc(nm(f.donor))}</b></div><small>${esc(perkList(R))}</small><button type="button" class="tf-btn">Manage fusion</button>`}
+  else if(f){box.innerHTML=`<div class="tf-h">${fam$}<b>Fused into Ascendant ${esc(nm(f.base))}</b></div><button type="button" class="tf-btn">Manage fusion</button>`}
+  else if(chaotic(t)){box.innerHTML=`<div class="tf-h">${fam$}<b>Token Forge</b></div><small>Fuse with another Chaotic ${esc(F.name)} token to make an Ascendant token with both powers. ⬢ ${nf(st().cores)} Forge Core${st().cores===1?'':'s'}</small><button type="button" class="tf-btn go">Open Token Forge</button>`}
+  else box.innerHTML=`<div class="tf-h">${fam$}<b>Token Forge</b></div><small>Reach Chaotic to fuse this token with another Chaotic ${esc(F.name)} token.</small>`;
+  box.querySelector('.tf-btn')?.addEventListener('click',()=>open(f?f.base:t))}
+ const css=document.createElement('style');css.textContent=`
+ .tf-fam{display:inline-block;padding:2px 9px;border-radius:999px;background:var(--tf);color:#10182a;font-weight:800;font-size:11px;letter-spacing:.02em}
+ .tf-box{margin-top:12px;padding:12px;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);display:grid;gap:8px}
+ .tf-box .tf-h{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.tf-box small{opacity:.8;line-height:1.4}
+ .tf-btn{justify-self:start;border-radius:999px;padding:8px 16px;font-weight:800;border:1px solid rgba(255,255,255,.25);background:transparent;color:inherit}.tf-btn.go{background:linear-gradient(90deg,#f6d27a,#e2b13c);color:#1b1300;border:0}
+ .rf-token-card{position:relative}.tf-badge{position:absolute;right:10px;bottom:10px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:15px;background:#0e1626;border:2px solid #9b6bff;box-shadow:0 0 0 2px rgba(255,255,255,.08)}.tf-badge.in{font-size:12px;color:#cdbbff;border-color:#55607a}
+ .tf-asc-card{box-shadow:0 0 0 2px rgba(155,107,255,.55),0 0 18px rgba(111,198,255,.25)}
+ .tf-modal .tf-top{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0 8px}.tf-res{font-weight:700;opacity:.85}
+ .tf-lead,.tf-cost{font-size:13px;opacity:.85;line-height:1.45;margin:6px 0}.tf-perks{line-height:1.5;margin:8px 0}
+ .tf-list{list-style:none;margin:6px 0;padding:0;display:grid;gap:6px}.tf-list li{display:grid;grid-template-columns:40px 1fr;column-gap:10px;align-items:center;padding:6px 8px;border-radius:10px;background:rgba(255,255,255,.04)}
+ .tf-list li small{grid-column:2;opacity:.75;font-size:12px}.tf-list li.off{opacity:.55}
+ .tf-ic{grid-row:span 2;width:40px;height:40px;border-radius:10px;overflow:hidden;display:grid;place-items:center;background:rgba(255,255,255,.06)}.tf-ic img{width:100%;height:100%;object-fit:cover}.tf-ic.big{width:64px;height:64px;border-radius:14px}
+ .tf-emo{font-size:26px}.tf-pair{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}.tf-plus{font-size:22px;opacity:.7}
+ .tf-asc{padding:8px 12px;border-radius:12px;background:var(--tf);color:#10182a;font-weight:700;line-height:1.2}
+ .tf-reveal{position:relative;height:150px;margin:4px auto 6px;max-width:320px}
+ .tf-reveal .tf-a,.tf-reveal .tf-b{position:absolute;top:30px;width:90px;height:90px;border-radius:20px;overflow:hidden;display:grid;place-items:center;background:rgba(255,255,255,.06)}
+ .tf-reveal img{width:100%;height:100%;object-fit:cover}.tf-reveal .tf-emo{font-size:48px}
+ .tf-reveal .tf-a{left:0;animation:tfA 1.4s cubic-bezier(.5,0,.2,1) forwards}.tf-reveal .tf-b{right:0;animation:tfB 1.4s cubic-bezier(.5,0,.2,1) forwards}
+ .tf-burst{position:absolute;left:50%;top:75px;width:10px;height:10px;margin:-5px;border-radius:50%;background:var(--tf);opacity:0;animation:tfBurst 1.1s .95s ease-out forwards}
+ .tf-title{animation:tfIn .5s 1.3s both}
+ @keyframes tfA{to{left:calc(50% - 45px);box-shadow:0 0 0 3px var(--tfe),0 0 40px var(--tfe)}}
+ @keyframes tfB{60%{right:calc(50% - 45px);opacity:1;transform:scale(1)}to{right:calc(50% - 45px);opacity:0;transform:scale(.4)}}
+ @keyframes tfBurst{0%{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(26)}}
+ @keyframes tfIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+ @media (prefers-reduced-motion:reduce){.tf-reveal .tf-a,.tf-reveal .tf-b,.tf-burst,.tf-title{animation-duration:.01s;animation-delay:0s}}
+ .pt.asc{position:relative;background:var(--asc)!important;box-shadow:0 0 0 2px #fff,0 0 0 4px rgba(111,198,255,.7),0 0 16px rgba(155,107,255,.8)!important}
+ .tag.asc{background:linear-gradient(90deg,#dfe4ea,#6fc6ff,#9b6bff);color:#10182a;font-weight:800}
+ .pt.asc .ptfx{position:absolute;right:-7px;top:-7px;z-index:2;font-style:normal;font-size:12px;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;background:#0e1626;border:1px solid rgba(255,255,255,.4)}`;
+ document.head.append(css);
+ let raf=0;const mo=new MutationObserver(()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;try{paint(false)}catch(e){}})});
+ const start=()=>{const T=document.getElementById('title');if(T)mo.observe(T,{childList:true,subtree:true,attributes:true,attributeFilter:['class']})};
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+ window.SkylineTokenForge=Object.freeze({version:1,COST,REFUND,DAILY_DUEL_CORES,cores:()=>st().cores,fusionOf,reason,fuse,unfuse,earnCore,open,preview,paint});
+})();

@@ -15,6 +15,7 @@
   function clean(r){if(!r||typeof r!=='object')return null;const o={};
     if(Number.isSafeInteger(r.coins)&&r.coins>0&&r.coins<=100000)o.coins=r.coins;
     if(Number.isSafeInteger(r.boost)&&r.boost>0&&r.boost<=10)o.boost=r.boost;
+    if(Number.isSafeInteger(r.cores)&&r.cores>0&&r.cores<=5)o.cores=r.cores;
     ['dice','fin','surr'].forEach(k=>{if(typeof r[k]==='string'&&ID.test(r[k])&&known(k,r[k]))o[k]=r[k]});
     return Object.keys(o).length?o:null}
   function name(n){const e=entry(n);return e&&typeof e.name==='string'&&e.name.length<=24?e.name:null}
@@ -23,10 +24,11 @@
   // A tier the owner set replaces that tier only; every other tier keeps the built-in reward. Coins are exact.
   function reward(n,i,prem){const e=entry(n);if(!e||!Number.isInteger(i)||i<1||i>TIERS)return null;const t=prem?e.prem:e.free;return t?clean(t[i]):null}
   function paint(){try{const S=typeof season==='function'&&season();const a=S&&accent(S.n);document.documentElement.style[a?'setProperty':'removeProperty']('--season-live-accent',a||'')}catch(e){}}
-  async function refresh(force){if(busy||!force&&Date.now()-at<30*60000)return data;busy=true;
+  async function refresh(force){if(busy||!force&&Date.now()-at<10*60000)return data;busy=true;
     try{const ac=new AbortController(),to=setTimeout(()=>ac.abort(),4000);const r=await fetch(SVC+'/v1/competition/capabilities',{signal:ac.signal,cache:'no-store'});clearTimeout(to);
       const j=await r.json(),sc=j&&j.seasonContent;
       if(sc&&sc.version===1&&Array.isArray(sc.seasons)){data={version:1,seasons:sc.seasons.filter(s=>s&&Number.isInteger(s.n)&&typeof s.name==='string').slice(0,2)};try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
+      try{window.dispatchEvent(new CustomEvent('skyline-capabilities',{detail:j}))}catch(e){}
       at=Date.now();paint()}catch(e){}finally{busy=false}return data}
   // Show the tagline under the Season name on the Season tab.
   if(typeof paneSeason==='function'){const _ps=paneSeason;paneSeason=function(T){const out=_ps.apply(this,arguments);try{const S=season(),tag=tagline(S.n),h=T&&T.querySelector('.sban h2');

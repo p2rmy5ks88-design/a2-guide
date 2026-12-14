@@ -89,6 +89,7 @@ function rulesFor(tab){const lc=LCON();switch(tab){
     ['Length','15 rounds. The highest Championship Score wins; the Final Bell covers the last five rounds.'],
     ['Power-ups','Always on in a Duel. A Lucky Break or City Hall card can also give you one: ⚡ Lightning Strike drops a rival building one level (they get half the build cost back), 🔎 Inspector stops rent on a rival property this round and next, 🛡️ Shield blocks the next attack. Tap the power-up beside Roll on your turn. Whoever leads can’t attack. The server checks every move, so nobody can cheat.'],
     ['Trophies and leaderboard','Online Duels use a skill rating and seasons. Wins earn trophies (shown on Home) and move you up the Duel leaderboard; losses can cost a few.'],
+    ['Tokens in a Duel','Your token, its rarity and an Ascendant fusion show in full, but token perks are off in ranked Duels so every match is skill against skill. Each ranked win also earns a Forge Core (up to 3 a day).'],
     ['Turn timer','A turn has 25 seconds; if it runs out, the game plays it for you. Three timeouts in a row forfeit the match.']]];
   case 'ring':return['Harbour Ring','New board · 1 vs computer · preview',[
     ['The board','24 spaces: 8 districts of two real streets from 8 different cities, 4 corners and 4 special spaces. The cities change every match.'],
@@ -103,6 +104,8 @@ function rulesFor(tab){const lc=LCON();switch(tab){
     ['Cards and Lockup','Lucky Break and City Hall draw cards. Police Check sends you to the Lockup: pay bail or roll doubles to get out.'],
     ['Online rooms','Create a game and share the short room code, or tap Invite friends. Friends join from the app or the web link.'],
     ['Board and building','The host picks the board, Classic or City Ventures (each colour spread over different sides, with charged streets), and the building rule: Colour sets, or Free-for-all (build on any street once you own any 2 streets).'],
+    ['Token perks online','Casual and friends’ online rooms play your token perks, including an Ascendant token’s combined powers; the game asks you online when a re-roll is available. Ranked Skyline Duels keep perks off.'],
+    ['Token Forge','Fuse two Chaotic tokens from the same family (Road & Rail, Sea & Sky, Culture & Fortune) into one Ascendant token: the base keeps its shape, both powers stay active and matching perks add up, up to 3 of each. It costs 50,000 coins and 3 Forge Cores; both tokens stay yours and each can be in one fusion at a time. Unfuse anytime outside a match to get back the 3 Cores and half the coins. Find it in Collection › Tokens.'],
     ['Stickers','Tap 💬 (top right) to send a sticker: a short preset message that pops up over your token. There is no typing, and you can mute everyone else’s stickers.'],
     ['Power-ups','Always on in Skyline Duel. In other offline matches turn them on under More house rules (they stay off in casual online rooms). Drawing a Lucky Break or City Hall card can also give you one power-up, shown beside Roll: ⚡ Lightning Strike knocks one level off a rival’s building (they get half the build cost back), 🔎 Inspector stops rent on a rival’s property this round and next, 🛡️ Shield blocks the next one aimed at you. Whoever is in first place can’t use attacks.']]];
   case 'tour':return['World Tour','A story across the eight cities of the world board',[

@@ -9,7 +9,7 @@ const ID=/^[a-z][a-z0-9-]{0,23}$/,HEX=/^#[0-9a-fA-F]{6}$/;
 const text=(v,max)=>typeof v==='string'&&v.trim()&&v.length<=max&&!/[<>]/.test(v)?v.trim():null;
 const int=(v,lo,hi)=>Number.isSafeInteger(v)&&v>=lo&&v<=hi?v:null;
 function reward(r){if(!r||typeof r!=='object'||Array.isArray(r))return null;const out={};
-  const coins=int(r.coins,1,100000),boost=int(r.boost,1,10);if(coins)out.coins=coins;if(boost)out.boost=boost;
+  const coins=int(r.coins,1,100000),boost=int(r.boost,1,10),cores=int(r.cores,1,5);if(coins)out.coins=coins;if(boost)out.boost=boost;if(cores)out.cores=cores;
   for(const k of ['dice','fin','surr'])if(typeof r[k]==='string'&&ID.test(r[k]))out[k]=r[k];
   return Object.keys(out).length?out:null}
 function track(t){const out={};if(!t||typeof t!=='object')return out;

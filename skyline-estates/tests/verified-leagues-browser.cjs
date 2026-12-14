@@ -13,7 +13,7 @@ const TYPES={'.html':'text/html','.js':'text/javascript','.css':'text/css','.png
  const ctx=await browser.newContext({viewport:{width:844,height:390},serviceWorkers:'block'}),p=await ctx.newPage(),errors=[];
  p.on('pageerror',e=>errors.push(String(e)));await ctx.route('https://**/*',r=>r.abort());
  let content=null;
- await ctx.route('**/v1/competition/capabilities',r=>r.fulfill({status:200,contentType:'application/json',body:JSON.stringify({protocol:1,rulesets:{livingCity:{online:true}},...(content?{seasonContent:content}:{})})}));
+ await ctx.route('**/v1/competition/capabilities',r=>r.fulfill({status:200,contentType:'application/json',body:JSON.stringify({protocol:1,rulesets:{livingCity:{online:true}},...(content?{seasonContent:content}:{}),inbox:{version:1,messages:[{id:'m1',title:'Season 2 starts Friday',body:'New rewards on the track.',kind:'event',at:Date.now()-1000},{id:'m2',title:'Hello',body:'Welcome!',kind:'news',at:Date.now()-5000}]}})}));
  await p.addInitScript(()=>{if(!localStorage.getItem('skylinePrefs'))localStorage.setItem('skylinePrefs',JSON.stringify({nick:'League QA',nickSet:true,welcomed:1,tutDone:1,coach:{pre:1,post:1},flat2d:true,rig:false,riders:false}))});
  await p.goto(url);await p.waitForFunction(()=>!!window.SkylineSeasonLive&&!!window.SkylineLivingCityOnline&&!document.querySelector('#boot'),null,{timeout:60000});
 
@@ -42,6 +42,10 @@ const TYPES={'.html':'text/html','.js':'text/javascript','.css':'text/css','.png
  check('it shows how many players are in ranked Duels this season',/5 players in ranked Duels this season/.test(lb.html));
  check('device-reported scores and the privacy prompt are gone',!/Publish legacy|Device-reported/.test(lb.html+lb.upd));
  check('a failed load says so and offers Refresh',/Couldn’t load the rankings/.test(lb.err));
+ await p.evaluate(()=>{document.querySelectorAll('#modals .ov').forEach(o=>o.remove());setup.tab=null;showTitle()});await p.evaluate(()=>SkylineSeasonLive.refresh(true));await p.waitForFunction(()=>document.querySelector('#hInbox .ib-n')&&document.querySelector('#hInbox .ib-n').textContent==='2',null,{timeout:10000});
+ const ib=await p.evaluate(async()=>{const before=SkylineInbox.unread()===2?'2':'?';SkylineInbox.open();await new Promise(r=>setTimeout(r,300));const t=document.querySelector('.ib-modal')?.textContent||'';document.querySelectorAll('#modals .ov').forEach(o=>o.remove());return{before,t,after:SkylineInbox.unread(),hidden:await new Promise(r=>setTimeout(()=>{const e=document.querySelector('#hInbox .ib-n');r(!e||e.hidden)},300))}});
+ check('the Home inbox icon shows unread server messages',ib.before==='2');
+ check('the inbox lists them and marks them read',/Season 2 starts Friday/.test(ib.t)&&/Welcome!/.test(ib.t)&&ib.after===0&&ib.hidden);
  check('no page errors',errors.length===0||(console.log(errors),false));
  console.log(passed+' checks passed');await browser.close();server.close();
 })().catch(async e=>{console.error(e);try{await browser.close();server.close()}catch(_){}process.exit(1)});
