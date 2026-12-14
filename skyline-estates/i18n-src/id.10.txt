@@ -1,0 +1,330 @@
+2715|Tingkat kesulitan
+2716|Gaya permainan
+2717|Satu warna penuh
+2718|{#0} jalan mana saja
+2719|Bantuan otomatis
+2720|· Persiapan Karier · mulai {#0}
+2721|📖 Cara bermain
+2722|▶ Mulai
+2723|{@0} {@1} — Cara bermain
+2724|Lima papan · menangkan untuk membuka berikutnya
+2725|Mode Karier,
+2726|kamu punya {#0} dari {#1}: sewa yang kamu tagih {#2}
+2727|{#0} tanpa pemilik: beli satu untuk ikut merasakan dorongannya
+2728|kamu bisa membangun di {#0} {@0}{#1} dengan potongan {#2} sekarang
+2729|kamu punya {#0} dari {#1}: lengkapi distrik untuk memakai potongannya
+2730|Untuk
+2731|{#0} per tahap setiap ronde
+2732|{#0} dan {#1} baja setiap ronde
+2733|{#0} energi setiap ronde
+2734|{#0} kaca setiap ronde
+2735|Kota yang lebih baru tersimpan di jendela lain. Muat ulang untuk melanjutkannya.
+2736|Penyimpanan perangkat tidak tersedia. Pertandingan ini tidak bisa disimpan.
+2737|Kembali ke kota
+2738|· tahap
+2739|{#0}D tidak tersedia. Pakai papan petak yang aksesibel.
+2740|★ {#0} poin · {#1} dibangun
+2741|· tanggapan pertukaran
+2742|· giliran AI
+2743|· bantuan otomatis
+2744|· giliranmu
+2745|Jelajahi, lalu bangun
+2746|Kota selesai
+2747|Buat pilihan
+2748|⚄ Lempar & jelajahi
+2749|Pilih proyek
+2750|Tinjau pertukaran
+2751|/ {#0} kontribusi warga
+2752|· Ketuk Bangun untuk memilih petak.
+2753|· Tidak bisa menyimpan
+2754|: lempar untuk menjelajah, lalu lakukan dua aksi.
+2755|Diamankan. Pilih bangunan di bawah (satu aksi).
+2756|Petak kosong. Amankan seharga {#0} kredit (satu aksi), lalu bangun di atasnya (satu aksi).
+2757|Amankan petak ·
+2758|Sudah berkembang penuh. Proyek ini kini membentuk cakrawala.
+2759|Tingkatkan ke tahap
+2760|Bangun
+2761|PK per tahap
+2762|Tidak ada aksi AI yang tersedia. Simpan dan lanjutkan kota ini.
+2763|Serahkan ke
+2764|Pembangun berikutnya punya dua aksi setelah menjelajah. Material dan poinmu selalu terbuka.
+2765|, sebuah usulan
+2766|Terima pertukaran
+2767|Setiap opsi memakai satu aksi. Mengumpulkan gratis. Tukar dua material yang sama dengan satu jenis lain.
+2768|dimiliki ·
+2769|Kumpulkan {#0} · gratis
+2770|Beli {#0} ·
+2771|Jual {#0} ·
+2772|Komisi kecil · {#0} kredit
+2773|Tukar {#0} → {#1}
+2774|Pertukaran material
+2775|Satu aksi. Berikan dua unit dan terima satu unit material lain.
+2776|Beri {#0}
+2777|Terima {#0}
+2778|Tukar
+2779|Usulkan pertukaran sumber daya
+2780|Mengusulkan memakai satu aksi. Pembangun lain bisa menerima atau menolak. AI menerima nilai material yang sama atau lebih baik.
+2781|Bertukar dengan
+2782|Kamu memberi
+2783|Kamu menerima
+2784|Usulkan pertukaran
+2785|Membangun dengan tujuan
+2786|Penuhi syarat kontrak, lalu klaim dengan satu aksi. Setiap kontrak hanya bisa diberikan sekali di kota ini.
+2787|prestise · +
+2788|Serahkan kontrak
+2789|Syarat belum terpenuhi
+2790|Semua kontrak sudah diberikan. Bangun untuk kedekatan, keragaman, dan poin warga.
+2791|Landmark yang dibangun bersama
+2792|Sumbangkan {#0} baja, {#1} kaca, {#2} energi, dan {#3} kredit untuk {#4} poin warga. Ada delapan slot sumbangan. Ini tidak mengakhiri pertandingan lebih awal.
+2793|/ {#0} slot terisi
+2794|Sumbang · {#0} poin
+2795|memenangkan City Forge
+2796|· tautan
+2797|· distrik campuran
+2798|· warga
+2799|· landmark
+2800|· prestise
+2801|Kembali ke Skyline Home untuk mengambil
+2802|koin pertandingan yang tidak terpakai dan
+2803|bonus pemenang. Pengambilan sekali per pertandingan berdana.
+2804|Kota latihan: tidak ada Skyline Coins atau XP.
+2805|Lihat kota
+2806|Ambil koin & beranda
+2807|Kota baru
+2808|Bangun kota yang layak dibagikan
+2809|{#0} Jelajahi.
+2810|Lempar dan bergerak di tepi laut untuk mendapat material, pendapatan, atau Proyek Arsitek.
+2811|{#0} Pilih dua aksi.
+2812|{#0} Bentuk lingkungan.
+2813|Bangunan sejenis yang bersebelahan dalam satu distrik memberi {#0} poin tautan. Dua tipe bangunan atau lebih milikmu dalam satu distrik memberi {#1} poin keragaman. Setiap pembangunan bisa mencapai tahap tiga.
+2814|{#0} Berproduksi bersama.
+2815|Setiap ronde baru semua orang mendapat {#0} kredit dan {#1} baja. Hunian menambah pendapatan, pasar menambah kredit dan baja, taman menambah energi, dan menara menambah kaca. Setiap material disimpan hingga {#2}.
+2816|{#0} Selesai dengan adil.
+2817|Denyut Kota dan perlombaan Landmark
+2818|Setiap ronde ketiga, Denyut Kota mengubah kota selama ronde itu: Ledakan Pembangunan, Hibah Kota, Kelangkaan Kaca, dan lainnya. Pembangun pertama dengan tiga pembangunan yang membayar {#0} kredit, {#1} baja, {#2} kaca, dan {#3} energi mendirikan Harbor Bridge untuk {#4} PK. Hanya ada satu.
+2819|Bantuan otomatis dan pelatih
+2820|Koin dan hadiah tersimpan
+2821|Mengumpulkan gratis dan komisi selalu menyisakan langkah berguna. Meluangkan waktu untuk merencanakan bisa mengalahkan menara tertinggi.
+2822|Skyline FM {#0} · Kenstylez. Memakai pengaturan radio dan daftar putar yang sama dengan papan klasik.
+2823|Radio: nyala · matikan
+2824|Radio: mati · nyalakan
+2825|Peringkat kota
+2826|Selesaikan semua ronde untuk mendapat bonus pemenang. Mengakhiri lebih awal mengembalikan koin tak terpakai yang terverifikasi, maksimal sebesar cadanganmu.
+2827|Akhiri permainan & kembali
+2828|Tunggu gerakan selesai sebelum membuka menu.
+2829|Gerakan token dan giliran rival
+2830|Ringan
+2831|Petunjuk menyarankan langkah terbaikmu
+2832|Main otomatis
+2833|Suara pelatih
+2834|Skyline FM {#0}
+2835|Radio yang sama dengan papan klasik
+2836|Ikuti
+2837|Penyimpanan perangkat tidak tersedia.
+2838|Kotamu disimpan setelah setiap aksi.
+2839|✦ Mainkan giliran ini untukku
+2840|Peringkat & akhir permainan
+2841|Main otomatis aktif. Ketuk Hentikan bantuan untuk mengambil alih.
+2842|Pelatih aktif. Aku akan mengumumkan momen-momen besar.
+2843|Bantuan sedang memainkan giliran ini untukmu.
+2844|Simpan & kembali ke beranda
+2845|Kamu bisa bertukar di giliranmu, setelah melempar.
+2846|Tampilkan seluruh papan
+2847|Pilih hasil untuk melanjutkan giliran ini.
+2848|Pemain manusia
+2849|Lawan AI
+2850|Reservasi koin tidak tersedia
+2851|Kembali ke profil Skyline asli untuk melanjutkan pertandingan berdana ini. Tidak ada koin yang diubah di sini.
+2852|Mulai kota baru?
+2853|Ini hanya menggantikan simpanan City Forge-mu. Kemajuan Skyline lainnya tetap seperti semula.
+2854|Pertahankan kota yang ada
+2855|Mulai kota baru
+2856|Simpanan tidak bisa dibuka
+2857|Simpanan City Forge rusak atau dari versi lain. Simpanan itu dibiarkan utuh. Mulai kota baru hanya jika kamu ingin menggantinya.
+2858|Kembali ke kota berdanamu dari Beranda
+2859|Buka City Forge dari profil Skyline yang mencadangkan koin ini. Simpananmu tetap utuh.
+2860|Mulai atau lanjutkan kota untuk membangun.
+2861|Kota ini sudah selesai. Mulai kota baru untuk membangun lagi.
+2862|Biarkan token selesai bergerak sebelum membangun.
+2863|Tunggu giliranmu, lalu lempar dan jelajahi untuk mendapat dua aksi.
+2864|Lempar & jelajahi dulu. Lalu kamu punya dua aksi untuk mengamankan petak dan membangun.
+2865|Selesaikan pilihan saat ini, lalu kembali ke sini untuk membangun.
+2866|Lempar & jelajahi
+2867|Amankan petak
+2868|· {#0} aksi · petak kosong mana saja
+2869|Bangun di atasnya
+2870|{#0} aksi · bayar biaya di bawah
+2871|Tingkatkan
+2872|ke tahap {#0} · lebih banyak PK tiap tahap
+2873|Sisa {#0} aksi · {#1}
+2874|Sisa {#0} aksi · {#1}
+2875|Tahap {#0}: {#1}
+2876|{#0} PK per tahap · {#1}
+2877|Bangun & tingkatkan
+2878|kamu punya ·
+2879|kamu kurang (pakai Persediaan)
+2880|Petakmu
+2881|Petak kosong · masing-masing {#0}
+2882|Belum ada. Amankan petak kosong di bawah.
+2883|Kosong · pilih bangunan
+2884|Barat
+2885|Tengah
+2886|Timur
+2887|-nya
+2888|Koin pertandinganmu
+2889|Latihan hanya memakai uang pertandingan. Tidak ada yang diambil atau ditambahkan ke koin tersimpanmu.
+2890|Selesaikan pertandingan dan setiap koin yang tersisa kembali ke koin tersimpanmu
+2891|Jika pertandingan berakhir sekarang, kamu mendapat kembali
+2892|Akhiri giliranmu
+2893|Kumpulkan {#0}
+2894|Beli {#0}
+2895|Tukar {#0}
+2896|dengan {#0}
+2897|Ambil komisi kecil ({#0})
+2898|Amankan #
+2899|Serahkan kontrak “
+2900|Sumbang ke Majelis Pelabuhan
+2901|Dirikan
+2902|Pilih:
+2903|Didirikan oleh {@0} · {#0} PK
+2904|🌉 Perlombaan landmark · {@0}
+2905|Pembangun pertama yang mendirikannya mendapat {#0} PK. Butuh {#1} pembangunan (kamu punya {#2}) dan {#3}
+2906|Dirikan · {#0} aksi
+2907|Denyut Kota baru datang setiap ronde ketiga.
+2908|⚡ Denyut di ronde
+2909|Denyut Kota:
+2910|Kamu mendirikan
+2911|! Ditambah
+2912|poin.
+2913|Didirikan oleh
+2914|Ronde terakhir! Manfaatkan setiap aksi.
+2915|Ronde terakhir
+2916|Manfaatkan setiap aksi
+2917|Kontrak siap:
+2918|Giliranmu.
+2919|· tanggapi pertukaran
+2920|▥ Bangun
+2921|Bangun atau tingkatkan petak kota
+2922|⇄ Pasar
+2923|Dapatkan yang kamu perlukan
+2924|Setiap opsi memakai satu aksi.
+2925|Kumpulkan, beli, atau jual material, atau ambil komisi kecil
+2926|⇄ Tukar
+2927|Tawarkan kesepakatan material ke rival
+2928|Skor besar
+2929|Kontrak dan Majelis Pelabuhan memberi poin ekstra.
+2930|siap diserahkan ·
+2931|✧ Majelis Pelabuhan
+2932|koin tersimpan dicadangkan ·
+2933|bonus pemenang, ditambah koin tak terpakai. Tidak ada potongan dompet lagi selama bermain.
+2934|Buka kota berdana
+2935|Koin yang dicadangkan tetap terhubung ke profil Skyline asal. Selesaikan dan ambil dari Beranda.
+2936|Mulai latihan gratis
+2937|Hanya latihan · tanpa biaya koin atau hadiah. Masuk dari Skyline Home untuk mendanai pertandingan.
+2938|City Forge tidak bisa memperbarui koinmu.
+2939|Koin City Forge dikembalikan
+2940|Koin pertandingan tak terpakai:
+2941|Bonus pemenang:
+2942|Saldomu:
+2943|Kembali ke Skyline Estates
+2944|Kota berdanamu sudah dicadangkan
+2945|koin dicadangkan untuk pertandingan ini. Lanjutkan, atau kembalikan koin tak terpakai yang terverifikasi tanpa bonus pemenang.
+2946|Lanjutkan kota
+2947|Kembalikan koin tak terpakai
+2948|Noah
+2949|Kamu +
+2950|Lanjutkan
+2951|Mengenal kota
+2952|+ bonus jika kamu menang
+2953|+ bonus jika kamu memenangkan kursimu
+2954|Kamu butuh {#0} koin lagi untuk level ini. Pilih level lebih rendah atau main Latihan.
+2955|Butuh
+2956|Investasikan
+2957|& main
+2958|City Forge tidak tersedia.
+2959|Kayu
+2960|Baja
+2961|Kaca
+2962|Energi
+2963|Lantern Quay
+2964|Azure Reach
+2965|Copper Works
+2966|Sunward Commons
+2967|Harbor Gate
+2968|Gudang Kayu
+2969|Proyek Arsitek
+2970|Pengecoran Baja
+2971|Paviliun Feri
+2972|Studio Kaca
+2973|Tender Publik
+2974|Bursa Energi
+2975|Forum Warga
+2976|Depo Kayu
+2977|Dermaga Baja
+2978|Promenade Skyline
+2979|Pabrik Kaca
+2980|Dermaga Energi
+2981|Dividen Kota
+2982|Pasar Pembangun
+2983|Balai Tukar
+2984|Taman Langit
+2985|Menara Suar
+2986|Tempat Pulang
+2987|Dua pembangunan hunian
+2988|Jalan Lebih Sejuk
+2989|Usaha Lokal
+2990|Cakrawala Baru
+2991|Tiga tipe bangunan berbeda
+2992|Dibangun agar Awet
+2993|Pembangunan tahap tiga
+2994|Selamatkan kayu atau dapatkan upah desain kecil.
+2995|Selamatkan {#0} kayu
+2996|Upah desain · {#0} kredit
+2997|Kemitraan Surya
+2998|Pilih energi bersih atau kaca khusus.
+2999|Dapatkan {#0} energi
+3000|Dapatkan {#0} kaca
+3001|Bengkel Komunitas
+3002|Warga membantu pembangunan berikutnya.
+3003|Dapatkan {#0} kayu {#1} baja
+3004|Hibah komunitas · {#0} kredit
+3005|Fabrikasi Presisi
+3006|Sebuah bengkel menawarkan kelebihan yang berguna.
+3007|Dapatkan {#0} baja
+3008|Dapatkan {#0} kaca {#1} energi
+3009|Festival Tepi Laut
+3010|Kota merayakan cakrawalanya yang tumbuh.
+3011|Pendapatan pengunjung · {#0} kredit
+3012|Pamerkan karyamu · {#0} prestise
+3013|Ledakan Pembangunan
+3014|Hibah Kota
+3015|Kelangkaan Kaca
+3016|Festival Taman
+3017|Setiap Taman Langit milikmu memberi {#0} prestise.
+3018|Lonjakan Baja
+3019|Setiap pembangun menerima {#0} baja.
+3020|Kontrak yang diserahkan ronde ini memberi {#0} prestise ekstra.
+3021|Harbor Bridge
+3022|Selamat datang di City Forge. Bangun kota yang layak dibagikan.
+3023|memenangkan City Forge!
+3024|Ronde terakhir!
+3025|Produksi kota sudah dibagikan.
+3026|: pertukaran sumber daya.
+3027|menolak pertukaran.
+3028|menjual material.
+3029|menukar {#0}
+3030|menyerahkan “
+3031|prestise.
+3032|menyumbang ke Majelis Pelabuhan · {#0} poin warga.
+3033|mengusulkan pertukaran sumber daya.
+3034|Aksi tidak valid
+3035|Aksi itu tidak tersedia sekarang.
+3036|Simpanan City Forge tidak kompatibel atau rusak.
+3037|Simpanan City Forge ini tidak bisa dibaca.
+3038|Selesaikan atau tuntaskan dulu pertandingan City Forge yang dicadangkan.
+3039|Diperlukan tanda terima pertandingan baru.
+3040|Koin tidak cukup untuk pertandingan penuh.
+3041|Pertandingan ini sudah dituntaskan atau tidak punya cadangan koin.
+3042|Kembali ke akun pemain asli untuk mengambil kota ini.
+3043|Kota tersimpan tidak cocok dengan tanda terima pendanaannya. Kota itu belum dibayar.
+3044|Selesaikan pertandingan untuk mengambil hasilnya.

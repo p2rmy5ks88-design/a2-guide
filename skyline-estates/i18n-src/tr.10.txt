@@ -1,0 +1,330 @@
+2715|Zorluk
+2716|Oyun tarzı
+2717|Tüm renk
+2718|Herhangi {#0} sokak
+2719|Otomatik asistan
+2720|· Kariyer kurulumu · {#0} başlangıç
+2721|📖 Nasıl oynanır
+2722|▶ Başla
+2723|{@0} {@1} — Nasıl oynanır
+2724|Beş tahta · sonrakini açmak için kazan
+2725|Kariyer modu,
+2726|{#1} içinden {#0} senin: topladığın kira {#2}
+2727|{#0} sahipsiz: güçlenmeden pay almak için birini al
+2728|şu an {#0} {@0}{#1} üzerinde {#2} indirimle inşa edebilirsin
+2729|{#1} içinden {#0} senin: indirimi kullanmak için bölgeyi tamamla
+2730|Şunun için:
+2731|her tur aşama başına {#0}
+2732|her tur {#0} ve {#1} çelik
+2733|her tur {#0} enerji
+2734|her tur {#0} cam
+2735|Başka bir pencerede daha yeni bir şehir kayıtlı. Devam etmek için yeniden yükle.
+2736|Cihaz depolaması kullanılamıyor. Bu maç kaydedilemez.
+2737|Şehre dön
+2738|· aşama
+2739|{#0}B kullanılamıyor. Erişilebilir arsa tahtasını kullan.
+2740|★ {#0} puan · {#1} inşa edildi
+2741|· takas yanıtı
+2742|· YZ turu
+2743|· otomatik asistan
+2744|· senin turun
+2745|Keşfet, sonra inşa et
+2746|Şehir tamamlandı
+2747|Bir seçim yap
+2748|⚄ At ve keşfet
+2749|Proje seç
+2750|Takası incele
+2751|/ {#0} kamu katkısı
+2752|· Bir arsa seçmek için İnşa et’e dokun.
+2753|· Kayıt yapılamıyor
+2754|: keşfetmek için zar at, sonra iki eylem yap.
+2755|Güvence altında. Aşağıdan bir bina seç (bir eylem).
+2756|Boş arsa. {#0} krediye güvence altına al (bir eylem), sonra üzerine inşa et (bir eylem).
+2757|Arsayı güvenceye al ·
+2758|Tamamen geliştirildi. Bu proje artık silueti şekillendiriyor.
+2759|Aşamaya yükselt
+2760|İnşa et
+2761|Aşama başına ZP
+2762|Kullanılabilir YZ eylemi yok. Bu şehri kaydet ve devam ettir.
+2763|Sıradaki:
+2764|Sıradaki inşaatçının keşiften sonra iki eylemi var. Malzemelerin ve puanların her zaman herkese açıktır.
+2765|, bir teklif
+2766|Takası kabul et
+2767|Her seçenek bir eylem harcar. Toplamak ücretsizdir. İki aynı malzemeyi başka türden bir taneyle değiştir.
+2768|elde ·
+2769|{#0} topla · ücretsiz
+2770|{#0} al ·
+2771|{#0} sat ·
+2772|Küçük komisyon · {#0} kredi
+2773|{#0} → {#1} değiştir
+2774|Malzeme değişimi
+2775|Bir eylem. İki birim ver, farklı bir malzemeden bir birim al.
+2776|{#0} ver
+2777|{#0} al
+2778|Değiştir
+2779|Kaynak takası öner
+2780|Önermek bir eylemdir. Diğer inşaatçı kabul edebilir veya reddedebilir. YZ eşit ya da daha iyi malzeme değerini kabul eder.
+2781|Takas yapılacak kişi:
+2782|Verdiğin
+2783|Aldığın
+2784|Takas öner
+2785|Amaçla inşa et
+2786|Bir sözleşmenin şartlarını karşıla, sonra bir eylemle al. Her sözleşme bu şehirde yalnızca bir kez verilebilir.
+2787|prestij · +
+2788|Sözleşmeyi teslim et
+2789|Şartlar karşılanmadı
+2790|Tüm sözleşmeler verildi. Komşuluk, çeşitlilik ve kamu puanları için inşa et.
+2791|Herkesin inşa ettiği bir simge yapı
+2792|{#4} kamu puanı için {#0} çelik, {#1} cam, {#2} enerji ve {#3} kredi katkıda bulun. Sekiz katkı yeri var. Maçı erken bitirmez.
+2793|/ {#0} yer dolu
+2794|Katkıda bulun · {#0} puan
+2795|City Forge’u kazandı
+2796|· bağlantılar
+2797|· karma bölgeler
+2798|· kamu
+2799|· simge yapı
+2800|· prestij
+2801|Toplamak için Skyline Home’a dön:
+2802|kullanılmayan maç jetonları ve
+2803|kazanan bonusu. Fonlanan maç başına bir kez toplanır.
+2804|Antrenman şehri: Skyline Coins veya XP verilmez.
+2805|Şehri incele
+2806|Jetonları topla ve ana sayfa
+2807|Yeni şehir
+2808|Paylaşmaya değer bir şehir kur
+2809|{#0} Keşfet.
+2810|Malzeme, gelir ya da bir Mimar Projesi kazanmak için zar at ve sahil boyunca ilerle.
+2811|{#0} İki eylem seç.
+2812|{#0} Mahalleler kur.
+2813|Bir bölgede yan yana aynı binalar {#0} bağlantı puanı kazandırır. Bir bölgede iki veya daha fazla bina türün {#1} çeşitlilik puanı kazandırır. Her proje üçüncü aşamaya ulaşabilir.
+2814|{#0} Birlikte üretin.
+2815|Her yeni turda herkes {#0} kredi ve {#1} çelik alır. Konutlar gelir, pazarlar kredi ve çelik, bahçeler enerji, kuleler cam ekler. Her türden en fazla {#2} saklanır.
+2816|{#0} Adil bitir.
+2817|Şehir Nabzı ve simge yapı yarışı
+2818|Her üç turda bir Şehir Nabzı o tur şehri değiştirir: İnşaat Patlaması, Şehir Hibesi, Cam Kıtlığı ve daha fazlası. Üç projesi olan ve {#0} kredi, {#1} çelik, {#2} cam ve {#3} enerji ödeyen ilk inşaatçı {#4} ZP karşılığında Harbor Bridge’i yükseltir. Yalnızca bir tane var.
+2819|Otomatik asistan ve koç
+2820|Kayıtlı jetonlar ve ödüller
+2821|Ücretsiz toplama ve komisyonlar her zaman işe yarar bir hamle bırakır. Plan yapmaya zaman ayırmak en yüksek kuleyi dikmekten iyi olabilir.
+2822|Skyline FM {#0} · Kenstylez. Klasik tahtayla aynı radyo ayarını ve listeyi kullanır.
+2823|Radyo: açık · kapat
+2824|Radyo: kapalı · aç
+2825|Şehir sıralaması
+2826|Kazanan bonusu için tüm turları tamamla. Erken bitirmek doğrulanmış kullanılmayan jetonları rezervin kadarıyla geri verir.
+2827|Oyunu bitir ve dön
+2828|Menüyü açmadan önce hareketin bitmesini bekle.
+2829|Piyon hareketleri ve rakip turları
+2830|Hafif
+2831|İpuçları en iyi hamleni önerir
+2832|Otomatik oyna
+2833|Koç sesi
+2834|Skyline FM {#0}
+2835|Klasik tahtayla aynı radyo
+2836|Takip et
+2837|Cihaza kayıt yapılamıyor.
+2838|Şehrin her eylemden sonra kaydedilir.
+2839|✦ Bu turu benim yerime oyna
+2840|Sıralama ve oyun sonu
+2841|Otomatik oyun açık. Kontrolü almak için Asistanı durdur’a dokun.
+2842|Koç açık. Büyük anları duyuracağım.
+2843|Asistan bu turu senin için oynuyor.
+2844|Kaydet ve ana sayfaya dön
+2845|Turunda, zar attıktan sonra takas yapabilirsin.
+2846|Tüm tahtayı göster
+2847|Bu tura devam etmek için bir sonuç seç.
+2848|İnsan oyuncular
+2849|YZ rakipler
+2850|Jeton rezervasyonu kullanılamıyor
+2851|Bu fonlanan maça devam etmek için asıl Skyline profiline dön. Burada hiçbir jeton değişmedi.
+2852|Yeni bir şehir başlatılsın mı?
+2853|Bu yalnızca City Forge kaydını değiştirir. Diğer Skyline ilerlemen olduğu gibi kalır.
+2854|Mevcut şehri koru
+2855|Yeni şehir başlat
+2856|Kayıt açılamadı
+2857|City Forge kaydı bozuk ya da başka bir sürümden. Olduğu gibi bırakıldı. Yalnızca onu değiştirmek istiyorsan yeni bir şehir başlat.
+2858|Fonlanan şehrine Ana sayfadan dön
+2859|City Forge’u bu jetonları ayıran Skyline profilinden aç. Kaydın olduğu gibi kalır.
+2860|İnşa etmek için bir şehir başlat veya devam ettir.
+2861|Bu şehir tamamlandı. Yeniden inşa etmek için yeni bir şehir başlat.
+2862|İnşa etmeden önce piyonun hareketini bitirmesini bekle.
+2863|Turunu bekle, sonra iki eylem almak için zar at ve keşfet.
+2864|Önce at ve keşfet. Sonra arsaları güvenceye almak ve inşa etmek için iki eylemin olur.
+2865|Mevcut seçimi bitir, sonra inşa etmek için buraya dön.
+2866|At ve keşfet
+2867|Bir arsayı güvenceye al
+2868|· {#0} eylem · herhangi bir boş arsa
+2869|Üzerine inşa et
+2870|{#0} eylem · aşağıdaki maliyeti öde
+2871|Yükselt
+2872|{#0}. aşamaya · her aşamada daha çok ZP
+2873|{#0} eylemin kaldı · {#1}
+2874|{#0} eylemin kaldı · {#1}
+2875|Aşama {#0}: {#1}
+2876|Aşama başına {#0} ZP · {#1}
+2877|İnşa et ve yükselt
+2878|sende var ·
+2879|eksiğin var (Malzemeler’i kullan)
+2880|Arsaların
+2881|Boş arsalar · her biri {#0}
+2882|Henüz yok. Aşağıdan boş bir arsayı güvenceye al.
+2883|Boş · bir bina seç
+2884|Batı
+2885|Merkez
+2886|Doğu
+2887|lar:
+2888|Maç jetonların
+2889|Antrenman yalnızca maç parası kullanır. Kayıtlı jetonlarından hiçbir şey alınmaz veya eklenmez.
+2890|Maçı bitir, kalan her jeton kayıtlı jetonlarına geri döner
+2891|Maç şimdi bitseydi geri alacağın
+2892|Turunu bitir
+2893|{#0} topla
+2894|{#0} al
+2895|{#0} değiştir
+2896|karşılığında {#0}
+2897|Küçük bir komisyon al ({#0})
+2898|Güvenceye al #
+2899|Sözleşmeyi teslim et “
+2900|Liman Meclisi’ne katkıda bulun
+2901|Yükselt:
+2902|Seç:
+2903|{@0} yükseltti · {#0} ZP
+2904|🌉 Simge yapı yarışı · {@0}
+2905|Onu ilk yükselten inşaatçı {#0} ZP kazanır. {#1} proje (sende {#2}) ve {#3} gerekir
+2906|Yükselt · {#0} eylem
+2907|Her üç turda bir yeni Şehir Nabzı gelir.
+2908|⚡ Nabız turu:
+2909|Şehir Nabzı:
+2910|Yükselttin:
+2911|! Ayrıca
+2912|puan.
+2913|Yükselten:
+2914|Son tur! Her eylemin hakkını ver.
+2915|Son tur
+2916|Her eylemin hakkını ver
+2917|Sözleşme hazır:
+2918|Senin turun.
+2919|· takası yanıtla
+2920|▥ İnşa et
+2921|Bir şehir arsasına inşa et veya yükselt
+2922|⇄ Pazar
+2923|İhtiyacını al
+2924|Her seçenek bir eylem kullanır.
+2925|Malzeme topla, al veya sat ya da küçük bir komisyon al
+2926|⇄ Takas
+2927|Bir rakibe malzeme anlaşması teklif et
+2928|Büyük puan topla
+2929|Sözleşmeler ve Liman Meclisi ekstra puan kazandırır.
+2930|teslime hazır ·
+2931|✧ Liman Meclisi
+2932|kayıtlı jeton ayrıldı ·
+2933|kazanan bonusu ve kullanılmayan jetonlar. Oyun sırasında cüzdandan başka kesinti yok.
+2934|Fonlanan şehri aç
+2935|Ayrılan jetonlar asıl Skyline profiline bağlı kalır. Bitir ve Ana sayfadan topla.
+2936|Ücretsiz antrenmana başla
+2937|Yalnızca antrenman · jeton maliyeti veya ödül yok. Maçı fonlamak için Skyline Home’dan gir.
+2938|City Forge jetonlarını güncelleyemedi.
+2939|City Forge jetonları iade edildi
+2940|Kullanılmayan maç jetonları:
+2941|Kazanan bonusu:
+2942|Bakiyen:
+2943|Skyline Estates’e dön
+2944|Fonlanan şehrin ayrıldı
+2945|jeton bu maç için ayrıldı. Devam et veya doğrulanmış kullanılmayan jetonlarını kazanan bonusu olmadan geri al.
+2946|Şehre devam et
+2947|Kullanılmayan jetonları iade et
+2948|Noah
+2949|Sen +
+2950|Devam
+2951|Şehri öğreniyor
+2952|+ kazanırsan bonus
+2953|+ koltuğunu kazanırsan bonus
+2954|Bu seviye için {#0} jeton daha gerekiyor. Daha düşük bir seviye seç veya Antrenman oyna.
+2955|Gereken
+2956|Yatır
+2957|ve oyna
+2958|City Forge kullanılamıyor.
+2959|Kereste
+2960|Çelik
+2961|Cam
+2962|Enerji
+2963|Lantern Quay
+2964|Azure Reach
+2965|Copper Works
+2966|Sunward Commons
+2967|Harbor Gate
+2968|Kereste Deposu
+2969|Mimar Projesi
+2970|Çelik Dökümhanesi
+2971|Feribot Köşkü
+2972|Cam Atölyesi
+2973|Kamu İhalesi
+2974|Enerji Borsası
+2975|Kent Forumu
+2976|Kereste Ambarı
+2977|Çelik İskelesi
+2978|Skyline Gezinti Yolu
+2979|Cam Fabrikası
+2980|Enerji İskelesi
+2981|Şehir Temettüsü
+2982|İnşaatçı Pazarı
+2983|Takas Salonu
+2984|Gökyüzü Bahçesi
+2985|Fener Kulesi
+2986|Yuva Denecek Bir Yer
+2987|İki konut projesi
+2988|Daha Serin Sokaklar
+2989|Yerel Girişim
+2990|Yeni Bir Ufuk
+2991|Üç farklı bina türü
+2992|Kalıcı Olsun Diye
+2993|Üçüncü aşamada bir proje
+2994|Kereste kurtar veya küçük bir tasarım ücreti kazan.
+2995|{#0} kereste kurtar
+2996|Tasarım ücreti · {#0} kredi
+2997|Güneş Ortaklığı
+2998|Temiz enerji veya özel camlama seç.
+2999|{#0} enerji kazan
+3000|{#0} cam kazan
+3001|Mahalle Atölyesi
+3002|Sakinler bir sonraki projene yardım ediyor.
+3003|{#0} kereste {#1} çelik kazan
+3004|Mahalle hibesi · {#0} kredi
+3005|Hassas İmalat
+3006|Bir atölye işe yarar bir fazlalık sunuyor.
+3007|{#0} çelik kazan
+3008|{#0} cam {#1} enerji kazan
+3009|Sahil Festivali
+3010|Şehir büyüyen siluetini kutluyor.
+3011|Ziyaretçi geliri · {#0} kredi
+3012|Eserini sergile · {#0} prestij
+3013|İnşaat Patlaması
+3014|Şehir Hibesi
+3015|Cam Kıtlığı
+3016|Bahçe Festivali
+3017|Sahip olduğun her Gökyüzü Bahçesi {#0} prestij kazandırır.
+3018|Çelik Dalgası
+3019|Her inşaatçı {#0} çelik alır.
+3020|Bu tur teslim edilen sözleşmeler {#0} ekstra prestij kazandırır.
+3021|Harbor Bridge
+3022|City Forge’a hoş geldin. Paylaşmaya değer bir şehir kur.
+3023|City Forge’u kazandı!
+3024|Son tur!
+3025|Şehir üretimi dağıtıldı.
+3026|: kaynak takası.
+3027|takası reddetti.
+3028|malzeme sattı.
+3029|{#0} değiştirdi
+3030|teslim etti: “
+3031|prestij.
+3032|Liman Meclisi’ne katkıda bulundu · {#0} kamu puanı.
+3033|bir kaynak takası önerdi.
+3034|Geçersiz eylem
+3035|Bu eylem şu an kullanılamıyor.
+3036|Uyumsuz veya bozuk City Forge kaydı.
+3037|Bu City Forge kaydı okunamıyor.
+3038|Önce ayrılmış City Forge maçını bitir veya kapat.
+3039|Yeni bir maç makbuzu gerekiyor.
+3040|Tam maç için yeterli jeton yok.
+3041|Bu maç zaten kapatıldı ya da jeton rezervasyonu yok.
+3042|Bu şehri toplamak için asıl oyuncu hesabına dön.
+3043|Kayıtlı şehir fon makbuzuyla eşleşmiyor. Ödeme yapılmadı.
+3044|Sonucunu toplamak için maçı bitir.

@@ -1,0 +1,330 @@
+2715|Schwierigkeit
+2716|Spielstil
+2717|Ganze Farbe
+2718|Beliebige {#0} Straßen
+2719|Auto-Assistent
+2720|· Karriere-Setup · Start {#0}
+2721|📖 So wird gespielt
+2722|▶ Start
+2723|{@0} {@1} — So wird gespielt
+2724|Fünf Bretter · gewinne, um das nächste freizuschalten
+2725|Karrieremodus,
+2726|du besitzt {#0} von {#1}: Mieteinnahmen {#2}
+2727|{#0} ohne Besitzer: kauf eine, um am Bonus teilzuhaben
+2728|du kannst jetzt auf {#0} {@0}{#1} mit {#2} Rabatt bauen
+2729|du besitzt {#0} von {#1}: vervollständige das Viertel, um den Rabatt zu nutzen
+2730|Für
+2731|{#0} pro Stufe jede Runde
+2732|{#0} und {#1} Stahl jede Runde
+2733|{#0} Energie jede Runde
+2734|{#0} Glas jede Runde
+2735|In einem anderen Fenster ist eine neuere Stadt gespeichert. Lade neu, um sie fortzusetzen.
+2736|Gerätespeicher nicht verfügbar. Dieses Match kann nicht gespeichert werden.
+2737|Zurück zur Stadt
+2738|· Stufe
+2739|{#0}D ist nicht verfügbar. Nutze das barrierefreie Parzellenbrett.
+2740|★ {#0} Pkt. · {#1} gebaut
+2741|· Tauschantwort
+2742|· KI-Zug
+2743|· Auto-Assistent
+2744|· dein Zug
+2745|Erkunden, dann bauen
+2746|Stadt fertig
+2747|Triff eine Wahl
+2748|⚄ Würfeln & erkunden
+2749|Auftrag wählen
+2750|Tausch prüfen
+2751|/ {#0} Bürgerbeiträge
+2752|· Tippe auf Bauen, um eine Parzelle zu wählen.
+2753|· Speichern nicht möglich
+2754|: würfle zum Erkunden, dann zwei Aktionen.
+2755|Gesichert. Wähle unten ein Gebäude (eine Aktion).
+2756|Freie Parzelle. Sichere sie für {#0} Credits (eine Aktion) und bebaue sie dann (eine Aktion).
+2757|Parzelle sichern ·
+2758|Voll ausgebaut. Dieses Projekt prägt jetzt die Skyline.
+2759|Upgrade auf Stufe
+2760|Bauen
+2761|SP pro Stufe
+2762|Keine KI-Aktion verfügbar. Speichere und setze diese Stadt fort.
+2763|Weitergeben an
+2764|Der nächste Bauherr hat nach dem Erkunden zwei Aktionen. Deine Materialien und Punkte sind immer öffentlich.
+2765|, ein Vorschlag
+2766|Tausch annehmen
+2767|Jede Option kostet eine Aktion. Sammeln ist gratis. Tausche zwei gleiche Materialien gegen eines einer anderen Art.
+2768|im Besitz ·
+2769|{#0} sammeln · gratis
+2770|{#0} kaufen ·
+2771|{#0} verkaufen ·
+2772|Kleine Provision · {#0} Credits
+2773|{#0} → {#1} tauschen
+2774|Materialtausch
+2775|Eine Aktion. Gib zwei Einheiten und erhalte eine Einheit eines anderen Materials.
+2776|{#0} geben
+2777|{#0} erhalten
+2778|Tauschen
+2779|Ressourcentausch vorschlagen
+2780|Ein Vorschlag kostet eine Aktion. Der andere Bauherr kann annehmen oder ablehnen. Die KI nimmt gleichen oder höheren Materialwert an.
+2781|Tauschen mit
+2782|Du gibst
+2783|Du erhältst
+2784|Tausch vorschlagen
+2785|Mit Ziel bauen
+2786|Erfülle die Bedingungen eines Vertrags und beanspruche ihn mit einer Aktion. Jeder Vertrag kann in dieser Stadt nur einmal vergeben werden.
+2787|Prestige · +
+2788|Vertrag erfüllen
+2789|Bedingungen nicht erfüllt
+2790|Alle Verträge wurden vergeben. Baue für Nachbarschaft, Vielfalt und Bürgerpunkte.
+2791|Ein Wahrzeichen, das alle bauen
+2792|Steuere {#0} Stahl, {#1} Glas, {#2} Energie und {#3} Credits für {#4} Bürgerpunkte bei. Es gibt acht Beitragsplätze. Das Match endet dadurch nicht früher.
+2793|/ {#0} Plätze belegt
+2794|Beitragen · {#0} Punkte
+2795|gewinnt City Forge
+2796|· Verbindungen
+2797|· gemischte Viertel
+2798|· Bürger
+2799|· Wahrzeichen
+2800|· Prestige
+2801|Kehre zu Skyline Home zurück, um deine
+2802|ungenutzten Match-Münzen und
+2803|Siegerbonus abzuholen. Abholung einmal pro finanziertem Match.
+2804|Übungsstadt: Es gibt keine Skyline Coins oder XP.
+2805|Stadt ansehen
+2806|Münzen abholen & Start
+2807|Neue Stadt
+2808|Bau eine Stadt, die sich sehen lassen kann
+2809|{#0} Erkunden.
+2810|Würfle und zieh an der Uferpromenade entlang, um Materialien, Einkommen oder einen Architektenauftrag zu erhalten.
+2811|{#0} Zwei Aktionen wählen.
+2812|{#0} Nachbarschaften bilden.
+2813|Benachbarte gleiche Gebäude in einem Viertel bringen {#0} Verbindungspunkt. Zwei oder mehr eigene Gebäudetypen in einem Viertel bringen {#1} Vielfaltspunkte. Jedes Projekt kann Stufe drei erreichen.
+2814|{#0} Gemeinsam produzieren.
+2815|Jede neue Runde bekommt jeder {#0} Credits und {#1} Stahl. Wohnungen bringen Einkommen, Märkte Credits und Stahl, Gärten Energie und Türme Glas. Von jeder Sorte werden bis zu {#2} gelagert.
+2816|{#0} Fair beenden.
+2817|Stadtpuls und das Wahrzeichen-Rennen
+2818|Jede dritte Runde verändert ein Stadtpuls die Stadt für diese Runde: Bauboom, Stadtzuschuss, Glasmangel und mehr. Der erste Bauherr mit drei Projekten, der {#0} Credits, {#1} Stahl, {#2} Glas und {#3} Energie zahlt, errichtet die Harbor Bridge für {#4} SP. Es gibt nur eine.
+2819|Auto-Assistent und Coach
+2820|Gespeicherte Münzen und Belohnungen
+2821|Gratis sammeln und Provisionen lassen dir immer einen nützlichen Zug. Gründliche Planung kann den höchsten Turm schlagen.
+2822|Skyline FM {#0} · Kenstylez. Nutzt dieselbe Radioeinstellung und Playlist wie das klassische Brett.
+2823|Radio: an · ausschalten
+2824|Radio: aus · einschalten
+2825|Stadtwertung
+2826|Spiele alle Runden, um einen Siegerbonus zu bekommen. Vorzeitiges Beenden gibt geprüfte ungenutzte Münzen zurück, höchstens deine Reserve.
+2827|Spiel beenden & zurück
+2828|Warte, bis die Bewegung fertig ist, bevor du das Menü öffnest.
+2829|Figurenbewegung und Züge der Rivalen
+2830|Leicht
+2831|Tipps schlagen deinen besten Zug vor
+2832|Autoplay
+2833|Coach-Stimme
+2834|Skyline FM {#0}
+2835|Dasselbe Radio wie auf dem klassischen Brett
+2836|Folgen
+2837|Speichern auf dem Gerät nicht möglich.
+2838|Deine Stadt wird nach jeder Aktion gespeichert.
+2839|✦ Spiel diesen Zug für mich
+2840|Wertung & Spielende
+2841|Autoplay ist an. Tippe auf Assistent stoppen, um zu übernehmen.
+2842|Coach an. Ich melde die großen Momente.
+2843|Der Assistent spielt diesen Zug für dich.
+2844|Speichern & zum Start
+2845|Du kannst in deinem Zug nach dem Würfeln tauschen.
+2846|Ganzes Brett zeigen
+2847|Wähle ein Ergebnis, um diesen Zug fortzusetzen.
+2848|Menschliche Spieler
+2849|KI-Gegner
+2850|Münzreservierung nicht verfügbar
+2851|Kehre zum ursprünglichen Skyline-Profil zurück, um dieses finanzierte Match fortzusetzen. Hier wurden keine Münzen geändert.
+2852|Neue Stadt beginnen?
+2853|Das ersetzt nur deinen City-Forge-Spielstand. Dein übriger Skyline-Fortschritt bleibt, wie er ist.
+2854|Bestehende Stadt behalten
+2855|Neue Stadt beginnen
+2856|Spielstand konnte nicht geöffnet werden
+2857|Der City-Forge-Spielstand ist beschädigt oder stammt aus einer anderen Version. Er wurde unverändert gelassen. Beginne nur dann eine neue Stadt, wenn du ihn ersetzen willst.
+2858|Kehre über Start zu deiner finanzierten Stadt zurück
+2859|Öffne City Forge über das Skyline-Profil, das diese Münzen reserviert hat. Dein Spielstand bleibt erhalten.
+2860|Beginne oder setze eine Stadt fort, um zu bauen.
+2861|Diese Stadt ist fertig. Beginne eine neue Stadt, um wieder zu bauen.
+2862|Lass die Figur ihre Bewegung beenden, bevor du baust.
+2863|Warte auf deinen Zug, dann würfle und erkunde, um zwei Aktionen zu erhalten.
+2864|Erst würfeln & erkunden. Dann hast du zwei Aktionen, um Parzellen zu sichern und zu bauen.
+2865|Schließe die aktuelle Wahl ab und komm dann zum Bauen zurück.
+2866|Würfeln & erkunden
+2867|Parzelle sichern
+2868|· {#0} Aktion · jede freie Parzelle
+2869|Darauf bauen
+2870|{#0} Aktion · zahle die Kosten unten
+2871|Upgrade
+2872|auf Stufe {#0} · mehr SP pro Stufe
+2873|Du hast noch {#0} Aktion · {#1}
+2874|Du hast noch {#0} Aktionen · {#1}
+2875|Stufe {#0}: {#1}
+2876|{#0} SP pro Stufe · {#1}
+2877|Bauen & upgraden
+2878|vorhanden ·
+2879|dir fehlt etwas (nutze Vorräte)
+2880|Deine Parzellen
+2881|Freie Parzellen · je {#0}
+2882|Noch keine. Sichere unten eine freie Parzelle.
+2883|Leer · wähle ein Gebäude
+2884|West
+2885|Mitte
+2886|Ost
+2887|s sind
+2888|Deine Match-Münzen
+2889|Training nutzt nur Match-Geld. Deinen gespeicherten Münzen wird nichts abgezogen oder hinzugefügt.
+2890|Beende das Match, und jede übrige Münze geht zurück zu deinen gespeicherten Münzen
+2891|Würde das Match jetzt enden, bekämst du zurück
+2892|Zug beenden
+2893|{#0} sammeln
+2894|{#0} kaufen
+2895|{#0} tauschen
+2896|gegen {#0}
+2897|Kleine Provision nehmen ({#0})
+2898|Sichern Nr.
+2899|Vertrag erfüllen „
+2900|Zur Hafenversammlung beitragen
+2901|Errichten:
+2902|Wählen:
+2903|Errichtet von {@0} · {#0} SP
+2904|🌉 Wahrzeichen-Rennen · {@0}
+2905|Wer es zuerst errichtet, bekommt {#0} SP. Benötigt {#1} Projekte (du hast {#2}) und {#3}
+2906|Errichten · {#0} Aktion
+2907|Jede dritte Runde kommt ein neuer Stadtpuls.
+2908|⚡ Puls in Runde
+2909|Stadtpuls:
+2910|Du hast errichtet:
+2911|! Plus
+2912|Punkte.
+2913|Errichtet von
+2914|Letzte Runde! Nutze jede Aktion.
+2915|Letzte Runde
+2916|Nutze jede Aktion
+2917|Vertrag bereit:
+2918|Du bist dran.
+2919|· beantworte den Tausch
+2920|▥ Bauen
+2921|Eine Parzelle bebauen oder upgraden
+2922|⇄ Markt
+2923|Hol dir, was du brauchst
+2924|Jede Option kostet eine Aktion.
+2925|Materialien sammeln, kaufen oder verkaufen oder eine kleine Provision nehmen
+2926|⇄ Tausch
+2927|Einem Rivalen einen Materialdeal anbieten
+2928|Groß punkten
+2929|Verträge und die Hafenversammlung bringen Extrapunkte.
+2930|bereit zur Erfüllung ·
+2931|✧ Hafenversammlung
+2932|gespeicherte Münzen reserviert ·
+2933|Siegerbonus plus ungenutzte Münzen. Keine weiteren Abbuchungen während des Spiels.
+2934|Finanzierte Stadt öffnen
+2935|Reservierte Münzen bleiben mit dem ursprünglichen Skyline-Profil verknüpft. Beende das Spiel und hole sie über Start ab.
+2936|Kostenloses Training starten
+2937|Nur Training · keine Münzkosten oder Belohnungen. Starte über Skyline Home, um ein Match zu finanzieren.
+2938|City Forge konnte deine Münzen nicht aktualisieren.
+2939|City-Forge-Münzen zurückgegeben
+2940|Ungenutzte Match-Münzen:
+2941|Siegerbonus:
+2942|Dein Guthaben:
+2943|Zurück zu Skyline Estates
+2944|Deine finanzierte Stadt ist reserviert
+2945|Münzen sind für dieses Match reserviert. Setze es fort oder gib die geprüften ungenutzten Münzen ohne Siegerbonus zurück.
+2946|Stadt fortsetzen
+2947|Ungenutzte Münzen zurückgeben
+2948|Noah
+2949|Du +
+2950|Weiter
+2951|Die Stadt kennenlernen
+2952|+ Bonus bei Sieg
+2953|+ Bonus, wenn du deinen Platz gewinnst
+2954|Für diese Stufe brauchst du {#0} Münzen mehr. Wähle eine niedrigere Stufe oder spiele das Training.
+2955|Benötigt
+2956|Investieren
+2957|& spielen
+2958|City Forge ist nicht verfügbar.
+2959|Holz
+2960|Stahl
+2961|Glas
+2962|Energie
+2963|Lantern Quay
+2964|Azure Reach
+2965|Copper Works
+2966|Sunward Commons
+2967|Harbor Gate
+2968|Holzplatz
+2969|Architektenauftrag
+2970|Stahlgießerei
+2971|Fährpavillon
+2972|Glasatelier
+2973|Öffentliche Ausschreibung
+2974|Energiebörse
+2975|Bürgerforum
+2976|Holzlager
+2977|Stahlkai
+2978|Skyline-Promenade
+2979|Glashütte
+2980|Energiepier
+2981|Stadtdividende
+2982|Baumarkt
+2983|Tauschhalle
+2984|Himmelsgarten
+2985|Leuchtturm
+2986|Ein Zuhause
+2987|Zwei Wohnprojekte
+2988|Kühlere Straßen
+2989|Lokales Gewerbe
+2990|Ein neuer Horizont
+2991|Drei verschiedene Gebäudetypen
+2992|Für die Ewigkeit gebaut
+2993|Ein Projekt auf Stufe drei
+2994|Bergt Holz oder verdient ein kleines Planungshonorar.
+2995|{#0} Holz bergen
+2996|Planungshonorar · {#0} Credits
+2997|Solarpartnerschaft
+2998|Wähle saubere Energie oder Spezialverglasung.
+2999|{#0} Energie erhalten
+3000|{#0} Glas erhalten
+3001|Gemeinschaftswerkstatt
+3002|Anwohner helfen bei deinem nächsten Projekt.
+3003|{#0} Holz {#1} Stahl erhalten
+3004|Gemeinschaftszuschuss · {#0} Credits
+3005|Präzisionsfertigung
+3006|Eine Werkstatt bietet einen nützlichen Überschuss.
+3007|{#0} Stahl erhalten
+3008|{#0} Glas {#1} Energie erhalten
+3009|Uferfest
+3010|Die Stadt feiert ihre wachsende Skyline.
+3011|Besuchereinnahmen · {#0} Credits
+3012|Werk ausstellen · {#0} Prestige
+3013|Bauboom
+3014|Stadtzuschuss
+3015|Glasmangel
+3016|Gartenfest
+3017|Jeder Himmelsgarten, den du besitzt, bringt {#0} Prestige.
+3018|Stahlschub
+3019|Jeder Bauherr erhält {#0} Stahl.
+3020|In dieser Runde erfüllte Verträge bringen {#0} Extra-Prestige.
+3021|Harbor Bridge
+3022|Willkommen bei City Forge. Bau eine Stadt, die sich sehen lassen kann.
+3023|gewinnt City Forge!
+3024|Letzte Runde!
+3025|Stadtproduktion ausgeliefert.
+3026|s Ressourcentausch.
+3027|hat den Tausch abgelehnt.
+3028|hat Materialien verkauft.
+3029|hat {#0} getauscht
+3030|hat erfüllt: „
+3031|Prestige.
+3032|hat zur Hafenversammlung beigetragen · {#0} Bürgerpunkte.
+3033|hat einen Ressourcentausch vorgeschlagen.
+3034|Ungültige Aktion
+3035|Diese Aktion ist gerade nicht verfügbar.
+3036|Inkompatibler oder beschädigter City-Forge-Spielstand.
+3037|Dieser City-Forge-Spielstand kann nicht gelesen werden.
+3038|Beende oder rechne zuerst dein reserviertes City-Forge-Match ab.
+3039|Ein neuer Match-Beleg ist erforderlich.
+3040|Nicht genug Münzen für das ganze Match.
+3041|Dieses Match wurde bereits abgerechnet oder hat keine Münzreservierung.
+3042|Kehre zum ursprünglichen Spielerkonto zurück, um diese Stadt abzuholen.
+3043|Die gespeicherte Stadt passt nicht zu ihrem Finanzierungsbeleg. Sie wurde nicht ausgezahlt.
+3044|Beende das Match, um sein Ergebnis abzuholen.
