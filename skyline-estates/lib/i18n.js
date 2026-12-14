@@ -8,7 +8,7 @@
   if(window.SkylineI18n)return;
   const LANGS=[['system','System','System'],['en','English','English'],['es','Español','Spanish'],['pt-BR','Português (Brasil)','Portuguese (Brazil)'],['fr','Français','French'],['de','Deutsch','German'],['it','Italiano','Italian'],['tr','Türkçe','Turkish'],['id','Bahasa Indonesia','Indonesian'],['ja','日本語','Japanese'],['ko','한국어','Korean'],['zh-Hans','中文(简体)','Chinese (Simplified)'],['sv','Svenska','Swedish']];
   const CODES=LANGS.map(l=>l[0]).filter(c=>c!=='system');
-  const pref=()=>{try{const p=JSON.parse(localStorage.getItem('skylinePrefs')||'{}');return typeof p.lang==='string'?p.lang:'system'}catch(e){return'system'}};
+  const pref=()=>{try{const p=JSON.parse(localStorage.getItem('skylinePrefs')||'{}');return typeof p.lang==='string'&&(p.langSet||p.lang!=='en')?p.lang:'system'}catch(e){return'system'}};
   function device(){const L=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en']).map(x=>String(x));
     for(const l of L){const low=l.toLowerCase();if(low.startsWith('pt'))return'pt-BR';if(low.startsWith('zh'))return /tw|hk|mo|hant/.test(low)?'en':'zh-Hans';const b=low.split('-')[0];if(b==='nb'||b==='no')continue;const hit=CODES.find(c=>c.toLowerCase()===b);if(hit)return hit}return'en'}
   const active=()=>{const p=pref();return p==='system'?device():CODES.includes(p)?p:'en'};
@@ -55,7 +55,7 @@
   function picker(){const cur=pref();if(typeof modal!=='function')return;
     const btns=LANGS.map(([c,n])=>({k:c,label:(c===cur?'✓ ':'')+n,primary:c===cur}));
     Promise.resolve(modal({cls:'wide i18n-pick',html:'<div class="mh" data-no-i18n>Language</div><p class="small">'+(cur==='system'?'Following your device language.':'')+'</p>',btns:[...btns,{k:'x',label:'Close'}]})).then(k=>{if(!k||k==='x'||k===cur)return;
-      try{PREF.lang=k;savePref()}catch(e){try{const p=JSON.parse(localStorage.getItem('skylinePrefs')||'{}');p.lang=k;localStorage.setItem('skylinePrefs',JSON.stringify(p))}catch(_){}}location.reload()})}
+      try{PREF.lang=k;PREF.langSet=1;savePref()}catch(e){try{const p=JSON.parse(localStorage.getItem('skylinePrefs')||'{}');p.lang=k;p.langSet=1;localStorage.setItem('skylinePrefs',JSON.stringify(p))}catch(_){}}location.reload()})}
   function settingsRow(){const T=document.getElementById('title');if(!T||T.querySelector('#sLang'))return;const ui=T.querySelector('#stUi, #sUi');if(!ui)return;
     const cur=LANGS.find(l=>l[0]===pref())||LANGS[0],label=cur[1]+(cur[0]==='system'?' · '+((LANGS.find(l=>l[0]===device())||[0,'English'])[1]):'');
     const strow=ui.closest('.strow');let row;
