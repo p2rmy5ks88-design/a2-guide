@@ -5,7 +5,7 @@ const section=(a,b)=>{const start=source.indexOf(a),end=source.indexOf(b,start);
 function fixture(){
  let fail=false;const stored=new Map(),PREF={coins:100,tokLv:{bus:1},tokWins:{},inv:{tok:{bus:true}}};
  const c=vm.createContext({PREF,FAST:false,NET:{me:'owner'},TOKEN_INFO:{bus:['Bus']},PKEY:'profile',crypto:require('node:crypto'),cleanName:s=>String(s).slice(0,12),tokLv:()=>1,st:p=>p.stats||{},localStorage:{setItem:(k,v)=>{if(fail)throw Error('quota');stored.set(k,v)}},toast:()=>{}});
- vm.runInContext(section('/* ================= TOKEN MASTERY: DEVICE PROFILE','/* ================= END TOKEN MASTERY')+section('/* ---- daily event:','/* ---- end daily event ---- */')+section('function leaderboardRows','async function lbFetch'),c);
+ vm.runInContext(section('/* ================= TOKEN MASTERY: DEVICE PROFILE','/* ================= END TOKEN MASTERY')+section('/* ---- daily event:','/* ---- end daily event ---- */'),c);
  return {PREF,c,stored,fail:()=>fail=true};
 }
 test('events rotate deterministically at UTC midnight, not when opening a tab',()=>{
@@ -26,8 +26,8 @@ test('storage failure cannot grant an event or base reward',()=>{
 test('simulation and unfinished matches cannot earn daily awards',()=>{
  for(const flags of [{over:false},{over:true,sim:true}]){const f=fixture();assert.equal(f.c.grantTokenMastery({...flags,players:[{id:0,tok:'bus',ai:false,stats:{buys:5,rent:300,houses:3}}]},{id:0},400),null);assert.equal(f.PREF.dailyEvent,undefined)}
 });
-test('leaderboard rejects malformed scores, derives identity from database key and breaks ties consistently',()=>{
- const {c}=fixture(),rows=c.leaderboardRows({z:{n:'Zed',t:4,u:'injected'},a:{n:'Amy',t:4},b:{n:'Ben',t:5},bad:{n:'Bad',t:Infinity},neg:{n:'Bad',t:-1},float:{n:'Bad',t:4.5},huge:{n:'Bad',t:100001},missing:{t:7},empty:null});assert.deepEqual(Array.from(rows,x=>x.u),['b','a','z']);assert.ok(rows.every(r=>r.l===1));
+test('the old device-reported Season leaderboard is gone from the game',()=>{
+ assert.ok(!/lbSubmit|lbFetch|leaderboardRows|'lb\/s/.test(source));
 });
 test('launch packs match server amounts while legacy receipt values remain intact',()=>{
  const {CATALOG,APP}=require('../security/service/wallet.cjs');const packs=vm.runInNewContext(source.match(/const IAP_PACKS=([^;]+);/)[1]);assert.deepEqual(Array.from(packs,p=>p.coins),[600,1500,4000,10000]);for(const p of packs)assert.equal(CATALOG[APP+'.'+p.id],p.coins);for(const amount of [500,1200,3000,7000])assert.equal(CATALOG[APP+'.coins_'+amount],amount);

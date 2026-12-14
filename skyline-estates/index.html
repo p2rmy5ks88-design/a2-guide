@@ -2623,16 +2623,27 @@ function updateCell(i,anim){
   else if(pl.flag){pl.node.remove(pl.flag);pl.flag=null}
   cellState[i]={o:o.o,h:o.h,m:o.m};
 }
-const OFF=[[-20,-14],[20,-14],[-20,16],[20,16],[0,-30],[0,32]];
+/* Tokens sharing a square spread by how many are actually there, in the square's own frame: u runs along the street
+   (width), v runs toward the outer edge. Rows stay between the street name and the price, so a crowd never covers them. */
+const SPOTS=[[[0,0]],[[-17,0],[17,0]],[[-18,-10],[18,-10],[0,13]],[[-17,-11],[17,-11],[-17,12],[17,12]],
+  [[-26,-11],[0,-11],[26,-11],[-13,12],[13,12]],[[-26,-11],[0,-11],[26,-11],[-26,12],[0,12],[26,12]]];
+const CROWD=[1,1,.9,.84,.76,.74];
+function tokScale(p){return .82*CROWD[Math.max(1,Math.min(6,sharers(p).length))-1]}
+function sharers(p){return (G&&G.players||[]).filter(q=>!q.bankrupt&&q.pos===p.pos&&(p.pos!==10||!!q.inJail===!!p.inJail)).sort((a,b)=>a.id-b.id)}
 function tokenXY(p){const r=rect(p.pos);let cx=r.x+r.w/2,cy=r.y+r.h/2;
   if(p.pos===10){if(p.inJail){cx=r.x+r.w-48;cy=r.y+48}else{cx=r.x+40;cy=r.y+r.h-36}}
   else if(p.pos%10){const sd=sideOf(p.pos);const push=[[0,18],[-18,0],[0,-18],[18,0]][sd];cx+=push[0];cy+=push[1]}
-  const o=OFF[p.id%6],k=p.pos===10?.75:1;return[cx+o[0]*k,cy+o[1]*k]}
+  const on=sharers(p),n=Math.max(1,Math.min(6,on.length)),i=Math.max(0,on.indexOf(p))%n,[u,v0]=SPOTS[n-1][i],v=v0-(n>2?3:0),k=p.pos===10?.75:1;
+  const sd=p.pos%10?sideOf(p.pos):0,o=[[u,v],[-v,u],[u,-v],[v,u]][sd];return[cx+o[0]*k,cy+o[1]*k]}
+/* After a token settles, everyone else slides to their spot for the new head count (arrivals and departures). */
+function regroupTokens(skip){if(FAST||!S3||!G)return;for(const q of G.players){if(q===skip||q.bankrupt)continue;const t=tok3[q.id];if(!t||t.moving)continue;
+  const[X,Y]=tokenXY(q),to=[wx(X),t.p[1],wz(Y)],from=t.p.slice();if(Math.hypot(to[0]-from[0],to[2]-from[2])<1e-3&&Math.abs(((t.s&&t.s[0])||.82)-tokScale(q))<1e-3)continue;
+  const s0=(t.s&&t.s[0])||.82,s1=tokScale(q);t.moving=1;tween(260,k=>{t.p=[from[0]+(to[0]-from[0])*k,from[1],from[2]+(to[2]-from[2])*k];const z=s0+(s1-s0)*k;t.s=[z,z,z];if(t.sh)t.sh.s=[z*.634,1,z*.634]},eInOut).then(()=>{t.moving=0})}}
 const HEAD=[Math.PI*1.5,Math.PI,Math.PI/2,0];// yaw so model +x points along travel
 function headingFor(pos){return[-Math.PI,Math.PI/2,0,-Math.PI/2][sideOf(pos)]}
 function placeToken(p,fly){if(FAST||!S3)return;const t=tok3[p.id];if(!t)return;t.visible=!p.bankrupt;const[X,Y]=tokenXY(p);const to=[wx(X),0,wz(Y)];
-  if(fly){const from=t.p.slice();return tween(1100,k=>{t.p=[from[0]+(to[0]-from[0])*k,Math.sin(k*Math.PI)*2.2,from[2]+(to[2]-from[2])*k];t.r=[0,t.r[1]+.25,0]},eInOut).then(()=>{t.r=[0,headingFor(p.pos),0]})}
-  t.p=to;t.r=[0,headingFor(p.pos),0]}
+  if(fly){const from=t.p.slice();t.moving=1;return tween(1100,k=>{t.p=[from[0]+(to[0]-from[0])*k,Math.sin(k*Math.PI)*2.2,from[2]+(to[2]-from[2])*k];t.r=[0,t.r[1]+.25,0]},eInOut).then(()=>{t.moving=0;t.r=[0,headingFor(p.pos),0];regroupTokens(p)})}
+  t.p=to;t.r=[0,headingFor(p.pos),0];{const z=tokScale(p);t.s=[z,z,z];if(t.sh)t.sh.s=[z*.634,1,z*.634]}regroupTokens(p)}
 
 /* ================= CAMERA ================= */
 addEventListener('eko-rot',()=>{if(G&&!userCam)camOverview(P(G.turn).pos,0)});
@@ -2744,7 +2755,7 @@ function stepSound(kind,k){if(!AC||FAST||!PREF.audio.sfx)return;
 async function hopTo(p){
   if(FAST||!S3)return;const t=tok3[p.id];if(!t)return;const mv=MOVE[p.tok]||MOVE['🚌'],kind=mv.kind;const[X,Y]=tokenXY(p);const from=t.p.slice(),to=[wx(X),0,wz(Y)];
   const h0=t.r[1],h1=nearAng(h0,headingFor(p.pos)),turn=h1-h0,m=t.m||t;t.stepN=(t.stepN||0)+1;const n=t.stepN;camFollow(p.pos,kind==='okada'?200:280);(['horse','canoe','barrel','mask','train','crown'].includes(kind)?stepSoundX:stepSound)(kind,n);
-  const S=.82,lerp=(k)=>[from[0]+(to[0]-from[0])*k,from[2]+(to[2]-from[2])*k];
+  const S=tokScale(p),lerp=(k)=>[from[0]+(to[0]-from[0])*k,from[2]+(to[2]-from[2])*k];
   await tween(mv.ms,k=>{const[x,z]=lerp(k);let y=0,yaw=h0+turn*Math.min(1,k*1.4),mr=[0,0,0],mp=[0,.05,0],sc=[S,S,S];
     if(kind==='bus'){y=Math.abs(Math.sin(k*Math.PI*2))*.008;mr=[Math.sin(k*Math.PI*2)*.035-turn*.25,0,-.03];yaw=h0+turn*eInOut(k)}
     else if(kind==='keke'){y=Math.abs(Math.sin(k*Math.PI*3))*.02;mr=[Math.sin(k*Math.PI*2+n)*.14,0,Math.sin(k*Math.PI*4)*.03]}
@@ -2756,8 +2767,8 @@ async function hopTo(p){
     t.p=[x,y,z];t.r=[0,yaw,0];m.r=mr;t.s=sc;if(t.sh)t.sh.s=[Math.max(.3,1-y*.8)*.52,1,Math.max(.3,1-y*.8)*.52]});
   if(kind==='eagle')t.flyY=t.p[1];
 }
-async function settleToken(p){if(FAST||!S3)return;const t=tok3[p.id];if(!t)return;const m=t.m||t;const y0=t.p[1],r0=m.r.slice();const eagle=MOVE[p.tok]&&MOVE[p.tok].kind==='eagle';
-  await tween(eagle?520:220,k=>{t.p=[t.p[0],y0*(1-k),t.p[2]];m.r=r0.map(v=>v*(1-k));t.s=[.82,.82,.82];if(t.sh)t.sh.s=[.52,1,.52];if(eagle&&t.wings){const f=Math.sin(k*Math.PI*6)*.6*(1-k);t.wings[0].r=[f,0,0];t.wings[1].r=[-f,0,0]}if(t.lid)t.lid.p=[0,.235,0]},eOut);t.flyY=0}
+async function settleToken(p){if(FAST||!S3)return;const t=tok3[p.id];if(!t)return;regroupTokens(p);const m=t.m||t;const y0=t.p[1],r0=m.r.slice();const eagle=MOVE[p.tok]&&MOVE[p.tok].kind==='eagle';
+  await tween(eagle?520:220,k=>{t.p=[t.p[0],y0*(1-k),t.p[2]];m.r=r0.map(v=>v*(1-k));{const z=tokScale(p);t.s=[z,z,z];if(t.sh)t.sh.s=[z*.634,1,z*.634]}if(eagle&&t.wings){const f=Math.sin(k*Math.PI*6)*.6*(1-k);t.wings[0].r=[f,0,0];t.wings[1].r=[-f,0,0]}if(t.lid)t.lid.p=[0,.235,0]},eOut);t.flyY=0}
 async function moveSteps(p,n){
   for(let k=0;k<n;k++){p.pos=(p.pos+1)%40;if(p.pos===0){p.lapped=true;onPassGo(p);const pd=payday(p),dbl=G.set.goDouble&&k===n-1;p.cash+=dbl?pd*2:pd;float(p.id,dbl?pd*2:pd);sfx('coin');log(dbl?`${p.name} landed on Start, +${fmt(pd*2)}`:`${p.name} passed Start, +${fmt(pd)}`);renderRoster()}await hopTo(p)}
   if(!FAST){await settleToken(p);highlight(p.pos);await sleep(200)}
@@ -3202,7 +3213,6 @@ function loadSave(){
     if(raw||backup)saveNotice('This saved game could not be read. You can start a new game.');return null;
   }catch(e){saveNotice('Saved games are unavailable. Check browser storage settings.');return null}
 }
-try{window.claude?.hot?.snapshot?.(()=>({G:G&&!G.over&&!G.online?JSON.stringify(G):null}))}catch(e){}
 
 /* ================= CONFETTI ================= */
 function confetti(){const c=$('#confetti'),x=c.getContext('2d');c.width=LW();c.height=LH();
@@ -3383,7 +3393,6 @@ const FIRE=(()=>{const C=window.EKO_FIREBASE;if(!C||!C.apiKey||!C.databaseURL)re
   return{token,raw:req,uid:()=>uid,purge,sweep,forget:c=>{if(uid)req('DELETE','usr/'+uid+'/'+c).catch(()=>{})},db:{doc:docRef,collection:p=>colRef(p)}};
 })();
 const SHARE_URL=(window.SKYLINE_CONFIG&&window.SKYLINE_CONFIG.shareURL)||'https://p2rmy5ks88-design.github.io/a2-guide/skyline-estates/';
-const onClaude=()=>!!(window.claude&&window.claude.use);
 async function inviteFriends(code){const link=SHARE_URL+'?join='+code,text=`Join my Skyline Estates game! Room code: ${code}\nOn iPhone or iPad, get the free app and enter the code: ${APPSTORE_URL}\nOr play in your browser:`;
   try{if(navigator.share){await navigator.share({title:'Skyline Estates',text,url:link});return}}catch(e){if(e&&e.name==='AbortError')return}
   window.open('https://wa.me/?text='+encodeURIComponent(text+' '+link),'_blank')}
@@ -3391,12 +3400,8 @@ async function inviteFriends(code){const link=SHARE_URL+'?join='+code,text=`Join
 const NET={on:false,db:undefined,user:null,me:null,myName:'',code:null,ref:null,host:false,seq:0,driving:false,pushing:false,dirty:false,unsubs:[],applyQ:Promise.resolve(),lastSeqAt:0,asked:new Set()};
 async function netInit(){
   if(NET.db!==undefined)return NET.db;
-  if(FIRE&&(IS_APP||!onClaude())){try{await FIRE.token();NET.db=FIRE.db;NET.me=FIRE.uid();NET.backend='firebase';return NET.db}catch(e){NET.fbErr=e&&e.code||'error';NET.fbDetail=(e&&(e.detail||e.message))||'';return null}}
-  try{if(!window.claude||!window.claude.use){NET.db=null;return null}
-    NET.db=await window.claude.use('db');NET.user=await window.claude.use('user');
-    if(NET.user){NET.me=await NET.user.id();const me=await NET.user.me();NET.myName=(me&&me.name)||''}
-    if(!NET.me)NET.db=null;else NET.backend='claude'}catch(e){NET.db=null}
-  return NET.db;
+  if(FIRE){try{await FIRE.token();NET.db=FIRE.db;NET.me=FIRE.uid();NET.backend='firebase';return NET.db}catch(e){NET.fbErr=e&&e.code||'error';NET.fbDetail=(e&&(e.detail||e.message))||'';return null}}
+  NET.db=null;return null;
 }
 function netStop(){NET.epoch=(NET.epoch||0)+1;NET.applyRun=false;NET.applying=false;NET.lastEnding=false;NET.wantEnd=false;NET.reclaim={};NET.unsubs.forEach(u=>{try{u()}catch(e){}});NET.unsubs=[];NET.on=false;NET.badStateWarned=false;NET.pend=null;NET.code=null;NET.ref=null;NET.driving=false;NET.asked=new Set()}
 function genCode(){const A='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',bytes=new Uint8Array(5);crypto.getRandomValues(bytes);return Array.from(bytes,b=>A[b%32]).join('')}
@@ -3493,14 +3498,13 @@ function onlineCfgSummary(set){const m=MODES.find(x=>x[0]===set.mode)||MODES[0];
   return `${set.mode==='timed'?'Round limit':set.mode==='classic'?'Classic':m[1]}${set.mode==='timed'?' ('+set.rounds+' rounds)':''} · ${fmt(set.cash)} start · ${THEMES[set.theme]?THEMES[set.theme].name:'Lekki Beach'}${on.length?'<br><span class="muted">'+on.join(' · ')+'</span>':''}`}
 async function openOnline(pre){
   const db=await netInit();
-  if(!db&&(FIRE||!onClaude())){await modal({cls:'wide',html:`<div class="mh">Play online</div><div class="mtxt">${!FIRE?'Online play isn’t switched on in this version yet.':NET.fbErr==='anon_off'?'Online sign-in is switched off. In the Firebase console, open Authentication → Sign-in method and enable <b>Anonymous</b>.':NET.fbErr==='key'?'The online service rejected this app’s key. Check the Firebase web config.':'Couldn’t connect to the online service. Check your internet connection and try again.'}</div>${FIRE&&NET.fbDetail?`<div class="mtxt muted" style="font-size:12px">Details: ${esc(NET.fbErr+' · '+NET.fbDetail)}</div>`:''}`,btns:[{k:'x',label:'OK',primary:true}]});return}
-  if(!db){await modal({cls:'wide',html:`<div class="mh">Play online</div><div class="mtxt">Online games run inside claude.ai. To play with friends:</div><ol class="steps"><li>Open this game from your claude.ai account, signed in.</li><li>The owner invites each friend by email from the page’s <b>Share</b> menu and gives them <b>Editor</b> access.</li><li>Everyone opens the page, taps <b>Play online</b>, and joins the same game code.</li></ol><div class="mtxt muted">This view can’t reach the online service right now, usually because you’re signed out or only have view access.</div>`,btns:[{k:'x',label:'OK',primary:true}]});return}
+  if(!db){await modal({cls:'wide',html:`<div class="mh">Play online</div><div class="mtxt">${!FIRE?'Online play isn’t switched on in this version yet.':NET.fbErr==='anon_off'?'Online sign-in is switched off. In the Firebase console, open Authentication → Sign-in method and enable <b>Anonymous</b>.':NET.fbErr==='key'?'The online service rejected this app’s key. Check the Firebase web config.':'Couldn’t connect to the online service. Check your internet connection and try again.'}</div>${FIRE&&NET.fbDetail?`<div class="mtxt muted" style="font-size:12px">Details: ${esc(NET.fbErr+' · '+NET.fbDetail)}</div>`:''}`,btns:[{k:'x',label:'OK',primary:true}]});return}
   let nick=myName(),tok=PREF.tok||setup.slots[0].tok||TOKENS[0];
   let unsubs=[];if(NET.backend==='firebase'&&FIRE)FIRE.sweep().catch(()=>{});
   const k=await modal({cls:'wide',html:`<div class="mh">Play online</div><div class="olme"><button class="tok" id="olTok" aria-label="Change token"></button><input id="olNick" maxlength="12" placeholder="Type your name" aria-label="Your name in the game"><span class="muted">Your name and token. Tap the token to change it.</span></div>
     <div class="olgrid"><div class="olcard"><h4>Host a game</h4><div class="olopts"><span>Board</span><div class="seg" id="olBoard"><button type="button" data-v="classic">Classic</button><button type="button" data-v="ventures">City Ventures</button></div><span>Building</span><div class="seg" id="olBuild"><button type="button" data-v="sets">Colour sets</button><button type="button" data-v="ffa">Free-for-all</button></div></div><div class="mtxt muted">Mode, cash and other rules come from the home screen.</div><div class="mtxt" id="olSet"></div><button class="btn pri" id="olNew">Create game</button></div>
     <div class="olcard"><h4>Join a game</h4><div class="olrow"><input id="olCode" maxlength="5" placeholder="Code" aria-label="Game code" autocapitalize="characters"><button class="btn" id="olJoin">Join</button></div><div class="mtxt muted" id="olErr"></div><h4>Open games</h4><div class="ollist" id="olOpen"><span class="muted">Looking for games…</span></div><h4>Your games in progress</h4><div class="ollist" id="olMine"><span class="muted">None</span></div></div></div>
-    <div class="mtxt muted">${NET.backend==='claude'?'Friends need this page shared with them as <b>Editors</b> (Share menu, invite by email) and must be signed in to claude.ai.':'Friends can play on the Skyline Estates app or the web link. After you create a game, tap <b>Invite friends</b> to send them the code.'}</div>`,
+    <div class="mtxt muted">Friends can play on the Skyline Estates app or the web link. After you create a game, tap <b>Invite friends</b> to send them the code.</div>`,
     btns:[{k:'x',label:'Close'}],onMount:(pn,close)=>{
       const tb=pn.querySelector('#olTok'),ni=pn.querySelector('#olNick'),err=pn.querySelector('#olErr');tb.textContent=tok;tb.style.setProperty('--pc','#ffc61a');ni.value=nick;
       if(pre)pn.querySelector('#olCode').value=pre;
@@ -3534,10 +3538,10 @@ async function createOnline(){
   try{for(let attempt=0;attempt<8;attempt++){
     const code=genCode(),ref=db.doc('games/'+code),set=cfgSetOnline(),v2=roomNeedsV2(set),room={code,ed:v2?'sk2':'sk',host:NET.me,status:v2?'lobby-sk2':'lobby-sk',seats:[seat],seatIds:[NET.me],set,at:Date.now(),seq:0};
     // Firebase creation must be atomic: an existing room is never replaced on collision.
-    if(NET.backend==='firebase'){if(!await ref.create(room))continue}else await ref.set(room);
+    if(!await ref.create(room))continue;
     lobby(code,ref);return;
   }toast('Couldn’t find a free game code. Try again.')}
-  catch(e){toast(e&&e.code==='quota_exceeded'?'The online game list is full. Delete old games and try again.':(NET.backend==='claude'?'Couldn’t create the game. Check you have Editor access, then try again.':'Couldn’t create the game. Check your connection and try again.'));return}
+  catch(e){toast(e&&e.code==='quota_exceeded'?'The online game list is full. Delete old games and try again.':'Couldn’t create the game. Check your connection and try again.');return}
 }
 /* games the player removed from their lists (kept a week) */
 function hiddenGames(){const h=PREF.hidden=PREF.hidden||{};const now=Date.now();Object.keys(h).forEach(c=>{if(now-h[c]>7*864e5)delete h[c]});return h}
@@ -3570,7 +3574,7 @@ function lobby(code,ref){
       <div class="seats">${(d.seats||[]).map((s,i)=>`<div class="seat" style="--pc:${s.col}"><span class="pt">${s.tok}</span>${s.ch?`<span class="sav">${charSVG(s.ch,26)}</span>`:''}<b>${isBlocked(s.uid)?'Blocked player':esc(cleanName(s.name))}</b>${s.ai?'<span class="tag">AI</span>':''}${s.uid===d.host?'<span class="tag">Host</span>':''}${s.uid===NET.me?'<span class="tag you">You</span>':''}${host&&s.uid!==NET.me?`<button class="sm" data-rm="${i}" aria-label="Remove ${esc(s.name)}">Remove</button>`:''}${!s.ai&&s.uid&&s.uid!==NET.me?`<button class="sm" data-rep="${i}" aria-label="Report or block ${esc(s.name)}">⚑</button>`:''}</div>`).join('')}</div>
       <div class="mtxt lhint">${host?(n<2?'You need at least one more player. Invite a friend or add an AI player.':`<b>${n} of 6 players.</b> Tap Start game once everyone who's playing has joined.`):`Only the host can start. Waiting for <b>${esc(hs?hs.name:'the host')}</b> to start the game…`}</div><div class="mbar"></div>`;
     const bar=pn.querySelector('.mbar');pn.querySelectorAll('[data-rep]').forEach(b=>b.onclick=()=>reportPlayer(d.seats[+b.dataset.rep],d.code));
-    if(NET.backend!=='claude'){const iv=el('button','btn','📲 Invite friends');iv.onclick=()=>inviteFriends(d.code);bar.append(iv)}
+    {const iv=el('button','btn','📲 Invite friends');iv.onclick=()=>inviteFriends(d.code);bar.append(iv)}
     const lv=el('button','btn','Leave');lv.onclick=async()=>{netStop();close();if(!host){const s=(d.seats||[]).filter(x=>x.uid!==NET.me);ref.update({seats:s,seatIds:s.map(x=>x.uid).filter(Boolean)}).catch(()=>{})}else if(NET.backend==='firebase'&&FIRE)FIRE.purge(d.code);else ref.delete().catch(()=>{})};bar.append(lv);
     if(host){const ai=el('button','btn','Add AI player');ai.disabled=(d.seats||[]).length>=6;ai.onclick=()=>{const seats=[...d.seats];const usedT=seats.map(x=>x.tok),usedC=seats.map(x=>x.col);const n=NAMES.find(x=>!seats.some(s=>s.name===x))||'Bot';
         seats.push({uid:null,name:n,tok:TOKENS.find(t=>!usedT.includes(t)),col:SEATCOL.find(c=>!usedC.includes(c)),ai:true,ch:(CHARS.filter(c=>c.id!=='nova'&&!seats.some(s=>s.ch===c.id))[seats.length%5]||CHARS[1]).id});ref.update({seats}).catch(()=>toast('Couldn’t update the game'))};bar.append(ai);
@@ -4661,9 +4665,6 @@ function trophyDelta(rank,n,won){if(!G)return 0;const mult=G.online?2:({easy:.5,
 function addTrophies(d){const before=leagueIdx();PREF.trophies=Math.max(0,PREF.trophies+d);const S=season();S.tr=Math.max(0,(S.tr||0)+d);const after=leagueIdx();
   if(after>PREF.leagueBest){for(let i=PREF.leagueBest+1;i<=after;i++){const L=LEAGUES[i];achQ.push({name:`${L.name} league!`,icon:L.icon,kind:'Promoted',xpText:`+${L.coins} ${COIN}`});addCoins(L.coins,`${L.name} league`)}PREF.leagueBest=after;if(after>=2)achAward('league');achShow()}
   savePref();return after-before}
-async function lbSubmit(){if(!FIRE||!FIRE.raw)return;try{await FIRE.token();const S=season();const nm=cleanName(myName()||'Player');await FIRE.raw('PUT','lb/s'+S.n+'/'+FIRE.uid(),{n:nm,t:S.tr||0,l:lvlOf(PREF.xp),k:LEAGUES[leagueIdx()].id,at:Date.now()})}catch(e){}}
-function leaderboardRows(value){return Object.entries(value&&typeof value==='object'?value:{}).filter(([u,x])=>/^[A-Za-z0-9_-]{1,128}$/.test(u)&&x&&typeof x.n==='string'&&Number.isSafeInteger(x.t)&&x.t>=0&&x.t<=100000).map(([u,x])=>({u,n:cleanName(x.n),t:x.t,l:Number.isSafeInteger(x.l)&&x.l>0?Math.min(x.l,100000):1,c:typeof x.c==='string'?x.c.slice(0,20):'',at:Number.isSafeInteger(x.at)&&x.at>=0?x.at:0})).sort((a,b)=>b.t-a.t||a.u.localeCompare(b.u)).slice(0,50)}
-async function lbFetch(){if(!FIRE||!FIRE.raw)return null;const S=season();const r=await FIRE.raw('GET','lb/s'+S.n,undefined,'&orderBy=%22t%22&limitToLast=50');return leaderboardRows(r&&r.val)}
 
 /* ---- per-game stats (on each player, synced online) ---- */
 const st=p=>(p.st=p.st||{rent:0,maxRent:0,buys:0,houses:0,hotels:0,go:0,jail:0,free:0,trades:0,aucWins:0,aucCheap:0,bankrupted:0});
@@ -4846,7 +4847,7 @@ function progressGameEnd(w){if(!trackable()||G.progDone)return null;G.progDone=t
   const sx=hum.map(st);const sum=k=>sx.reduce((a,s)=>a+(s[k]||0),0);
   weeklyAdd('games',1);if(won)weeklyAdd('wins',1);if(G.online)weeklyAdd('online',1);weeklyAdd('houses',sum('houses'));weeklyAdd('towers',sum('hotels'));weeklyAdd('rent',sum('rent'));weeklyAdd('trades',sum('trades'));weeklyAdd('auctions',sum('aucWins'));
   {const W=weekly(),k=countryOf(c).key;if(!W.cs.includes(k)){W.cs.push(k);weeklyAdd('countries',1)}}
-  cityScan(true);missionScan(true,w);PREF.lastCountry=countryOf(c).key;savePref();achBump();lbSubmit();return {won,coins,tr,lc,rank,mastery}}
+  cityScan(true);missionScan(true,w);PREF.lastCountry=countryOf(c).key;savePref();achBump();return {won,coins,tr,lc,rank,mastery}}
 function highlights(){const pl=G.players,best=(f)=>pl.reduce((b,p)=>(f(p)>(b?f(b):-1)?p:b),null);const out=[];
   const r=best(p=>st(p).maxRent);if(r&&st(r).maxRent)out.push(['💸','Biggest rent',`${r.name} collected ${fmt(st(r).maxRent)} in one go`]);
   const b=best(p=>st(p).buys);if(b&&st(b).buys)out.push(['🏘️','Top buyer',`${b.name} bought ${st(b).buys} propert${st(b).buys===1?'y':'ies'}`]);
@@ -5264,15 +5265,6 @@ function paneTokens(T){const all=TOKENS.concat(NEW_TOKENS);let sel=setup.slots[0
     const up=T.querySelector('#tUp');if(up)up.onclick=async()=>{if(!tierReqMet(sel,tl+1)){toast('Not yet: '+tierReqText(sel,tl+1));return}if(await confirmBuy(`Upgrade ${info[0]} to ${next.name}`,next.cost,esc(next.txt))){PREF.tokLv[sel]=tl+1;savePref();achBump();toast(`${info[0]} is now ${next.name}!`);draw();railProfile()}};
     const bu=T.querySelector('#tBuy');if(bu)bu.onclick=async()=>{if(await confirmBuy(`Unlock ${info[0]}`,TOKEN_HOW[sel].coins)){grantItem('tok',sel);draw();railProfile()}}};
   draw()}
-function paneLeagues(T){const i=leagueIdx(),L=LEAGUES[i],N=LEAGUES[i+1],S=season();
-  T.innerHTML=`<div class="phead"><h2>Leagues</h2><span class="small">Season ${seasonDisplay(S.n)} · ${S.tr||0} 🏆 this season</span></div>
-    <div class="card leaguehead"><span class="lic">${L.icon}</span><span><b>${L.name} league</b><small>${PREF.trophies} trophies${N?` · ${N.min-PREF.trophies} more for ${N.icon} ${N.name}`:' · top league!'}</small><span class="xpbar"><i style="width:${N?Math.min(100,(PREF.trophies-L.min)/(N.min-L.min)*100):100}%"></i></span></span></div>
-    <div class="ladder">${LEAGUES.map((x,k)=>`<div class="lrung${k===i?' on':''}${k<=PREF.leagueBest?' got':''}"><span>${x.icon}</span><b>${x.name}</b><small>${x.min}+ 🏆</small><em>${x.coins?`${k<=PREF.leagueBest?'✓ ':''}${x.coins} ${COIN}`:'Start'}${x.id==='gold'?' + Neon Night':x.id==='platinum'?' + Marble dice':''}</em></div>`).join('')}</div>
-    <div class="card"><div class="ch">Global leaderboard <small>Top 50 by trophies this season</small><button class="sm" id="lbR">Refresh</button></div><div id="lb" class="lb"><div class="small">${FIRE?'Loading…':'The leaderboard needs an internet connection and online play.'}</div></div></div>
-    <div class="small">Win to earn 30 trophies; finishing second in a game of 3 or more earns 12; finishing last costs 8. Hard AI games count 1.5×, easy AI games 0.5×, and online games 2×. When a new season starts, trophies above 800 are cut in half.</div>`;
-  const load=async()=>{const E=T.querySelector('#lb');if(!FIRE)return;E.innerHTML='<div class="small">Loading…</div>';try{await lbSubmit();const rows=await lbFetch();const me=FIRE.uid();
-      E.innerHTML=rows&&rows.length?rows.map((r,k)=>`<div class="lbrow${r.u===me?' me':''}"><em>${k+1}</em><span>${esc(cleanName(r.n))}${r.u===me?' (you)':''}</span><small>Lv ${+r.l||1}</small><b>${+r.t} 🏆</b></div>`).join(''):'<div class="small">No scores yet this season. Finish a game to be first!</div>'}catch(e){E.innerHTML='<div class="small">Couldn’t load the leaderboard. Check your connection and try again.</div>'}};
-  T.querySelector('#lbR').onclick=load;load()}
 function paneAch(T){let cur=setup.achTab||'main';const cities=CITY_ORDER.filter(c=>cityUnlocked(c)||cityDone(c));if(cur!=='main'&&!cities.includes(cur))cur='main';
   const tot=ACH.filter(achDone).length+CITY_ORDER.reduce((a,c)=>a+cityDone(c),0);
   T.innerHTML=`<div class="phead"><h2>Awards</h2><span class="small">${tot} of ${ACH.length+CITY_ORDER.length*CT.length} earned</span></div><div class="achsel"><button class="atab${cur==='main'?' on':''}" id="aMain"><b>Main</b><small>${ACH.filter(achDone).length}/${ACH.length}</small></button><label class="citysel"><span>City</span><select id="aCity">${cities.map(c=>`<option value="${c}"${cur===c?' selected':''}>${countryOf(c).flag} ${esc(CITY_DATA[c].name)} · ${cityDone(c)}/${CT.length}</option>`).join('')}</select></label></div><div class="achbody"></div>`;
@@ -6027,11 +6019,6 @@ paneCustom=function(T){const oldStep=T.dataset.customStep,oldScroll=T.scrollTop,
   mc.querySelectorAll('[data-play]').forEach(b=>b.onclick=()=>{homeTab('play');setTimeout(()=>{const q=$('#qAI');if(q)q.click()},50)});
   if(wc){const sk=el('div','card streak',`<div class="gh"><h3>${s}-day streak</h3><span>Finish a daily goal each day to keep it going</span></div><div class="sdots">${[1,2,3,4,5,6,7].map(d=>`<span class="${d<=s%7||(s>=7&&s%7===0)?'on':''}"><i>${d<=s%7||(s>=7&&s%7===0)?'✓':''}</i><small>Day ${d}</small></span>`).join('')}</div>`);wc.before(sk);
     const side=el('div','dside');wc.before(side);side.append(sk,wc)}}}
-{const _pl=paneLeagues;paneLeagues=function(T){_pl(T);const i=leagueIdx(),L=LEAGUES[i],N=LEAGUES[i+1],lh=T.querySelector('.leaguehead'),ld=T.querySelector('.ladder'),lb=T.querySelector('#lb'),lbc=lb&&lb.closest('.card');if(!lh||!ld||!lbc)return;
-  const lay=el('div','lgrid'),left=el('div','lgl');lh.before(lay);
-  const hero=el('div','lhero',`<span class="lbig">${L.icon}</span><div><small>YOUR LEAGUE</small><b>${esc(L.name.toUpperCase())} LEAGUE</b><span class="xpbar"><i style="width:${N?Math.min(100,(PREF.trophies-L.min)/(N.min-L.min)*100):100}%"></i></span><em>${PREF.trophies} / ${N?N.min:L.min} 🏆${N?` · ${N.min-PREF.trophies} trophies to ${esc(N.name)}`:' · top league'}</em></div>`);
-  left.append(hero,ld);lh.remove();lay.append(left,lbc);
-  ld.querySelectorAll('.lrung').forEach((r,k)=>{if(k===i+1)r.classList.add('next')})}}
 (function(){const st=document.createElement('style');st.textContent=`
 .dgrid{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)!important;align-items:start}
 .gh{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:8px}.gh h3{margin:0;font:700 20px var(--display);color:var(--ink);letter-spacing:0;text-transform:none}.gh span{font-size:12.5px;color:var(--mute);font-weight:700}
@@ -6322,36 +6309,8 @@ function lgMonument(id){const [a,b]=LG_COL[id]||LG_COL.bronze;
 function lgScore(){return `<div class="lgsc"><span class="lgst">Season scoring</span>
   <span class="lgpt"><i>🏆</i>Win <b class="up">+30</b></span><span class="lgpt"><i>🥈</i>Second of 3+ <b class="up">+12</b></span><span class="lgpt"><i>⬇️</i>Last <b class="dn">−8</b></span>
   <button class="lghow" id="lgHow">ⓘ <span><b>How scoring works</b><small>Multipliers and season reset</small></span> ›</button><button class="sm" id="lbR">⟳ Refresh</button></div>`}
-paneLeagues=function(T){const i=leagueIdx(),L=LEAGUES[i],N=LEAGUES[i+1],S=season(),photo=cityPhoto(setup.city);
-  const pct=N?Math.min(100,(PREF.trophies-L.min)/(N.min-L.min)*100):100;
-  T.innerHTML=`<div class="lgw">
-    <section class="lgl card"><div class="lgtxt"><h2>Leagues</h2><p>Climb the leagues with your trophies. Higher leagues pay bigger rewards.</p></div>
-      <div class="lgpic"${photo?` style="background-image:linear-gradient(180deg,rgba(14,26,46,.15),rgba(14,26,46,.92) 88%),url(${photo})"`:''}>${lgMonument(L.id)}</div>
-      <div class="lgme"><b>${esc(L.name.toUpperCase())} LEAGUE</b><span class="lgt">🏆 <b>${nfmt(PREF.trophies)}</b>${N?` / ${nfmt(N.min)}`:''}</span><span class="xpbar"><i style="width:${pct}%"></i></span><small>${N?`${nfmt(N.min-PREF.trophies)} trophies to ${esc(N.name)}`:'The top league. Well played.'}</small></div></section>
-    <section class="lglad card"><ol>${LEAGUES.map((x,k)=>`<li class="${k<i?'past':k===i?'cur':k===i+1?'next':''}"><span class="lgdot"></span>${lgGem(x.id,40)}<span class="lgn"><b>${x.name}</b><small>🏆 ${nfmt(x.min)}</small></span>
-      ${k===i?'<em class="lgcur">Current</em>':k===i+1&&x.coins?`<span class="lgnext"><small>Next reward</small><b>${COIN_I}${nfmt(x.coins)} coins</b>${LG_REWARD[x.id]?`<b>✦ ${LG_REWARD[x.id]}</b>`:''}</span>`:k<=PREF.leagueBest&&x.coins?`<small class="lggot">✓ ${nfmt(x.coins)} coins</small>`:x.coins?`<small class="lgrw">${nfmt(x.coins)} coins${LG_REWARD[x.id]?' + '+LG_REWARD[x.id]:''}</small>`:''}</li>`).join('')}</ol></section>
-    <section class="lgr card"><div class="lgrh"><h2>Season rankings</h2><small>Season ${seasonDisplay(S.n)} · top 50 players by trophies this season</small></div><div id="lb" class="lgbody"><div class="small">${FIRE?'Loading…':'Rankings need an internet connection.'}</div></div></section>
-  </div>${lgScore()}`;
-  const me=()=>FIRE&&FIRE.uid&&FIRE.uid();
-  const av=r=>{const c=r.c&&CHARS.find(x=>x.id===r.c);return c?charSVG(c.id,40):`<span class="lgini">${esc((cleanName(r.n)||'?').slice(0,1).toUpperCase())}</span>`};
-  const row=(r,k,mine)=>`<tr class="${mine?'me':''}"><td>${k+1}</td><td><span class="lgpl"><span class="lgav">${av(r)}</span>${esc(cleanName(r.n))}${mine?' <small>(you)</small>':''}</span></td><td>${+r.l||1}</td><td><b>${nfmt(+r.t)}</b></td><td>${r.tc!=null?nfmt(+r.tc):'—'}</td></tr>`;
-  const load=async()=>{const E=T.querySelector('#lb');if(!FIRE){E.innerHTML=`<div class="lgoff">Rankings need an internet connection. Your season so far: <b>${nfmt(S.tr||0)} 🏆</b>.</div>`;return}
-    E.innerHTML='<div class="small">Loading…</div>';
-    try{await lbSubmit();const rows=await lbFetch()||[],u=me();if(!rows.length){E.innerHTML='<div class="lgoff">No scores yet this season. Finish a game to be first.</div>';return}
-      const pod=rows.slice(0,3),rest=rows.slice(3),mi=rows.findIndex(r=>r.u===u);
-      const podH=[1,0,2].filter(k=>pod[k]).map(k=>`<div class="lgpod p${k+1}${pod[k].u===u?' me':''}"><span class="lgav big">${av(pod[k])}</span><span class="lgblk"><b class="lgrk">${k+1}</b></span><b>${esc(cleanName(pod[k].n))}</b><small>${nfmt(+pod[k].t)} 🏆</small></div>`).join('');
-      E.innerHTML=`<div class="lgpods">${podH}</div>${rest.length?'':'<!--'}<div class="lgtbl"><table><thead><tr><th>#</th><th>Player</th><th>Level</th><th>Season 🏆</th><th>Total 🏆</th></tr></thead><tbody>${rest.map((r,k)=>row(r,k+3,r.u===u)).join('')}</tbody></table></div>${rest.length?'':'-->'}
-        ${mi>=3?'':mi<0?`<div class="lgyou"><table><tbody><tr class="me"><td>–</td><td><span class="lgpl"><span class="lgav">${charSVG(myChar(),40)}</span>${esc(myName()||'You')} <small>(you)</small></span></td><td>${lvlOf(PREF.xp)}</td><td><b>${nfmt(S.tr||0)}</b></td><td>${nfmt(PREF.trophies)}</td></tr></tbody></table><small>Your position · outside the top 50</small></div>`:''}`;
-      const m=E.querySelector('tr.me');if(m&&mi>=3)m.scrollIntoView({block:'nearest'})}
-    catch(e){E.innerHTML='<div class="lgoff">Couldn’t load the rankings. Check your connection and tap Refresh.</div>'}};
-  T.querySelector('#lbR').onclick=load;
-  T.querySelector('#lgHow').onclick=()=>modal({html:`<div class="mh">How scoring works</div><div class="mtxt">Win a game: <b>+30</b> trophies. Second in a game of 3 or more: <b>+12</b>. Last: <b>−8</b>.<br><br>Hard AI games count <b>1.5×</b>, easy AI games <b>0.5×</b> and online games <b>2×</b> (losses are never multiplied).<br><br>Each new season, trophies above 800 are cut in half. Reaching a new league pays its reward once.</div>`,btns:[{k:'x',label:'Got it',primary:true}]});
-  load()};
-/* the leaderboard row also carries your character and total trophies, so the podium can show faces */
-{const _ls=lbSubmit;lbSubmit=async function(){if(!FIRE||!FIRE.raw)return;try{await FIRE.token();const S=season();const nm=cleanName(myName()||'Player');
-  await FIRE.raw('PUT','lb/s'+S.n+'/'+FIRE.uid(),{n:nm,t:S.tr||0,l:lvlOf(PREF.xp),k:LEAGUES[leagueIdx()].id,c:String(myChar()).slice(0,20),tc:Math.min(100000,Math.round(PREF.trophies)),at:Date.now()})}catch(e){try{return await _ls()}catch(_){}}}}
 /* simpler layout: one hero, the leagues in a row, the rankings as a list */
-paneLeagues=function(T){const i=leagueIdx(),L=LEAGUES[i],N=LEAGUES[i+1],S=season(),photo=cityPhoto(setup.city);
+function paneLeagues(T){const i=leagueIdx(),L=LEAGUES[i],N=LEAGUES[i+1],S=season(),photo=cityPhoto(setup.city);
   const pct=N?Math.min(100,(PREF.trophies-L.min)/(N.min-L.min)*100):100;
   T.innerHTML=`<div class="lg3">
     <section class="lg3hero card"${photo?` style="--ph:url(${photo})"`:''}>
@@ -7398,7 +7357,7 @@ function boot(data){
   showTitle();
 }
 </script><script src="./lib/skyline-sc-wallet.js"></script><script src="./lib/skyline-currency.js"></script><script src="./lib/skyline-earned-cash.js"></script><script src="./lib/market-pulse.js"></script><script src="./lib/city-event-advice.js"></script><script src="./lib/ai-styles.js"></script><script src="./lib/first-session.js"></script><script src="./lib/rot-media.js"></script><script src="./lib/a11y-dialogs.js"></script><script src="./lib/native-lifecycle.js"></script><script src="./lib/beta-diary.js"></script><script src="./lib/avatars.js"></script><script src="./lib/estate-sc.js"></script><script src="./lib/portfolio-manage.js"></script><script src="./lib/results-trophies.js"></script><script src="./lib/season-rewards.js"></script><script src="./lib/living-city-rules.js"></script><script src="./lib/living-city.js"></script><script src="./lib/living-city-online.js"></script><script src="./lib/menu-bankruptcy.js"></script><script src="./lib/skyline-coach.js"></script><script src="./lib/skyline-duel.js"></script><script src="./lib/keep-awake.js"></script><script src="./lib/skyline-feel.js"></script><script src="./lib/harbour-ring-cities.js"></script><script src="./lib/harbour-ring-rules.js"></script><script src="./lib/harbour-ring.js"></script><script src="./lib/tutorial-v2.js"></script><script src="./lib/living-board-look.js"></script><script src="./web/challenges.js"></script><script src="./web/social.js"></script><script src="./web/verified-config.js"></script><script src="./web/verified.js"></script><script>
-try{const h=window.claude?.hot;if(h&&h.ready)h.ready(boot);else boot(h?.data??{})}catch(e){boot({})}
+try{boot({})}catch(e){console.error(e)}
 setTimeout(()=>{try{const c=(new URLSearchParams(location.search).get('join')||'').toUpperCase();if(!/^[A-Z0-9]{5}$/.test(c)||!FIRE)return;history.replaceState(null,'',location.pathname);if(!G||G.over)openOnline(c)}catch(e){}},1200);
 </script>
 <script src="./reference-redesign.js"></script>
