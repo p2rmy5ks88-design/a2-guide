@@ -1,0 +1,330 @@
+1065|Centro histórico
+1066|Lado do mercado
+1067|Centro
+1068|Beira-rio
+1069|Bairro nobre
+1070|Orla nobre
+1071|Parada de descanso
+1072|{@0}! Vá até o terminal de transporte mais próximo. Se tiver dono, pague o dobro.
+1073|Atalho pelo mercado. Avance {#0} casas.
+1074|Rua errada! Volte {#0} casas.
+1075|Volte ao Início. Receba seu dia de pagamento.
+1076|Passe de Fiança: saia da cadeia de graça. Guarde esta carta.
+1077|Apagão! Vá até o serviço público mais próximo. Se tiver dono, pague {#0}× seus dados.
+1078|Confusão na papelada em {@0}. Vá direto para a cadeia.
+1079|Câmera: tabuleiro inteiro
+1080|A câmera segue o peão
+1081|A câmera mostra o tabuleiro inteiro
+1082|(dupla)
+1083|Aluguel
+1084|Grupo de cor completo
+1085|Com {#0} casa
+1086|Com {#0} casas
+1087|Com torre
+1088|Custo de casa / torre
+1089|Com {#0} terminal
+1090|Com {#0} terminais
+1091|Com {#0} serviço
+1092|{#0}× dados
+1093|Com os dois
+1094|Valor de hipoteca
+1095|· hipotecada
+1096|De {@0}{#0}
+1097|De {@0}{#0}s
+1098|Preço {#0}
+1099|Receba seu dia de pagamento sempre que passar pelo Início.
+1100|Pague ao banco o valor indicado.
+1101|Tire uma carta {@0} e faça o que ela diz.
+1102|Tire uma carta {@0}. A papelada pode trazer notícia boa ou ruim.
+1103|A cadeia da cidade. Se você só está de passagem, nada acontece.
+1104|Uma parada de descanso. Nada acontece aqui, a não ser que a regra do prêmio acumulado esteja ativa.
+1105|Blitz! Vá direto para a cadeia. Você não recebe o dia de pagamento.
+1106|Sem dono. Pare aqui para comprar.
+1107|Aluguel agora:
+1108|(com {#0} nos dados)
+1109|Valor:
+1110|{@0} parou no Início, {#0}
+1111|{@0} vai para a cadeia!
+1112|Sem construções: nada para consertar
+1113|{@0} faliu!
+1114|{@0} está na cadeia. Sem aluguel hoje.
+1115|{@0} está hipotecada. Sem aluguel.
+1116|{@0} lê a carta…
+1117|Você tem {#0} de {#1} linhas de transporte. Cada nova linha aumenta a tarifa de todas.
+1118|Construção livre: você tem {#0} ou mais ruas, então pode construir em qualquer rua sua. Um grupo completo ainda dobra o aluguel.
+1119|Construção livre: tenha {#0} ruas quaisquer (de qualquer cor) para começar a construir ({@0}/{#1}).
+1120|Construção livre ativada: você pode construir aqui assim que for sua. Um grupo completo ainda dobra o aluguel.
+1121|{@0} tem o resto de {@1}. Comprar esta bloqueia o grupo completo dele.
+1122|Isso completa seu grupo {@0}: o aluguel dobra e você pode começar a construir.
+1123|{@0} está dividido entre jogadores, então ninguém pode construir lá ainda.
+1124|Você tem {#0} de {#1} em {@0}. Com o grupo completo você pode construir.
+1125|Tenha as {#0} ruas de {@0} para dobrar o aluguel e construir.
+1126|{@0} passa. Leilão!
+1127|{@0} passa
+1128|Por que importa:
+1129|Compre agora ou mande para leilão, onde todos podem dar lances.
+1130|Você não tem dinheiro suficiente. Levante dinheiro com suas propriedades ou mande para leilão.
+1131|À venda
+1132|Você tem
+1133|Não comprar
+1134|Leilão
+1135|Levantar dinheiro
+1136|Comprar por {#0}
+1137|Lances a partir de
+1138|{@0} não pode subir mais
+1139|{@0} dá {#0}
+1140|{@0} desiste
+1141|{@0} arremata {@1} por {#0}
+1142|Sem lances. Fica com o banco.
+1143|Maior lance
+1144|Leilão: os jogadores do computador estão terminando os lances…
+1145|Na frente:
+1146|Ainda sem lances
+1147|{@0} está decidindo…
+1148|, sua vez. Dinheiro
+1149|Dar lance
+1150|Desistir
+1151|Portfólio de {@0}
+1152|: dinheiro
+1153|Dinheiro restante
+1154|Agora você pode pagar.
+1155|Levante
+1156|a mais vendendo construções ou hipotecando. Você pode levantar até {#0} no total.
+1157|· {#0} Passe de Fiança
+1158|Grupos completos: {#0} Construa as casas por igual em todo o grupo.
+1159|Patrimônio líquido
+1160|Ainda sem propriedades. Pare numa rua sem dono e compre, ou arremate num leilão.
+1161|Torre
+1162|Grupo completo
+1163|Transporte
+1164|Serviço
+1165|+Torre
+1166|+Casa
+1167|dinheiro insuficiente
+1168|Vender {#0}
+1169|Resgatar {#0}
+1170|Hipotecar {#0}
+1171|Declarar falência
+1172|Pagar
+1173|Fazer um acordo
+1174|Ruas com construções no grupo de cor não podem ser trocadas. Venda as construções primeiro.
+1175|Nada para trocar
+1176|Passe de Fiança
+1177|Propor acordo
+1178|Esse acordo não é mais possível.
+1179|{@0} aceita o acordo!
+1180|{@0}: “Abeg, no be so.” Acordo recusado.
+1181|Esperando a resposta de {@0}…
+1182|{@0} enviou uma contraproposta
+1183|{@0} recusou o acordo
+1184|Contraproposta
+1185|Acordo oferecido
+1186|Passe o celular para
+1187|Recusar
+1188|Aceitar acordo
+1189|Contraproposta para {@0}
+1190|Enviar contraproposta
+1191|{@0} constrói em {@1}
+1192|{@0} quer fazer um acordo com {@1}
+1193|está na cadeia…
+1194|Tentar tirar dupla
+1195|Fiança
+1196|(dinheiro insuficiente)
+1197|Usar Passe de Fiança
+1198|, você está na cadeia.
+1199|Tentativa {#0} de {#1} Pague {#2} de fiança, use um Passe de Fiança ou tire uma dupla para sair livre.
+1200|{@0} paga a fiança
+1201|{@0} sai livre
+1202|A terceira tentativa falhou. Pague
+1203|de fiança e ande
+1204|{@0} continua na cadeia
+1205|Você tem um grupo de cor completo. Construa casas em Propriedades.
+1206|🎲 Jogar dados
+1207|Três duplas seguidas. Excesso de velocidade!
+1208|, mais alguma coisa?
+1209|Construa, hipoteque ou troque antes de encerrar seu turno.
+1210|Encerrar turno
+1211|Mostrar como a Pontuação do Campeonato é calculada
+1212|Dinheiro
+1213|· Bônus de distrito
+1214|· Investimento em marcos
+1215|Total
+1216|Objetivo
+1217|Seja o último proprietário de pé. Todos os outros vão à falência, ou você tem o maior patrimônio líquido quando encerra a partida.
+1218|Jogue dois dados e ande. Passar pelo Início paga seu dia de pagamento. Duplas jogam de novo. Três duplas seguidas mandam você para a cadeia.
+1219|Propriedades
+1220|Pare numa rua, terminal de transporte ou serviço sem dono para comprar. Se não comprar, vai a leilão e qualquer um pode dar lance. Se parar na propriedade de outro, você paga aluguel.
+1221|Ter um grupo de cor completo dobra o aluguel base. Terminais de transporte rendem mais quanto mais você tiver. Serviços cobram {#0}× os dados, ou {#1}× se você tiver os dois.
+1222|Construção
+1223|Quando tiver um grupo completo sem hipotecas, construa casas por igual e uma torre depois de quatro casas. O banco só tem {#0} casas e {#1} torres. Construções são vendidas pela metade do preço.
+1224|Hipoteque uma propriedade pela metade do preço. Ela não cobra aluguel até você resgatá-la pagando a hipoteca mais {#0}.
+1225|A cadeia
+1226|{@0} manda você para a cadeia. Pague a fiança, use um Passe de Fiança ou tente tirar uma dupla por até três turnos. Depois da terceira falha você paga a fiança e anda.
+1227|{@0} e {@1}
+1228|Tire uma carta: pagamentos, taxas, movimentos, reparos e um Passe de Fiança de vez em quando.
+1229|Trocas
+1230|No seu turno, troque ruas, dinheiro e Passes de Fiança com qualquer jogador. Ruas de um grupo com construções não podem ser trocadas.
+1231|Vantagens do peão (regra da casa, ativada por padrão)
+1232|Peões melhorados recebem um dia de pagamento maior, uma ou duas rejogadas por partida e um Passe da Sorte que os livra da cadeia uma vez. O anfitrião pode desativar as vantagens.
+1233|Dado turbo (regra da casa)
+1234|Depois de passar pelo Início, você também joga um dado turbo vermelho. {#0}–{#1} é somado ao seu movimento. A estrela move você e depois tira uma carta {@0}. O táxi move você e depois segue até o próximo terminal de transporte.
+1235|Construção livre (regra da casa)
+1236|Construa casas e torres em qualquer rua sua, mesmo sem o grupo de cor completo. Construir por igual continua valendo nas ruas dessa cor que você tem.
+1237|Eventos da cidade (regra da casa)
+1238|A cada duas rodadas, um evento da cidade muda as coisas por uma rodada: apagões, fins de semana de festa, falta de combustível, feriados fiscais, bônus de {@0}, tempestades, boom da construção, auxílios para começar, sorteios, feriados, engarrafamentos e dias de feira. Cada cidade também tem seu próprio festival.
+1239|Minijogos (regra da casa, ativada por padrão)
+1240|Pare em {@0} ou {@1} para concorrer ao Quiz Mundial. Pare exatamente no Início ou na Parada de descanso para jogar Pegue o dinheiro.
+1241|Se o cronômetro estiver ativado, cada jogador tem {#0} segundos por turno. Quando o tempo acaba, o jogo joga os dados, não compra e encerra o turno por ele.
+1242|Falência
+1243|Se não puder pagar, venda construções e hipoteque. Se ainda não bastar, você está fora e seus bens vão para quem você devia.
+1244|Partida online
+1245|A partida é salva neste aparelho no início de cada turno.
+1246|Cenário do tabuleiro
+1247|Som
+1248|Denunciar um jogador
+1249|Câmera: seguir o peão
+1250|Velocidade:
+1251|Encerrar e pontuar
+1252|Sair da partida online
+1253|Salvar e sair
+1254|Encerrar a partida agora?
+1255|Vence o jogador com o maior patrimônio líquido.
+1256|Encerrar e pontuar
+1257|Sair desta partida online?
+1258|A partida continua sem você: a IA joga no seu lugar e, se você for o anfitrião, o próximo jogador assume. Você pode voltar com o código da partida.
+1259|Ficar
+1260|Sair
+1261|As propriedades abrem no seu turno
+1262|Você pode trocar no seu turno, antes ou depois de jogar os dados
+1263|Não sobrou ninguém para trocar
+1264|Este jogo salvo precisa de uma versão mais nova do jogo. Atualize antes de salvar.
+1265|Não foi possível salvar esta partida. Mantenha-a aberta e verifique o armazenamento disponível.
+1266|Não foi possível remover a partida concluída. Verifique o armazenamento disponível.
+1267|Este jogo salvo precisa de uma versão mais nova do jogo. Atualize antes de continuar.
+1268|Não foi possível ler o último jogo salvo. Um turno salvo anterior foi recuperado.
+1269|Não foi possível ler este jogo salvo. Você pode começar uma nova partida.
+1270|Jogos salvos indisponíveis. Verifique as configurações de armazenamento do navegador.
+1271|Ilha ensolarada na lagoa
+1272|Lagos à noite
+1273|Luzes da cidade sobre a lagoa
+1274|Névoa do harmatão
+1275|Manhã empoeirada de dezembro
+1276|Estação das chuvas
+1277|Toró de junho
+1278|Morros verdes e neblina
+1279|Você tem agora
+1280|Já é sua: você tem
+1281|Completa seu grupo
+1282|Quebra seu grupo
+1283|: grupo
+1284|Carta
+1285|Nada
+1286|{@0} te dá
+1287|{@0} quer de você
+1288|Você
+1289|Cadeia
+1290|Fora
+1291|Rodada
+1292|Sua vez!
+1293|Entre na minha partida de Skyline Estates! Código da sala: {#0} No iPhone ou iPad, baixe o app grátis e digite o código: {#1} Ou jogue no navegador:
+1294|Esperando
+1295|Retomar o controle
+1296|Você volta a jogar a partir do seu próximo turno
+1297|Não foi possível acessar a partida. Tente de novo.
+1298|Deixar a IA jogar por
+1299|A IA está jogando por {@0}
+1300|Uma atualização inválida da partida foi ignorada. Esperando a próxima.
+1301|Leilão: seu lance
+1302|Maior lance:
+1303|Seu dinheiro:
+1304|{@0} {#0} um acordo
+1305|Sem resposta em {#0} segundos conta como recusa.
+1306|Contraproposta para
+1307|A conexão com a partida online caiu
+1308|Tabuleiro City Ventures
+1309|Tabuleiro {@0}
+1310|Construção livre (tenha {#0} ruas quaisquer para construir)
+1311|Construção livre
+1312|s de cronômetro por turno
+1313|Limite de rodadas
+1314|rodadas)
+1315|O jogo online ainda não está ativado nesta versão.
+1316|Anônimo
+1317|Seu nome e seu peão. Toque no peão para trocar.
+1318|Criar uma partida
+1319|Tabuleiro
+1320|Construção livre
+1321|Modo, dinheiro e outras regras vêm da tela inicial.
+1322|Criar partida
+1323|Entrar numa partida
+1324|Partidas abertas
+1325|Procurando partidas…
+1326|Suas partidas em andamento
+1327|Nenhuma
+1328|Seus amigos podem jogar no app Skyline Estates ou pelo link da web. Depois de criar a partida, toque em
+1329|Convidar amigos
+1330|para enviar o código.
+1331|Anfitrião
+1332|Tirar da lista
+1333|Partida fechada e removida
+1334|Tirada da sua lista
+1335|Nenhuma partida aberta agora. Crie uma ou peça o código a um amigo.
+1336|Voltar
+1337|Digite seu nome primeiro, para seus amigos saberem quem você é.
+1338|Digite o código de {#0} caracteres que seu amigo compartilhou.
+1339|Jogador
+1340|Não foi possível achar um código de partida livre. Tente de novo.
+1341|A lista de partidas online está cheia. Apague partidas antigas e tente de novo.
+1342|Não foi possível criar a partida. Verifique sua conexão e tente de novo.
+1343|Não foi possível acessar o serviço online. Tente de novo.
+1344|Nenhuma partida com o código {#0} Confira o código e tente de novo.
+1345|Essa partida está cheia.
+1346|A partida está ocupada. Tente entrar de novo.
+1347|Jogador bloqueado
+1348|Remover
+1349|Você precisa de pelo menos mais um jogador. Convide um amigo ou adicione um jogador IA.
+1350|{#0} de {#1} jogadores.
+1351|Toque em Começar partida quando todos que vão jogar tiverem entrado.
+1352|Só o anfitrião pode começar. Esperando
+1353|começar a partida…
+1354|Partida {#0}
+1355|Compartilhe este código com seus amigos:
+1356| host?(n
+1357|to start the game…`
+1358|📲 Convidar amigos
+1359|Adicionar jogador IA
+1360|Bot
+1361|Não foi possível atualizar a partida
+1362|Começar (precisa de {#0}+)
+1363|Começar partida
+1364|O anfitrião fechou esta partida.
+1365|A partida começou sem você.
+1366|Você foi removido da partida.
+1367|Conexão perdida
+1368|Não foi possível começar a partida. Tente de novo.
+1369|Um quiz sobre o país onde você está jogando, seu tabuleiro e o mundo nas casas {@0} e {@1}, e Pegue o dinheiro na moeda local quando você para no Início ou na Parada de descanso.
+1370|Poderes de peão conquistados e bônus de raridade de propriedades: raridade e maestria aumentam o aluguel, um distrito em Épico ou acima devolve metade da primeira casa, e ruas Míticas suas e sem hipoteca adicionam uma rejogada compartilhada (máximo {#0}), proteção no primeiro aluguel e a vantagem Mítica escolhida de cada escritura. Desative para jogar em pé de igualdade.
+1371|Construa casas e torres em qualquer rua sua. Não precisa do grupo de cor completo.
+1372|A cada duas rodadas algo acontece na cidade onde você joga: o clima local, acontecimentos como apagões ou greves de trem só onde eles de fato ocorrem, boom da construção, sorteios e o festival da própria cidade.
+1373|Dado turbo
+1374|Depois da primeira volta, jogue um terceiro dado: some {#0}–{#1}, a estrela tira uma carta {@0} e o táxi leva você ao próximo terminal de transporte.
+1375|Prêmio da Parada de descanso
+1376|Impostos e taxas se acumulam na Parada de descanso. Pare lá para levar tudo.
+1377|Dia de pagamento em dobro
+1378|Pare exatamente no Início para receber o dia de pagamento em dobro.
+1379|Sem aluguel na cadeia
+1380|Donos que estão na cadeia não cobram aluguel.
+1381|Propriedade que ninguém compra vai a leilão.
+1382|Construção por igual
+1383|Construa e venda por igual em todo o grupo de cor.
+1384|Juros da hipoteca
+1385|Rodadas ilimitadas. Jogue até sobrar um proprietário de pé.
+1386|Distribuição rápida
+1387|Todos começam com {#0} propriedades aleatórias. A primeira falência encerra a partida e vence o mais rico.
+1388|Campeonato Skyline
+1389|Jogue um número fixo de rodadas. Vence o melhor portfólio, a menos que uma falência venha antes.
+1390|Distribuição rápida: todos começam com {#0} propriedades.
+1391|Partida retomada.
+1392|Só você vê seu cenário. Pegue mais na loja.
+1393|Não foi possível carregar a rádio. Verifique sua conexão e tente de novo.
+1394|Tocando na {@0}: {#0} · {#1}

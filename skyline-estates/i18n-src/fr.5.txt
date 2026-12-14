@@ -1,0 +1,330 @@
+1065|Vieille ville
+1066|Côté marché
+1067|Centre-ville
+1068|Bord de l’eau
+1069|Quartiers chics
+1070|Front de mer prisé
+1071|Aire de repos
+1072|{@0} ! Va au pôle de transport le plus proche. S’il a un propriétaire, paie-lui le double.
+1073|Raccourci par le marché. Avance de {#0} cases.
+1074|Mauvais virage ! Recule de {#0} cases.
+1075|Retour au Départ. Touche ton jour de paie.
+1076|Laissez-passer : sors de cellule gratuitement. Garde cette carte.
+1077|Coupure de courant ! Va au service public le plus proche. S’il a un propriétaire, paie-lui {#0}× tes dés.
+1078|Erreur administrative à {@0}. Va directement en cellule.
+1079|Caméra : tout le plateau
+1080|La caméra suit le pion
+1081|La caméra montre tout le plateau
+1082|(double)
+1083|Loyer
+1084|Groupe de couleur complet
+1085|Avec {#0} maison
+1086|Avec {#0} maisons
+1087|Avec tour
+1088|Coût maison / tour
+1089|Avec {#0} pôle
+1090|Avec {#0} pôles
+1091|Avec {#0} service
+1092|{#0}× les dés
+1093|Avec les deux
+1094|Valeur hypothécaire
+1095|· hypothéquée
+1096|À {@0}{#0}
+1097|À {@0}{#0}s
+1098|Prix {#0}
+1099|Touche ton jour de paie à chaque passage par le Départ.
+1100|Paie à la banque le montant indiqué.
+1101|Tire une carte {@0} et fais ce qu’elle dit.
+1102|Tire une carte {@0}. La paperasse peut être une bonne ou une mauvaise nouvelle.
+1103|La cellule de la ville. Si tu ne fais que passer, il ne se passe rien.
+1104|Une aire de repos. Il ne se passe rien ici, sauf si la règle de la cagnotte est activée.
+1105|Contrôle de police ! Va directement en cellule. Tu ne touches pas ton jour de paie.
+1106|Sans propriétaire. Arrête-toi ici pour l’acheter.
+1107|Loyer actuel :
+1108|(avec un lancer de {#0})
+1109|Montant :
+1110|{@0} est tombé sur le Départ, {#0}
+1111|{@0} part en cellule !
+1112|Aucun bâtiment : rien à réparer
+1113|{@0} est en faillite !
+1114|{@0} est en cellule. Pas de loyer aujourd’hui.
+1115|{@0} est hypothéquée. Pas de loyer.
+1116|{@0} lit la carte…
+1117|Tu possèdes {#0} lignes de transport sur {#1}. Chaque ligne ajoutée augmente le tarif de toutes.
+1118|Construction libre : tu possèdes {#0} rues ou plus, tu peux donc construire sur n’importe laquelle de tes rues. Un groupe complet double toujours le loyer.
+1119|Construction libre : possède {#0} rues quelconques (de n’importe quelle couleur) pour commencer à construire ({@0}/{#1}).
+1120|Construction libre activée : tu peux construire ici dès qu’elle est à toi. Un groupe complet double toujours le loyer.
+1121|{@0} possède le reste de {@1}. Acheter celle-ci bloque son groupe complet.
+1122|Cela complète ton groupe {@0} : le loyer double et tu peux commencer à construire.
+1123|{@0} est partagé entre plusieurs joueurs, personne ne peut donc encore y construire.
+1124|Tu possèdes {#0} sur {#1} à {@0}. Un groupe complet permet de construire.
+1125|Possède les {#0} rues de {@0} pour doubler le loyer et construire.
+1126|{@0} passe. Enchères !
+1127|{@0} passe
+1128|Pourquoi c’est important :
+1129|Achète-la maintenant, ou mets-la aux enchères où tout le monde peut enchérir.
+1130|Tu n’as pas assez d’argent. Trouve des fonds avec tes propriétés ou mets-la aux enchères.
+1131|À vendre
+1132|Tu as
+1133|Ne pas acheter
+1134|Enchères
+1135|Trouver des fonds
+1136|Acheter pour {#0}
+1137|Les enchères commencent à
+1138|{@0} ne peut pas monter plus haut
+1139|{@0} enchérit {#0}
+1140|{@0} abandonne
+1141|{@0} remporte {@1} pour {#0}
+1142|Aucune enchère. Elle reste à la banque.
+1143|Meilleure enchère
+1144|Enchères : les joueurs de l’ordinateur terminent d’enchérir…
+1145|En tête :
+1146|Pas encore d’enchère
+1147|{@0} réfléchit…
+1148|, à toi. Argent
+1149|Enchérir
+1150|Abandonner
+1151|Portefeuille de {@0}
+1152| : argent
+1153|Argent restant
+1154|Tu peux payer maintenant.
+1155|Trouve
+1156|de plus en vendant des bâtiments ou en hypothéquant. Tu pourrais réunir jusqu’à {#0} au total.
+1157|· {#0} Laissez-passer
+1158|Groupes complets : {#0} Construis les maisons de façon égale sur tout le groupe.
+1159|Valeur nette
+1160|Pas encore de propriétés. Arrête-toi sur une rue sans propriétaire et achète-la, ou remporte-la aux enchères.
+1161|Tour
+1162|Groupe complet
+1163|Transport
+1164|Service public
+1165|+Tour
+1166|+Maison
+1167|pas assez d’argent
+1168|Vendre {#0}
+1169|Lever l’hypothèque {#0}
+1170|Hypothéquer {#0}
+1171|Déclarer faillite
+1172|Payer
+1173|Faire une affaire
+1174|Les rues dont le groupe de couleur a des bâtiments ne peuvent pas être échangées. Vends d’abord les bâtiments.
+1175|Rien à échanger
+1176|Laissez-passer
+1177|Proposer l’affaire
+1178|Cette affaire n’est plus possible.
+1179|{@0} accepte l’affaire !
+1180|{@0} : « Abeg, no be so. » Affaire refusée.
+1181|En attente de la réponse de {@0}…
+1182|{@0} a fait une contre-offre
+1183|{@0} a refusé l’affaire
+1184|Contre-offre
+1185|Affaire proposée
+1186|Passe le téléphone à
+1187|Refuser
+1188|Accepter l’affaire
+1189|Contre-offre à {@0}
+1190|Envoyer la contre-offre
+1191|{@0} construit sur {@1}
+1192|{@0} veut faire une affaire avec {@1}
+1193|est en cellule…
+1194|Tenter un double
+1195|Caution
+1196|(pas assez d’argent)
+1197|Utiliser le Laissez-passer
+1198|, tu es en cellule.
+1199|Essai {#0} sur {#1} Paie {#2} de caution, utilise un Laissez-passer ou fais un double pour sortir libre.
+1200|{@0} paie la caution
+1201|{@0} sort libre
+1202|Troisième essai raté. Paie
+1203|de caution et avance
+1204|{@0} reste en cellule
+1205|Tu possèdes un groupe de couleur complet. Construis des maisons depuis Propriétés.
+1206|🎲 Lancer les dés
+1207|Trois doubles d’affilée. Excès de vitesse !
+1208|, autre chose ?
+1209|Construis, hypothèque ou échange avant de finir ton tour.
+1210|Finir le tour
+1211|Voir comment le Score de championnat est calculé
+1212|Argent
+1213|· Bonus de quartier
+1214|· Investissement monument
+1215|Total
+1216|Objectif
+1217|Sois le dernier propriétaire debout. Tous les autres font faillite, ou tu as la plus grande valeur nette quand tu termines la partie.
+1218|Lance deux dés et avance. Passer par le Départ te verse ton jour de paie. Un double te fait rejouer. Trois doubles d’affilée t’envoient en cellule.
+1219|Propriétés
+1220|Arrête-toi sur une rue, un pôle de transport ou un service public sans propriétaire pour l’acheter. Sinon, il part aux enchères et tout le monde peut enchérir. Sur la propriété d’un autre, tu paies le loyer.
+1221|Posséder un groupe de couleur complet double le loyer de base. Les pôles de transport rapportent plus si tu en possèdes plusieurs. Les services publics coûtent {#0}× les dés, ou {#1}× si tu possèdes les deux.
+1222|Construction
+1223|Quand tu possèdes un groupe complet sans hypothèque, construis des maisons de façon égale, puis une tour après quatre maisons. La banque n’a que {#0} maisons et {#1} tours. Les bâtiments se revendent à moitié prix.
+1224|Hypothèque une propriété pour la moitié de son prix. Elle ne rapporte aucun loyer jusqu’à ce que tu la récupères pour l’hypothèque plus {#0}.
+1225|La cellule
+1226|{@0} t’envoie en cellule. Paie la caution, utilise un Laissez-passer ou essaie de faire un double pendant trois tours au plus. Après le troisième échec, tu paies la caution et tu avances.
+1227|{@0} et {@1}
+1228|Tire une carte : gains, frais, déplacements, réparations et parfois un Laissez-passer.
+1229|Échanges
+1230|Pendant ton tour, échange des rues, de l’argent et des Laissez-passer avec n’importe quel joueur. Les rues d’un groupe avec bâtiments ne peuvent pas être échangées.
+1231|Avantages des pions (règle maison, activée par défaut)
+1232|Les pions améliorés touchent un jour de paie plus gros, une ou deux relances par partie et un Passe chance qui leur évite la cellule une fois. L’hôte peut désactiver les avantages.
+1233|Dé turbo (règle maison)
+1234|Une fois le Départ passé, tu lances aussi un dé turbo rouge. {#0}–{#1} s’ajoute à ton déplacement. L’étoile te déplace puis te fait tirer une carte {@0}. Le taxi te déplace puis t’emmène au pôle de transport suivant.
+1235|Construction libre (règle maison)
+1236|Construis maisons et tours sur n’importe quelle rue que tu possèdes, même sans le groupe de couleur complet. La construction égale s’applique toujours aux rues de cette couleur que tu possèdes.
+1237|Événements en ville (règle maison)
+1238|Tous les deux tours, un événement en ville change la donne pendant un tour : coupures de courant, week-ends de fête, pénuries de carburant, trêves fiscales, bonus {@0}, tempêtes, booms de la construction, aides au démarrage, tirages au sort, jours fériés, embouteillages et jours de marché. Chaque ville a aussi son propre festival.
+1239|Mini-jeux (règle maison, activée par défaut)
+1240|Arrête-toi sur {@0} ou {@1} pour tenter le Quiz du monde. Arrête-toi pile sur le Départ ou l’Aire de repos pour jouer à Attrape l’argent.
+1241|Si le minuteur est activé, chaque joueur a {#0} secondes par tour. Quand le temps est écoulé, le jeu lance les dés, n’achète rien et termine le tour à sa place.
+1242|Faillite
+1243|Si tu ne peux pas payer, vends des bâtiments et hypothèque. Si ça ne suffit toujours pas, tu es éliminé et tes biens vont à ton créancier.
+1244|Partie en ligne
+1245|La partie est enregistrée sur cet appareil au début de chaque tour.
+1246|Décor du plateau
+1247|Son
+1248|Signaler un joueur
+1249|Caméra : suivre le pion
+1250|Vitesse :
+1251|Terminer et compter
+1252|Quitter la partie en ligne
+1253|Enregistrer et quitter
+1254|Terminer la partie maintenant ?
+1255|Le joueur avec la plus grande valeur nette gagne.
+1256|Terminer et compter
+1257|Quitter cette partie en ligne ?
+1258|La partie continue sans toi : l’IA joue à ta place et, si tu es l’hôte, le joueur suivant prend le relais. Tu peux revenir avec le code de la partie.
+1259|Rester
+1260|Quitter
+1261|Les propriétés s’ouvrent pendant ton tour
+1262|Tu peux échanger pendant ton tour, avant ou après avoir lancé les dés
+1263|Plus personne avec qui échanger
+1264|Cette sauvegarde nécessite une version plus récente du jeu. Mets à jour avant d’enregistrer.
+1265|Impossible d’enregistrer cette partie. Laisse-la ouverte et vérifie l’espace de stockage.
+1266|Impossible de supprimer la sauvegarde de la partie terminée. Vérifie l’espace de stockage.
+1267|Cette sauvegarde nécessite une version plus récente du jeu. Mets à jour avant de continuer.
+1268|Impossible de lire la dernière sauvegarde. Un tour enregistré plus tôt a été récupéré.
+1269|Impossible de lire cette sauvegarde. Tu peux commencer une nouvelle partie.
+1270|Sauvegardes indisponibles. Vérifie les réglages de stockage du navigateur.
+1271|Île ensoleillée sur la lagune
+1272|Lagos la nuit
+1273|Lumières de la ville sur la lagune
+1274|Brume d’harmattan
+1275|Matin poussiéreux de décembre
+1276|Saison des pluies
+1277|Averse de juin
+1278|Collines vertes et brume
+1279|Tu possèdes actuellement
+1280|Déjà à toi : tu possèdes
+1281|Complète ton groupe
+1282|Casse ton groupe
+1283| : groupe
+1284|Carte
+1285|Rien
+1286|{@0} te donne
+1287|{@0} te demande
+1288|Toi
+1289|Cellule
+1290|Éliminé
+1291|Tour
+1292|À toi !
+1293|Rejoins ma partie de Skyline Estates ! Code du salon : {#0} Sur iPhone ou iPad, télécharge l’app gratuite et entre le code : {#1} Ou joue dans ton navigateur :
+1294|En attente de
+1295|Reprendre la main
+1296|Tu rejoueras à partir de ton prochain tour
+1297|Impossible de joindre la partie. Réessaie.
+1298|Laisser l’IA jouer pour
+1299|L’IA joue pour {@0}
+1300|Une mise à jour invalide de la partie a été ignorée. En attente de la suivante.
+1301|Enchères : ton offre
+1302|Meilleure enchère :
+1303|Ton argent :
+1304|{@0} {#0} une affaire
+1305|Sans réponse sous {#0} secondes, c’est un refus.
+1306|Contre-offre à
+1307|Connexion à la partie en ligne perdue
+1308|Plateau City Ventures
+1309|Plateau {@0}
+1310|Construction libre (possède {#0} rues quelconques pour construire)
+1311|Construction libre
+1312|s de minuteur par tour
+1313|Limite de tours
+1314|tours)
+1315|Le jeu en ligne n’est pas encore activé dans cette version.
+1316|Anonyme
+1317|Ton nom et ton pion. Touche le pion pour le changer.
+1318|Organiser une partie
+1319|Plateau
+1320|Construction libre
+1321|Le mode, l’argent et les autres règles se règlent sur l’écran d’accueil.
+1322|Créer la partie
+1323|Rejoindre une partie
+1324|Parties ouvertes
+1325|Recherche de parties…
+1326|Tes parties en cours
+1327|Aucune
+1328|Tes amis peuvent jouer sur l’app Skyline Estates ou via le lien web. Après avoir créé une partie, touche
+1329|Inviter des amis
+1330|pour leur envoyer le code.
+1331|Hôte
+1332|Retirer de la liste
+1333|Partie fermée et supprimée
+1334|Retirée de ta liste
+1335|Aucune partie ouverte pour l’instant. Crée-en une, ou demande son code à un ami.
+1336|Revenir
+1337|Écris d’abord ton nom, pour que tes amis sachent qui tu es.
+1338|Entre le code de {#0} caractères partagé par ton ami.
+1339|Joueur
+1340|Impossible de trouver un code de partie libre. Réessaie.
+1341|La liste des parties en ligne est pleine. Supprime d’anciennes parties et réessaie.
+1342|Impossible de créer la partie. Vérifie ta connexion et réessaie.
+1343|Impossible de joindre le service en ligne. Réessaie.
+1344|Aucune partie avec le code {#0} Vérifie le code et réessaie.
+1345|Cette partie est complète.
+1346|La partie est occupée. Réessaie de la rejoindre.
+1347|Joueur bloqué
+1348|Retirer
+1349|Il te faut au moins un joueur de plus. Invite un ami ou ajoute un joueur IA.
+1350|{#0} joueurs sur {#1}.
+1351|Touche Lancer la partie quand tous les joueurs ont rejoint.
+1352|Seul l’hôte peut lancer. En attente de
+1353|pour lancer la partie…
+1354|Partie {#0}
+1355|Partage ce code avec tes amis :
+1356| host?(n
+1357|to start the game…`
+1358|📲 Inviter des amis
+1359|Ajouter un joueur IA
+1360|Bot
+1361|Impossible de mettre à jour la partie
+1362|Lancer ({#0}+ requis)
+1363|Lancer la partie
+1364|L’hôte a fermé cette partie.
+1365|La partie a commencé sans toi.
+1366|Tu as été retiré de la partie.
+1367|Connexion perdue
+1368|Impossible de lancer la partie. Réessaie.
+1369|Un quiz sur le pays où tu joues, son plateau et le monde sur les cases {@0} et {@1}, et Attrape l’argent dans la monnaie locale quand tu tombes sur le Départ ou l’Aire de repos.
+1370|Pouvoirs de pions gagnés et bonus de rareté des propriétés : la rareté et la maîtrise augmentent le loyer, un quartier en Épique ou mieux rembourse la moitié de sa première maison, et les rues Mythiques possédées non hypothéquées ajoutent une relance partagée (maximum {#0}), une protection sur le premier loyer et l’avantage Mythique choisi de chaque titre. Désactive pour jouer à armes égales.
+1371|Construis maisons et tours sur n’importe quelle rue que tu possèdes. Pas besoin du groupe de couleur complet.
+1372|Tous les deux tours, il se passe quelque chose dans la ville où tu joues : sa météo, des événements locaux comme des coupures de courant ou des grèves de train là où ils arrivent vraiment, des booms de la construction, des tirages au sort et le festival de la ville.
+1373|Dé turbo
+1374|Après ton premier tour de plateau, lance un troisième dé : ajoute {#0}–{#1}, l’étoile fait tirer une carte {@0}, le taxi t’emmène au pôle de transport suivant.
+1375|Cagnotte de l’Aire de repos
+1376|Les impôts et frais s’accumulent sur l’Aire de repos. Tombe dessus pour tout rafler.
+1377|Jour de paie double
+1378|Tombe pile sur le Départ pour toucher un jour de paie double.
+1379|Pas de loyer depuis la cellule
+1380|Les propriétaires en cellule ne touchent pas de loyer.
+1381|Une propriété que personne n’achète part aux enchères.
+1382|Construction égale
+1383|Construis et vends de façon égale sur un groupe de couleur.
+1384|Intérêts d’hypothèque
+1385|Tours illimités. Joue jusqu’à ce qu’il ne reste qu’un propriétaire.
+1386|Donne rapide
+1387|Chacun commence avec {#0} propriétés au hasard. La première faillite termine la partie et le plus riche gagne.
+1388|Championnat Skyline
+1389|Joue un nombre de tours fixe. Le meilleur portefeuille gagne, sauf faillite avant.
+1390|Donne rapide : chacun commence avec {#0} propriétés.
+1391|Partie reprise.
+1392|Toi seul vois ton décor. Trouves-en d’autres dans la boutique.
+1393|Impossible de charger la radio. Vérifie ta connexion et réessaie.
+1394|En ce moment sur {@0} : {#0} · {#1}

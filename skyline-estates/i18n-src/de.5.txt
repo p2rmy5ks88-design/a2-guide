@@ -1,0 +1,330 @@
+1065|Altstadt
+1066|Am Markt
+1067|Innenstadt
+1068|Flussufer
+1069|Oberstadt
+1070|Beste Uferlage
+1071|Rastplatz
+1072|{@0}! Fahr zum nächsten Verkehrsknoten. Gehört er jemandem, zahl ihm das Doppelte.
+1073|Abkürzung über den Markt. Geh {#0} Felder vor.
+1074|Falsch abgebogen! Geh {#0} Felder zurück.
+1075|Zurück auf Los. Kassiere deinen Zahltag.
+1076|Kautionsschein: Verlass den Arrest kostenlos. Behalte diese Karte.
+1077|Stromausfall! Geh zum nächsten Versorger. Gehört er jemandem, zahl ihm das {#0}-Fache deiner Würfel.
+1078|Papierkram-Chaos bei {@0}. Geh direkt in den Arrest.
+1079|Kamera: ganzes Brett
+1080|Die Kamera folgt der Figur
+1081|Die Kamera zeigt das ganze Brett
+1082|(Pasch)
+1083|Miete
+1084|Volle Farbgruppe
+1085|Mit {#0} Haus
+1086|Mit {#0} Häusern
+1087|Mit Turm
+1088|Kosten Haus / Turm
+1089|Mit {#0} Knoten
+1090|Mit {#0} Knoten
+1091|Mit {#0} Versorger
+1092|{#0}× Würfel
+1093|Mit beiden
+1094|Hypothekenwert
+1095|· belastet
+1096|Gehört {@0}{#0}
+1097|Gehört {@0}{#0}s
+1098|Preis {#0}
+1099|Kassiere deinen Zahltag jedes Mal, wenn du über Los ziehst.
+1100|Zahl den angezeigten Betrag an die Bank.
+1101|Zieh eine {@0}-Karte und tu, was sie sagt.
+1102|Zieh eine {@0}-Karte. Papierkram kann gute oder schlechte Nachrichten bringen.
+1103|Der Arrest der Stadt. Wenn du nur vorbeikommst, passiert nichts.
+1104|Ein Rastplatz. Hier passiert nichts, außer die Jackpot-Regel ist an.
+1105|Polizeikontrolle! Geh direkt in den Arrest. Du kassierst keinen Zahltag.
+1106|Ohne Besitzer. Lande hier, um es zu kaufen.
+1107|Miete gerade:
+1108|(bei einem Wurf von {#0})
+1109|Betrag:
+1110|{@0} ist auf Los gelandet, {#0}
+1111|{@0} muss in den Arrest!
+1112|Keine Gebäude – nichts zu reparieren
+1113|{@0} ist pleite!
+1114|{@0} sitzt im Arrest. Heute keine Miete.
+1115|{@0} ist belastet. Keine Miete.
+1116|{@0} liest die Karte…
+1117|Du besitzt {#0} von {#1} Verkehrslinien. Jede weitere erhöht den Fahrpreis auf allen.
+1118|Freies Bauen: Du besitzt {#0} oder mehr Straßen und darfst auf jeder deiner Straßen bauen. Eine volle Gruppe verdoppelt die Miete trotzdem.
+1119|Freies Bauen: Besitze beliebige {#0} Straßen (jede Farbe), um mit dem Bauen anzufangen ({@0}/{#1}).
+1120|Freies Bauen ist an: Du kannst hier bauen, sobald die Straße dir gehört. Eine volle Gruppe verdoppelt die Miete trotzdem.
+1121|{@0} besitzt den Rest von {@1}. Dieser Kauf blockiert die volle Gruppe.
+1122|Damit ist deine {@0}-Gruppe komplett: Die Miete verdoppelt sich und du kannst bauen.
+1123|{@0} ist auf mehrere Spieler verteilt, dort kann noch niemand bauen.
+1124|Du besitzt {#0} von {#1} in {@0}. Mit der vollen Gruppe kannst du bauen.
+1125|Besitze alle {#0} Straßen von {@0}, um die Miete zu verdoppeln und zu bauen.
+1126|{@0} passt. Auktion!
+1127|{@0} passt
+1128|Warum das zählt:
+1129|Kauf sie jetzt oder schick sie in die Auktion, bei der alle bieten können.
+1130|Du kannst sie dir nicht leisten. Besorg Geld über deine Grundstücke oder schick sie in die Auktion.
+1131|Zu verkaufen
+1132|Du hast
+1133|Nicht kaufen
+1134|Auktion
+1135|Geld beschaffen
+1136|Für {#0} kaufen
+1137|Gebote ab
+1138|{@0} kann nicht höher gehen
+1139|{@0} bietet {#0}
+1140|{@0} steigt aus
+1141|{@0} ersteigert {@1} für {#0}
+1142|Keine Gebote. Bleibt bei der Bank.
+1143|Höchstgebot
+1144|Auktion: Die Computerspieler bieten zu Ende…
+1145|Vorn:
+1146|Noch keine Gebote
+1147|{@0} überlegt…
+1148|, du bist dran. Geld
+1149|Bieten
+1150|Aussteigen
+1151|Portfolio von {@0}
+1152|: Geld
+1153|Restgeld
+1154|Du kannst jetzt zahlen.
+1155|Beschaffe
+1156|mehr, indem du Gebäude verkaufst oder Hypotheken aufnimmst. Insgesamt kämen bis zu {#0} zusammen.
+1157|· {#0} Kautionsschein
+1158|Volle Gruppen: {#0} Baue Häuser gleichmäßig über eine Gruppe.
+1159|Nettovermögen
+1160|Noch keine Grundstücke. Lande auf einer freien Straße und kauf sie oder ersteigere sie.
+1161|Turm
+1162|Volle Gruppe
+1163|Verkehr
+1164|Versorger
+1165|+Turm
+1166|+Haus
+1167|nicht genug Geld
+1168|{#0} verkaufen
+1169|{#0} auslösen
+1170|{#0} belasten
+1171|Bankrott erklären
+1172|Zahlen
+1173|Einen Deal machen
+1174|Straßen, deren Farbgruppe Gebäude hat, können nicht getauscht werden. Verkaufe zuerst die Gebäude.
+1175|Nichts zu tauschen
+1176|Kautionsschein
+1177|Deal vorschlagen
+1178|Dieser Deal ist nicht mehr möglich.
+1179|{@0} nimmt den Deal an!
+1180|{@0}: „Abeg, no be so.“ Deal abgelehnt.
+1181|Warte auf Antwort von {@0}…
+1182|{@0} hat ein Gegenangebot geschickt
+1183|{@0} hat den Deal abgelehnt
+1184|Gegenangebot
+1185|Angebotener Deal
+1186|Gib das Handy an
+1187|Ablehnen
+1188|Deal annehmen
+1189|Gegenangebot an {@0}
+1190|Gegenangebot senden
+1191|{@0} baut auf {@1}
+1192|{@0} will einen Deal mit {@1} machen
+1193|sitzt im Arrest…
+1194|Auf Pasch würfeln
+1195|Kaution
+1196|(nicht genug Geld)
+1197|Kautionsschein nutzen
+1198|, du sitzt im Arrest.
+1199|Versuch {#0} von {#1} Zahl {#2} Kaution, nutze einen Kautionsschein oder würfle einen Pasch, um freizukommen.
+1200|{@0} zahlt Kaution
+1201|{@0} kommt frei
+1202|Dritter Versuch gescheitert. Zahl
+1203|Kaution und zieh
+1204|{@0} bleibt im Arrest
+1205|Du besitzt eine volle Farbgruppe. Bau Häuser unter Grundstücke.
+1206|🎲 Würfeln
+1207|Dreimal Pasch hintereinander. Zu schnell!
+1208|, sonst noch was?
+1209|Bauen, belasten oder tauschen, bevor du deinen Zug beendest.
+1210|Zug beenden
+1211|Zeigen, wie die Meisterschaftswertung berechnet wird
+1212|Geld
+1213|· Bezirksbonus
+1214|· Wahrzeichen-Investition
+1215|Gesamt
+1216|Ziel
+1217|Sei der letzte Vermieter im Spiel. Alle anderen gehen pleite, oder du hast beim Spielende das höchste Nettovermögen.
+1218|Würfle mit zwei Würfeln und zieh. Über Los gibt es deinen Zahltag. Bei Pasch würfelst du noch mal. Dreimal Pasch hintereinander schickt dich in den Arrest.
+1219|Grundstücke
+1220|Lande auf einer freien Straße, einem Verkehrsknoten oder Versorger, um ihn zu kaufen. Sonst geht er in die Auktion und alle können bieten. Auf dem Grundstück eines anderen zahlst du Miete.
+1221|Eine volle Farbgruppe verdoppelt die Grundmiete. Verkehrsknoten bringen mehr, je mehr du davon besitzt. Versorger kosten das {#0}-Fache der Würfel, oder das {#1}-Fache, wenn du beide besitzt.
+1222|Bauen
+1223|Sobald du eine volle Gruppe ohne Hypotheken besitzt, baue Häuser gleichmäßig und nach vier Häusern einen Turm. Die Bank hat nur {#0} Häuser und {#1} Türme. Gebäude werden zum halben Preis zurückverkauft.
+1224|Belaste ein Grundstück für den halben Preis. Es bringt keine Miete, bis du es für die Hypothek plus {#0} auslöst.
+1225|Der Arrest
+1226|{@0} schickt dich in den Arrest. Zahl Kaution, nutze einen Kautionsschein oder versuch bis zu drei Züge lang einen Pasch. Nach dem dritten Fehlversuch zahlst du Kaution und ziehst.
+1227|{@0} und {@1}
+1228|Zieh eine Karte: Auszahlungen, Gebühren, Züge, Reparaturen und ab und zu ein Kautionsschein.
+1229|Tauschen
+1230|In deinem Zug tauschst du Straßen, Geld und Kautionsscheine mit jedem Spieler. Straßen einer Gruppe mit Gebäuden sind nicht tauschbar.
+1231|Figurenvorteile (Hausregel, standardmäßig an)
+1232|Verbesserte Figuren bekommen einen größeren Zahltag, ein oder zwei Neuwürfe pro Spiel und einen Glückspass, der sie einmal vor dem Arrest bewahrt. Der Gastgeber kann die Vorteile abschalten.
+1233|Turbowürfel (Hausregel)
+1234|Wenn du über Los gezogen bist, würfelst du zusätzlich einen roten Turbowürfel. {#0}–{#1} kommt zu deinem Zug dazu. Der Stern zieht dich und lässt dich eine {@0}-Karte ziehen. Das Taxi zieht dich und fährt dann weiter zum nächsten Verkehrsknoten.
+1235|Freies Bauen (Hausregel)
+1236|Baue Häuser und Türme auf jeder deiner Straßen, auch ohne volle Farbgruppe. Gleichmäßiges Bauen gilt weiter für die Straßen dieser Farbe, die dir gehören.
+1237|Stadtereignisse (Hausregel)
+1238|Alle zwei Runden ändert ein Stadtereignis für eine Runde die Lage: Stromausfälle, Partywochenenden, Treibstoffmangel, Steuerferien, {@0}-Boni, Stürme, Bauboom, Startzuschüsse, Verlosungen, Feiertage, Staus und Markttage. Jede Stadt hat außerdem ihr eigenes Festival.
+1239|Minispiele (Hausregel, standardmäßig an)
+1240|Lande auf {@0} oder {@1} für eine Chance auf das Weltquiz. Lande genau auf Los oder dem Rastplatz für „Fang das Geld“.
+1241|Mit Timer hat jeder Spieler {#0} Sekunden pro Zug. Läuft die Zeit ab, würfelt das Spiel, kauft nichts und beendet den Zug.
+1242|Bankrott
+1243|Wenn du nicht zahlen kannst, verkauf Gebäude und nimm Hypotheken auf. Reicht das immer noch nicht, bist du raus und dein Besitz geht an den, dem du etwas schuldest.
+1244|Online-Spiel
+1245|Das Spiel wird zu Beginn jedes Zugs auf diesem Gerät gespeichert.
+1246|Brettumgebung
+1247|Ton
+1248|Spieler melden
+1249|Kamera: Figur folgen
+1250|Tempo:
+1251|Beenden & werten
+1252|Online-Spiel verlassen
+1253|Speichern & beenden
+1254|Spiel jetzt beenden?
+1255|Der Spieler mit dem höchsten Nettovermögen gewinnt.
+1256|Beenden & werten
+1257|Dieses Online-Spiel verlassen?
+1258|Das Spiel läuft ohne dich weiter: Die KI übernimmt deinen Platz, und wenn du Gastgeber bist, übernimmt der nächste Spieler. Mit dem Spielcode kannst du wieder einsteigen.
+1259|Bleiben
+1260|Verlassen
+1261|Grundstücke öffnen sich in deinem Zug
+1262|Du kannst in deinem eigenen Zug tauschen, vor oder nach dem Würfeln
+1263|Niemand mehr zum Tauschen da
+1264|Dieser Spielstand braucht eine neuere Spielversion. Aktualisiere vor dem Speichern.
+1265|Spiel konnte nicht gespeichert werden. Lass es offen und prüf den freien Speicher.
+1266|Der Spielstand des beendeten Spiels konnte nicht gelöscht werden. Prüf den freien Speicher.
+1267|Dieser Spielstand braucht eine neuere Spielversion. Aktualisiere, bevor du weiterspielst.
+1268|Der letzte Spielstand war nicht lesbar. Ein früher gespeicherter Zug wurde wiederhergestellt.
+1269|Dieser Spielstand ist nicht lesbar. Du kannst ein neues Spiel starten.
+1270|Spielstände sind nicht verfügbar. Prüf die Speichereinstellungen des Browsers.
+1271|Sonnige Laguneninsel
+1272|Lagos bei Nacht
+1273|Stadtlichter über der Lagune
+1274|Harmattan-Dunst
+1275|Staubiger Dezembermorgen
+1276|Regenzeit
+1277|Wolkenbruch im Juni
+1278|Grüne Hügel und Nebel
+1279|Du besitzt gerade
+1280|Schon deins: Du besitzt
+1281|Vervollständigt deine Gruppe
+1282|Bricht deine Gruppe
+1283|: Gruppe
+1284|Karte
+1285|Nichts
+1286|{@0} gibt dir
+1287|{@0} will von dir
+1288|Du
+1289|Arrest
+1290|Raus
+1291|Runde
+1292|Du bist dran!
+1293|Spiel mit mir Skyline Estates! Raumcode: {#0} Auf iPhone oder iPad: Hol dir die kostenlose App und gib den Code ein: {#1} Oder spiel im Browser:
+1294|Warte auf
+1295|Wieder selbst spielen
+1296|Du spielst ab deinem nächsten Zug wieder selbst
+1297|Spiel nicht erreichbar. Versuch es noch mal.
+1298|KI spielen lassen für
+1299|Die KI spielt für {@0}
+1300|Ein ungültiges Spiel-Update wurde ignoriert. Warte auf das nächste.
+1301|Auktion: dein Gebot
+1302|Höchstgebot:
+1303|Dein Geld:
+1304|{@0} {#0} einen Deal
+1305|Keine Antwort in {#0} Sekunden gilt als Ablehnung.
+1306|Gegenangebot an
+1307|Verbindung zum Online-Spiel verloren
+1308|City-Ventures-Brett
+1309|{@0}-Brett
+1310|Freies Bauen (beliebige {#0} Straßen besitzen, um zu bauen)
+1311|Freies Bauen
+1312|s Zugtimer
+1313|Rundenlimit
+1314|Runden)
+1315|Online-Spielen ist in dieser Version noch nicht eingeschaltet.
+1316|Anonym
+1317|Dein Name und deine Figur. Tippe auf die Figur, um sie zu ändern.
+1318|Spiel ausrichten
+1319|Brett
+1320|Freies Bauen
+1321|Modus, Geld und andere Regeln kommen vom Startbildschirm.
+1322|Spiel erstellen
+1323|Spiel beitreten
+1324|Offene Spiele
+1325|Suche Spiele…
+1326|Deine laufenden Spiele
+1327|Keine
+1328|Freunde können in der Skyline-Estates-App oder über den Weblink spielen. Nachdem du ein Spiel erstellt hast, tippe auf
+1329|Freunde einladen
+1330|, um ihnen den Code zu schicken.
+1331|Gastgeber
+1332|Aus Liste entfernen
+1333|Spiel geschlossen und entfernt
+1334|Aus deiner Liste entfernt
+1335|Gerade keine offenen Spiele. Erstelle eins oder frag einen Freund nach seinem Code.
+1336|Wieder beitreten
+1337|Gib zuerst deinen Namen ein, damit deine Freunde wissen, wer du bist.
+1338|Gib den {#0}-stelligen Code ein, den dein Freund geteilt hat.
+1339|Spieler
+1340|Kein freier Spielcode gefunden. Versuch es noch mal.
+1341|Die Liste der Online-Spiele ist voll. Lösche alte Spiele und versuch es noch mal.
+1342|Spiel konnte nicht erstellt werden. Prüf deine Verbindung und versuch es noch mal.
+1343|Online-Dienst nicht erreichbar. Versuch es noch mal.
+1344|Kein Spiel mit dem Code {#0} Prüf den Code und versuch es noch mal.
+1345|Das Spiel ist voll.
+1346|Das Spiel ist beschäftigt. Versuch noch mal beizutreten.
+1347|Blockierter Spieler
+1348|Entfernen
+1349|Du brauchst mindestens einen weiteren Spieler. Lade einen Freund ein oder füge einen KI-Spieler hinzu.
+1350|{#0} von {#1} Spielern.
+1351|Tippe auf Spiel starten, sobald alle Mitspieler beigetreten sind.
+1352|Nur der Gastgeber kann starten. Warte auf
+1353|, damit das Spiel startet…
+1354|Spiel {#0}
+1355|Teile diesen Code mit deinen Freunden:
+1356| host?(n
+1357|to start the game…`
+1358|📲 Freunde einladen
+1359|KI-Spieler hinzufügen
+1360|Bot
+1361|Spiel konnte nicht aktualisiert werden
+1362|Starten ({#0}+ nötig)
+1363|Spiel starten
+1364|Der Gastgeber hat dieses Spiel geschlossen.
+1365|Das Spiel hat ohne dich angefangen.
+1366|Du wurdest aus dem Spiel entfernt.
+1367|Verbindung verloren
+1368|Spiel konnte nicht gestartet werden. Versuch es noch mal.
+1369|Ein Quiz über das Land, in dem du spielst, sein Brett und die Welt auf den Feldern {@0} und {@1}, und „Fang das Geld“ in der Landeswährung, wenn du auf Los oder dem Rastplatz landest.
+1370|Verdiente Figurenkräfte und Seltenheitsboni für Grundstücke: Seltenheit und Meisterschaft erhöhen die Miete, ein Bezirk ab Episch zahlt die Hälfte seines ersten Hauses zurück, und eigene, unbelastete Mythische Straßen bringen einen gemeinsamen Neuwurf (höchstens {#0}), Schutz bei der ersten Miete und den gewählten Mythischen Vorteil jeder Urkunde. Ausschalten für gleiche Bedingungen.
+1371|Baue Häuser und Türme auf jeder deiner Straßen. Keine volle Farbgruppe nötig.
+1372|Alle zwei Runden passiert etwas in deiner Spielstadt: eigenes Wetter, lokale Ereignisse wie Stromausfälle oder Bahnstreiks nur dort, wo sie wirklich vorkommen, Bauboom, Verlosungen und das Festival der Stadt.
+1373|Turbowürfel
+1374|Nach deiner ersten Runde würfelst du einen dritten Würfel: plus {#0}–{#1}, der Stern lässt eine {@0}-Karte ziehen, das Taxi fährt zum nächsten Verkehrsknoten.
+1375|Rastplatz-Jackpot
+1376|Steuern und Gebühren sammeln sich am Rastplatz. Lande dort, um alles abzuräumen.
+1377|Doppelter Zahltag
+1378|Lande genau auf Los, um einen doppelten Zahltag zu kassieren.
+1379|Keine Miete aus dem Arrest
+1380|Besitzer im Arrest kassieren keine Miete.
+1381|Ein Grundstück, das niemand kauft, kommt in die Auktion.
+1382|Gleichmäßig bauen
+1383|Baue und verkaufe gleichmäßig innerhalb einer Farbgruppe.
+1384|Hypothekenzinsen
+1385|Unbegrenzte Runden. Spielt, bis nur noch ein Vermieter übrig ist.
+1386|Schnellverteilung
+1387|Alle starten mit {#0} zufälligen Grundstücken. Der erste Bankrott beendet das Spiel und der Reichste gewinnt.
+1388|Skyline-Meisterschaft
+1389|Spielt eine feste Anzahl Runden. Das beste Portfolio gewinnt, außer jemand geht vorher pleite.
+1390|Schnellverteilung: Alle starten mit {#0} Grundstücken.
+1391|Spiel fortgesetzt.
+1392|Nur du siehst deine Umgebung. Mehr gibt es im Shop.
+1393|Das Radio konnte nicht geladen werden. Prüf deine Verbindung und versuch es noch mal.
+1394|Jetzt auf {@0}: {#0} · {#1}

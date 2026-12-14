@@ -1,0 +1,330 @@
+1065|Città vecchia
+1066|Zona mercato
+1067|Centro
+1068|Lungofiume
+1069|Quartieri alti
+1070|Lungomare di pregio
+1071|Area di sosta
+1072|{@0}! Vai al nodo di trasporto più vicino. Se ha un proprietario, pagagli il doppio.
+1073|Scorciatoia nel mercato. Avanza di {#0} caselle.
+1074|Strada sbagliata! Torna indietro di {#0} caselle.
+1075|Torna al Via. Incassa il giorno di paga.
+1076|Lasciapassare: esci gratis dalla cella. Tieni questa carta.
+1077|Blackout! Vai all’utenza più vicina. Se ha un proprietario, pagagli {#0}× i tuoi dadi.
+1078|Pasticcio burocratico a {@0}. Vai dritto in cella.
+1079|Telecamera: tutto il tabellone
+1080|La telecamera segue la pedina
+1081|La telecamera mostra tutto il tabellone
+1082|(doppio)
+1083|Affitto
+1084|Gruppo di colore completo
+1085|Con {#0} casa
+1086|Con {#0} case
+1087|Con torre
+1088|Costo casa / torre
+1089|Con {#0} nodo
+1090|Con {#0} nodi
+1091|Con {#0} utenza
+1092|{#0}× i dadi
+1093|Con entrambe
+1094|Valore d’ipoteca
+1095|· ipotecata
+1096|Di {@0}{#0}
+1097|Di {@0}{#0}s
+1098|Prezzo {#0}
+1099|Incassa il giorno di paga ogni volta che passi dal Via.
+1100|Paga alla banca l’importo indicato.
+1101|Pesca una carta {@0} e fai quello che dice.
+1102|Pesca una carta {@0}. La burocrazia può portare notizie buone o cattive.
+1103|La cella della città. Se sei solo di passaggio, non succede nulla.
+1104|Un’area di sosta. Qui non succede nulla, a meno che non sia attiva la regola del jackpot.
+1105|Posto di blocco! Vai dritto in cella. Non incassi il giorno di paga.
+1106|Senza proprietario. Fermati qui per comprarla.
+1107|Affitto attuale:
+1108|(con un tiro di {#0})
+1109|Importo:
+1110|{@0} si è fermato sul Via, {#0}
+1111|{@0} va in cella!
+1112|Nessun edificio: niente da riparare
+1113|{@0} è in bancarotta!
+1114|{@0} è in cella. Niente affitto oggi.
+1115|{@0} è ipotecata. Niente affitto.
+1116|{@0} legge la carta…
+1117|Possiedi {#0} linee di trasporto su {#1}. Ognuna in più aumenta la tariffa di tutte.
+1118|Costruzione libera: possiedi {#0} o più vie, quindi puoi costruire su qualsiasi tua via. Un gruppo completo raddoppia comunque l’affitto.
+1119|Costruzione libera: possiedi {#0} vie qualsiasi (di qualsiasi colore) per iniziare a costruire ({@0}/{#1}).
+1120|Costruzione libera attiva: puoi costruire qui appena è tua. Un gruppo completo raddoppia comunque l’affitto.
+1121|{@0} possiede il resto di {@1}. Comprare questa blocca il suo gruppo completo.
+1122|Così completi il gruppo {@0}: l’affitto raddoppia e puoi iniziare a costruire.
+1123|{@0} è diviso tra più giocatori, quindi nessuno può ancora costruirci.
+1124|Possiedi {#0} su {#1} in {@0}. Con il gruppo completo puoi costruire.
+1125|Possiedi tutte le {#0} vie di {@0} per raddoppiare l’affitto e costruire.
+1126|{@0} passa. Asta!
+1127|{@0} passa
+1128|Perché conta:
+1129|Comprala ora o mandala all’asta, dove tutti possono offrire.
+1130|Non te la puoi permettere. Raccogli soldi dalle tue proprietà o mettila all’asta.
+1131|In vendita
+1132|Hai
+1133|Non comprare
+1134|Asta
+1135|Raccogli soldi
+1136|Compra per {#0}
+1137|Le offerte partono da
+1138|{@0} non può rilanciare
+1139|{@0} offre {#0}
+1140|{@0} si ritira
+1141|{@0} si aggiudica {@1} per {#0}
+1142|Nessuna offerta. Resta alla banca.
+1143|Offerta più alta
+1144|Asta: i giocatori del computer stanno finendo di offrire…
+1145|In testa:
+1146|Ancora nessuna offerta
+1147|{@0} sta decidendo…
+1148|, tocca a te. Soldi
+1149|Offri
+1150|Ritirati
+1151|Portafoglio di {@0}
+1152|: soldi
+1153|Soldi rimasti
+1154|Ora puoi pagare.
+1155|Raccogli
+1156|in più vendendo edifici o ipotecando. Potresti raccogliere fino a {#0} in tutto.
+1157|· {#0} Lasciapassare
+1158|Gruppi completi: {#0} Costruisci le case in modo uniforme su tutto il gruppo.
+1159|Patrimonio netto
+1160|Ancora nessuna proprietà. Fermati su una via senza proprietario e comprala, o vincila all’asta.
+1161|Torre
+1162|Gruppo completo
+1163|Trasporti
+1164|Utenza
+1165|+Torre
+1166|+Casa
+1167|soldi insufficienti
+1168|Vendi {#0}
+1169|Riscatta {#0}
+1170|Ipoteca {#0}
+1171|Dichiara bancarotta
+1172|Paga
+1173|Fai un affare
+1174|Le vie con edifici nel loro gruppo di colore non si possono scambiare. Vendi prima gli edifici.
+1175|Niente da scambiare
+1176|Lasciapassare
+1177|Proponi affare
+1178|Questo affare non è più possibile.
+1179|{@0} accetta l’affare!
+1180|{@0}: «Abeg, no be so.» Affare rifiutato.
+1181|In attesa della risposta di {@0}…
+1182|{@0} ha fatto una controfferta
+1183|{@0} ha rifiutato l’affare
+1184|Controfferta
+1185|Affare proposto
+1186|Passa il telefono a
+1187|Rifiuta
+1188|Accetta l’affare
+1189|Controfferta a {@0}
+1190|Invia controfferta
+1191|{@0} costruisce su {@1}
+1192|{@0} vuole fare un affare con {@1}
+1193|è in cella…
+1194|Tira per fare doppio
+1195|Cauzione
+1196|(soldi insufficienti)
+1197|Usa il Lasciapassare
+1198|, sei in cella.
+1199|Tentativo {#0} di {#1} Paga {#2} di cauzione, usa un Lasciapassare o fai doppio per uscire.
+1200|{@0} paga la cauzione
+1201|{@0} esce libero
+1202|Terzo tentativo fallito. Paga
+1203|di cauzione e muoviti
+1204|{@0} resta in cella
+1205|Possiedi un gruppo di colore completo. Costruisci case da Proprietà.
+1206|🎲 Tira i dadi
+1207|Tre doppi di fila. Eccesso di velocità!
+1208|, altro?
+1209|Costruisci, ipoteca o scambia prima di finire il turno.
+1210|Fine turno
+1211|Mostra come si calcola il Punteggio campionato
+1212|Soldi
+1213|· Bonus quartiere
+1214|· Investimento nei monumenti
+1215|Totale
+1216|Obiettivo
+1217|Resta l’ultimo proprietario in gioco. Tutti gli altri vanno in bancarotta, oppure hai il patrimonio netto più alto quando chiudi la partita.
+1218|Tira due dadi e muoviti. Passare dal Via ti paga il giorno di paga. Con un doppio tiri ancora. Tre doppi di fila ti mandano in cella.
+1219|Proprietà
+1220|Fermati su una via, un nodo di trasporto o un’utenza senza proprietario per comprarla. Se non la compri, va all’asta e chiunque può offrire. Sulla proprietà di un altro paghi l’affitto.
+1221|Un gruppo di colore completo raddoppia l’affitto base. I nodi di trasporto rendono di più quanti più ne possiedi. Le utenze costano {#0}× i dadi, o {#1}× se le possiedi entrambe.
+1222|Costruire
+1223|Quando possiedi un gruppo completo senza ipoteche, costruisci le case in modo uniforme, poi una torre dopo quattro case. La banca ha solo {#0} case e {#1} torri. Gli edifici si rivendono a metà prezzo.
+1224|Ipoteca una proprietà per metà del suo prezzo. Non incassa affitto finché non la riscatti pagando l’ipoteca più {#0}.
+1225|La cella
+1226|{@0} ti manda in cella. Paga la cauzione, usa un Lasciapassare o prova a fare doppio per al massimo tre turni. Dopo il terzo tentativo fallito paghi la cauzione e ti muovi.
+1227|{@0} e {@1}
+1228|Pesca una carta: incassi, tasse, spostamenti, riparazioni e ogni tanto un Lasciapassare.
+1229|Scambi
+1230|Nel tuo turno, scambia vie, soldi e Lasciapassare con qualsiasi giocatore. Le vie di un gruppo con edifici non si possono scambiare.
+1231|Vantaggi delle pedine (regola della casa, attiva di default)
+1232|Le pedine migliorate ricevono un giorno di paga più ricco, uno o due ritiri a partita e un Pass fortuna che le salva dalla cella una volta. L’host può disattivare i vantaggi.
+1233|Dado turbo (regola della casa)
+1234|Dopo essere passato dal Via, tiri anche un dado turbo rosso. {#0}–{#1} si aggiunge alla tua mossa. La stella ti muove e poi ti fa pescare una carta {@0}. Il taxi ti muove e poi ti porta al nodo di trasporto successivo.
+1235|Costruzione libera (regola della casa)
+1236|Costruisci case e torri su qualsiasi tua via, anche senza il gruppo di colore completo. La costruzione uniforme vale comunque per le vie di quel colore che possiedi.
+1237|Eventi cittadini (regola della casa)
+1238|Ogni due turni un evento cittadino cambia le cose per un turno: blackout, weekend di festa, carenza di carburante, giorni senza tasse, bonus {@0}, tempeste, boom edilizi, contributi per avviare attività, estrazioni a premi, festività, ingorghi e giorni di mercato. Ogni città ha anche il suo festival.
+1239|Minigiochi (regola della casa, attiva di default)
+1240|Fermati su {@0} o {@1} per tentare il Quiz mondiale. Fermati esattamente sul Via o sull’Area di sosta per giocare ad Afferra i soldi.
+1241|Con il timer attivo, ogni giocatore ha {#0} secondi per turno. Allo scadere, il gioco tira i dadi, non compra e chiude il turno al suo posto.
+1242|Bancarotta
+1243|Se non puoi pagare, vendi edifici e ipoteca. Se non basta ancora, sei fuori e i tuoi beni vanno a chi dovevi pagare.
+1244|Partita online
+1245|La partita si salva su questo dispositivo all’inizio di ogni turno.
+1246|Ambiente del tabellone
+1247|Suono
+1248|Segnala un giocatore
+1249|Telecamera: segui la pedina
+1250|Velocità:
+1251|Termina e calcola
+1252|Esci dalla partita online
+1253|Salva ed esci
+1254|Terminare la partita ora?
+1255|Vince il giocatore con il patrimonio netto più alto.
+1256|Termina e calcola
+1257|Uscire da questa partita online?
+1258|La partita continua senza di te: l’IA gioca al tuo posto e, se sei l’host, subentra il giocatore successivo. Puoi rientrare con il codice della partita.
+1259|Resta
+1260|Esci
+1261|Le proprietà si aprono nel tuo turno
+1262|Puoi scambiare nel tuo turno, prima o dopo aver tirato
+1263|Non è rimasto nessuno con cui scambiare
+1264|Questo salvataggio richiede una versione più recente del gioco. Aggiorna prima di salvare.
+1265|Impossibile salvare la partita. Tienila aperta e controlla lo spazio disponibile.
+1266|Impossibile eliminare il salvataggio della partita conclusa. Controlla lo spazio disponibile.
+1267|Questo salvataggio richiede una versione più recente del gioco. Aggiorna prima di continuare.
+1268|Impossibile leggere l’ultimo salvataggio. È stato recuperato un turno salvato in precedenza.
+1269|Impossibile leggere questo salvataggio. Puoi iniziare una nuova partita.
+1270|Salvataggi non disponibili. Controlla le impostazioni di archiviazione del browser.
+1271|Isola soleggiata sulla laguna
+1272|Lagos di notte
+1273|Luci della città sulla laguna
+1274|Foschia dell’harmattan
+1275|Mattina polverosa di dicembre
+1276|Stagione delle piogge
+1277|Acquazzone di giugno
+1278|Colline verdi e nebbia
+1279|Ora possiedi
+1280|Già tua: possiedi
+1281|Completa il tuo gruppo
+1282|Spezza il tuo gruppo
+1283|: gruppo
+1284|Carta
+1285|Niente
+1286|{@0} ti dà
+1287|{@0} ti chiede
+1288|Tu
+1289|Cella
+1290|Fuori
+1291|Turno
+1292|Tocca a te!
+1293|Unisciti alla mia partita di Skyline Estates! Codice stanza: {#0} Su iPhone o iPad, scarica l’app gratuita e inserisci il codice: {#1} Oppure gioca nel browser:
+1294|In attesa di
+1295|Riprendi il controllo
+1296|Tornerai a giocare dal tuo prossimo turno
+1297|Impossibile raggiungere la partita. Riprova.
+1298|Lascia giocare l’IA per
+1299|L’IA gioca per {@0}
+1300|Un aggiornamento non valido della partita è stato ignorato. In attesa del prossimo.
+1301|Asta: la tua offerta
+1302|Offerta più alta:
+1303|I tuoi soldi:
+1304|{@0} {#0} un affare
+1305|Nessuna risposta entro {#0} secondi vale come rifiuto.
+1306|Controfferta a
+1307|Connessione alla partita online persa
+1308|Tabellone City Ventures
+1309|Tabellone {@0}
+1310|Costruzione libera (possiedi {#0} vie qualsiasi per costruire)
+1311|Costruzione libera
+1312|s di timer per turno
+1313|Limite di turni
+1314|turni)
+1315|Il gioco online non è ancora attivo in questa versione.
+1316|Anonimo
+1317|Il tuo nome e la tua pedina. Tocca la pedina per cambiarla.
+1318|Organizza una partita
+1319|Tabellone
+1320|Costruzione libera
+1321|Modalità, soldi e altre regole si scelgono nella schermata iniziale.
+1322|Crea partita
+1323|Unisciti a una partita
+1324|Partite aperte
+1325|Ricerca partite…
+1326|Le tue partite in corso
+1327|Nessuna
+1328|Gli amici possono giocare dall’app Skyline Estates o dal link web. Dopo aver creato una partita, tocca
+1329|Invita amici
+1330|per inviare loro il codice.
+1331|Host
+1332|Rimuovi dalla lista
+1333|Partita chiusa e rimossa
+1334|Rimossa dalla tua lista
+1335|Nessuna partita aperta ora. Creane una o chiedi il codice a un amico.
+1336|Rientra
+1337|Scrivi prima il tuo nome, così gli amici sanno chi sei.
+1338|Inserisci il codice di {#0} caratteri condiviso dal tuo amico.
+1339|Giocatore
+1340|Impossibile trovare un codice partita libero. Riprova.
+1341|La lista delle partite online è piena. Elimina le partite vecchie e riprova.
+1342|Impossibile creare la partita. Controlla la connessione e riprova.
+1343|Impossibile raggiungere il servizio online. Riprova.
+1344|Nessuna partita con il codice {#0} Controlla il codice e riprova.
+1345|Questa partita è piena.
+1346|La partita è occupata. Riprova a entrare.
+1347|Giocatore bloccato
+1348|Rimuovi
+1349|Serve almeno un altro giocatore. Invita un amico o aggiungi un giocatore IA.
+1350|{#0} giocatori su {#1}.
+1351|Tocca Inizia partita quando sono entrati tutti i giocatori.
+1352|Solo l’host può iniziare. In attesa di
+1353|per iniziare la partita…
+1354|Partita {#0}
+1355|Condividi questo codice con i tuoi amici:
+1356| host?(n
+1357|to start the game…`
+1358|📲 Invita amici
+1359|Aggiungi giocatore IA
+1360|Bot
+1361|Impossibile aggiornare la partita
+1362|Inizia (servono {#0}+)
+1363|Inizia partita
+1364|L’host ha chiuso questa partita.
+1365|La partita è iniziata senza di te.
+1366|Sei stato rimosso dalla partita.
+1367|Connessione persa
+1368|Impossibile iniziare la partita. Riprova.
+1369|Un quiz sul paese in cui giochi, sul suo tabellone e sul mondo nelle caselle {@0} e {@1}, e Afferra i soldi nella valuta locale quando ti fermi sul Via o sull’Area di sosta.
+1370|Poteri delle pedine e bonus di rarità delle proprietà: rarità e maestria alzano l’affitto, un quartiere a Epico o superiore restituisce metà della prima casa, e le vie Mitiche possedute e non ipotecate aggiungono un ritiro condiviso (massimo {#0}), protezione sul primo affitto e il vantaggio Mitico scelto per ogni titolo. Disattiva per giocare ad armi pari.
+1371|Costruisci case e torri su qualsiasi tua via. Non serve il gruppo di colore completo.
+1372|Ogni due turni succede qualcosa nella città in cui giochi: il suo meteo, eventi locali come blackout o scioperi dei treni solo dove succedono davvero, boom edilizi, estrazioni a premi e il festival della città.
+1373|Dado turbo
+1374|Dopo il primo giro tira un terzo dado: aggiungi {#0}–{#1}, la stella fa pescare una carta {@0}, il taxi va al nodo di trasporto successivo.
+1375|Jackpot dell’Area di sosta
+1376|Tasse e commissioni si accumulano all’Area di sosta. Fermati lì per prenderle tutte.
+1377|Giorno di paga doppio
+1378|Fermati esattamente sul Via per incassare un giorno di paga doppio.
+1379|Niente affitto dalla cella
+1380|I proprietari in cella non incassano affitti.
+1381|La proprietà che nessuno compra va all’asta.
+1382|Costruzione uniforme
+1383|Costruisci e vendi in modo uniforme nel gruppo di colore.
+1384|Interessi sull’ipoteca
+1385|Turni illimitati. Giocate finché resta un solo proprietario.
+1386|Distribuzione rapida
+1387|Tutti iniziano con {#0} proprietà a caso. La prima bancarotta chiude la partita e vince il più ricco.
+1388|Campionato Skyline
+1389|Si gioca un numero fisso di turni. Vince il portafoglio migliore, a meno che non arrivi prima una bancarotta.
+1390|Distribuzione rapida: tutti iniziano con {#0} proprietà.
+1391|Partita ripresa.
+1392|Solo tu vedi il tuo ambiente. Altri nel negozio.
+1393|Impossibile caricare la radio. Controlla la connessione e riprova.
+1394|Ora su {@0}: {#0} · {#1}

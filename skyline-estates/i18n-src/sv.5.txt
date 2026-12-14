@@ -1,0 +1,330 @@
+1065|Gamla stan
+1066|Vid torget
+1067|Centrum
+1068|Strandkanten
+1069|Övre staden
+1070|Förstklassigt läge vid vattnet
+1071|Rastplats
+1072|{@0}! Åk till närmaste trafiknav. Om någon äger det betalar du dubbelt.
+1073|Genväg genom marknaden. Gå {#0} rutor framåt.
+1074|Fel sväng! Gå {#0} rutor bakåt.
+1075|Tillbaka till Start. Ta din lönedag.
+1076|Fripass: lämna arresten gratis. Behåll kortet.
+1077|Strömavbrott! Gå till närmaste verk. Om någon äger det betalar du {#0}× tärningarna.
+1078|Pappersstrul vid {@0}. Gå direkt till arresten.
+1079|Kamera: hela brädet
+1080|Kameran följer spelpjäsen
+1081|Kameran visar hela brädet
+1082|(dubbelslag)
+1083|Hyra
+1084|Full färggrupp
+1085|Med {#0} hus
+1086|Med {#0} hus
+1087|Med torn
+1088|Kostnad hus / torn
+1089|Äger {#0} nav
+1090|Äger {#0} nav
+1091|Äger {#0} verk
+1092|{#0}× tärningarna
+1093|Äger båda
+1094|Belåningsvärde
+1095|· belånad
+1096|Ägs av {@0}{#0}
+1097|Ägs av {@0}{#0}s
+1098|Pris {#0}
+1099|Ta din lönedag varje gång du passerar Start.
+1100|Betala det visade beloppet till banken.
+1101|Dra ett {@0}-kort och gör som det står.
+1102|Dra ett {@0}-kort. Pappersarbete kan vara goda eller dåliga nyheter.
+1103|Stadens arrest. Om du bara passerar händer ingenting.
+1104|En rastplats. Här händer ingenting, om inte jackpottregeln är på.
+1105|Poliskontroll! Gå direkt till arresten. Du får ingen lönedag.
+1106|Ingen ägare. Landa här för att köpa den.
+1107|Hyra just nu:
+1108|(vid ett slag på {#0})
+1109|Belopp:
+1110|{@0} landade på Start, {#0}
+1111|{@0} åker till arresten!
+1112|Inga byggnader – inget att reparera
+1113|{@0} har gått i konkurs!
+1114|{@0} sitter i arresten. Ingen hyra i dag.
+1115|{@0} är belånad. Ingen hyra.
+1116|{@0} läser kortet…
+1117|Du äger {#0} av {#1} trafiklinjer. Varje ny linje höjer priset på alla.
+1118|Fritt byggande: du äger {#0} eller fler gator, så du kan bygga på vilken av dina gator som helst. En full grupp dubblar fortfarande hyran.
+1119|Fritt byggande: äg {#0} valfria gator (valfri färg) för att börja bygga ({@0}/{#1}).
+1120|Fritt byggande är på: du kan bygga här så snart gatan är din. En full grupp dubblar fortfarande hyran.
+1121|{@0} äger resten av {@1}. Köper du den här blockerar du hens fulla grupp.
+1122|Det här fullbordar din {@0}-grupp: hyran dubblas och du kan börja bygga.
+1123|{@0} är uppdelad mellan spelare, så ingen kan bygga där än.
+1124|Du äger {#0} av {#1} i {@0}. Med full grupp kan du bygga.
+1125|Äg alla {#0} gator i {@0} för att dubbla hyran och bygga.
+1126|{@0} passar. Auktion!
+1127|{@0} passar
+1128|Därför spelar det roll:
+1129|Köp den nu, eller skicka den till auktion där alla kan bjuda.
+1130|Du har inte råd. Skaffa pengar från dina fastigheter, eller sätt den på auktion.
+1131|Till salu
+1132|Du har
+1133|Köp inte
+1134|Auktion
+1135|Skaffa pengar
+1136|Köp för {#0}
+1137|Budgivningen börjar på
+1138|{@0} kan inte gå högre
+1139|{@0} bjuder {#0}
+1140|{@0} hoppar av
+1141|{@0} vinner {@1} för {#0}
+1142|Inga bud. Den stannar hos banken.
+1143|Högsta bud
+1144|Auktion: datorspelarna avslutar budgivningen…
+1145|Leder:
+1146|Inga bud än
+1147|{@0} funderar…
+1148|, din tur. Pengar
+1149|Bjud
+1150|Hoppa av
+1151|{@0}s portfölj
+1152|s pengar
+1153|Pengar kvar
+1154|Nu kan du betala.
+1155|Skaffa
+1156|till genom att sälja byggnader eller belåna. Totalt kan du få ihop upp till {#0}.
+1157|· {#0} Fripass
+1158|Fulla grupper: {#0} Bygg husen jämnt över gruppen.
+1159|Nettoförmögenhet
+1160|Inga fastigheter än. Landa på en gata utan ägare och köp den, eller vinn den på auktion.
+1161|Torn
+1162|Full grupp
+1163|Transport
+1164|Verk
+1165|+Torn
+1166|+Hus
+1167|inte tillräckligt med pengar
+1168|Sälj {#0}
+1169|Lös in {#0}
+1170|Belåna {#0}
+1171|Gå i konkurs
+1172|Betala
+1173|Gör en affär
+1174|Gator med byggnader i sin färggrupp kan inte bytas. Sälj byggnaderna först.
+1175|Inget att byta
+1176|Fripass
+1177|Föreslå affär
+1178|Den affären går inte längre.
+1179|{@0} accepterar affären!
+1180|{@0}: ”Abeg, no be so.” Affären avböjd.
+1181|Väntar på svar från {@0}…
+1182|{@0} skickade ett motbud
+1183|{@0} avböjde affären
+1184|Motbud
+1185|Erbjuden affär
+1186|Lämna telefonen till
+1187|Avböj
+1188|Acceptera affären
+1189|Motbud till {@0}
+1190|Skicka motbud
+1191|{@0} bygger på {@1}
+1192|{@0} vill göra en affär med {@1}
+1193|sitter i arresten…
+1194|Slå för dubbelslag
+1195|Borgen
+1196|(inte tillräckligt med pengar)
+1197|Använd Fripass
+1198|, du sitter i arresten.
+1199|Försök {#0} av {#1} Betala {#2} i borgen, använd ett Fripass eller slå dubbelslag för att komma ut.
+1200|{@0} betalar borgen
+1201|{@0} går fri
+1202|Tredje försöket misslyckades. Betala
+1203|i borgen och flytta
+1204|{@0} stannar i arresten
+1205|Du äger en full färggrupp. Bygg hus under Fastigheter.
+1206|🎲 Slå tärningarna
+1207|Tre dubbelslag i rad. Fortkörning!
+1208|, något mer?
+1209|Bygg, belåna eller byt innan du avslutar din tur.
+1210|Avsluta turen
+1211|Visa hur Mästerskapspoängen räknas
+1212|Pengar
+1213|· Distriktsbonus
+1214|· Landmärkesinvestering
+1215|Totalt
+1216|Mål
+1217|Bli den sista hyresvärden kvar. Alla andra går i konkurs, eller så har du störst nettoförmögenhet när du avslutar spelet.
+1218|Slå två tärningar och flytta. När du passerar Start får du din lönedag. Dubbelslag ger ett slag till. Tre dubbelslag i rad skickar dig till arresten.
+1219|Fastigheter
+1220|Landa på en gata, ett trafiknav eller ett verk utan ägare för att köpa det. Köper du inte går det till auktion där alla kan bjuda. Landar du på någon annans fastighet betalar du hyra.
+1221|En full färggrupp dubblar grundhyran. Trafiknav ger mer ju fler du äger. Verk tar {#0}× tärningarna, eller {#1}× om du äger båda.
+1222|Bygga
+1223|När du äger en full grupp utan belåning bygger du hus jämnt och sedan ett torn efter fyra hus. Banken har bara {#0} hus och {#1} torn. Byggnader säljs tillbaka för halva priset.
+1224|Belåna en fastighet för halva priset. Den ger ingen hyra förrän du löser in den för lånet plus {#0}.
+1225|Arresten
+1226|{@0} skickar dig till arresten. Betala borgen, använd ett Fripass eller försök slå dubbelslag i upp till tre turer. Efter tredje missen betalar du borgen och flyttar.
+1227|{@0} och {@1}
+1228|Dra ett kort: utbetalningar, avgifter, förflyttningar, reparationer och ibland ett Fripass.
+1229|Byten
+1230|På din tur kan du byta gator, pengar och Fripass med vilken spelare som helst. Gator i en grupp med byggnader kan inte bytas.
+1231|Pjäsförmåner (husregel, på som standard)
+1232|Uppgraderade pjäser får större lönedag, ett eller två omslag per spel och ett Lyckopass som håller dem ute ur arresten en gång. Värden kan stänga av förmånerna.
+1233|Turbotärning (husregel)
+1234|När du har passerat Start slår du även en röd turbotärning. {#0}–{#1} läggs till ditt drag. Stjärnan flyttar dig och låter dig dra ett {@0}-kort. Taxin flyttar dig och kör sedan vidare till nästa trafiknav.
+1235|Fritt byggande (husregel)
+1236|Bygg hus och torn på vilken gata du äger, även utan full färggrupp. Jämnt byggande gäller fortfarande för de gator i färgen som du äger.
+1237|Stadshändelser (husregel)
+1238|Varannan omgång ändrar en stadshändelse läget under en omgång: strömavbrott, festhelger, bränslebrist, skattelov, {@0}-bonusar, stormar, byggboom, startbidrag, utlottningar, helgdagar, trafikstockningar och marknadsdagar. Varje stad har också sin egen festival.
+1239|Minispel (husregel, på som standard)
+1240|Landa på {@0} eller {@1} för en chans till Världsquizet. Landa exakt på Start eller Rastplatsen för att spela Fånga pengarna.
+1241|Om timern är på har varje spelare {#0} sekunder per tur. När tiden tar slut slår spelet, hoppar över köpet och avslutar turen åt spelaren.
+1242|Konkurs
+1243|Kan du inte betala säljer du byggnader och belånar. Räcker det ändå inte är du ute och dina tillgångar går till den du var skyldig.
+1244|Onlinespel
+1245|Spelet sparas på den här enheten i början av varje tur.
+1246|Brädets omgivning
+1247|Ljud
+1248|Rapportera en spelare
+1249|Kamera: följ spelpjäsen
+1250|Hastighet:
+1251|Avsluta och räkna poäng
+1252|Lämna onlinespelet
+1253|Spara och avsluta
+1254|Avsluta spelet nu?
+1255|Spelaren med störst nettoförmögenhet vinner.
+1256|Avsluta och räkna
+1257|Lämna det här onlinespelet?
+1258|Spelet fortsätter utan dig: AI:n spelar din plats, och om du är värd tar nästa spelare över. Du kan gå med igen med spelkoden.
+1259|Stanna
+1260|Lämna
+1261|Fastigheter öppnas på din tur
+1262|Du kan byta på din egen tur, före eller efter slaget
+1263|Det finns ingen kvar att byta med
+1264|Den här sparfilen kräver en nyare spelversion. Uppdatera innan du sparar.
+1265|Spelet kunde inte sparas. Låt det vara öppet och kontrollera ledigt lagringsutrymme.
+1266|Sparfilen för det avslutade spelet kunde inte tas bort. Kontrollera ledigt lagringsutrymme.
+1267|Den här sparfilen kräver en nyare spelversion. Uppdatera innan du fortsätter.
+1268|Den senaste sparfilen kunde inte läsas. En tidigare sparad tur återställdes.
+1269|Den här sparfilen kunde inte läsas. Du kan starta ett nytt spel.
+1270|Sparade spel är inte tillgängliga. Kontrollera webbläsarens lagringsinställningar.
+1271|Solig lagunö
+1272|Lagos i natt
+1273|Stadens ljus över lagunen
+1274|Harmattandis
+1275|Dammig decembermorgon
+1276|Regnperiod
+1277|Skyfall i juni
+1278|Gröna kullar och dimma
+1279|Du äger nu
+1280|Redan din: du äger
+1281|Fullbordar din grupp
+1282|Bryter din grupp
+1283|s grupp
+1284|Kort
+1285|Inget
+1286|{@0} ger dig
+1287|{@0} vill ha av dig
+1288|Du
+1289|Arresten
+1290|Ute
+1291|Omgång
+1292|Din tur!
+1293|Gå med i mitt Skyline Estates-spel! Rumskod: {#0} På iPhone eller iPad: hämta den kostnadsfria appen och ange koden: {#1} Eller spela i webbläsaren:
+1294|Väntar på
+1295|Ta tillbaka kontrollen
+1296|Du spelar själv igen från din nästa tur
+1297|Spelet gick inte att nå. Försök igen.
+1298|Låt AI:n spela för
+1299|AI:n spelar för {@0}
+1300|En ogiltig speluppdatering ignorerades. Väntar på nästa.
+1301|Auktion: ditt bud
+1302|Högsta bud:
+1303|Dina pengar:
+1304|{@0} {#0} en affär
+1305|Inget svar inom {#0} sekunder räknas som ett nej.
+1306|Motbud till
+1307|Anslutningen till onlinespelet bröts
+1308|City Ventures-brädet
+1309|{@0}-brädet
+1310|Fritt byggande (äg {#0} valfria gator för att bygga)
+1311|Fritt byggande
+1312|s turtimer
+1313|Omgångsgräns
+1314|omgångar)
+1315|Onlinespel är inte påslaget i den här versionen än.
+1316|Anonym
+1317|Ditt namn och din spelpjäs. Tryck på pjäsen för att byta.
+1318|Var värd för ett spel
+1319|Bräde
+1320|Fritt byggande
+1321|Läge, pengar och andra regler väljs på startskärmen.
+1322|Skapa spel
+1323|Gå med i ett spel
+1324|Öppna spel
+1325|Letar efter spel…
+1326|Dina pågående spel
+1327|Inga
+1328|Vänner kan spela i Skyline Estates-appen eller via webblänken. När du har skapat ett spel trycker du på
+1329|Bjud in vänner
+1330|för att skicka koden.
+1331|Värd
+1332|Ta bort från listan
+1333|Spelet stängt och borttaget
+1334|Borttaget från din lista
+1335|Inga öppna spel just nu. Skapa ett eller be en vän om koden.
+1336|Gå med igen
+1337|Skriv ditt namn först så att dina vänner vet vem du är.
+1338|Ange koden på {#0} tecken som din vän delade.
+1339|Spelare
+1340|Ingen ledig spelkod hittades. Försök igen.
+1341|Listan med onlinespel är full. Ta bort gamla spel och försök igen.
+1342|Spelet kunde inte skapas. Kontrollera anslutningen och försök igen.
+1343|Onlinetjänsten gick inte att nå. Försök igen.
+1344|Inget spel med koden {#0} Kontrollera koden och försök igen.
+1345|Spelet är fullt.
+1346|Spelet är upptaget. Försök gå med igen.
+1347|Blockerad spelare
+1348|Ta bort
+1349|Det behövs minst en spelare till. Bjud in en vän eller lägg till en AI-spelare.
+1350|{#0} av {#1} spelare.
+1351|Tryck på Starta spelet när alla som ska spela har gått med.
+1352|Bara värden kan starta. Väntar på att
+1353|ska starta spelet…
+1354|Spel {#0}
+1355|Dela koden med dina vänner:
+1356| host?(n
+1357|to start the game…`
+1358|📲 Bjud in vänner
+1359|Lägg till AI-spelare
+1360|Bot
+1361|Spelet kunde inte uppdateras
+1362|Starta ({#0}+ behövs)
+1363|Starta spelet
+1364|Värden stängde spelet.
+1365|Spelet startade utan dig.
+1366|Du togs bort från spelet.
+1367|Anslutningen bröts
+1368|Spelet kunde inte startas. Försök igen.
+1369|Ett quiz om landet du spelar i, dess bräde och världen på rutorna {@0} och {@1}, och Fånga pengarna i lokal valuta när du landar på Start eller Rastplatsen.
+1370|Intjänade pjäskrafter och sällsynthetsbonusar för fastigheter: sällsynthet och mästerskap höjer hyran, ett distrikt på Episk eller bättre ger tillbaka halva priset för sitt första hus, och ägda obelånade Mytiska gator ger ett gemensamt omslag (högst {#0}), skydd mot första hyran och varje lagfarts valda Mytiska förmån. Stäng av för lika villkor.
+1371|Bygg hus och torn på vilken gata du äger. Ingen full färggrupp behövs.
+1372|Varannan omgång händer något i staden du spelar i: dess eget väder, lokala händelser som strömavbrott eller tågstrejker bara där de faktiskt förekommer, byggboom, utlottningar och stadens egen festival.
+1373|Turbotärning
+1374|Efter ditt första varv slår du en tredje tärning: lägg till {#0}–{#1}, stjärnan drar ett {@0}-kort, taxin åker till nästa trafiknav.
+1375|Rastplatsens jackpott
+1376|Skatter och avgifter samlas på Rastplatsen. Landa där för att ta alltihop.
+1377|Dubbel lönedag
+1378|Landa exakt på Start för att få dubbel lönedag.
+1379|Ingen hyra från arresten
+1380|Ägare som sitter i arresten kan inte ta in hyra.
+1381|En fastighet som ingen köper går till auktion.
+1382|Jämnt byggande
+1383|Bygg och sälj jämnt över en färggrupp.
+1384|Låneränta
+1385|Obegränsat antal omgångar. Spela tills en hyresvärd återstår.
+1386|Snabbutdelning
+1387|Alla börjar med {#0} slumpade fastigheter. Första konkursen avslutar spelet och den rikaste vinner.
+1388|Skyline-mästerskapet
+1389|Spela ett bestämt antal omgångar. Bästa portfölj vinner om inte en konkurs kommer först.
+1390|Snabbutdelning: alla börjar med {#0} fastigheter.
+1391|Spelet återupptaget.
+1392|Bara du ser din omgivning. Skaffa fler i butiken.
+1393|Radion kunde inte laddas. Kontrollera anslutningen och försök igen.
+1394|Nu på {@0}: {#0} · {#1}
