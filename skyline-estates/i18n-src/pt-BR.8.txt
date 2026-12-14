@@ -1,0 +1,330 @@
+2055|Muda a cor e o brilho do seu peão.
+2056|Dados decorativos
+2057|Cenário decorativo
+2058|Voltar aos peões
+2059|Voltar para {#0}
+2060|Usar
+2061|Obter
+2062|Ganhar
+2063|Mais {#0} moedas
+2064|👁 Ver no tabuleiro
+2065|Em uso
+2066|Ver cidade
+2067|Ver peão
+2068|Moedas que faltam
+2069|Saldo após a compra
+2070|Saldo atual
+2071|Só visual
+2072|Sem vantagem de jogo.
+2073|{@0} agora está em uso.
+2074|Pontuação da temporada
+2075|Segundo em partidas de {#0}+
+2076|Último
+2077|Como funciona a pontuação
+2078|Multiplicadores e reinício da temporada
+2079|· liga máxima
+2080|Recompensa de {@0}
+2081|✓ Já conquistada
+2082|Recompensa em {@0}
+2083|Ranking da temporada {@0}
+2084|(você)
+2085|O ranking precisa de conexão com a internet. Seus troféus nesta temporada: {#0} 🏆.
+2086| x.rank
+2087|{#0} · {#1} vitória
+2088|{#0} · {#1} vitórias
+2089|Você: falta {@0} duelo de classificação para aparecer aqui.
+2090|Você: faltam {@0} duelos de classificação para aparecer aqui.
+2091|Você: {#0} · {#1}–{#2}
+2092|Jogue {#0} duelos ranqueados (Início › Skyline Duel › Encontrar partida online) para aparecer aqui.
+2093|Ainda não há jogadores ranqueados nesta temporada. Seja o primeiro!
+2094|{#0} jogador em duelos ranqueados nesta temporada.
+2095|{#0} jogadores em duelos ranqueados nesta temporada.
+2096|{#0} Aqui só contam duelos online verificados pelo servidor.
+2097|Vença uma partida:
+2098|troféus. Segundo em uma partida de {#0} ou mais:
+2099|Partidas contra IA difícil contam
+2100|, IA fácil
+2101|e partidas online
+2102|A cada nova temporada, os troféus acima de {#0} caem pela metade. Chegar a uma nova liga dá a recompensa uma vez.
+2103|O ranking público usa resultados de Skyline Duel ranqueados verificados pelo nosso servidor, então cada pontuação ali é real.
+2104|Modelo
+2105|Terreno com jardim
+2106|Com dono, nada construído ainda. Um lote plantado com árvores.
+2107|{#0} casas
+2108|Casa com pátio
+2109|Uma casa de calcário com telhado verde, pérgola e painel ripado.
+2110|{#0} casa
+2111|Aletas de terracota, venezianas de madeira e uma varanda de vidro.
+2112|Hotel boutique
+2113|Pilastras de terracota, terraço ajardinado e um pavilhão de madeira na cobertura.
+2114|Uma torre de vidro com aletas de pedra, coroa de latão e palmeiras na porta.
+2115|O que cresce nas suas ruas enquanto você constrói
+2116|Desbloquear · {#0}
+2117|Próximo: {@0}{#0}
+2118|Melhorar · {#0}
+2119|Caótico: todas as vantagens desbloqueadas
+2120|✓ Seu peão
+2121|{#0} é seu peão
+2122|A melhoria custa {#0}
+2123|· saldo depois
+2124|As vantagens só valem quando o anfitrião ativa Vantagens do peão.
+2125|✓ Viajando com você
+2126|Perfil
+2127|Nível {#0} · liga {@0} · {#1} de {#2} personagens
+2128|{#0} platina · {#1} ouro · {#2} prata · {#3} bronze
+2129|Os personagens montam no seu peão e reagem ao jogo: acenam na vez deles, comemoram ao comprar, emburram ao pagar e dançam ao vencer.
+2130|Trânsito, pássaros e clima da cidade.
+2131|Música de Kenstylez enquanto você constrói.
+2132|Padrões de jogo
+2133|Turnos rápidos
+2134|Cartas de rotina e de outros jogadores aparecem como avisos curtos em vez de pop-ups.
+2135|Mais idiomas em breve.
+2136|English
+2137|As regras de cada partida são escolhidas ao configurar o jogo.
+2138|Tamanho do texto
+2139|Ruas para daltonismo
+2140|Cores de rua que continuam distintas em todo tipo de daltonismo, com uma forma em cada faixa de cor.
+2141|Reduzir movimento
+2142|Desliga animações, confete e fogos de artifício. Também segue o ajuste Reduzir Movimento do celular.
+2143|Teclado e controle
+2144|Setas, Tab e Enter funcionam em todo lugar, e controles de jogo são compatíveis.
+2145|Sempre ativo
+2146|Símbolos de posse
+2147|O tabuleiro {#0}D mostra ícones dos peões junto às cores dos jogadores.
+2148|Grande
+2149|Extra grande
+2150|Ajuda
+2151|Abrir
+2152|Seus dados
+2153|Créditos das fotos
+2154|Prêmios da cidade {#0} / {#1}
+2155|▶ Jogar sozinho
+2156|Temporada concluída
+2157|Nível {#0} de {#1}
+2158|{#0} · Ver recompensas →
+2159|Acena na sua vez.
+2160|Comemora ao comprar, passar pelo Início ou receber aluguel.
+2161|Dança quando vence.
+2162|Carregando coleção de peões…
+2163|Ainda falta
+2164|Pronto para pagar
+2165|Você deve
+2166|Dinheiro disponível
+2167|Hipoteque propriedades ou venda construções abaixo. Você pode levantar até
+2168|Mesmo hipotecando e vendendo tudo você teria
+2169|, faltando
+2170|Você tem dinheiro suficiente. Toque em
+2171|abaixo.
+2172|abaixo.'
+2173|Você não tem propriedades para hipotecar.
+2174|Já hipotecada
+2175|Venda por igual: comece pela rua mais construída
+2176|Venda primeiro as construções deste bairro
+2177|As construções devem ser vendidas por igual no bairro.
+2178|Levante dinheiro com as ações de propriedade abaixo.
+2179|: faltando
+2180|Revise os bairros para planejar sua próxima compra ou troca.
+2181|Compre uma propriedade sem dono ou vença um leilão para começar seu patrimônio.
+2182|Visão geral do patrimônio
+2183|Próximo passo
+2184|Bairros completos
+2185|Construção rápida de casas e torres
+2186|{#0} casas → torre
+2187|/ {#0} casas
+2188|· próximo aluguel
+2189|+ Torre
+2190|+ Casa
+2191|🏗 Construir agora (
+2192|Desenvolva suas ruas na hora
+2193|Tenha um conjunto completo e cumpra as condições de construção
+2194|Ver tudo →
+2195|Não dá para construir agora
+2196|Faltam
+2197|Conjunto completo ({#0} / {#1})
+2198|Sem dono · à venda
+2199|Nenhuma propriedade corresponde a este filtro.
+2200|Escolha uma propriedade para vê-la aqui.
+2201|Conjunto completo seu
+2202|Todas as propriedades do conjunto devem ser desenvolvidas por igual.
+2203|Você pode construir nesta propriedade.
+2204|Tenha o bairro inteiro para começar a construir.
+2205|Adicionar casa {#0}
+2206|Totalmente desenvolvida
+2207|Nível de desenvolvimento
+2208|Hipotecar
+2209|Hipotecar por {#0}
+2210|Propor troca
+2211|Trocas indisponíveis no momento
+2212|Bem-vindo ao Skyline Estates
+2213|Compre as ruas mais famosas do mundo, construa torres e lucre mais que seus rivais. Primeiro, quem é você?
+2214|Escolha seu peão
+2215|Este é você no tabuleiro. Você pode desbloquear e melhorar outros depois.
+2216|Presente de boas-vindas
+2217|Um presente de boas-vindas
+2218|{#0} moedas para gastar em estilos de tabuleiro, dados e acabamentos na loja. É novo por aqui? O tutorial rápido ensina a jogar em cerca de um minuto.
+2219|Dar uma olhada
+2220|Pular, só jogar
+2221|Mostre como jogar
+2222|Pare em uma rua sem dono para
+2223|-la. Todos que pararem lá depois pagam aluguel a você.
+2224|Você tem um conjunto de cor completo! Abra
+2225|para construir casas, e o aluguel sobe rápido.
+2226|Terminou este turno? Toque em
+2227|Giro grátis pronto
+2228|Nova temporada: {@0}
+2229|{#0} recompensa da temporada para resgatar
+2230|{#0} recompensas da temporada para resgatar
+2231|Novas missões diárias
+2232|Que bom ver você de novo.
+2233|Market Road
+2234|Compre ruas, receba aluguel e construa. Seja o último proprietário de pé quando todos os outros falirem.
+2235|Role e ande
+2236|Toque em
+2237|para lançar dois dados e andar pelo tabuleiro. Cada vez que você passa pelo
+2238|Compre ruas
+2239|Pare em uma rua sem dono e você pode comprá-la. Se passar, ela vai a leilão e qualquer um pode dar lance, às vezes barato.
+2240|Aluguel a pagar
+2241|Receba aluguel
+2242|Quando outros jogadores param na sua rua, pagam aluguel a você. Tenha todas as ruas de uma cor (um conjunto completo) e o aluguel dobra.
+2243|Construa para vencer
+2244|Com um conjunto de cor completo, construa casas por igual e depois uma torre após quatro casas. Cada construção aumenta muito o aluguel. É assim que se vence.
+2245|Sem dinheiro?
+2246|Troque com outros jogadores na sua vez, hipoteque uma rua por metade do preço ou venda construções. Se ainda não conseguir pagar, você está fora.
+2247|Faça seu império crescer
+2248|Cada partida rende XP e moedas. Desbloqueie cidades e peões, suba na temporada e nas ligas e colecione estilos de tabuleiro, dados e acabamentos. São visuais e nunca mudam as regras.
+2249|Jogar minha primeira partida
+2250|Com dono, nada construído ainda. Um jardim murado com gramado, caminho de pedra e um banco.
+2251|Uma vila de calcário com telhado verde, pérgola coberta de videira e painel ripado.
+2252|Um par de sobrados com aletas de terracota, venezianas de madeira e varandas de vidro.
+2253|Três andares de varandas de vidro e floreiras, com painéis solares no telhado.
+2254|Pilastras de terracota, varandas com floreiras e um pavilhão de telhas na cobertura com terraço ajardinado.
+2255|Uma torre art déco escalonada com janelas acesas, jardins suspensos, coroa dourada e palmeiras na porta.
+2256|Tenha um conjunto de cor completo para começar a construir. Cada casa que você adiciona transforma a rua na próxima construção, e após quatro casas você pode erguer a Skyline Tower. Quanto mais você constrói, maior o aluguel.
+2257|Denuncie este jogador por nome ou comportamento ofensivo, ou bloqueie-o. As partidas de jogadores bloqueados ficam ocultas da sua lista e o nome deles fica oculto para você.
+2258|Desbloquear
+2259|Bloquear
+2260|Denunciar
+2261|{#0} foi desbloqueado
+2262|{#0} foi bloqueado
+2263|O que houve?
+2264|Nome ofensivo
+2265|Trapaça ou atrapalhar o jogo
+2266|Outra coisa
+2267|Obrigado. A denúncia foi enviada.
+2268|Não foi possível enviar a denúncia. Tente mais tarde.
+2269|Não há outras pessoas nesta partida
+2270|Escolha quem você quer denunciar ou bloquear.
+2271|{@0} está fora do jogo
+2272|Fim de jogo
+2273|🏷️ {#0} à venda
+2274|🏠 Restam {#0} casas
+2275|🏙️ Restam {#0} torres
+2276|Toque em uma casa para ver detalhes. Toque duas vezes em um jogador à esquerda para ver onde está o peão dele.
+2277|🔍 Afastar
+2278|🔍 Aproximar
+2279|Floreiras, gramado e uma árvore de sombra em cada cobertura.
+2280|Telhado solar
+2281|Painéis solares inclinados em trilhos de latão.
+2282|Uma piscina turquesa com espreguiçadeiras e guarda-sol.
+2283|Uma coroa art déco iluminada com pináculo.
+2284|Floreiras de {@0} e topiaria dourada. Recompensa do City Spotlight.
+2285|A cada três rodadas, um evento de cidade nomeado muda um bairro por um tempo: um festival aumenta o aluguel lá por duas rodadas, uma melhoria de infraestrutura corta pela metade o custo de construção em um bairro durante a vez de um jogador específico, ou um boom imobiliário deixa toda construção {#0} mais barata por uma rodada. Só partidas locais. Substitui Eventos da cidade.
+2286|Licenças rápidas e crédito barato em toda a cidade.
+2287|Multidões do festival lotam um bairro.
+2288|Melhoria de infraestrutura
+2289|Novas ruas e serviços aceleram a construção em um bairro.
+2290|aluguel em {#0} ruas {#1}
+2291|em todas as ruas
+2292|na vez de {@0} na rodada {#0}
+2293|só na rodada {#0}
+2294|rodadas {#0}–{#1}
+2295|só neste turno
+2296|na vez de {@0}
+2297|restam {#0} rodadas
+2298|🏙️ Eventos estratégicos
+2299|aluguel agora {#0}
+2300|construir agora {#0} (antes {#1})
+2301|Sem dono
+2302|Vender ainda devolve metade do preço cheio.
+2303|Vale para todas as {#0} ruas do tabuleiro.
+2304|Efeito:
+2305|Quando:
+2306|Custos e aluguéis mostrados no seu portfólio e nos cartões de propriedade já incluem este evento. Jogadores de IA seguem a mesma regra.
+2307|🏙️ Eventos estratégicos da cidade
+2308|O próximo evento começa na rodada {#0}
+2309|Investidor
+2310|Esta partida terminou depois que o City Spotlight fechou, então não conta.
+2311|City Spotlight: {#0} / {#1} partidas em {@0}
+2312|Recompensa pronta para resgatar
+2313|Progresso do contrato
+2314|aluguel em um bairro {#0}
+2315|construir custa {#0} a menos
+2316|City Spotlight · {@0}
+2317|Toda partida concluída em {@0} conta, quaisquer que sejam as regras.
+2318|Evento estratégico da cidade
+2319|: {#0} É opcional e só vale para esta partida. Suas configurações salvas não mudam.
+2320|Jogar com eventos estratégicos
+2321|Jogar com regras padrão
+2322|Nenhum City Spotlight no momento.
+2323|✓ {@0} resgatado
+2324|Resgatar {@0}
+2325|Resgatar {@0} da semana passada
+2326|aluguel em {#0} {#1} por {#2} rodadas
+2327|construir em {#0} custa {#1} a menos durante a vez de um jogador
+2328|construir custa {#0} a menos por uma rodada
+2329|Contrato · {@0}
+2330|Evento da cidade · {@0}
+2331|{#0} Em partidas de {@0} com
+2332|ativado, é o primeiro evento (rodada {#0}): {#1} Partidas padrão não mudam.
+2333|Você já tem, então recebe {#0} no lugar.
+2334|É seu para sempre. Aparece nas suas construções em novas partidas.
+2335|Equipar agora
+2336|🔒 Recompensa do City Spotlight
+2337|Telhado padrão
+2338|O telhado original de cada construção.
+2339|Só aparência: não afeta aluguel, preços ou dados. Aparece nas suas construções em novas partidas.
+2340|Só aparência. Aparece nas suas construções em novas partidas.
+2341|Recompensa pronta:
+2342|{#0} / {#1} partidas → {@0}
+2343|Este aparelho não conseguiu iniciar o tabuleiro {#0}D porque o WebGL está desligado ou não é compatível. Tente uma versão recente do {@0} ou do Safari.
+2344|(prefers-reduced-motion: reduce)
+2345|Apple
+2346|E-mail
+2347|Saia da conta antes de escolher outra conta de jogador.
+2348|Aguarde a ação de conta atual.
+2349|Pedido de reembolso fechado. Nada foi alterado.
+2350|A App Store não conseguiu abrir o pedido de reembolso. Tente mais tarde.
+2351|Escolha uma compra para pedir reembolso.
+2352|O serviço de login não carregou (ACCOUNT-SDK). Verifique sua conexão e reabra este painel. O progresso do aparelho não mudou.
+2353|O login não começou (ACCOUNT-INIT). Feche e reabra este painel. O progresso do aparelho não mudou.
+2354|O app não conseguiu ler sua identidade instalada (APPLE-APPINFO). Nenhuma conta online foi criada.
+2355|A Apple respondeu sem um token de login válido (APPLE-TOKEN). Nenhuma conta online foi criada.
+2356|A Apple respondeu, mas a ponte de login não devolveu o valor de segurança necessário (APPLE-NONCE). Nenhuma conta online foi criada.
+2357|A Apple não conseguiu concluir a autorização (APPLE-{#0}). Talvez seja preciso verificar a assinatura do app ou a configuração da conta Apple. Seu progresso local não mudou.
+2358|O login com a Apple foi cancelado (APPLE-{#0}). Nenhuma conta online foi criada.
+2359|A Apple devolveu uma resposta de autorização inválida (APPLE-{#0}). Seu progresso local não mudou.
+2360|A Apple não tratou o pedido de autorização (APPLE-{#0}). Seu progresso local não mudou.
+2361|A autorização da Apple falhou (APPLE-{#0}). É preciso verificar a assinatura do app e a configuração da conta Apple. Seu progresso local não mudou.
+2362|A Apple exige um login interativo (APPLE-{#0}). Feche este painel e tente de novo.
+2363|A Apple não conseguiu usar este login (APPLE-{#0}). Seu progresso local não mudou.
+2364|A autorização da Apple não foi concluída (APPLE-UNKNOWN). Seu progresso local não mudou.
+2365|O login nativo com a Apple não está disponível nesta versão instalada (APPLE-BRIDGE). Seu progresso local não mudou.
+2366|A verificação de segurança do login não foi concluída (APPLE-NONCE). Seu progresso local não mudou.
+2367|Esta cópia instalada usa outro identificador de app. O login com a Apple precisa da versão de teste assinada para com.kenstylez.skylineestates com a permissão de login com a Apple. Mantenha seu jogo atual instalado para preservar o progresso do aparelho.
+2368|O login com Apple e Google está sendo conectado a este app. O login por e-mail estará disponível quando as contas forem lançadas.
+2369|A remoção de conta ainda não está pronta. As contas serão lançadas quando houver remoção segura.
+2370|Entre primeiro com seu método atual e depois vincule este método de login.
+2371|Esse e-mail já tem uma conta. Entre ou recupere a senha.
+2372|Verifique seu e-mail e senha e tente de novo.
+2373|Digite um e-mail válido.
+2374|Escolha uma senha mais forte, com pelo menos seis caracteres.
+2375|Login cancelado. Seu jogo não mudou.
+2376|Permita a janela de login no navegador e tente de novo.
+2377|Muitas tentativas. Aguarde antes de tentar de novo.
+2378|Este método de login ainda não está ativado. O progresso do seu aparelho está seguro.
+2379|Este endereço do jogo ainda não está ativado para login.
+2380|Entre de novo antes de alterar sua conta.
+2381|A ação de conta não pôde ser concluída. Seu progresso local não mudou.
+2382|Conta atualizada.
+2383|Mantenha sua conta de jogador segura
+2384|As contas online estão sendo conectadas. Suas moedas, coleção e jogo salvo continuam neste aparelho. Compras pagas estão pausadas.

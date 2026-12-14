@@ -1,0 +1,330 @@
+2055|Mengubah warna dan kilau tokenmu.
+2056|Dadu kosmetik
+2057|Latar kosmetik
+2058|Kembali ke Token
+2059|Kembali ke {#0}
+2060|Pakai
+2061|Dapatkan
+2062|Kumpulkan
+2063|{#0} koin lagi
+2064|👁 Pratinjau di papan
+2065|Dipakai
+2066|Pratinjau kota
+2067|Pratinjau token
+2068|Koin yang masih kurang
+2069|Saldo setelah membeli
+2070|Saldo saat ini
+2071|Hanya kosmetik
+2072|Tanpa keunggulan permainan.
+2073|{@0} sekarang dipakai.
+2074|Skor musim
+2075|Kedua dari {#0}+
+2076|Terakhir
+2077|Cara kerja skor
+2078|Pengali dan reset musim
+2079|· liga teratas
+2080|Hadiah {@0}
+2081|✓ Sudah didapat
+2082|Hadiah di {@0}
+2083|Peringkat musim {@0}
+2084|(kamu)
+2085|Peringkat butuh koneksi internet. Pialamu musim ini: {#0} 🏆.
+2086| x.rank
+2087|{#0} · {#1} kemenangan
+2088|{#0} · {#1} kemenangan
+2089|Kamu: tinggal {@0} Duel penempatan sebelum muncul di sini.
+2090|Kamu: tinggal {@0} Duel penempatan sebelum muncul di sini.
+2091|Kamu: {#0} · {#1}–{#2}
+2092|Mainkan {#0} Duel peringkat (Beranda › Skyline Duel › Cari pertandingan online) untuk muncul di sini.
+2093|Belum ada pemain berperingkat musim ini. Jadilah yang pertama!
+2094|{#0} pemain di Duel peringkat musim ini.
+2095|{#0} pemain di Duel peringkat musim ini.
+2096|{#0} Hanya Duel online yang dicek server yang dihitung di sini.
+2097|Menang permainan:
+2098|piala. Kedua di permainan {#0} pemain atau lebih:
+2099|Permainan AI sulit dihitung
+2100|, AI mudah
+2101|dan permainan online
+2102|Setiap musim baru, piala di atas {#0} dipotong setengah. Mencapai liga baru memberi hadiahnya sekali.
+2103|Peringkat publik memakai hasil Skyline Duel berperingkat yang dicek server kami, jadi setiap skor di sana nyata.
+2104|Model
+2105|Petak taman
+2106|Sudah dimiliki, belum dibangun. Lahan bertanam pohon.
+2107|{#0} rumah
+2108|Rumah halaman
+2109|Rumah batu kapur dengan atap hijau, pergola, dan sekat kisi.
+2110|{#0} rumah
+2111|Sirip terakota, kisi kayu, dan balkon kaca.
+2112|Hotel butik
+2113|Pilaster terakota, teras taman, dan paviliun kayu di atap.
+2114|Menara kaca dengan sirip batu, mahkota kuningan, dan pohon palem di pintu.
+2115|Yang tumbuh di jalanmu saat kamu membangun
+2116|Buka · {#0}
+2117|Berikutnya: {@0}{#0}
+2118|Tingkatkan · {#0}
+2119|Kaotis: semua keunggulan terbuka
+2120|✓ Tokenmu
+2121|{#0} adalah tokenmu
+2122|Peningkatan seharga {#0}
+2123|· saldo setelahnya
+2124|Keunggulan hanya berlaku jika tuan rumah menyalakan Keunggulan token.
+2125|✓ Ikut bersamamu
+2126|Profil
+2127|Level {#0} · liga {@0} · {#1} dari {#2} karakter
+2128|{#0} platinum · {#1} emas · {#2} perak · {#3} perunggu
+2129|Karakter menunggangi tokenmu dan bereaksi terhadap permainan: melambai saat gilirannya, bersorak saat membeli, cemberut saat membayar, dan menari saat menang.
+2130|Lalu lintas kota, burung, dan cuaca.
+2131|Musik Kenstylez saat kamu membangun.
+2132|Bawaan permainan
+2133|Giliran cepat
+2134|Kartu rutin dan kartu pemain lain tampil sebagai pemberitahuan singkat, bukan pop-up.
+2135|Bahasa lain segera hadir.
+2136|English
+2137|Aturan satu pertandingan dipilih saat menyiapkan permainan.
+2138|Ukuran teks
+2139|Jalan ramah buta warna
+2140|Warna jalan yang tetap mudah dibedakan untuk setiap jenis buta warna, dengan bentuk di setiap pita warna.
+2141|Kurangi gerakan
+2142|Matikan animasi, konfeti, dan kembang api. Juga mengikuti pengaturan Kurangi Gerakan di ponselmu.
+2143|Keyboard & kontroler
+2144|Tombol panah, Tab, dan Enter berfungsi di mana saja, dan kontroler game didukung.
+2145|Selalu aktif
+2146|Simbol kepemilikan
+2147|Papan {#0}D menampilkan ikon token di samping warna pemain.
+2148|Besar
+2149|Sangat besar
+2150|Bantuan
+2151|Buka
+2152|Datamu
+2153|Kredit foto
+2154|Penghargaan kota {#0} / {#1}
+2155|▶ Main sendiri
+2156|Musim selesai
+2157|Tingkat {#0} dari {#1}
+2158|{#0} · Lihat hadiah →
+2159|Melambai saat gilirannya.
+2160|Bersorak saat membeli, melewati Mulai, atau menagih sewa.
+2161|Menari saat menang.
+2162|Memuat koleksi token…
+2163|Masih kurang
+2164|Siap membayar
+2165|Utangmu
+2166|Uang tersedia
+2167|Gadaikan properti atau jual bangunan di bawah. Kamu bisa mengumpulkan hingga
+2168|Bahkan setelah menggadaikan dan menjual semuanya kamu hanya punya
+2169|, kurang
+2170|Uangmu cukup. Ketuk
+2171|di bawah.
+2172|di bawah.'
+2173|Kamu tidak punya properti untuk digadaikan.
+2174|Sudah digadaikan
+2175|Jual merata: mulai dari jalan dengan bangunan terbanyak
+2176|Jual dulu bangunan di distrik ini
+2177|Bangunan harus dijual merata di seluruh distrik.
+2178|Kumpulkan uang dengan aksi properti di bawah.
+2179|: kurang
+2180|Tinjau distrik untuk merencanakan pembelian atau pertukaran berikutnya.
+2181|Beli properti tanpa pemilik atau menangkan lelang untuk memulai asetmu.
+2182|Ringkasan aset
+2183|Langkah berikutnya
+2184|Distrik lengkap
+2185|Pembangunan rumah dan menara cepat
+2186|{#0} rumah → menara
+2187|/ {#0} rumah
+2188|· sewa berikutnya
+2189|+ Menara
+2190|+ Rumah
+2191|🏗 Bangun sekarang (
+2192|Kembangkan jalan milikmu segera
+2193|Miliki grup lengkap dan penuhi syarat pembangunan
+2194|Lihat semua →
+2195|Belum bisa dibangun
+2196|Kurang
+2197|Grup lengkap ({#0} / {#1})
+2198|Tanpa pemilik · bisa dibeli
+2199|Tidak ada properti yang cocok dengan filter ini.
+2200|Pilih properti untuk melihatnya di sini.
+2201|Grup lengkap dimiliki
+2202|Semua properti dalam grup ini harus dikembangkan merata.
+2203|Kamu bisa membangun di properti ini.
+2204|Miliki seluruh distrik untuk mulai membangun.
+2205|Tambah rumah {#0}
+2206|Sudah terbangun penuh
+2207|Tingkat pembangunan
+2208|Gadaikan
+2209|Gadaikan seharga {#0}
+2210|Tawarkan pertukaran
+2211|Pertukaran tidak tersedia saat ini
+2212|Selamat datang di Skyline Estates
+2213|Beli jalan-jalan paling terkenal di dunia, bangun menara, dan raih lebih banyak dari pesaingmu. Pertama, siapa kamu?
+2214|Pilih tokenmu
+2215|Ini kamu di papan. Kamu bisa membuka dan meningkatkan token lain nanti.
+2216|Hadiah selamat datang
+2217|Sebuah hadiah selamat datang
+2218|{#0} koin untuk dibelanjakan pada gaya papan, dadu, dan lapisan di Toko. Baru di sini? Tutorial singkat mengajarimu bermain dalam sekitar satu menit.
+2219|Lihat-lihat
+2220|Lewati, langsung main
+2221|Tunjukkan cara bermain
+2222|Mendarat di jalan tanpa pemilik untuk
+2223|nya. Siapa pun yang mendarat di sana nanti membayarmu sewa.
+2224|Kamu punya grup warna lengkap! Buka
+2225|untuk membangun rumah, dan sewa naik cepat.
+2226|Selesai giliran ini? Ketuk
+2227|Putaran gratis siap
+2228|Musim baru: {@0}
+2229|{#0} hadiah musim untuk diklaim
+2230|{#0} hadiah musim untuk diklaim
+2231|Misi harian baru
+2232|Senang bertemu lagi.
+2233|Market Road
+2234|Beli jalan, tagih sewa, dan bangun. Jadilah tuan tanah terakhir yang bertahan saat semua orang lain bangkrut.
+2235|Lempar dan jalan
+2236|Ketuk
+2237|untuk melempar dua dadu dan berjalan mengelilingi papan. Setiap kali kamu melewati
+2238|Beli jalan
+2239|Mendarat di jalan tanpa pemilik dan kamu bisa membelinya. Kalau kamu lewati, jalan itu dilelang dan siapa pun bisa menawar, kadang murah.
+2240|Sewa jatuh tempo
+2241|Tagih sewa
+2242|Saat pemain lain mendarat di jalanmu, mereka membayarmu sewa. Miliki semua jalan satu warna (grup lengkap) dan sewanya jadi dua kali lipat.
+2243|Bangun untuk menang
+2244|Dengan grup warna lengkap, bangun rumah secara merata, lalu menara setelah empat rumah. Setiap bangunan menaikkan sewa banyak. Begitulah permainan dimenangkan.
+2245|Kekurangan uang?
+2246|Bertukar dengan pemain lain di giliranmu, gadaikan jalan seharga setengah harganya, atau jual bangunan. Jika tetap tidak bisa membayar, kamu keluar.
+2247|Kembangkan kerajaanmu
+2248|Setiap permainan memberi XP dan koin. Buka kota dan token baru, naiki musim dan liga, dan koleksi gaya papan, dadu, dan lapisan. Semua itu kosmetik dan tidak pernah mengubah aturan.
+2249|Mainkan permainan pertamaku
+2250|Sudah dimiliki, belum dibangun. Taman berpagar dengan rumput, jalan batu, dan bangku.
+2251|Vila batu kapur dengan atap hijau, pergola berselimut tanaman anggur, dan sekat kisi.
+2252|Sepasang rumah deret dengan sirip terakota, kisi kayu, dan balkon kaca.
+2253|Tiga lantai balkon kaca dan pot tanaman, dengan panel surya di atap.
+2254|Pilaster terakota, balkon berpot bunga, dan paviliun genteng di atap dengan teras taman.
+2255|Menara art deco berundak dengan jendela menyala, taman langit, mahkota emas, dan pohon palem di pintu.
+2256|Miliki grup warna lengkap untuk mulai membangun. Setiap rumah yang ditambahkan mengubah jalan ke bangunan berikutnya, dan setelah empat rumah kamu bisa membangun Menara Skyline. Makin banyak membangun, makin tinggi sewanya.
+2257|Laporkan pemain ini karena nama atau perilaku yang menyinggung, atau blokir. Permainan pemain yang diblokir disembunyikan dari daftarmu dan namanya disembunyikan darimu.
+2258|Buka blokir
+2259|Blokir
+2260|Laporkan
+2261|{#0} tidak lagi diblokir
+2262|{#0} diblokir
+2263|Ada masalah apa?
+2264|Nama menyinggung
+2265|Curang atau mengganggu
+2266|Hal lain
+2267|Terima kasih. Laporan sudah dikirim.
+2268|Laporan tidak bisa dikirim. Coba lagi nanti.
+2269|Tidak ada orang lain di permainan ini
+2270|Pilih siapa yang ingin kamu laporkan atau blokir.
+2271|{@0} keluar dari permainan
+2272|Permainan selesai
+2273|🏷️ {#0} dijual
+2274|🏠 Sisa {#0} rumah
+2275|🏙️ Sisa {#0} menara
+2276|Ketuk petak untuk detail. Ketuk dua kali pemain di kiri untuk melihat posisi tokennya.
+2277|🔍 Perkecil
+2278|🔍 Perbesar
+2279|Pot tanaman, rumput, dan pohon peneduh di setiap atap.
+2280|Atap Surya
+2281|Panel surya miring di atas rel kuningan.
+2282|Kolam biru toska dengan kursi santai dan payung.
+2283|Mahkota art deco bercahaya dengan menara runcing.
+2284|Pot tanaman {@0} dan tanaman hias berlapis emas. Hadiah City Spotlight.
+2285|Setiap tiga ronde, peristiwa kota bernama mengubah satu distrik untuk waktu tertentu: festival menaikkan sewa di sana selama dua ronde, peningkatan infrastruktur memangkas setengah biaya bangun di satu distrik selama giliran satu pemain tertentu, atau ledakan pembangunan membuat semua bangunan {#0} lebih murah selama satu ronde. Hanya permainan lokal. Menggantikan Peristiwa kota.
+2286|Izin cepat dan kredit murah di seluruh kota.
+2287|Kerumunan festival memenuhi satu distrik.
+2288|Peningkatan Infrastruktur
+2289|Jalan dan utilitas baru mempercepat pembangunan di satu distrik.
+2290|sewa di {#0} jalan {#1}
+2291|di setiap jalan
+2292|selama giliran {@0} di ronde {#0}
+2293|hanya ronde {#0}
+2294|ronde {#0}–{#1}
+2295|hanya giliran ini
+2296|pada giliran {@0}
+2297|sisa {#0} ronde
+2298|🏙️ Peristiwa strategis
+2299|sewa sekarang {#0}
+2300|bangun sekarang {#0} (sebelumnya {#1})
+2301|Tanpa pemilik
+2302|Menjual tetap mengembalikan setengah harga penuh.
+2303|Berlaku untuk semua {#0} jalan di papan.
+2304|Efek:
+2305|Kapan:
+2306|Biaya dan sewa di portofolio dan kartu properti sudah termasuk peristiwa ini. Pemain AI mengikuti aturan yang sama.
+2307|🏙️ Peristiwa kota strategis
+2308|Peristiwa berikutnya dimulai di ronde {#0}
+2309|Investor
+2310|Pertandingan ini selesai setelah City Spotlight ditutup, jadi tidak dihitung.
+2311|City Spotlight: {#0} / {#1} pertandingan di {@0}
+2312|Hadiah siap diklaim
+2313|Kemajuan kontrak
+2314|sewa di satu distrik {#0}
+2315|biaya bangun {#0} lebih murah
+2316|City Spotlight · {@0}
+2317|Setiap pertandingan {@0} yang selesai dihitung, apa pun aturannya.
+2318|Peristiwa kota strategis
+2319|: {#0} Ini opsional dan hanya berlaku untuk pertandingan ini. Pengaturan permainan tersimpan tidak berubah.
+2320|Main dengan peristiwa strategis
+2321|Main dengan aturan standar
+2322|Tidak ada City Spotlight saat ini.
+2323|✓ {@0} diklaim
+2324|Klaim {@0}
+2325|Klaim {@0} minggu lalu
+2326|sewa di {#0} {#1} selama {#2} ronde
+2327|bangun di {#0} {#1} lebih murah selama giliran satu pemain
+2328|biaya bangun {#0} lebih murah selama satu ronde
+2329|Kontrak · {@0}
+2330|Peristiwa kota · {@0}
+2331|{#0} Di pertandingan {@0} dengan
+2332|aktif, ini peristiwa pertama (ronde {#0}): {#1} Pertandingan standar tidak berubah.
+2333|Kamu sudah memilikinya, jadi kamu mendapat {#0} sebagai gantinya.
+2334|Ini milikmu selamanya. Muncul di bangunanmu di pertandingan baru.
+2335|Pakai sekarang
+2336|🔒 Hadiah City Spotlight
+2337|Atap standar
+2338|Atap asli setiap bangunan.
+2339|Hanya tampilan: tidak memengaruhi sewa, harga, atau dadu. Muncul di bangunanmu di pertandingan baru.
+2340|Hanya tampilan. Muncul di bangunanmu di pertandingan baru.
+2341|Hadiah siap:
+2342|{#0} / {#1} pertandingan → {@0}
+2343|Perangkat ini tidak bisa memulai papan {#0}D karena WebGL mati atau tidak didukung. Coba versi terbaru {@0} atau Safari.
+2344|(prefers-reduced-motion: reduce)
+2345|Apple
+2346|Email
+2347|Keluar dulu sebelum memilih akun pemain lain.
+2348|Tunggu aksi akun yang sedang berjalan.
+2349|Permintaan refund ditutup. Tidak ada yang diubah.
+2350|App Store tidak bisa membuka permintaan refund. Coba lagi nanti.
+2351|Pilih pembelian untuk meminta refund.
+2352|Layanan masuk tidak termuat (ACCOUNT-SDK). Periksa koneksi lalu buka lagi panel ini. Kemajuan perangkatmu tidak berubah.
+2353|Proses masuk tidak dimulai (ACCOUNT-INIT). Tutup lalu buka lagi panel ini. Kemajuan perangkatmu tidak berubah.
+2354|Aplikasi tidak bisa membaca identitas terpasangnya (APPLE-APPINFO). Tidak ada akun online yang dibuat.
+2355|Apple merespons tanpa token masuk yang bisa dipakai (APPLE-TOKEN). Tidak ada akun online yang dibuat.
+2356|Apple merespons, tetapi jembatan masuk tidak mengembalikan nilai keamanan yang diperlukan (APPLE-NONCE). Tidak ada akun online yang dibuat.
+2357|Apple tidak bisa menyelesaikan otorisasi (APPLE-{#0}). Tanda tangan aplikasi atau pengaturan akun Apple mungkin perlu dicek. Kemajuan lokalmu tidak berubah.
+2358|Masuk dengan Apple dibatalkan (APPLE-{#0}). Tidak ada akun online yang dibuat.
+2359|Apple mengembalikan respons otorisasi yang tidak valid (APPLE-{#0}). Kemajuan lokalmu tidak berubah.
+2360|Apple tidak menangani permintaan otorisasi (APPLE-{#0}). Kemajuan lokalmu tidak berubah.
+2361|Otorisasi Apple gagal (APPLE-{#0}). Tanda tangan aplikasi dan pengaturan akun Apple perlu dicek. Kemajuan lokalmu tidak berubah.
+2362|Apple memerlukan proses masuk interaktif (APPLE-{#0}). Tutup panel ini dan coba lagi.
+2363|Apple tidak bisa memakai proses masuk ini (APPLE-{#0}). Kemajuan lokalmu tidak berubah.
+2364|Otorisasi Apple tidak selesai (APPLE-UNKNOWN). Kemajuan lokalmu tidak berubah.
+2365|Metode masuk Apple bawaan tidak tersedia di versi terpasang ini (APPLE-BRIDGE). Kemajuan lokalmu tidak berubah.
+2366|Pemeriksaan keamanan masuk tidak selesai (APPLE-NONCE). Kemajuan lokalmu tidak berubah.
+2367|Salinan terpasang ini memakai pengenal aplikasi yang berbeda. Masuk dengan Apple memerlukan versi uji yang ditandatangani untuk com.kenstylez.skylineestates dengan izin masuk Apple. Biarkan game yang ada tetap terpasang agar kemajuan perangkat tetap tersimpan.
+2368|Masuk dengan Apple dan Google sedang dihubungkan untuk aplikasi ini. Masuk dengan email tersedia saat akun diluncurkan.
+2369|Penghapusan akun belum siap. Akun akan diluncurkan saat penghapusan yang aman tersedia.
+2370|Masuk dulu dengan metode yang sudah ada, lalu tautkan metode masuk ini.
+2371|Email itu sudah punya akun. Masuk atau pulihkan kata sandi.
+2372|Periksa email dan kata sandimu, lalu coba lagi.
+2373|Masukkan alamat email yang valid.
+2374|Pilih kata sandi yang lebih kuat, minimal enam karakter.
+2375|Masuk dibatalkan. Permainanmu tidak berubah.
+2376|Izinkan jendela masuk di browsermu, lalu coba lagi.
+2377|Terlalu banyak percobaan. Tunggu sebentar sebelum mencoba lagi.
+2378|Metode masuk ini belum diaktifkan. Kemajuan perangkatmu aman.
+2379|Alamat game ini belum diaktifkan untuk masuk.
+2380|Masuk lagi sebelum mengubah akunmu.
+2381|Aksi akun tidak bisa diselesaikan. Kemajuan permainan lokalmu tidak berubah.
+2382|Akun diperbarui.
+2383|Jaga keamanan akun pemainmu
+2384|Akun online sedang dihubungkan. Koin, koleksi, dan permainan tersimpanmu masih ada di perangkat ini. Pembelian berbayar dijeda.
