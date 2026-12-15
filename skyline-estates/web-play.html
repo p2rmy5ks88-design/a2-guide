@@ -3127,7 +3127,7 @@ const RULES=`<div class="rules">
 <h4>Turn timer</h4><p>If the timer is on, each player has 90 seconds per turn. When time runs out, the game rolls, skips buying and ends the turn for them.</p>
 <h4>Bankruptcy</h4><p>If you can’t pay, sell buildings and mortgage. If that still isn’t enough, you’re out and your assets go to whoever you owed.</p></div>`;
 async function openMenu(){
-  const k=await modal({html:`<div class="mh">Menu</div><div class="mtxt muted">${G.online?'Online game '+esc(G.code||'')+'. You can rejoin from Play online.':'Game is saved at the start of every turn on this device.'}</div>`,btns:[{k:'rules',label:'Rules'},{k:'loc',label:'Board surround'},{k:'snd',label:'Sound'},...(G.online?[{k:'rep',label:'Report a player'}]:[]),{k:'cam',label:camMode==='follow'?'Camera: whole board':'Camera: follow token'},{k:'react',label:'Reactions'},{k:'spd',label:'Speed: '+(G.set.speed==='fast'?'fast':'normal')},...(G.online?(NET.host?[{k:'end',label:'End game & score'}]:[]):[{k:'end',label:'End game & score'}]),{k:'quit',label:G.online?'Leave online game':'Save & exit'},{k:'x',label:'Back',primary:true}]});
+  const k=await modal({html:`<div class="mh">Menu</div><div class="mtxt muted">${G.online?'Online game '+esc(G.code||'')+'. You can rejoin from Play online.':'Game is saved at the start of every turn on this device.'}</div>`,btns:[{k:'rules',label:'Rules'},...(G.online?[]:[{k:'loc',label:'Board surround'}]),{k:'snd',label:'Sound'},...(G.online?[{k:'rep',label:'Report a player'}]:[]),{k:'cam',label:camMode==='follow'?'Camera: whole board':'Camera: follow token'},{k:'react',label:'Reactions'},{k:'spd',label:'Speed: '+(G.set.speed==='fast'?'fast':'normal')},...(G.online?(NET.host?[{k:'end',label:'End game & score'}]:[]):[{k:'end',label:'End game & score'}]),{k:'quit',label:G.online?'Leave online game':'Save & exit'},{k:'x',label:'Back',primary:true}]});
   if(k==='loc')return openThemePicker();
   if(k==='rep')return reportPick();
   if(k==='cam'){$('#camBtn').click();return}
@@ -4152,7 +4152,10 @@ const DICE_SKINS=[{id:'classic',name:'Classic',face:'#fffdf6',edge:'#e5dcc6',pip
 function itemOwned(kind,id){if(kind==='dice'&&id==='classic')return true;if(PREF.inv[kind]&&PREF.inv[kind][id])return true;
   const it=(kind==='fin'?FINISHES:kind==='dice'?DICE_SKINS:SURROUND_PREMIUM).find(x=>x.id===id);if(!it)return false;const u=it.unlock||it;
   return (u.level&&lvlOf(PREF.xp)>=u.level)||(u.lvl&&lvlOf(PREF.xp)>=u.lvl)||(u.ach&&achDone({id:u.ach}))||(u.league&&Math.max(leagueIdx(),PREF.leagueBest||0)>=LEAGUES.findIndex(l=>l.id===u.league))}
-const equippedSurround=()=>PREF.eq.surr&&itemOwned('surr',PREF.eq.surr)?PREF.eq.surr:null;
+// Online matches (owner request 15 Dec 2026): every player sees the same board. Personal surrounds are paused;
+// the City Ventures board always wears Sapphire Marina, as it does in Career.
+const sharedMatchSurround=()=>typeof G!=='undefined'&&!!G&&!!G.online&&!G.over;
+const equippedSurround=()=>sharedMatchSurround()?(G.set&&G.set.layout==='scatter'?'sapphire':null):PREF.eq.surr&&itemOwned('surr',PREF.eq.surr)?PREF.eq.surr:null;
 function grantItem(kind,id){PREF.inv[kind]=PREF.inv[kind]||{};PREF.inv[kind][id]=Date.now();savePref()}
 function diceSkin(){const s=DICE_SKINS.find(d=>d.id===PREF.eq.dice&&itemOwned('dice',d.id))||DICE_SKINS[0];return s}
 function applyDiceSkin(){if(!S3||!S3.diceMat)return;const s=diceSkin();if(S3.diceSkinNow===s.id)return;S3.diceSkinNow=s.id;const c=S3.diceCanvas.getContext('2d');
