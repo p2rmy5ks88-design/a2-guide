@@ -1,0 +1,17 @@
+3410|Miliki {#0} jalan Nairobi
+3411|TARGET KOTA
+3412|{#0} / {#1} jalan · ★ sebelum ronde {#2}
+3413|Miliki {#0} jalan berwarna sama
+3414|{#0} / {#1} serasi · ★ sebelum ronde {#2}
+3415|Bangun {#0} rumah di Mumbai
+3416|{#0} / {#1} rumah · ★ sebelum ronde {#2}
+3417|Tagih sewa {#0}
+3418|{#0} / {#1} sewa · ★ sebelum ronde {#2}
+3419|Miliki Southbank, Soho, atau Covent Garden dan finis pertama
+3420|{#0} / {#1} dimiliki · ★ sebelum ronde {#2}
+3421|Bangun menara di Paris
+3422|Level {#0} / {#1} (menara) · ★ sebelum ronde {#2}
+3423|Lengkapi satu grup warna
+3424|{#0} / {#1} dari satu grup · ★ sebelum ronde {#2}
+3425|Miliki Tribeca atau Billionaires’ Row dan menang
+3426|Miliki {@0} atau {@1} dan menang

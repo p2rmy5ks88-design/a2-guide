@@ -1,0 +1,17 @@
+3410|{#0} Nairobi sokağına sahip ol
+3411|ŞEHİR HEDEFİ
+3412|{#0} / {#1} sokak · ★ {#2}. tura kadar
+3413|Aynı renkten {#0} sokağa sahip ol
+3414|{#0} / {#1} eşleşen · ★ {#2}. tura kadar
+3415|Mumbai’de {#0} ev inşa et
+3416|{#0} / {#1} ev · ★ {#2}. tura kadar
+3417|{#0} kira topla
+3418|{#0} / {#1} kira · ★ {#2}. tura kadar
+3419|Southbank, Soho veya Covent Garden’a sahip ol ve birinci bitir
+3420|{#0} / {#1} sahip · ★ {#2}. tura kadar
+3421|Paris’te bir kule dik
+3422|Seviye {#0} / {#1} (kule) · ★ {#2}. tura kadar
+3423|Bir renk grubunu tamamla
+3424|Grubun {#0} / {#1} kadarı · ★ {#2}. tura kadar
+3425|Tribeca veya Billionaires’ Row’a sahip ol ve kazan
+3426|{@0} veya {@1} sokağına sahip ol ve kazan

@@ -1,0 +1,3 @@
+3427|Bangun {#0} jalan hingga level {#1} di Paris
+3428|{#0} / {#1} di level {#2} · ★ sebelum ronde {#3}
+3429|Paris Menjulang

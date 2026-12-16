@@ -1,0 +1,3 @@
+3427|Construa {#0} ruas até o nível {#1} em Paris
+3428|{#0} / {#1} no nível {#2} · ★ até a rodada {#3}
+3429|Paris em ascensão

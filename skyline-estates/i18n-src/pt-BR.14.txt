@@ -1,0 +1,17 @@
+3410|Tenha {#0} ruas de Nairóbi
+3411|OBJETIVO DA CIDADE
+3412|{#0} / {#1} ruas · ★ até a rodada {#2}
+3413|Tenha {#0} ruas da mesma cor
+3414|{#0} / {#1} combinando · ★ até a rodada {#2}
+3415|Construa {#0} casas em Mumbai
+3416|{#0} / {#1} casas · ★ até a rodada {#2}
+3417|Receba {#0} de aluguel
+3418|{#0} / {#1} de aluguel · ★ até a rodada {#2}
+3419|Tenha Southbank, Soho ou Covent Garden e termine em primeiro
+3420|{#0} / {#1} sua · ★ até a rodada {#2}
+3421|Construa uma torre em Paris
+3422|Nível {#0} / {#1} (torre) · ★ até a rodada {#2}
+3423|Complete um conjunto de cor
+3424|{#0} / {#1} de um conjunto · ★ até a rodada {#2}
+3425|Tenha Tribeca ou Billionaires’ Row e vença
+3426|Tenha {@0} ou {@1} e vença

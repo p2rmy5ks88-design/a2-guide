@@ -1,0 +1,3 @@
+3427|Paris’te {#0} sokağı {#1}. seviyeye çıkar
+3428|{#2}. seviyede {#0} / {#1} · ★ {#3}. tura kadar
+3429|Yükselen Paris
