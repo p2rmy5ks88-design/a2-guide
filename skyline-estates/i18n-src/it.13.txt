@@ -1,0 +1,4 @@
+3406|Possiedi 3 vie di Nairobi
+3407|Questo è il tabellone di Nairobi. Compra tre vie qualsiasi su cui ti fermi: saranno le tue prime chiavi.
+3408|Quasi. Riprova: compra presto ogni via su cui ti fermi; tre chiavi completano Nairobi.
+3409|{#0} / {#1} vie

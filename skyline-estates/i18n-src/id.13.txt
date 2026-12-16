@@ -1,0 +1,4 @@
+3406|Miliki 3 jalan Nairobi
+3407|Ini papan khas Nairobi. Beli tiga jalan mana saja tempat kamu mendarat: itulah kunci pertamamu.
+3408|Hampir. Coba lagi: beli setiap jalan tempat kamu mendarat sejak awal; tiga kunci menuntaskan Nairobi.
+3409|{#0} / {#1} jalan

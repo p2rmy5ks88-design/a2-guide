@@ -1,0 +1,4 @@
+3406|3 Nairobi sokağına sahip ol
+3407|Bu Nairobi’nin kendi tahtası. Geldiğin herhangi üç sokağı satın al: ilk anahtarların onlar.
+3408|Çok yaklaştın. Tekrar dene: geldiğin her sokağı erkenden al; üç anahtar Nairobi’yi tamamlar.
+3409|{#0} / {#1} sokak

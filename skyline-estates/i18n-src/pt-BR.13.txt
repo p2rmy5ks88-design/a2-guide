@@ -1,0 +1,4 @@
+3406|Tenha 3 ruas de Nairóbi
+3407|Este é o tabuleiro de Nairóbi. Compre quaisquer três ruas onde você parar: são suas primeiras chaves.
+3408|Quase. Tente de novo: compre cedo cada rua onde parar; três chaves concluem Nairóbi.
+3409|{#0} / {#1} ruas
