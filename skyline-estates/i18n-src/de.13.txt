@@ -1,0 +1,4 @@
+3406|Besitze 3 Straßen in Nairobi
+3407|Das ist Nairobis eigenes Brett. Kauf drei beliebige Straßen, auf denen du landest: Das sind deine ersten Schlüssel.
+3408|Knapp. Versuch es nochmal: Kauf früh jede Straße, auf der du landest – drei Schlüssel schaffen Nairobi.
+3409|{#0} / {#1} Straßen

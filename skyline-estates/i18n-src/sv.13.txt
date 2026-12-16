@@ -1,0 +1,4 @@
+3406|Äg 3 gator i Nairobi
+3407|Det här är Nairobis eget bräde. Köp vilka tre gator du landar på som helst: det är dina första nycklar.
+3408|Nära! Försök igen: köp tidigt varje gata du landar på, så klarar tre nycklar Nairobi.
+3409|{#0} / {#1} gator

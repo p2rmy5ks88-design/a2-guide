@@ -1,0 +1,4 @@
+3406|Possédez 3 rues de Nairobi
+3407|Voici le plateau de Nairobi. Achetez trois rues au choix sur lesquelles vous tombez : ce sont vos premières clés.
+3408|Presque. Réessayez : achetez tôt chaque rue sur laquelle vous tombez ; trois clés valident Nairobi.
+3409|{#0} / {#1} rues

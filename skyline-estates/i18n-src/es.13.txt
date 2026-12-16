@@ -1,0 +1,4 @@
+3406|Ten 3 calles de Nairobi
+3407|Este es el tablero propio de Nairobi. Compra tres calles cualesquiera en las que caigas: serán tus primeras llaves.
+3408|Casi. Inténtalo de nuevo: compra pronto cada calle en la que caigas; tres llaves completan Nairobi.
+3409|{#0} / {#1} calles

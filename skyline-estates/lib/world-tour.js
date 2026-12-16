@@ -4,7 +4,8 @@
    a city goal, then a short Round-limit match. Stars: ★ city goal (clears the chapter and unlocks the next city),
    ★ win the match, ★ city goal done early. First clear pays coins. Building follows the Career rule (own any 2 streets).
    Entry: Game Modes → World Tour. Progress: PREF.tour = {stars:{<id>:0..3}, cleared:{<id>:true}}.
-   Rules are the normal game rules; the chapter only reads the board at the end of each round. */
+   Chapter 1 asks for any three Nairobi streets (owner report 16 Dec 2026: three named
+   streets in 12 rounds came down to dice luck, under 1 in 100). Rules are the normal game rules; the chapter only reads the board at the end of each round. */
 (()=>{
  'use strict';
  if(window.SkylineWorldTour||typeof startFromSetup!=='function')return;
@@ -12,12 +13,13 @@
  const sumHouses=(pid,g)=>GROUPS[g].reduce((n,i)=>n+(G.own[i].o===pid?Math.min(G.own[i].h,5):0),0);
  const ownsAllOf=(pid,g)=>GROUPS[g].every(i=>G.own[i].o===pid);
  const ownsAny=(pid,g)=>GROUPS[g].some(i=>G.own[i].o===pid);
+ const streetsOwned=pid=>SQ.reduce((n,s,i)=>n+(s.g&&G.own[i]&&G.own[i].o===pid?1:0),0);
  const rentIn=p=>p&&p.st?p.st.rent||0:0;
  const CH=[
   {id:'nairobi',g:'brown',city:'Nairobi',flag:'🇰🇪',title:'First Keys',rival:['Amara'],rounds:12,coins:2000,
-   goal:'Own Kariobangi, Umoja and Eastleigh',done:(me)=>ownsAllOf(me.id,'brown'),
-   intro:[['g','Welcome to the World Tour! I’m Ada. We start where every great skyline starts: small, smart and in Nairobi.'],['r','Kariobangi is mine before lunch. Good luck, rookie!'],['g','This is Nairobi’s own board. Buy Kariobangi, Umoja and Eastleigh: three streets, your first set.']],
-   win:[['g','Nairobi is yours! On to Lagos. Pack light, the city moves fast.']],lose:[['g','So close. Try again: grab Kariobangi, Umoja and Eastleigh as soon as you land on them.']]},
+   goal:'Own 3 Nairobi streets',done:(me)=>streetsOwned(me.id)>=3,
+   intro:[['g','Welcome to the World Tour! I’m Ada. We start where every great skyline starts: small, smart and in Nairobi.'],['r','Kariobangi is mine before lunch. Good luck, rookie!'],['g','This is Nairobi’s own board. Buy any three streets you land on: those are your first keys.']],
+   win:[['g','Nairobi is yours! On to Lagos. Pack light, the city moves fast.']],lose:[['g','So close. Try again: buy every street you land on early, and three keys clear Nairobi.']]},
   {id:'lagos',g:'sky',city:'Lagos',flag:'🇳🇬',title:'Lagos Rush',rival:['Kofi'],rounds:14,coins:3000,
    goal:'Own Ebute Metta, Yaba and Surulere',done:(me)=>ownsAllOf(me.id,'sky'),
    intro:[['g','Lagos! Ebute Metta, Yaba and Surulere. Everyone wants them.'],['r','I trade fast and I trade hard. Want to make a deal?'],['g','Collect all three. A smart trade can finish the job.']],
@@ -133,6 +135,7 @@
  // and a notice when the goal is reached. Sits under the player cards on the left.
  function prog(c,m){const own=g=>GROUPS[g].filter(i=>G.own[i].o===m.id).length,n=g=>GROUPS[g].length;
   switch(c.id){
+   case 'nairobi':{const k=Math.min(3,streetsOwned(m.id));return{have:k,need:3,txt:k+' / 3 streets'}}
    case 'mumbai':{const h=Math.min(3,sumHouses(m.id,'pink'));return{have:h,need:3,txt:h+' / 3 houses'}}
    case 'brazil':{const r=Math.min(400,Math.round(rentIn(m)));return{have:r,need:400,txt:'SC '+r+'M / 400M rent'}}
    case 'paris':{const l=Math.min(5,Math.max(0,...GROUPS.yellow.map(i=>G.own[i].o===m.id?G.own[i].h:0)));return{have:l,need:5,txt:'Level '+l+' / 5 (tower)'}}
