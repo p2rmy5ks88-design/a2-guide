@@ -1,0 +1,17 @@
+3410|Possédez {#0} rues de Nairobi
+3411|OBJECTIF DE LA VILLE
+3412|{#0} / {#1} rues · ★ avant le tour {#2}
+3413|Possédez {#0} rues de la même couleur
+3414|{#0} / {#1} assorties · ★ avant le tour {#2}
+3415|Construisez {#0} maisons à Mumbai
+3416|{#0} / {#1} maisons · ★ avant le tour {#2}
+3417|Percevez {#0} de loyers
+3418|{#0} / {#1} de loyers · ★ avant le tour {#2}
+3419|Possédez Southbank, Soho ou Covent Garden et finissez premier
+3420|{#0} / {#1} possédée · ★ avant le tour {#2}
+3421|Construisez une tour à Paris
+3422|Niveau {#0} / {#1} (tour) · ★ avant le tour {#2}
+3423|Complétez un groupe de couleur
+3424|{#0} / {#1} d’un groupe · ★ avant le tour {#2}
+3425|Possédez Tribeca ou Billionaires’ Row et gagnez
+3426|Possédez {@0} ou {@1} et gagnez

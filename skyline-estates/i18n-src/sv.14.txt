@@ -1,0 +1,17 @@
+3410|Äg {#0} gator i Nairobi
+3411|STADSMÅL
+3412|{#0} / {#1} gator · ★ senast runda {#2}
+3413|Äg {#0} gator i samma färg
+3414|{#0} / {#1} matchande · ★ senast runda {#2}
+3415|Bygg {#0} hus i Mumbai
+3416|{#0} / {#1} hus · ★ senast runda {#2}
+3417|Ta in {#0} i hyra
+3418|{#0} / {#1} hyra · ★ senast runda {#2}
+3419|Äg Southbank, Soho eller Covent Garden och kom först
+3420|{#0} / {#1} ägd · ★ senast runda {#2}
+3421|Bygg ett torn i Paris
+3422|Nivå {#0} / {#1} (torn) · ★ senast runda {#2}
+3423|Fullborda en färggrupp
+3424|{#0} / {#1} av en grupp · ★ senast runda {#2}
+3425|Äg Tribeca eller Billionaires’ Row och vinn
+3426|Äg {@0} eller {@1} och vinn

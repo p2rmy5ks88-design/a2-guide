@@ -1,0 +1,17 @@
+3410|Besitze {#0} Straßen in Nairobi
+3411|STADTZIEL
+3412|{#0} / {#1} Straßen · ★ bis Runde {#2}
+3413|Besitze {#0} Straßen derselben Farbe
+3414|{#0} / {#1} passend · ★ bis Runde {#2}
+3415|Baue {#0} Häuser in Mumbai
+3416|{#0} / {#1} Häuser · ★ bis Runde {#2}
+3417|Kassiere {#0} Miete
+3418|{#0} / {#1} Miete · ★ bis Runde {#2}
+3419|Besitze Southbank, Soho oder Covent Garden und werde Erster
+3420|{#0} / {#1} im Besitz · ★ bis Runde {#2}
+3421|Baue einen Turm in Paris
+3422|Stufe {#0} / {#1} (Turm) · ★ bis Runde {#2}
+3423|Vervollständige eine Farbgruppe
+3424|{#0} / {#1} einer Gruppe · ★ bis Runde {#2}
+3425|Besitze Tribeca oder Billionaires’ Row und gewinne
+3426|Besitze {@0} oder {@1} und gewinne

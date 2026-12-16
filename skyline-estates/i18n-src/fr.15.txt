@@ -1,0 +1,3 @@
+3427|Construisez {#0} rues jusqu’au niveau {#1} à Paris
+3428|{#0} / {#1} au niveau {#2} · ★ avant le tour {#3}
+3429|Paris s’élève

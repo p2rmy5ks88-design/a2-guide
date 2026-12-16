@@ -1,0 +1,17 @@
+3410|Possiedi {#0} vie di Nairobi
+3411|OBIETTIVO DELLA CITTÀ
+3412|{#0} / {#1} vie · ★ entro il round {#2}
+3413|Possiedi {#0} vie dello stesso colore
+3414|{#0} / {#1} abbinate · ★ entro il round {#2}
+3415|Costruisci {#0} case a Mumbai
+3416|{#0} / {#1} case · ★ entro il round {#2}
+3417|Incassa {#0} di affitti
+3418|{#0} / {#1} di affitti · ★ entro il round {#2}
+3419|Possiedi Southbank, Soho o Covent Garden e arriva primo
+3420|{#0} / {#1} posseduta · ★ entro il round {#2}
+3421|Costruisci una torre a Parigi
+3422|Livello {#0} / {#1} (torre) · ★ entro il round {#2}
+3423|Completa un gruppo di colore
+3424|{#0} / {#1} di un gruppo · ★ entro il round {#2}
+3425|Possiedi Tribeca o Billionaires’ Row e vinci
+3426|Possiedi {@0} o {@1} e vinci

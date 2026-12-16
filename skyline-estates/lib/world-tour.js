@@ -14,6 +14,10 @@
  const ownsAllOf=(pid,g)=>GROUPS[g].every(i=>G.own[i].o===pid);
  const ownsAny=(pid,g)=>GROUPS[g].some(i=>G.own[i].o===pid);
  const streetsOwned=pid=>SQ.reduce((n,s,i)=>n+(s.g&&G.own[i]&&G.own[i].o===pid?1:0),0);
+ const SETS=()=>Object.keys(GROUPS).filter(g=>GROUPS[g].length&&SQ[GROUPS[g][0]].g);
+ const bestSet=pid=>Math.max(0,...SETS().map(g=>GROUPS[g].filter(i=>G.own[i].o===pid).length));
+ const allHouses=pid=>SQ.reduce((n,s,i)=>n+(s.g&&G.own[i].o===pid?Math.min(G.own[i].h,5):0),0);
+ const lvl3=pid=>SQ.reduce((n,s,i)=>n+(s.g&&G.own[i].o===pid&&G.own[i].h>=3?1:0),0);
  const rentIn=p=>p&&p.st?p.st.rent||0:0;
  const CH=[
   {id:'nairobi',g:'brown',city:'Nairobi',flag:'🇰🇪',title:'First Keys',rival:['Amara'],rounds:12,coins:2000,
@@ -21,29 +25,29 @@
    intro:[['g','Welcome to the World Tour! I’m Ada. We start where every great skyline starts: small, smart and in Nairobi.'],['r','Kariobangi is mine before lunch. Good luck, rookie!'],['g','This is Nairobi’s own board. Buy any three streets you land on: those are your first keys.']],
    win:[['g','Nairobi is yours! On to Lagos. Pack light, the city moves fast.']],lose:[['g','So close. Try again: buy every street you land on early, and three keys clear Nairobi.']]},
   {id:'lagos',g:'sky',city:'Lagos',flag:'🇳🇬',title:'Lagos Rush',rival:['Kofi'],rounds:14,coins:3000,
-   goal:'Own Ebute Metta, Yaba and Surulere',done:(me)=>ownsAllOf(me.id,'sky'),
-   intro:[['g','Lagos! Ebute Metta, Yaba and Surulere. Everyone wants them.'],['r','I trade fast and I trade hard. Want to make a deal?'],['g','Collect all three. A smart trade can finish the job.']],
-   win:[['g','Three for three! Lagos loves you. Next stop: Mumbai, where we build.']],lose:[['g','Kofi held on this time. Trade for the last one if you can’t land on it.']]},
+   goal:'Own 2 streets of the same colour',done:(me)=>bestSet(me.id)>=2,
+   intro:[['g','Lagos! Every street here comes in a colour family, and families pay more together.'],['r','I trade fast and I trade hard. Want to make a deal?'],['g','Own 2 streets of the same colour. Buy on sight, or trade for the one you need.']],
+   win:[['g','A matching pair! Lagos loves you. Next stop: Mumbai, where we build.']],lose:[['g','Kofi held on this time. Buy early, and trade for a street that matches one you own.']]},
   {id:'mumbai',g:'pink',city:'Mumbai',flag:'🇮🇳',title:'Build Mumbai',rival:['Ravi'],rounds:16,coins:4000,
-   goal:'Build 3 houses on Matunga, Dadar or Goregaon',done:(me)=>sumHouses(me.id,'pink')>=3,
-   intro:[['g','In Mumbai the sea breeze is free, but the houses are not!'],['r','Dadar has the best food in the city. I’m building first.'],['g','Own any 2 streets and you can build. Put 3 houses on Matunga, Dadar or Goregaon.']],
-   win:[['g','Look at that Mumbai skyline! Brazil is calling, and it pays rent.']],lose:[['g','Buy two streets early, then build on Matunga, Dadar or Goregaon.']]},
+   goal:'Build 3 houses in Mumbai',done:(me)=>allHouses(me.id)>=3,
+   intro:[['g','In Mumbai the sea breeze is free, but the houses are not!'],['r','Dadar has the best food in the city. I’m building first.'],['g','Own any 2 streets and you can build. Put 3 houses anywhere in Mumbai.']],
+   win:[['g','Look at that Mumbai skyline! Brazil is calling, and it pays rent.']],lose:[['g','Buy two streets early, then spend on houses before your cash runs out.']]},
   {id:'brazil',g:'orange',city:'Rio & São Paulo',flag:'🇧🇷',title:'Carnival Cash',rival:['Diego'],rounds:16,coins:5000,
-   goal:'Collect SC 400M in rent',done:(me)=>rentIn(me)>=400,
-   intro:[['g','Carnival season! Crowds everywhere, and every visitor pays rent.'],['r','Bring your dancing shoes, amigo. And your wallet!'],['g','Collect SC 400M in rent from your rivals. Houses make rent grow fast.']],
+   goal:'Collect SC 300M in rent',done:(me)=>rentIn(me)>=300,
+   intro:[['g','Carnival season! Crowds everywhere, and every visitor pays rent.'],['r','Bring your dancing shoes, amigo. And your wallet!'],['g','Collect SC 300M in rent from your rivals. Houses make rent grow fast.']],
    win:[['g','Your rent book is full! London next: time to beat the big money.']],lose:[['g','Build houses to raise your rent, then let the visitors come to you.']]},
   {id:'london',g:'red',city:'London',flag:'🇬🇧',title:'The London Test',rival:['Omar','Nils'],rounds:18,coins:6000,
    goal:'Own Southbank, Soho or Covent Garden and finish first',done:(me,won)=>won&&ownsAny(me.id,'red'),pre:(me)=>ownsAny(me.id,'red'),
    intro:[['g','London. Two rivals, one table, and very polite trash talk.'],['r','Southbank? Soho? Covent Garden? I shall have them all.'],['g','Own Southbank, Soho or Covent Garden and finish the match in first place.']],
    win:[['g','Top of the table in London! Paris is waiting with something tall.']],lose:[['g','Keep your cash healthy and pick your fights. One of those three is enough.']]},
-  {id:'paris',g:'yellow',city:'Paris',flag:'🇫🇷',title:'A Tower in Paris',rival:['Sofia','Lucas'],rounds:20,coins:7000,
-   goal:'Build a tower on Passy, Invalides or Saint-Germain',done:(me)=>GROUPS.yellow.some(i=>G.own[i].o===me.id&&G.own[i].h>=5),
-   intro:[['g','Paris has the most famous tower in the world. Let’s add yours.'],['r','Saint-Germain is not for beginners, chérie.'],['g','Build all the way to a tower (5 levels) on Passy, Invalides or Saint-Germain.']],
-   win:[['g','Magnifique! Your tower lights up Paris. Tokyo, here we come.']],lose:[['g','Focus your money on one of those streets and build it up level by level.']]},
+  {id:'paris',g:'yellow',city:'Paris',flag:'🇫🇷',title:'Paris Rising',rival:['Sofia','Lucas'],rounds:20,coins:7000,
+   goal:'Build 2 streets to level 3 in Paris',done:(me)=>lvl3(me.id)>=2,
+   intro:[['g','Paris has the most famous tower in the world. Let’s add yours.'],['r','Saint-Germain is not for beginners, chérie.'],['g','Build two of your streets up to level 3, anywhere in Paris. Cheap streets get there fastest.']],
+   win:[['g','Magnifique! Your buildings light up Paris. Tokyo, here we come.']],lose:[['g','Pick your two cheapest streets and build them up level by level. Keep a little cash for rent.']]},
   {id:'tokyo',g:'green',city:'Tokyo',flag:'🇯🇵',title:'Tokyo Lights',rival:['Yuki','Ravi'],rounds:20,coins:8000,
-   goal:'Own Hiroo, Aoyama and Roppongi',done:(me)=>ownsAllOf(me.id,'green'),
-   intro:[['g','Tokyo! Neon, crowds and the busiest crossing on Earth. Hiroo, Aoyama and Roppongi are the prize.'],['r','In Tokyo we plan ten moves ahead. Do you?'],['g','Own Hiroo, Aoyama and Roppongi. Trades count!']],
-   win:[['g','Tokyo is glowing in your colours. One city left: New York.']],lose:[['g','Those three go fast. Buy them on sight and trade for the last one.']]},
+   goal:'Complete a colour set',done:(me)=>SETS().some(g=>ownsAllOf(me.id,g)),
+   intro:[['g','Tokyo! Neon, crowds and the busiest crossing on Earth. A full colour set is the prize.'],['r','In Tokyo we plan ten moves ahead. Do you?'],['g','Own every street of one colour, any colour. Trades count!']],
+   win:[['g','Tokyo is glowing in your colours. One city left: New York.']],lose:[['g','Sets go fast here. Buy on sight and trade for the last street you need.']]},
   {id:'newyork',g:'navy',city:'New York',flag:'🇺🇸',title:'Top of the Skyline',rival:['Mei','Lucas'],rounds:24,coins:12000,
    goal:'Own Tribeca or Billionaires’ Row and win',done:(me,won)=>won&&ownsAny(me.id,'navy'),pre:(me)=>ownsAny(me.id,'navy'),
    intro:[['g','New York. The final stop. Tribeca and Billionaires’ Row: the top of every skyline.'],['r','Everybody wants to make it here. Only one of us will.'],['g','Own Tribeca or Billionaires’ Row and win. Do it, and the whole skyline is yours.']],
@@ -62,7 +66,8 @@
   try{const c=G&&G.set&&BY[G.set.tour];if(c&&!G.over&&!metAt.has(G)){const m=me();if(m&&(c.pre||c.done)(m,false))metAt.set(G,G.round)}}catch(e){}return r}}
 
  // Score a finished chapter: pure, exported for tests.
- function score(c,meP,won,round,metRound){const goal=!!c.done(meP,won);const early=goal&&(metRound!=null?metRound:round)<=Math.ceil(c.rounds*2/3);return{goal,won:!!won,early,stars:(goal?1:0)+(won?1:0)+(goal&&early?1:0)}}
+ // A goal reached during the match stays reached, even if houses are sold or a street traded away later.
+ function score(c,meP,won,round,metRound){const reached=metRound!=null;const goal=c.pre?!!won&&!!(c.pre(meP)||reached):!!(c.done(meP,won)||reached);const early=goal&&(metRound!=null?metRound:round)<=Math.ceil(c.rounds*2/3);return{goal,won:!!won,early,stars:(goal?1:0)+(won?1:0)+(goal&&early?1:0)}}
 
  if(typeof finish==='function'){const _f=finish;finish=async function(){const g=G;
   try{const c=g&&g.set&&BY[g.set.tour];if(c&&!g.sim&&!(typeof FAST!=='undefined'&&FAST)){const m=me(),st=standings(),won=!!m&&st[0]===m&&!m.bankrupt;
@@ -136,9 +141,11 @@
  function prog(c,m){const own=g=>GROUPS[g].filter(i=>G.own[i].o===m.id).length,n=g=>GROUPS[g].length;
   switch(c.id){
    case 'nairobi':{const k=Math.min(3,streetsOwned(m.id));return{have:k,need:3,txt:k+' / 3 streets'}}
-   case 'mumbai':{const h=Math.min(3,sumHouses(m.id,'pink'));return{have:h,need:3,txt:h+' / 3 houses'}}
-   case 'brazil':{const r=Math.min(400,Math.round(rentIn(m)));return{have:r,need:400,txt:'SC '+r+'M / 400M rent'}}
-   case 'paris':{const l=Math.min(5,Math.max(0,...GROUPS.yellow.map(i=>G.own[i].o===m.id?G.own[i].h:0)));return{have:l,need:5,txt:'Level '+l+' / 5 (tower)'}}
+   case 'lagos':{const k=Math.min(2,bestSet(m.id));return{have:k,need:2,txt:k+' / 2 matching'}}
+   case 'tokyo':{const k=SETS().reduce((a,g)=>{const o=GROUPS[g].filter(i=>G.own[i].o===m.id).length;return o/GROUPS[g].length>a.r?{r:o/GROUPS[g].length,o,n:GROUPS[g].length}:a},{r:-1,o:0,n:3});return{have:k.o===k.n?1:0,need:1,txt:k.o+' / '+k.n+' of a set'}}
+   case 'mumbai':{const h=Math.min(3,allHouses(m.id));return{have:h,need:3,txt:h+' / 3 houses'}}
+   case 'brazil':{const r=Math.min(300,Math.round(rentIn(m)));return{have:r,need:300,txt:'SC '+r+'M / 300M rent'}}
+   case 'paris':{const k=Math.min(2,lvl3(m.id));return{have:k,need:2,txt:k+' / 2 at level 3'}}
    case 'london':case 'newyork':{const k=ownsAny(m.id,c.g)?1:0;return{have:k,need:1,txt:k?'Street owned · now finish first':'0 / 1 owned',winNeeded:1}}
    default:{const k=own(c.g);return{have:k,need:n(c.g),txt:k+' / '+n(c.g)+' owned'}}}}
  const hit=new WeakMap();

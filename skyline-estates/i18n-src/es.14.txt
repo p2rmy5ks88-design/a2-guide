@@ -1,0 +1,17 @@
+3410|Ten {#0} calles de Nairobi
+3411|OBJETIVO DE LA CIUDAD
+3412|{#0} / {#1} calles · ★ antes de la ronda {#2}
+3413|Ten {#0} calles del mismo color
+3414|{#0} / {#1} a juego · ★ antes de la ronda {#2}
+3415|Construye {#0} casas en Mumbai
+3416|{#0} / {#1} casas · ★ antes de la ronda {#2}
+3417|Cobra {#0} de alquiler
+3418|{#0} / {#1} de alquiler · ★ antes de la ronda {#2}
+3419|Ten Southbank, Soho o Covent Garden y termina primero
+3420|{#0} / {#1} en propiedad · ★ antes de la ronda {#2}
+3421|Construye una torre en París
+3422|Nivel {#0} / {#1} (torre) · ★ antes de la ronda {#2}
+3423|Completa un grupo de color
+3424|{#0} / {#1} de un grupo · ★ antes de la ronda {#2}
+3425|Ten Tribeca o Billionaires’ Row y gana
+3426|Ten {@0} o {@1} y gana

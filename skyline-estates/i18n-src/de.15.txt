@@ -1,0 +1,3 @@
+3427|Baue {#0} Straßen bis Stufe {#1} in Paris aus
+3428|{#0} / {#1} auf Stufe {#2} · ★ bis Runde {#3}
+3429|Paris wächst
