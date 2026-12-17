@@ -69,8 +69,8 @@ function burst(pid){try{SkylineClassicFx&&SkylineClassicFx.burst&&SkylineClassic
 const css=`
 .hol-pill{display:inline-flex;align-items:center;gap:6px;height:max(40px,calc(3.1*var(--hd-u,1vw)));padding:0 14px 0 10px;border-radius:99px;border:2px solid rgba(255,211,107,.8);background:linear-gradient(180deg,#7a1630,#3d0b26);color:#fff3d0;font:800 13px/1 var(--body,'Manrope',system-ui,sans-serif);letter-spacing:.02em;cursor:pointer;position:relative;box-shadow:0 0 14px rgba(255,90,110,.35)}
 .hol-pill .hi{font-size:18px}.hol-pill .hn{position:absolute;top:-3px;right:-3px;width:12px;height:12px;border-radius:50%;background:#ff4d5e;box-shadow:0 0 0 2px #0e1626}
-@media (max-width:820px){.hol-pill .ht{display:none}.hol-pill{padding:0 10px}}
-@media (max-width:600px){.hol-pill{position:fixed;top:calc(env(safe-area-inset-top,0px) + 60px);right:12px;z-index:7;height:40px}}
+@media (max-width:1000px){.hol-pill .ht{display:none}.hol-pill{padding:0 10px}}
+@media (max-width:1000px){.hol-pill{position:fixed;top:calc(env(safe-area-inset-top,0px) + 62px);right:max(12px,env(safe-area-inset-right,0px));z-index:7;height:40px}}
 .hol-m .hol-body{max-height:min(70vh,560px);overflow:auto}
 .hol-m .hol-sub{opacity:.85;margin:2px 0 10px;line-height:1.45}
 .hol-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:6px 0 12px}
