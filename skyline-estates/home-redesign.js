@@ -124,6 +124,10 @@ const css=`
 #title .home.hd-on .hd-bg.art .hd-photo{background-position:center center}
 #title .home.hd-on .hd-bg.art .hd-grade{background:linear-gradient(180deg,rgba(10,10,40,.12) 0%,rgba(255,156,100,.035) 23%,rgba(0,0,0,0) 58%,rgba(5,9,26,.25) 82%,rgba(5,9,26,.64) 100%)!important;mix-blend-mode:normal}
 #title .home.hd-on .hd-bg.art .hd-lights{display:none}
+/* Evening look (Dec 2026): brighter, warmer golden-hour grade; the bottom stays dark enough for the cards */
+#title .home.hd-on .hd-bg.art:not(.day) .hd-photo{filter:brightness(1.34) saturate(1.16) contrast(.97)!important}
+#title .home.hd-on .hd-bg.art:not(.day) .hd-glow{background:radial-gradient(55% 45% at 78% 38%,rgba(255,170,90,.26),transparent 70%),radial-gradient(40% 30% at 30% 30%,rgba(255,150,190,.12),transparent 70%),radial-gradient(130% 100% at 50% 40%,transparent 62%,rgba(3,6,20,.35) 100%)!important;mix-blend-mode:screen}
+#title .home.hd-on .hd-bg.art:not(.day) .hd-grade{background:linear-gradient(180deg,rgba(255,170,120,.06) 0%,rgba(255,156,100,.05) 30%,rgba(0,0,0,0) 58%,rgba(5,9,26,.18) 82%,rgba(5,9,26,.52) 100%)!important}
 #title .hd-spot .th.garden{background-position:center 64%!important;background-size:cover!important}
 #title .hd-spot small.rw{white-space:normal!important;overflow:hidden!important;text-overflow:clip!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.15}
 @media (max-height:540px){
