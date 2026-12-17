@@ -75,5 +75,8 @@
  @keyframes cfxIn{0%{opacity:0;transform:translate(-50%,-50%) scale(.7)}12%{opacity:1;transform:translate(-50%,-50%) scale(1.06)}20%{transform:translate(-50%,-50%) scale(1)}82%{opacity:1}100%{opacity:0;transform:translate(-50%,-62%)}}
  html.calm .cfx-banner{animation:none;opacity:1}`;document.head.append(css);
 
- window.SkylineClassicFx=Object.freeze({RENT_FX,classic,state,banner,_test:{watch,parts:()=>parts.length}});
+ // Holiday token effects: a short gold spark trail behind a moving token, and a firework burst over it.
+ function trail(pid){if(quiet())return;const pt=tokPt(pid);if(!pt)return;add(Array.from({length:4},(_,k)=>({kind:'spark',x:pt.x+rnd(-6,6),y:pt.y+rnd(4,14),vx:rnd(-25,25),vy:rnd(10,50),g:60,r:rnd(2,3.6),col:k%2?'#ffd36b':'#fff6d0',t:0,life:rnd(.45,.8)})))}
+ function burst(pid){if(quiet())return;firework(tokPt(pid))}
+ window.SkylineClassicFx=Object.freeze({RENT_FX,classic,state,banner,trail,burst,_test:{watch,parts:()=>parts.length}});
 })();
