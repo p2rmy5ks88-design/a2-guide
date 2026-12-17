@@ -1,0 +1,77 @@
+3430|Vinterljus
+3431|Slutför Skyline Origins-guiden ({#0}/{#1}) → låser upp City Ventures
+3432|❄️ Vinterljus
+3433|Öppna en gratis gåva varje dag och spela matcher för att tända banan.
+3434|Slutar:
+3435|Gåvokalender
+3436|Öppna dagens gåva
+3437|Eventbana
+3438|Varje avslutad match: {#0} snöflingor, {#1} till vid vinst.
+3439|Ramen Helgljus
+3440|{@0}-lönedag: en gång per match ger en passering av Start dubbel lön. Gnistspår i {@1}.
+3441|Går bara att få under helgevent. När du väl har den är den din och kan spelas hela året. Den kommer tillbaka till påsk.
+3442|Nästa gåva i morgon
+3443|{@0}-lönedag
+3444|Dubbel lön vid Start en gång per spel
+3445|Lönedag {#0} · Dubbel lön vid Start en gång per spel
+3446|Lönedag {#0} · {#1} omslag per spel · Dubbel lön vid Start en gång per spel
+3447|Lönedag {#0} · {#1} omslag per spel · Dubbel lön vid Start en gång per spel · spelar-XP {#2}
+3448|Nå Kaotisk för att smälta samman den här pjäsen med en annan Kaotisk Hav & Himmel-pjäs.
+3449|Utrusta pjäs
+3450|Lönedag {#0}
+3451|{#0} omslag
+3452|Lås upp · {#0} mynt
+3453|Helgpjäs: nå nivå {#0} i eventet Vinterljus innan det slutar. När du väl har den är den din för alltid.
+3454|🎆 {@0}-lönedag! {@1} får dubbel lön
+3455|{@0}s {@1}-lönedag: dubbel lön!
+3456|Helgpjäs. Skjuter upp från ruta till ruta med ett gyllene gnistspår.
+3457|{@0}-lönedag · Lönedag {#0} · {#1} omslag per spel · Dubbel lön vid Start en gång per spel
+3458|En dubbel lön
+3459|Helgljus
+3460|Bana för helgevent, nivå {#0}
+3461|❄️ {#0} snöflingor
+3462|Vårljus
+3463|Varje avslutad match: {#0} ägg, {#1} till vid vinst.
+3464|Helgpjäs: nå nivå {#0} i eventet Vårljus innan det slutar. När du väl har den är den din för alltid.
+3465|Helgpjäs: den kommer tillbaka med eventet Vårljus till påsk. När du väl har den är den din för alltid.
+3466|Helgpjäs: den kommer tillbaka med eventet Vinterljus i december. När du väl har den är den din för alltid.
+3467|Helgevent
+3468|{#0} ägg
+3469|{#0} snöflingor
+3470|Kariobangi är min före lunch. Lycka till, nybörjare!
+3471|Nairobi är ditt! Vidare till Lagos. Res lätt, staden rör sig snabbt.
+3472|Lagos! Varje gata här hör till en färgfamilj, och familjer ger mer tillsammans.
+3473|Jag handlar snabbt och jag handlar hårt. Ska vi göra en affär?
+3474|Äg {#0} gator i samma färg. Köp direkt, eller byt till dig den du behöver.
+3475|Ett matchande par! Lagos älskar dig. Nästa stopp: Mumbai, där vi bygger.
+3476|{@0} höll ut den här gången. Köp tidigt och byt till dig en gata som matchar en av dina.
+3477|I Mumbai är havsbrisen gratis, men husen är det inte!
+3478|Dadar har stadens bästa mat. Jag bygger först.
+3479|Med vilka {#0} gator som helst kan du bygga. Sätt {#1} hus var som helst i Mumbai.
+3480|Titta på Mumbais skyline! Brasilien kallar, och där betalas hyra.
+3481|Köp två gator tidigt och lägg sedan pengar på hus innan kassan tar slut.
+3482|{@0}-säsong! Folk överallt, och varje besökare betalar hyra.
+3483|Ta med dansskorna, amigo. Och plånboken!
+3484|Samla in {#0} i hyra från dina rivaler. Hus får hyran att växa snabbt.
+3485|Din hyresbok är full! Nästa: London, dags att slå de stora pengarna.
+3486|Bygg hus för att höja hyran och låt besökarna komma till dig.
+3487|London. Två rivaler, ett bord och mycket artig gliringar.
+3488|Southbank? Soho? Covent Garden? Jag tar dem alla.
+3489|Äg Southbank, Soho eller Covent Garden och avsluta matchen på första plats.
+3490|Etta i London! Paris väntar med något högt.
+3491|Håll kassan frisk och välj dina strider. En av de tre räcker.
+3492|Paris har världens mest kända torn. Låt oss lägga till ditt.
+3493|Saint-Germain är inte för nybörjare, chérie.
+3494|Bygg två av dina gator till nivå {#0} var som helst i Paris. Billiga gator når dit snabbast.
+3495|Magnifique! Dina byggnader lyser upp Paris. Tokyo, här kommer vi.
+3496|Välj dina två billigaste gator och bygg upp dem nivå för nivå. Spara lite pengar till hyran.
+3497|Tokyo! {@0}, folkmassor och jordens mest trafikerade korsning. Priset är en komplett färggrupp.
+3498|I Tokyo planerar vi tio drag framåt. Gör du?
+3499|Äg alla gator i en färg, vilken som helst. Byten räknas!
+3500|Tokyo lyser i dina färger. En stad kvar: New York.
+3501|Grupper går snabbt här. Köp direkt och byt till dig den sista gatan du behöver.
+3502|New York. Sista stoppet. Tribeca och Billionaires’ Row: toppen av varje skyline.
+3503|Alla vill lyckas här. Bara en av oss gör det.
+3504|Äg Tribeca eller Billionaires’ Row och vinn. Gör det, så är hela skylinen din.
+3505|Du klarade det! Från Nairobi till New York: skylinen är din. {@0} klar! 🏆
+3506|Slutbossen är tuff. Spara pengar till New York-priserna och vinn bordet.

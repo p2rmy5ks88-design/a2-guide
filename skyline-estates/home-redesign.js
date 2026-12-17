@@ -5,7 +5,9 @@
    - All main menu sections: the left rail becomes a bottom navigation dock; Settings moves to the header. */
 (()=>{
 'use strict';
-const HD_BG_LAGOS='art/home-lagos.jpg';
+// Coral Bay Promenade (owner-supplied daylight marina, 17 Dec 2026) is the Skyline Home backdrop in both themes;
+// lib/home-alive.js animates it (palms, water, two boats). The Lagos evening photo stays as the fallback poster for older saves of this file.
+const HD_BG_LAGOS='art/home-coral-bay.webp';
 let hdLagosArt=null;{const i=new Image();i.onload=()=>{hdLagosArt=HD_BG_LAGOS;try{const t=document.getElementById('title');if(t&&!t.hidden&&setup.tab==='play'&&document.querySelector('#title .hd-stage'))homeTab('play')}catch(e){}};i.src=HD_BG_LAGOS}
 const hdCityKey=()=>setup.city;
 const DOCK=[['play','City','M3 11l9-7 9 7M5 10v10h5v-6h4v6h5V10'],['portfolio','Portfolio','M4 20V5M8 20V5M12 20V5M16 20V5M20 20V5M3 5h18M3 20h18'],
@@ -274,13 +276,23 @@ html.light #title .rf-fast-head b{color:#fff2d1!important}
 /* Bottom bar: the selected pill fully contains its label */
 #title .home.hd-dock .hd-di{padding-bottom:5px!important;justify-content:center!important}
 #title .home.hd-dock .hd-di span{margin-top:1px!important;line-height:1.05!important}
+/* Coral Bay daylight marina (17 Dec 2026): keep it bright; only the edges ease into the header and dock, and white text gets a soft shadow.
+   Older Lagos evening grade kept for the fallback photo. */
+#title .home.hd-on .hd-bg.coral{background:#82b5c8}
+#title .home.hd-on .hd-bg.coral .hd-photo{filter:none!important;background-position:center center!important}
+#title .home.hd-on .hd-bg.coral .hd-glow,#title .home.hd-on .hd-bg.coral .hd-lights,#title .home.hd-on .hd-bg.coral .hd-deco{display:none!important}
+#title .home.hd-on .hd-bg.coral .hd-grade{background:linear-gradient(180deg,rgba(8,28,46,.28) 0%,rgba(8,28,46,0) 16%,rgba(8,28,46,0) 80%,rgba(5,12,30,.35) 100%)!important;mix-blend-mode:normal}
+#title .home.hd-coral #tbWho,#title .home.hd-coral .hd-city,#title .home.hd-coral .hd-city h1,#title .home.hd-coral .hd-city small{text-shadow:0 1px 5px #081c2e,0 0 12px rgba(8,28,46,.55)}
+#title .home.hd-on .hd-bg.art:not(.day) .hd-photo{filter:brightness(1.34) saturate(1.16) contrast(.97)!important}
+#title .home.hd-on .hd-bg.art:not(.day) .hd-glow{background:radial-gradient(55% 45% at 78% 38%,rgba(255,170,90,.26),transparent 70%),radial-gradient(40% 30% at 30% 30%,rgba(255,150,190,.12),transparent 70%),radial-gradient(130% 100% at 50% 40%,transparent 62%,rgba(3,6,20,.35) 100%)!important;mix-blend-mode:screen}
+#title .home.hd-on .hd-bg.art:not(.day) .hd-grade{background:linear-gradient(180deg,rgba(255,170,120,.06) 0%,rgba(255,156,100,.05) 30%,rgba(0,0,0,0) 58%,rgba(5,9,26,.18) 82%,rgba(5,9,26,.52) 100%)!important}
 `;
 const st=document.createElement('style');st.id='hd-style';st.textContent=css;document.head.append(st);
 
 /* ---------- background ---------- */
 // Daylight has its own bright daytime skyline (26 Nov 2026); the night photo stays for the dark theme.
 const HD_BG_DAY='art/home-day.svg';
-function hdPaintBg(B){const day=document.documentElement.classList.contains('light'),key=hdCityKey(),art=day?HD_BG_DAY:key==='skyline'&&hdLagosArt?hdLagosArt:null,photo=art||cityPhoto(setup.city)||cityPhoto(key);B.classList.toggle('art',!!art);B.classList.toggle('day',day);
+function hdPaintBg(B){const day=document.documentElement.classList.contains('light'),key=hdCityKey(),coral=key==='skyline'&&!!hdLagosArt,art=coral?hdLagosArt:day?HD_BG_DAY:null,photo=art||cityPhoto(setup.city)||cityPhoto(key);B.classList.toggle('art',!!art);B.classList.toggle('coral',coral);B.classList.toggle('day',day&&!coral);try{B.parentNode&&B.parentNode.classList.toggle('hd-coral',coral)}catch(e){}
  B.innerHTML=`<i class="hd-photo" style="${photo?`background-image:url(${photo})`:`background:${CITY_DATA[setup.city]?.sky||'#0a1230'}`}"></i><i class="hd-grade"></i><i class="hd-glow"></i><i class="hd-lights"></i><span class="hd-deco d1"></span><span class="hd-deco d2"></span>`}
 if(typeof applyUI==='function'){const _au=applyUI;applyUI=function(){const r=_au.apply(this,arguments);try{const B=document.querySelector('#title .home>.hd-bg');if(B)hdPaintBg(B)}catch(e){}return r}}
 function hdBackground(on){const home=document.querySelector('#title .home');if(!home)return;let B=home.querySelector(':scope>.hd-bg');

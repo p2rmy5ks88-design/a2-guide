@@ -1,0 +1,77 @@
+3430|Luci d’inverno
+3431|Completa il tutorial di Skyline Origins ({#0}/{#1}) → sblocca City Ventures
+3432|❄️ Luci d’inverno
+3433|Apri un regalo gratis ogni giorno e gioca partite per illuminare il percorso.
+3434|Termina:
+3435|Calendario dei regali
+3436|Apri il regalo di oggi
+3437|Percorso dell’evento
+3438|Ogni partita conclusa: {#0} fiocchi di neve, {#1} in più se vinci.
+3439|Cornice Luci delle feste
+3440|Giorno di paga {@0}: una volta a partita, passare dal Via paga il doppio. Scia di scintille {@1}.
+3441|Si ottiene solo durante gli eventi delle feste. Una volta tua, la tieni e la usi tutto l’anno. Torna a Pasqua.
+3442|Prossimo regalo domani
+3443|Giorno di paga {@0}
+3444|Paga doppia al Via una volta a partita
+3445|Giorno di paga {#0} · Paga doppia al Via una volta a partita
+3446|Giorno di paga {#0} · {#1} ritiro a partita · Paga doppia al Via una volta a partita
+3447|Giorno di paga {#0} · {#1} ritiro a partita · Paga doppia al Via una volta a partita · XP giocatore {#2}
+3448|Raggiungi Caotica per fondere questa pedina con un’altra pedina Caotica Mare e Cielo.
+3449|Equipaggia pedina
+3450|Giorno di paga {#0}
+3451|{#0} ritiro
+3452|Sblocca · {#0} monete
+3453|Pedina delle feste: raggiungi il livello {#0} dell’evento Luci d’inverno prima che finisca. Una volta tua, è per sempre.
+3454|🎆 Giorno di paga {@0}! {@1} incassa il doppio
+3455|Giorno di paga {@1} di {@0}: paga doppia!
+3456|Pedina delle feste. Decolla di casella in casella con una scia di scintille dorate.
+3457|Giorno di paga {@0} · Giorno di paga {#0} · {#1} ritiro a partita · Paga doppia al Via una volta a partita
+3458|Una paga doppia
+3459|Luci delle feste
+3460|Percorso dell’evento delle feste, livello {#0}
+3461|❄️ {#0} fiocchi di neve
+3462|Luci di primavera
+3463|Ogni partita conclusa: {#0} uova, {#1} in più se vinci.
+3464|Pedina delle feste: raggiungi il livello {#0} dell’evento Luci di primavera prima che finisca. Una volta tua, è per sempre.
+3465|Pedina delle feste: torna con l’evento Luci di primavera a Pasqua. Una volta tua, è per sempre.
+3466|Pedina delle feste: torna con l’evento Luci d’inverno a dicembre. Una volta tua, è per sempre.
+3467|Eventi delle feste
+3468|{#0} uova
+3469|{#0} fiocchi di neve
+3470|Kariobangi sarà mia prima di pranzo. Buona fortuna, novellina!
+3471|Nairobi è tua! Si va a Lagos. Viaggia leggera, la città corre.
+3472|Lagos! Qui ogni strada appartiene a una famiglia di colore, e le famiglie rendono di più insieme.
+3473|Tratto veloce e tratto duro. Facciamo un affare?
+3474|Possiedi {#0} strade dello stesso colore. Compra subito, o scambia quella che ti manca.
+3475|Una coppia abbinata! Lagos ti adora. Prossima fermata: Mumbai, dove si costruisce.
+3476|{@0} ha resistito stavolta. Compra presto e scambia per una strada che si abbini a una tua.
+3477|A Mumbai la brezza marina è gratis, ma le case no!
+3478|Dadar ha il cibo migliore della città. Costruisco io per prima.
+3479|Con {#0} strade qualsiasi puoi costruire. Metti {#1} case ovunque a Mumbai.
+3480|Guarda che skyline di Mumbai! Il Brasile chiama, e paga l’affitto.
+3481|Compra presto due strade, poi spendi in case prima di restare senza soldi.
+3482|È la stagione del {@0}! Folla ovunque, e ogni visitatore paga l’affitto.
+3483|Porta le scarpe da ballo, amiga. E il portafoglio!
+3484|Incassa {#0} di affitti dai rivali. Le case fanno crescere l’affitto in fretta.
+3485|Il tuo libro degli affitti è pieno! Ora Londra: è ora di battere i grandi capitali.
+3486|Costruisci case per alzare l’affitto e lascia che i visitatori vengano da te.
+3487|Londra. Due rivali, un tavolo e frecciatine molto educate.
+3488|Southbank? Soho? Covent Garden? Le prenderò tutte.
+3489|Possiedi Southbank, Soho o Covent Garden e chiudi la partita al primo posto.
+3490|In vetta a Londra! Parigi ti aspetta con qualcosa di molto alto.
+3491|Tieni la cassa in salute e scegli le tue battaglie. Una di quelle tre basta.
+3492|Parigi ha la torre più famosa del mondo. Aggiungiamo la tua.
+3493|Saint-Germain non è per principianti, chérie.
+3494|Porta due delle tue strade al livello {#0} ovunque a Parigi. Le strade economiche ci arrivano prima.
+3495|Magnifique! I tuoi edifici illuminano Parigi. Tokyo, arriviamo.
+3496|Scegli le tue due strade più economiche e alzale livello dopo livello. Tieni un po’ di soldi per l’affitto.
+3497|Tokyo! {@0}, folle e l’incrocio più trafficato della Terra. Il premio è un gruppo di colore completo.
+3498|A Tokyo pianifichiamo dieci mosse in anticipo. E tu?
+3499|Possiedi tutte le strade di un colore, qualunque. Gli scambi contano!
+3500|Tokyo brilla dei tuoi colori. Resta una città: New York.
+3501|Qui i gruppi vanno via in fretta. Compra subito e scambia per l’ultima strada che ti serve.
+3502|New York. L’ultima fermata. Tribeca e Billionaires’ Row: la cima di ogni skyline.
+3503|Tutti vogliono farcela qui. Solo uno di noi ci riuscirà.
+3504|Possiedi Tribeca o Billionaires’ Row e vinci. Fallo, e tutta la skyline è tua.
+3505|Ce l’hai fatta! Da Nairobi a New York: la skyline è tua. {@0} completato! 🏆
+3506|Il boss finale è tosto. Tieni soldi per i prezzi di New York e vinci il tavolo.

@@ -1,0 +1,36 @@
+name: Submit Skyline iOS version for App Store review
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'App Store version string (e.g. 1.0.3)'
+        type: string
+        default: '1.0.3'
+      after:
+        description: 'Only use a build uploaded after this ISO time (waits up to 2 h for it to finish processing)'
+        type: string
+        default: '1970-01-01T00:00:00Z'
+      submit:
+        description: 'Submit for review (off: only attach the build and write What’s New)'
+        type: boolean
+        default: true
+permissions:
+  contents: read
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Attach build, write What's New, submit
+        env:
+          ASC_KEY_B64: ${{ secrets.APP_STORE_CONNECT_KEY_BASE64 }}
+          ASC_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          ASC_ISSUER: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          VERSION: ${{ inputs.version }}
+          AFTER: ${{ inputs.after }}
+          SUBMIT: ${{ inputs.submit }}
+        run: node skyline-estates-app/scripts/appstore-submit.mjs

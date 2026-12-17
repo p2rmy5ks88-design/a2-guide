@@ -1943,6 +1943,9 @@ img.mdl.ipic{display:block;object-fit:cover;border-radius:14px;aspect-ratio:1/1;
 /* Skyline Gala season frame: champagne gold and royal violet */
 .avf.fr-gala::before{background:conic-gradient(#FFE9A8,#E2B13C,#7A3FD8,#FF5FA2,#E2B13C,#FFE9A8);animation-duration:3.2s}
 .avf.fr-gala{filter:drop-shadow(0 0 7px rgba(226,177,60,.7))}
+/* Holiday Lights frame (holiday events): string-light red, pine green, gold and snow white */
+.avf.fr-holiday::before{background:conic-gradient(#ff4a5e,#ffd36b,#2fbf71,#ffffff,#ff4a5e,#ffd36b,#2fbf71,#ffffff,#ff4a5e);animation-duration:4s}
+.avf.fr-holiday{filter:drop-shadow(0 0 7px rgba(255,211,107,.65))}
 .iart.gala{display:grid;place-items:center;width:100%;height:100%}
 .iart.gala .pav{width:56px;height:56px}
 /* score box dice follow the equipped dice set */
@@ -4002,13 +4005,13 @@ function coinFloat(n){const f=el('div','xpfloat coinf',`+${n} ${COIN}`);document
 function refreshCoins(){document.querySelectorAll('.coinpill b').forEach(b=>b.textContent=Math.round(PREF.coins).toLocaleString('en-US'))}
 
 /* ---- tokens: 6 starters, 10 to unlock ---- */
-const NEW_TOKENS=['🚕','⛵','🐎','🛶','🚂','🎭','✈️','🚀','👑','🛢️'];
-Object.assign(TOKNAME,{'🚕':'Taxi','⛵':'Sailboat','🐎':'Horse','🛶':'Canoe','🚂':'Steam train','🎭':'Carnival mask','✈️':'Jet','🚀':'Rocket','👑':'Crown','🛢️':'Barrel'});
+const NEW_TOKENS=['🚕','⛵','🐎','🛶','🚂','🎭','✈️','🚀','👑','🛢️','🎆'];
+Object.assign(TOKNAME,{'🚕':'Taxi','⛵':'Sailboat','🐎':'Horse','🛶':'Canoe','🚂':'Steam train','🎭':'Carnival mask','✈️':'Jet','🚀':'Rocket','👑':'Crown','🛢️':'Barrel','🎆':'Firework Rocket'});
 const TOKEN_INFO={'🚌':['City Bus','Drives along the road with a gentle sway and engine rumble.'],'🛺':['Tuk-tuk','Rocks side to side like a three-wheeler on a bumpy road.'],'🏍️':['Scooter','The quickest. Leans into corners and pops a wheelie.'],'🥁':['Drum','Bounces square to square with a beat on landing.'],'🍲':['Stew Pot','Waddles along while its lid rattles.'],'🦅':['Eagle','Takes off, flies over the board and glides down to land.'],
   '🚕':['Taxi','Zips round the corners with a horn toot.'],'⛵':['Sailboat','Sails along and rocks with the waves.'],'🐎':['Horse','Gallops with moving legs and hoofbeats.'],'🛶':['Canoe','Rocks along as the paddler rows.'],'🚂':['Steam train','Chugs along puffing smoke.'],'🎭':['Carnival mask','Spins and hops like a carnival dancer.'],
-  '✈️':['Jet','Takes off and flies to the next square.'],'🚀':['Rocket','Blasts off and floats down on landing.'],'👑':['Crown','Floats and turns like royalty.'],'🛢️':['Barrel','Rolls along on its side.']};
+  '✈️':['Jet','Takes off and flies to the next square.'],'🚀':['Rocket','Blasts off and floats down on landing.'],'👑':['Crown','Floats and turns like royalty.'],'🛢️':['Barrel','Rolls along on its side.'],'🎆':['Firework Rocket','Holiday token. Launches from square to square on a gold sparkle trail.']};
 // how each locked token can be earned; every one can also be bought with coins
-const TOKEN_HOW={'🚕':{ach:'win1',coins:600},'⛵':{ach:'countries3',coins:900},'🐎':{ach:'deals3',coins:700},'🛶':{ach:'set',coins:500},'🚂':{ach:'transport',coins:800},'🎭':{ach:'festival',coins:800},'✈️':{ach:'countries8',coins:1500},'🚀':{ach:'hotels3',coins:1200},'👑':{ach:'win25',coins:2500},'🛢️':{lvl:4,coins:400}};
+const TOKEN_HOW={'🚕':{ach:'win1',coins:600},'⛵':{ach:'countries3',coins:900},'🐎':{ach:'deals3',coins:700},'🛶':{ach:'set',coins:500},'🚂':{ach:'transport',coins:800},'🎭':{ach:'festival',coins:800},'✈️':{ach:'countries8',coins:1500},'🚀':{ach:'hotels3',coins:1200},'👑':{ach:'win25',coins:2500},'🛢️':{lvl:4,coins:400},'🎆':{holiday:1}};
 /* token upgrades: better luck, never a sure win. The host can switch perks off in house rules. */
 /* token rarity: Common → Rare → Epic → Legendary. Each tier repaints the token. */
 const TOKEN_LV=[null,
@@ -4038,15 +4041,16 @@ const TOKEN_POWER={
  '✈️':{name:'Flight Plan',rr:[0,1,1,1,2,2],xpX:[0,0,.05,.1,.15,.2]},
  '🚀':{name:'Launch Surge',pay:[0,.01,.02,.03,.04,.05],rr:[0,0,0,1,1,1],surge:[0,0,0,0,0,1]},
  '👑':{name:'Royal Dividend',pay:[0,.02,.04,.06,.08,.1],coinX:[0,.02,.04,.06,.08,.1]},
- '🛢️':{name:'Reserve Fund',shield:[0,0,0,1,1,1],coinX:[0,.02,.04,.06,.08,.1]}
+ '🛢️':{name:'Reserve Fund',shield:[0,0,0,1,1,1],coinX:[0,.02,.04,.06,.08,.1]},
+ '🎆':{name:'Midnight Payday',mid:[1,1,1,1,1,1],pay:[0,.02,.04,.06,.08,.1],rr:[0,0,1,1,1,1],xpX:[0,0,0,.05,.1,.15]}
 };
-function tokenPower(t,level){const lv=Number.isInteger(level)?Math.max(1,Math.min(6,level)):1,F=TOKEN_POWER[t],R={...TOKEN_LV[lv],pay:0,rr:0,pass:0,shield:0,coinX:0,xpX:0,surge:0};for(const k of ['pay','rr','pass','shield','coinX','xpX','surge'])R[k]=F?.[k]?.[lv-1]||0;const e=[];if(R.pay)e.push('Payday +'+Math.round(R.pay*100)+'%');if(R.rr)e.push(R.rr+' re-roll'+(R.rr>1?'s':'')+' per game');if(R.pass)e.push(R.pass+' Lucky Pass'+(R.pass>1?'es':''));if(R.shield)e.push('first rent bill halved');if(R.surge)e.push('first Start payday tripled');if(R.coinX)e.push('game coins +'+Math.round(R.coinX*100)+'%');if(R.xpX)e.push('player XP +'+Math.round(R.xpX*100)+'%');R.powerName=F?.name||'No power';R.txt=R.powerName+' · '+(e.join(' · ')||'No power at Common. Evolve to unlock it.');return R}
+function tokenPower(t,level){const lv=Number.isInteger(level)?Math.max(1,Math.min(6,level)):1,F=TOKEN_POWER[t],R={...TOKEN_LV[lv],pay:0,rr:0,pass:0,shield:0,coinX:0,xpX:0,surge:0,mid:0};for(const k of ['pay','rr','pass','shield','coinX','xpX','surge','mid'])R[k]=F?.[k]?.[lv-1]||0;const e=[];if(R.pay)e.push('Payday +'+Math.round(R.pay*100)+'%');if(R.rr)e.push(R.rr+' re-roll'+(R.rr>1?'s':'')+' per game');if(R.pass)e.push(R.pass+' Lucky Pass'+(R.pass>1?'es':''));if(R.shield)e.push('first rent bill halved');if(R.surge)e.push('first Start payday tripled');if(R.mid)e.push('Double Start payday once per game');if(R.coinX)e.push('game coins +'+Math.round(R.coinX*100)+'%');if(R.xpX)e.push('player XP +'+Math.round(R.xpX*100)+'%');R.powerName=F?.name||'No power';R.txt=R.powerName+' · '+(e.join(' · ')||'No power at Common. Evolve to unlock it.');return R}
 
 /* ---- Token Forge: two Chaotic tokens from the same family fuse into one Ascendant token. Both powers stay active and
    matching perks add up, capped so no fusion wins a game on its own. Each token can be in one fusion at a time. ---- */
-const TOKEN_FAMILY={'🚌':'road','🛺':'road','🏍️':'road','🚕':'road','🚂':'road','⛵':'sky','🛶':'sky','🦅':'sky','✈️':'sky','🚀':'sky','🥁':'culture','🍲':'culture','🐎':'culture','🎭':'culture','👑':'culture','🛢️':'culture'};
+const TOKEN_FAMILY={'🚌':'road','🛺':'road','🏍️':'road','🚕':'road','🚂':'road','⛵':'sky','🛶':'sky','🦅':'sky','✈️':'sky','🚀':'sky','🎆':'sky','🥁':'culture','🍲':'culture','🐎':'culture','🎭':'culture','👑':'culture','🛢️':'culture'};
 const TOKEN_FAMILIES={road:{name:'Road & Rail',body:'#dfe4ea',edge:'#2fd6c3',ui:'linear-gradient(90deg,#dfe4ea,#2fd6c3)'},sky:{name:'Sea & Sky',body:'#f3eee3',edge:'#6fc6ff',ui:'linear-gradient(90deg,#f3eee3,#6fc6ff)'},culture:{name:'Culture & Fortune',body:'#f0d68e',edge:'#9b6bff',ui:'linear-gradient(90deg,#f0d68e,#9b6bff)'}};
-const FUSE_CAP={rr:3,pass:3,shield:3,surge:3,pay:.4,coinX:.75,xpX:.5};
+const FUSE_CAP={rr:3,pass:3,shield:3,surge:3,mid:1,pay:.4,coinX:.75,xpX:.5};
 /* Fusion artwork (owner-supplied): a board sprite (items/board/tok-ascendant-<slug>.webp) and a Collection preview
    (items/forge/asc-<slug>.webp) per pair, in either order. Pairs without art use the base token with the Ascendant aura. */
 const ASC_RING={edge:'#2fd6c3',edge2:'#9b6bff',base:'#d9dde4'};
@@ -4054,7 +4058,7 @@ const ASCENDANT_ART=(()=>{const o={};[['🚌','🛺','tuk-tuk-express','Tuk-Tuk 
 const ascArt=(a,b)=>a&&b?ASCENDANT_ART[[a,b].sort().join('|')]||null:null;
 const ascName=(a,b)=>{const A=ascArt(a,b);return A?A.name:'Ascendant '+((TOKEN_INFO[a]||[a])[0])};
 const fuseOk=(a,b)=>!!a&&!!b&&a!==b&&!!TOKEN_FAMILY[a]&&TOKEN_FAMILY[a]===TOKEN_FAMILY[b];
-function perkLine(R){const e=[];if(R.pay)e.push('Payday +'+Math.round(R.pay*100)+'%');if(R.rr)e.push(R.rr+' re-roll'+(R.rr>1?'s':'')+' per game');if(R.pass)e.push(R.pass+' Lucky Pass'+(R.pass>1?'es':''));if(R.shield)e.push(R.shield>1?R.shield+' rent bills halved':'first rent bill halved');if(R.surge)e.push(R.surge>1?'first '+R.surge+' Start paydays tripled':'first Start payday tripled');if(R.coinX)e.push('game coins +'+Math.round(R.coinX*100)+'%');if(R.xpX)e.push('player XP +'+Math.round(R.xpX*100)+'%');return e.join(' · ')}
+function perkLine(R){const e=[];if(R.pay)e.push('Payday +'+Math.round(R.pay*100)+'%');if(R.rr)e.push(R.rr+' re-roll'+(R.rr>1?'s':'')+' per game');if(R.pass)e.push(R.pass+' Lucky Pass'+(R.pass>1?'es':''));if(R.shield)e.push(R.shield>1?R.shield+' rent bills halved':'first rent bill halved');if(R.surge)e.push(R.surge>1?'first '+R.surge+' Start paydays tripled':'first Start payday tripled');if(R.mid)e.push('Double Start payday once per game');if(R.coinX)e.push('game coins +'+Math.round(R.coinX*100)+'%');if(R.xpX)e.push('player XP +'+Math.round(R.xpX*100)+'%');return e.join(' · ')}
 function fusedPower(t,fx){const A=tokenPower(t,6),B=tokenPower(fx,6),R={...A};for(const k of Object.keys(FUSE_CAP))R[k]=Math.min(FUSE_CAP[k],Math.round(((A[k]||0)+(B[k]||0))*100)/100);
   const F=TOKEN_FAMILIES[TOKEN_FAMILY[t]];R.name='Ascendant';R.ascendant=1;R.fx=fx;R.family=TOKEN_FAMILY[t];R.ui=F.ui;R.col=F.body;R.aura='ascend';R.powerName=A.powerName+' + '+B.powerName;R.txt=R.powerName+' · '+perkLine(R);return R}
 
@@ -4141,7 +4145,7 @@ function captureEstate(g,me){const city=CITY_DATA[g.set?.city]?g.set.city:'skyli
 
 
 const perksOn=()=>!G||G.set.perks!==false;
-const perkOf=p=>{const lv=perksOn()&&p&&Number.isInteger(p.tl)?Math.max(1,Math.min(TL_MAX,p.tl)):1;if(G&&G.tokenPowerVersion!==2&&G.tokenPowerVersion!==3)return TOKEN_LV[lv];const R=p&&p.fx&&lv===6&&fuseOk(p.tok,p.fx)?fusedPower(p.tok,p.fx):tokenPower(p?.tok,lv);return estatePerks(p,R)};
+const perkOf=p=>{const lv=perksOn()&&p&&Number.isInteger(p.tl)?Math.max(1,Math.min(TL_MAX,p.tl)):1;if(G&&G.tokenPowerVersion!==2&&G.tokenPowerVersion!==3)return TOKEN_LV[lv];let R=p&&p.fx&&lv===6&&fuseOk(p.tok,p.fx)?fusedPower(p.tok,p.fx):tokenPower(p?.tok,lv);if(!perksOn()&&R.mid)R={...R,mid:0};return estatePerks(p,R)};
 function payday(p){return Math.round(PAYDAY*(1+perkOf(p).pay))}
 
 /* ---- premium cosmetics ---- */
@@ -4265,7 +4269,7 @@ function achProg(a){return a.s?statVal(a.s):(PREF.ach[a.id]?a.goal:0)}
 const achDone=a=>!!PREF.ach[a.id];
 function tokenUnlocked(t){if(TOKENS.includes(t)||PREF.inv.tok[t])return true;const h=TOKEN_HOW[t];if(!h)return false;return (h.ach&&achDone({id:h.ach}))||(h.lvl&&lvlOf(PREF.xp)>=h.lvl)}
 const unlockedTokens=()=>TOKENS.concat(NEW_TOKENS.filter(tokenUnlocked));
-function tokenHowText(t){const h=TOKEN_HOW[t]||{};const a=h.ach&&ACH.find(x=>x.id===h.ach);return (a?`${a.name}: ${loc(a.desc)}`:h.lvl?`Reach level ${h.lvl}`:'')+(h.coins?` · or ${fmtC(h.coins)}`:'')}
+function tokenHowText(t){const h=TOKEN_HOW[t]||{};if(h.holiday)return window.SkylineHoliday?SkylineHoliday.howText():'Holiday token: earned in holiday events';const a=h.ach&&ACH.find(x=>x.id===h.ach);return (a?`${a.name}: ${loc(a.desc)}`:h.lvl?`Reach level ${h.lvl}`:'')+(h.coins?` · or ${fmtC(h.coins)}`:'')}
 function rewardText(r){if(!r)return 'Badge';const out=[];if(r.coins)out.push(fmtC(r.coins));if(r.token)out.push(TOKNAME[r.token]+' '+r.token);if(r.surr){const s=SURROUND_PREMIUM.find(x=>x.id===r.surr);out.push(s.name+' surround')}if(r.city)out.push(CITY_DATA[r.city].name);return out.join(' + ')}
 const achQ=[];let achBusy=false;
 function achAward(id){const a=ACH.find(x=>x.id===id);if(!a||achDone(a))return;PREF.ach[id]=Date.now();if(a.reward&&a.reward.surr)grantItem('surr',a.reward.surr);savePref();achQ.push(a);achShow();if(a.reward&&a.reward.coins)addCoins(a.reward.coins,a.name);if(typeof addXP==='function')addXP(150,a.name)}
@@ -4829,7 +4833,7 @@ function ffaScan(p,i){if(!FFA()||!trackable())return;const g=SQ[i].g,full=ownsAl
 const _sendToJail=sendToJail;sendToJail=async function(p){const pk=perkOf(p);if(pk.pass&&(p.passUsed||0)<pk.pass){p.passUsed=(p.passUsed||0)+1;log(`${p.name} used a Lucky Pass and stays out of the Lockup`);if(!FAST)toast(`🍀 ${p.name}’s Lucky Pass! No Lockup this time.`);renderRoster();return}
   st(p).jail++;if(mine(p))bumpCity('jail');await _sendToJail(p);if(mine(p))cityScan()};
 const _executeTrade=executeTrade;executeTrade=function(t){if(!_executeTrade(t))return false;[P(t.from),P(t.to)].forEach(p=>{st(p).trades++;if(mine(p)){propsOf(p.id).forEach(i=>collectEstate(p,i));bumpCity('trades');PREF.stats.deals++;savePref()}});if(mine(P(t.from))||mine(P(t.to))){cityScan();achBump()}return true};
-function onPassGo(p){if(evNow()==='holiday'){const x=payday(p);p.cash+=x;float(p.id,x)}if(perkOf(p).surge&&!p.surgeUsed){p.surgeUsed=1;const x=payday(p)*2;p.cash+=x;float(p.id,x);log(`${p.name}’s Chaos Surge: triple payday!`);if(!FAST)toast(`🌀 Chaos Surge! ${p.name} collects a triple payday`)}st(p).go++;if(mine(p)){bumpCity('go');cityScan()}}
+function onPassGo(p){if(evNow()==='holiday'){const x=payday(p);p.cash+=x;float(p.id,x)}if(perkOf(p).mid&&!p.midUsed){p.midUsed=1;const x=payday(p);p.cash+=x;float(p.id,x);log(`${p.name}’s Midnight Payday: double payday!`);if(!FAST){toast(`🎆 Midnight Payday! ${p.name} collects a double payday`);try{window.SkylineHoliday&&SkylineHoliday.burst(p.id)}catch(e){}}}if(perkOf(p).surge&&!p.surgeUsed){p.surgeUsed=1;const x=payday(p)*2;p.cash+=x;float(p.id,x);log(`${p.name}’s Chaos Surge: triple payday!`);if(!FAST)toast(`🌀 Chaos Surge! ${p.name} collects a triple payday`)}st(p).go++;if(mine(p)){bumpCity('go');cityScan()}}
 function onAuctionWin(w,i,bid){const s=st(w);s.aucWins++;if(bid<SQ[i].p/2)s.aucCheap++;if(mine(w))cityScan()}
 const _land=land;land=async function(p,d,o2){if(SQ[p.pos].t==='tax'&&evNow()==='taxfree'){toast('Tax holiday! Nothing to pay.');return}await _land(p,d,o2);if(SQ[p.pos].t==='free')st(p).free++;if(mine(p)&&p.cash>=3000)cityScan()};
 /* re-roll perk: offered to the local player before the dice count */
@@ -4898,8 +4902,11 @@ function renderProfile(){const E=$('#prof');if(!E)return;const lv=lvlOf(PREF.xp)
   if(tok==='✈️'){const j=jetModel(col);j.at(0,.2,0).sc(.55);m.add(j);m.add(N(geo.cyl8,mat('#c9ced6',{spec:.9}),0,.1,0).sc(.012,.18,.012));return true}
   if(tok==='🚀'){m.add(N(geo.cyl,white,0,.24,0).sc(.07,.26,.07),N(geo.cone,body,0,.43,0).sc(.07,.12,.07),N(geo.sph,glass,0,.28,.06).sc(.03),N(geo.cone,mat('#ff8a2a',{em:.6}),0,.06,0).sc(.04,.08,.04).rot(Math.PI,0,0));
     for(let k=0;k<3;k++){const a=k/3*Math.PI*2;m.add(N(geo.box,body,Math.cos(a)*.08,.14,Math.sin(a)*.08).sc(.06,.1,.012).rot(0,-a,0))}return true}
+  if(tok==='🎆'){const red=mat('#d8263a',{spec:.7}),gold=mat('#f2c457',{spec:.9,em:.25}),g=new Node().sc(2);
+    g.add(N(geo.cyl,mat('#efe6d6',{spec:.6}),0,.012,0).sc(.12,.024,.12),N(geo.cyl,gold,0,.026,0).sc(.125,.008,.125),N(geo.cyl8,mat('#8a5a32'),.05,.17,0).sc(.008,.28,.008),N(geo.cyl,red,0,.3,0).sc(.06,.2,.06),N(geo.cone,gold,0,.45,0).sc(.065,.1,.065),N(geo.sph,mat('#fff1b0',{em:1}),0,.2,0).sc(.035));
+    for(const y of [.24,.3,.36])g.add(N(geo.cyl,gold,0,y,0).sc(.063,.012,.063));g.add(N(geo.cyl,body,0,.3,0).sc(.064,.03,.064));m.add(g);return true}
   return _x(tok,col,t,m)}}
-Object.assign(MOVE,{'🚕':{ms:240,kind:'bus'},'⛵':{ms:330,kind:'canoe'},'✈️':{ms:220,kind:'eagle'},'🚀':{ms:220,kind:'eagle'}});
+Object.assign(MOVE,{'🚕':{ms:240,kind:'bus'},'⛵':{ms:330,kind:'canoe'},'✈️':{ms:220,kind:'eagle'},'🚀':{ms:220,kind:'eagle'},'🎆':{ms:220,kind:'eagle'}});
 
 /* ================= CHARACTERS: RIDERS ON THE TOKENS ================= */
 /* Original adult characters. Each rides on its player's token and reacts to the game with gestures:
@@ -5015,7 +5022,7 @@ function charModel(id){const c=CHARS.find(x=>x.id===id)||CHARS[0],a=c.acc||[],ge
     if(a.includes('watch')&&z<0)e.add(N(geo.cyl,gold,0,-.046,0).sc(.0125,.005,.0125));s.add(e);s.el=e;torso.add(s);return s};
   const aR=arm(-.047),aL=arm(.047);
   return{node:F,body:B,torso,head,aR,aL,eR:aR.el,eL:aL.el,ph:Math.random()*6,g:'idle',t0:0,dur:0}}
-const SEAT={'🚌':.42,'🛺':.36,'🏍️':.24,'🥁':.43,'🍲':.27,'🦅':.36,'🚕':.27,'⛵':.12,'🐎':.37,'🛶':.1,'🚂':.29,'🎭':.05,'✈️':.26,'🚀':.5,'👑':.3,'🛢️':.22};
+const SEAT={'🚌':.42,'🛺':.36,'🏍️':.24,'🥁':.43,'🍲':.27,'🦅':.36,'🚕':.27,'⛵':.12,'🐎':.37,'🛶':.1,'🚂':.29,'🎭':.05,'✈️':.26,'🚀':.5,'👑':.3,'🛢️':.22,'🎆':.5};
 function attachRider(p,t){if(!PREF.riders||!p.ch||!S3)return;const f=charModel(p.ch);f.node.at(-.02,SEAT[p.tok]==null?.3:SEAT[p.tok],0).sc(1.25);(t.m||t).add(f.node);t.fig=f;f.pid=p.id;(S3.figs=S3.figs||[]).push(f)}
 /* gestures: a short list of grown-up reactions */
 function figG(pid,g,dur=1.6){if(FAST||!S3||!tok3||!tok3[pid]||!tok3[pid].fig)return;const f=tok3[pid].fig;f.g=g;f.t0=performance.now()/1000;f.dur=dur}
@@ -5589,6 +5596,7 @@ PREF.champ=PREF.champ||{};PREF.champM=PREF.champM||{};PREF.frameNew=PREF.frameNe
 const champCount=()=>Object.keys(PREF.champ).length;
 function frameDef(id){if(!id)return null;
   if(id==='gala'){const own=!!(PREF.inv.frame&&PREF.inv.frame.gala),t=typeof seasonTierNow==='function'&&season().prem?seasonTierNow():0;return{id,name:'Skyline Gala',cls:'fr-gala',how:'Premium Season pass, tier 40',own,coins:0,prog:[own?40:Math.min(40,t),40]}}
+  if(id==='holiday')return{id,name:'Holiday Lights',cls:'fr-holiday',how:'Holiday event track, tier 5',own:!!(PREF.inv.frame&&PREF.inv.frame.holiday),coins:0,prog:[PREF.inv.frame&&PREF.inv.frame.holiday?1:0,1]};
   if(id==='crown')return{id,name:'Skyline Crown',cls:'fr-crown',how:`Become Champion of Skyline International`,own:champCount()>=PLAY_CITIES.length,coins:CROWN_COINS,prog:[champCount(),CITY_ORDER.length]};
   const c=id.slice(2);if(!CITY_DATA[c])return null;const cols=countryOf(c).cols||['#E2B54A','#FFFFFF'];
   return{id,city:c,name:`${CITY_DATA[c].name} Champion`,cls:'fr-city',st:`--a:${cols[0]};--b:${cols[1]||'#FFFFFF'};--c:${cols[2]||'#E2B54A'}`,how:`Earn all ${CT.length} awards in ${CITY_DATA[c].name}`,own:cityDone(c)>=CT.length,coins:CHAMP_COINS,xp:CHAMP_XP,prog:[cityDone(c),CT.length]}}
@@ -5613,7 +5621,7 @@ function framePicker(){const ids=frameIds(),defs=ids.map(frameDef).filter(Boolea
   const next=defs.filter(f=>!f.own).sort((a,b)=>(b.prog[0]/b.prog[1])-(a.prog[0]/a.prog[1])).slice(0,Math.max(2,5-own.length));
   const chip=(f,lock)=>`<button class="frchip${lock?' lock':''}${(PREF.eq.frame||'')===(f?f.id:'')?' on':''}" data-f="${f?f.id:''}"${lock?' aria-disabled="true"':''} title="${esc(f?(lock?f.how:f.name):'No frame')}">${framed(`<span class="pav sm">${charSVG(myChar(),44)}</span>`,f||null)}<b>${esc(f?f.name.replace(' Champion',''):'None')}</b><small>${f?(lock?`${f.prog[0]}/${f.prog[1]}`:(PREF.eq.frame===f.id?'Wearing':'Owned')):(PREF.eq.frame?'':'Wearing')}</small></button>`;
   return `<div class="card frcard"><div class="ch">Avatar frame <small>Become a City Champion (all ${CT.length} awards in a city) to earn its frame</small></div><div class="frrow">${chip(null)}${own.map(f=>chip(f)).join('')}${next.map(f=>chip(f,true)).join('')}</div></div>`}
-const frameIds=()=>['gala','crown'].concat(CITY_ORDER.map(c=>'c:'+c));
+const frameIds=()=>['gala','crown'].concat(PREF.inv.frame&&PREF.inv.frame.holiday?['holiday']:[],CITY_ORDER.map(c=>'c:'+c));
 {const _pc=paneCast;paneCast=function(T){_pc(T);const pv=T.querySelector('.profcard .pav');if(pv&&myFrame())pv.outerHTML=framed(pv.outerHTML);const pc=T.querySelector('.profcard');if(!pc)return;
   pc.insertAdjacentHTML('afterend',framePicker());T.querySelectorAll('.frchip').forEach(b=>b.onclick=()=>{if(b.classList.contains('lock')){toast(b.title);return}PREF.eq.frame=b.dataset.f;savePref();railProfile();homeTab('cast')})}}
 /* the peek: every city's award page shows the Champion frame it pays out */
@@ -6070,6 +6078,7 @@ const WS_PERKS=[
   ['Lucky Pass',L=>L.pass?(L.pass>1?`${L.pass} a game`:'1 a game'):'None',L=>L.pass||0],
   ['Rent Shield',L=>L.shield?'First rent halved':'None',L=>L.shield||0],
   ['Chaos Surge',L=>L.surge?'Triple first payday':'None',L=>L.surge||0],
+  ['Midnight Payday',L=>L.mid?'One double payday':'None',L=>L.mid||0],
   ['Coins from games',L=>L.coinX?`+${Math.round(L.coinX*100)}%`:'None',L=>L.coinX||0],
   ['XP from games',L=>L.xpX?`+${Math.round(L.xpX*100)}%`:'None',L=>L.xpX||0]];
 function wsNeeds(t,lv){const R=TOKEN_LV[lv],o=[];if(!R)return o;
@@ -6786,8 +6795,8 @@ function mergeStatic(g,keep){const B=new Map();
 /* ================= ITEM PICTURES ================= */
 /* When an illustration exists in items/ (tok-bus.png, surr-marble.png, dice-gold.png …) it replaces the drawn model
    picture for that item. Anything without a picture keeps the drawn version. */
-const ITEM_PICS={"bld-1": "jpg", "tok-horse": "jpg", "bld-3": "jpg", "tok-mask": "jpg", "surr-ice": "jpg", "bld-4": "jpg", "b": "ard", "tok-scooter": "jpg", "surr-neon": "jpg", "tok-eagle": "jpg", "fin-neon": "jpg", "dice-classic": "jpg", "surr-confetti": "jpg", "fin-gold": "jpg", "dice-candy": "jpg", "surr-marble": "jpg", "tok-train": "jpg", "tok-bus": "png", "fin-crystal": "jpg", "dice-marble": "jpg", "tok-crown": "jpg", "tok-tuktuk": "png", "fin-obsidian": "jpg", "fin-chrome": "jpg", "bld-0": "jpg", "dice-gold": "jpg", "fin-ruby": "jpg", "fin-player": "jpg", "tok-jet": "jpg", "surr-garden": "jpg", "tok-taxi": "jpg", "tok-barrel": "jpg", "tok-canoe": "jpg", "dice-mint": "jpg", "surr-skydeck": "jpg", "tok-drum": "jpg", "surr-lava": "jpg", "tok-pot": "jpg", "surr-lagoon": "jpg", "dice-midnight": "jpg", "bld-2": "jpg", "bld-5": "jpg", "tok-rocket": "jpg", "tok-sailboat": "jpg"};
-const TOK_SLUG={'🚌':'bus','🛺':'tuktuk','🏍️':'scooter','🥁':'drum','🍲':'pot','🦅':'eagle','🚕':'taxi','⛵':'sailboat','🐎':'horse','🛶':'canoe','🚂':'train','🎭':'mask','✈️':'jet','🚀':'rocket','👑':'crown','🛢️':'barrel'};
+const ITEM_PICS={"bld-1": "jpg", "tok-horse": "jpg", "bld-3": "jpg", "tok-mask": "jpg", "surr-ice": "jpg", "bld-4": "jpg", "b": "ard", "tok-scooter": "jpg", "surr-neon": "jpg", "tok-eagle": "jpg", "fin-neon": "jpg", "dice-classic": "jpg", "surr-confetti": "jpg", "fin-gold": "jpg", "dice-candy": "jpg", "surr-marble": "jpg", "tok-train": "jpg", "tok-bus": "png", "fin-crystal": "jpg", "dice-marble": "jpg", "tok-crown": "jpg", "tok-tuktuk": "png", "fin-obsidian": "jpg", "fin-chrome": "jpg", "bld-0": "jpg", "dice-gold": "jpg", "fin-ruby": "jpg", "fin-player": "jpg", "tok-jet": "jpg", "surr-garden": "jpg", "tok-taxi": "jpg", "tok-barrel": "jpg", "tok-canoe": "jpg", "dice-mint": "jpg", "surr-skydeck": "jpg", "tok-drum": "jpg", "surr-lava": "jpg", "tok-pot": "jpg", "surr-lagoon": "jpg", "dice-midnight": "jpg", "bld-2": "jpg", "bld-5": "jpg", "tok-rocket": "jpg", "tok-firework": "jpg", "tok-sailboat": "jpg"};
+const TOK_SLUG={'🚌':'bus','🛺':'tuktuk','🏍️':'scooter','🥁':'drum','🍲':'pot','🦅':'eagle','🚕':'taxi','⛵':'sailboat','🐎':'horse','🛶':'canoe','🚂':'train','🎭':'mask','✈️':'jet','🚀':'rocket','👑':'crown','🛢️':'barrel','🎆':'firework'};
 function itemPic(spec){const k=!spec.kind?'tok-'+TOK_SLUG[spec.token]:spec.kind==='surround'&&spec.id?'surr-'+spec.id:spec.kind==='dice'&&spec.id?'dice-'+spec.id:null;
   return k&&ITEM_PICS[k]?`items/${k}.${ITEM_PICS[k]}`:null}
 {const _m=mdl;mdl=function(spec,cls='',w,h){const p=spec.pal?null:itemPic(spec);if(!p)return _m(spec,cls,w,h);
@@ -7364,7 +7373,7 @@ try{boot({})}catch(e){console.error(e)}
 setTimeout(()=>{try{const c=(new URLSearchParams(location.search).get('join')||'').toUpperCase();if(!/^[A-Z0-9]{5}$/.test(c)||!FIRE)return;history.replaceState(null,'',location.pathname);if(!G||G.over)openOnline(c)}catch(e){}},1200);
 </script>
 <script src="./reference-redesign.js"></script>
-<script src="./home-redesign.js"></script><script src="./lib/board-assist.js"></script><script src="./lib/classic-assist.js"></script><script src="./lib/board-reactions.js"></script><script src="./lib/estate-portfolio.js"></script><script src="./lib/board-feel.js"></script><script src="./lib/physics-dice.js"></script><script src="./lib/learn-motion.js"></script><script src="./lib/fm-beats.js"></script><script src="./lib/fm-pulse.js"></script><script src="./lib/ventures-scatter.js"></script><script src="./lib/origins-spotlight.js"></script><script src="./lib/after-hours.js"></script><script src="./lib/tramline.js"></script><script src="./lib/apex.js"></script><script src="./lib/aurora.js"></script><script src="./lib/board-kit.js"></script><script src="./lib/monsoon.js"></script><script src="./lib/ember.js"></script><script src="./lib/orbit.js"></script><script src="./lib/crown.js"></script><script src="./lib/turn-guard.js"></script><script src="./lib/growth.js"></script><script src="./lib/accessibility.js"></script><script src="./lib/online-emotes.js"></script><script src="./lib/world-tour.js"></script>
+<script src="./home-redesign.js"></script><script src="./lib/home-alive.js"></script><script src="./lib/board-assist.js"></script><script src="./lib/classic-assist.js"></script><script src="./lib/board-reactions.js"></script><script src="./lib/estate-portfolio.js"></script><script src="./lib/board-feel.js"></script><script src="./lib/physics-dice.js"></script><script src="./lib/learn-motion.js"></script><script src="./lib/fm-beats.js"></script><script src="./lib/fm-pulse.js"></script><script src="./lib/ventures-scatter.js"></script><script src="./lib/origins-spotlight.js"></script><script src="./lib/after-hours.js"></script><script src="./lib/tramline.js"></script><script src="./lib/apex.js"></script><script src="./lib/aurora.js"></script><script src="./lib/board-kit.js"></script><script src="./lib/monsoon.js"></script><script src="./lib/ember.js"></script><script src="./lib/orbit.js"></script><script src="./lib/crown.js"></script><script src="./lib/turn-guard.js"></script><script src="./lib/growth.js"></script><script src="./lib/accessibility.js"></script><script src="./lib/online-emotes.js"></script><script src="./lib/world-tour.js"></script><script src="./lib/holiday-event.js"></script>
 <script src="./lib/tour-boards.js"></script>
 <script src="./lib/tour-skins.js"></script><script src="./lib/classic-fx.js"></script><script src="./lib/hub-design.js"></script>
 <script src="./lib/collection-ladder.js"></script>

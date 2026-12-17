@@ -1,0 +1,77 @@
+3430|Winterlichter
+3431|Schließe das Skyline-Origins-Tutorial ab ({#0}/{#1}) → schaltet City Ventures frei
+3432|❄️ Winterlichter
+3433|Öffne jeden Tag ein Gratis-Geschenk und spiele Partien, um die Leiste zum Leuchten zu bringen.
+3434|Endet:
+3435|Geschenkkalender
+3436|Heutiges Geschenk öffnen
+3437|Event-Leiste
+3438|Jede beendete Partie: {#0} Schneeflocken, {#1} mehr bei einem Sieg.
+3439|Rahmen Festtagslichter
+3440|Zahltag {@0}: Einmal pro Partie zahlt das Überqueren von Los doppelt. Funkenspur in {@1}.
+3441|Nur bei Feiertags-Events erhältlich. Einmal verdient, gehört sie dir für das ganze Jahr. Sie kehrt zu Ostern zurück.
+3442|Nächstes Geschenk morgen
+3443|Zahltag {@0}
+3444|Einmal pro Spiel doppelter Zahltag auf Los
+3445|Zahltag {#0} · Einmal pro Spiel doppelter Zahltag auf Los
+3446|Zahltag {#0} · {#1} Neuwurf pro Spiel · Einmal pro Spiel doppelter Zahltag auf Los
+3447|Zahltag {#0} · {#1} Neuwurf pro Spiel · Einmal pro Spiel doppelter Zahltag auf Los · Spieler-XP {#2}
+3448|Erreiche Chaotisch, um diese Figur mit einer anderen Chaotischen Meer-&-Himmel-Figur zu verschmelzen.
+3449|Figur ausrüsten
+3450|Zahltag {#0}
+3451|{#0} Neuwurf
+3452|Freischalten · {#0} Münzen
+3453|Feiertagsfigur: Erreiche Stufe {#0} des Events Winterlichter, bevor es endet. Einmal verdient, gehört sie dir für immer.
+3454|🎆 Zahltag {@0}! {@1} kassiert doppelt
+3455|Zahltag {@1} von {@0}: doppelter Zahltag!
+3456|Feiertagsfigur. Startet von Feld zu Feld mit einer goldenen Funkenspur.
+3457|Zahltag {@0} · Zahltag {#0} · {#1} Neuwurf pro Spiel · Einmal pro Spiel doppelter Zahltag auf Los
+3458|Ein doppelter Zahltag
+3459|Festtagslichter
+3460|Leiste des Feiertags-Events, Stufe {#0}
+3461|❄️ {#0} Schneeflocken
+3462|Frühlingslichter
+3463|Jede beendete Partie: {#0} Eier, {#1} mehr bei einem Sieg.
+3464|Feiertagsfigur: Erreiche Stufe {#0} des Events Frühlingslichter, bevor es endet. Einmal verdient, gehört sie dir für immer.
+3465|Feiertagsfigur: Sie kehrt mit dem Event Frühlingslichter zu Ostern zurück. Einmal verdient, gehört sie dir für immer.
+3466|Feiertagsfigur: Sie kehrt mit dem Event Winterlichter im Dezember zurück. Einmal verdient, gehört sie dir für immer.
+3467|Feiertags-Events
+3468|{#0} Eier
+3469|{#0} Schneeflocken
+3470|Kariobangi gehört mir vor dem Mittagessen. Viel Glück, Neuling!
+3471|Nairobi gehört dir! Weiter nach Lagos. Reise mit leichtem Gepäck, die Stadt ist schnell.
+3472|Lagos! Jede Straße hier gehört zu einer Farbfamilie, und Familien bringen zusammen mehr ein.
+3473|Ich handle schnell und ich handle hart. Machen wir einen Deal?
+3474|Besitze {#0} Straßen derselben Farbe. Kaufe sofort oder tausche die, die dir fehlt.
+3475|Ein passendes Paar! Lagos liebt dich. Nächster Halt: Mumbai, wo wir bauen.
+3476|{@0} hat diesmal durchgehalten. Kaufe früh und tausche gegen eine Straße, die zu einer deiner passt.
+3477|In Mumbai ist die Meeresbrise gratis, die Häuser aber nicht!
+3478|Dadar hat das beste Essen der Stadt. Ich baue zuerst.
+3479|Mit {#0} beliebigen Straßen kannst du bauen. Setze {#1} Häuser irgendwo in Mumbai.
+3480|Schau dir diese Skyline von Mumbai an! Brasilien ruft, und es zahlt Miete.
+3481|Kaufe früh zwei Straßen und investiere dann in Häuser, bevor dir das Geld ausgeht.
+3482|{@0}-Zeit! Überall Menschen, und jeder Besucher zahlt Miete.
+3483|Bring deine Tanzschuhe mit, amigo. Und deinen Geldbeutel!
+3484|Kassiere {#0} Miete von deinen Rivalen. Häuser lassen die Miete schnell wachsen.
+3485|Dein Mietbuch ist voll! Als Nächstes London: Zeit, das große Geld zu schlagen.
+3486|Baue Häuser, um deine Miete zu erhöhen, und lass die Besucher zu dir kommen.
+3487|London. Zwei Rivalen, ein Tisch und sehr höfliche Sticheleien.
+3488|Southbank? Soho? Covent Garden? Ich nehme sie alle.
+3489|Besitze Southbank, Soho oder Covent Garden und beende die Partie auf Platz eins.
+3490|Spitze in London! Paris wartet mit etwas sehr Hohem.
+3491|Halte deine Kasse gesund und wähle deine Kämpfe. Eine der drei reicht.
+3492|Paris hat den berühmtesten Turm der Welt. Fügen wir deinen hinzu.
+3493|Saint-Germain ist nichts für Anfänger, chérie.
+3494|Baue zwei deiner Straßen irgendwo in Paris bis Stufe {#0} aus. Günstige Straßen kommen am schnellsten dahin.
+3495|Magnifique! Deine Gebäude bringen Paris zum Leuchten. Tokio, wir kommen.
+3496|Wähle deine zwei günstigsten Straßen und baue sie Stufe für Stufe aus. Behalte etwas Geld für die Miete.
+3497|Tokio! {@0}, Menschenmengen und die belebteste Kreuzung der Welt. Der Preis ist eine komplette Farbgruppe.
+3498|In Tokio planen wir zehn Züge voraus. Du auch?
+3499|Besitze alle Straßen einer Farbe, egal welcher. Tausche zählen!
+3500|Tokio leuchtet in deinen Farben. Eine Stadt bleibt: New York.
+3501|Gruppen sind hier schnell weg. Kaufe sofort und tausche die letzte Straße, die dir fehlt.
+3502|New York. Der letzte Halt. Tribeca und Billionaires’ Row: die Spitze jeder Skyline.
+3503|Jeder will es hier schaffen. Nur einer von uns wird es.
+3504|Besitze Tribeca oder Billionaires’ Row und gewinne. Schaffst du das, gehört dir die ganze Skyline.
+3505|Geschafft! Von Nairobi bis New York: Die Skyline gehört dir. {@0} abgeschlossen! 🏆
+3506|Der Endgegner ist hart. Behalte Geld für New Yorker Preise und gewinne den Tisch.
