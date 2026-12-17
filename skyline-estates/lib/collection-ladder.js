@@ -9,7 +9,7 @@
  const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
  const LV=()=>typeof TOKEN_LV!=='undefined'?TOKEN_LV:null;
  const rar=l=>{const T=LV();const r=T&&T[l];return r?{name:r.name,ui:r.ui||'#8a96a3',solid:/gradient/.test(r.ui||'')?'#ff7a3d':(r.ui||'#8a96a3')}:{name:'Common',ui:'#8a96a3',solid:'#8a96a3'}};
- const perksAt=(t,l)=>{try{const R=tokenPower(t,l);const s=String(R.txt||'');const i=s.indexOf(' · ');return {name:R.powerName||'',list:i>=0?s.slice(i+3):s}}catch(e){return {name:'',list:''}}};
+ const perksAt=(t,l)=>{try{const R=tokenPower(t,l);const s=String(R.txt||'');const i=s.indexOf(' · ');return {name:R.powerName||'',list:i>=0?s.slice(i+3):''}}catch(e){return {name:'',list:''}}};
  const levelOf=card=>{const m=(card.querySelector('small')||{}).textContent?.match(/Lv\s*(\d)/);return m?+m[1]:1};
  const fmt=n=>{try{return SkylineCurrency.formatCash(n)}catch(e){return 'SC '+n+'M'}};
 
@@ -30,7 +30,7 @@
   if(!box){box=document.createElement('section');box.className='rf-panel cl-ladder';det.prepend(box)}box.dataset.k=key;
   const info=(typeof TOKEN_INFO!=='undefined'&&TOKEN_INFO[t])||[t,''],P=perksAt(t,6),r=rar(Math.max(1,l)),img=(sel.querySelector('img')||{}).src||'';
   let price=k=>{try{const v=SkylineCollectionSC.price('token',t,k);return typeof v==='number'?fmt(v):''}catch(e){return ''}};
-  const rows=[1,2,3,4,5,6].map(k=>{const R=rar(k),p=(k===1||/^No power/.test(perksAt(t,k).list))?'No perks yet':perksAt(t,k).list,here=owned&&k===l,done=owned&&k<l,next=owned&&k===l+1;
+  const rows=[1,2,3,4,5,6].map(k=>{const R=rar(k),p=(!perksAt(t,k).list||/^No power/.test(perksAt(t,k).list))?'No perks yet':perksAt(t,k).list,here=owned&&k===l,done=owned&&k<l,next=owned&&k===l+1;
    const tag=here?'<em class="cl-here">YOU ARE HERE</em>':done?'<em class="cl-done" aria-label="Reached">✓</em>':next&&st&&st.price?`<em>${esc(fmt(st.price))}</em>`:(!owned&&k===1?'<em>Unlock first</em>':`<em>${esc(price(k))}</em>`);
    return `<li class="${here?'here':done?'done':'todo'}"><span class="cl-pill" style="--cl-rar:${R.solid};--cl-rarbg:${R.ui}">${esc(R.name)}</span><span class="cl-perk">${esc(p)}</span>${tag}</li>`}).join('');
   box.innerHTML=`<header><img src="${esc(img)}" alt="" style="--cl-rar:${r.solid}"><div><h2>${esc(info[0])}</h2><p>Power: <b>${esc(P.name)}</b></p></div>${eq?`<button type="button" class="cl-equip"${eq.disabled?' disabled':''}>${esc(/Equipped/.test(eq.textContent)?'Equipped ✓':'Equip')}</button>`:''}</header>
