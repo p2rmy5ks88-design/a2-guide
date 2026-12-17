@@ -1,0 +1,77 @@
+3430|Lumières d’hiver
+3431|Termine le tutoriel Skyline Origins ({#0}/{#1}) → débloque City Ventures
+3432|❄️ Lumières d’hiver
+3433|Ouvre un cadeau gratuit chaque jour et joue des parties pour illuminer le parcours.
+3434|Fin :
+3435|Calendrier des cadeaux
+3436|Ouvrir le cadeau du jour
+3437|Parcours de l’événement
+3438|Chaque partie terminée : {#0} flocons, {#1} de plus en cas de victoire.
+3439|Cadre Lumières des fêtes
+3440|Jour de paie {@0} : une fois par partie, passer par le Départ paie double. Traînée d’étincelles {@1}.
+3441|Uniquement pendant les événements des fêtes. Une fois gagné, il est à toi pour jouer toute l’année. Il revient à Pâques.
+3442|Prochain cadeau demain
+3443|Jour de paie {@0}
+3444|Paie doublée au Départ une fois par partie
+3445|Jour de paie {#0} · Paie doublée au Départ une fois par partie
+3446|Jour de paie {#0} · {#1} relance par partie · Paie doublée au Départ une fois par partie
+3447|Jour de paie {#0} · {#1} relance par partie · Paie doublée au Départ une fois par partie · XP du joueur {#2}
+3448|Atteins Chaotique pour fusionner ce pion avec un autre pion Chaotique Mer et Ciel.
+3449|Équiper le pion
+3450|Jour de paie {#0}
+3451|{#0} relance
+3452|Débloquer · {#0} pièces
+3453|Pion des fêtes : atteins le palier {#0} de l’événement Lumières d’hiver avant la fin. Une fois gagné, il est à toi pour toujours.
+3454|🎆 Jour de paie {@0} ! {@1} touche une paie double
+3455|Jour de paie {@1} de {@0} : paie double !
+3456|Pion des fêtes. Décolle de case en case avec une traînée d’étincelles dorées.
+3457|Jour de paie {@0} · Jour de paie {#0} · {#1} relance par partie · Paie doublée au Départ une fois par partie
+3458|Une paie doublée
+3459|Lumières des fêtes
+3460|Parcours de l’événement des fêtes, palier {#0}
+3461|❄️ {#0} flocons
+3462|Lumières de printemps
+3463|Chaque partie terminée : {#0} œufs, {#1} de plus en cas de victoire.
+3464|Pion des fêtes : atteins le palier {#0} de l’événement Lumières de printemps avant la fin. Une fois gagné, il est à toi pour toujours.
+3465|Pion des fêtes : il revient avec l’événement Lumières de printemps à Pâques. Une fois gagné, il est à toi pour toujours.
+3466|Pion des fêtes : il revient avec l’événement Lumières d’hiver en décembre. Une fois gagné, il est à toi pour toujours.
+3467|Événements des fêtes
+3468|{#0} œufs
+3469|{#0} flocons
+3470|Kariobangi sera à moi avant midi. Bonne chance, la débutante !
+3471|Nairobi est à toi ! En route pour Lagos. Voyage léger, la ville va vite.
+3472|Lagos ! Ici, chaque rue appartient à une famille de couleur, et les familles rapportent plus ensemble.
+3473|Je négocie vite et je négocie dur. On fait affaire ?
+3474|Possède {#0} rues de la même couleur. Achète dès que tu peux, ou échange celle qu’il te manque.
+3475|Une paire assortie ! Lagos t’adore. Prochain arrêt : Mumbai, où l’on construit.
+3476|{@0} a tenu bon cette fois. Achète tôt et échange contre une rue assortie à l’une des tiennes.
+3477|À Mumbai, la brise marine est gratuite, mais pas les maisons !
+3478|Dadar a la meilleure cuisine de la ville. Je construis en premier.
+3479|Avec {#0} rues quelconques, tu peux construire. Place {#1} maisons n’importe où à Mumbai.
+3480|Regarde cette skyline de Mumbai ! Le Brésil t’appelle, et il paie des loyers.
+3481|Achète deux rues tôt, puis dépense en maisons avant d’être à court d’argent.
+3482|Saison du {@0} ! Du monde partout, et chaque visiteur paie un loyer.
+3483|Prends tes chaussures de danse, amiga. Et ton portefeuille !
+3484|Encaisse {#0} de loyers auprès de tes rivaux. Les maisons font grimper les loyers vite.
+3485|Ton carnet de loyers est plein ! Ensuite Londres : il est temps de battre les gros portefeuilles.
+3486|Construis des maisons pour augmenter tes loyers, puis laisse les visiteurs venir à toi.
+3487|Londres. Deux rivaux, une table et des piques très polies.
+3488|Southbank ? Soho ? Covent Garden ? Je les aurai toutes.
+3489|Possède Southbank, Soho ou Covent Garden et termine la partie en tête.
+3490|En tête à Londres ! Paris t’attend avec quelque chose de très haut.
+3491|Garde une trésorerie saine et choisis tes combats. Une seule des trois suffit.
+3492|Paris a la tour la plus célèbre du monde. Ajoutons la tienne.
+3493|Saint-Germain, ce n’est pas pour les débutants, chérie.
+3494|Construis deux de tes rues jusqu’au niveau {#0} n’importe où à Paris. Les rues bon marché y arrivent le plus vite.
+3495|Magnifique ! Tes immeubles illuminent Paris. Tokyo, nous voilà.
+3496|Choisis tes deux rues les moins chères et monte-les niveau par niveau. Garde un peu d’argent pour les loyers.
+3497|Tokyo ! {@0}, la foule et le carrefour le plus fréquenté du monde. Le prix : un groupe de couleur complet.
+3498|À Tokyo, on prévoit dix coups d’avance. Et toi ?
+3499|Possède toutes les rues d’une couleur, n’importe laquelle. Les échanges comptent !
+3500|Tokyo brille à tes couleurs. Plus qu’une ville : New York.
+3501|Ici, les groupes partent vite. Achète dès que tu peux et échange la dernière rue qu’il te faut.
+3502|New York. Le dernier arrêt. Tribeca et Billionaires’ Row : le sommet de toutes les skylines.
+3503|Tout le monde veut réussir ici. Un seul de nous y arrivera.
+3504|Possède Tribeca ou Billionaires’ Row et gagne. Fais-le, et toute la skyline est à toi.
+3505|Tu l’as fait ! De Nairobi à New York : la skyline est à toi. {@0} terminé ! 🏆
+3506|Le boss final est coriace. Garde de l’argent pour les prix new-yorkais et remporte la table.

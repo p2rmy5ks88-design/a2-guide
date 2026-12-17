@@ -12,7 +12,7 @@
 if(window.SkylineHoliday)return;
 const TOKEN='🎆',FRAME='holiday';
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
-const L=s=>{try{return typeof loc==='function'?loc(s):s}catch(e){return s}};
+const L=s=>s; // text is translated on screen by lib/i18n.js
 const nowD=()=>window.__holidayNow?new Date(window.__holidayNow):new Date();
 const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 
@@ -25,7 +25,7 @@ function windows(y){const E=easter(y);return[
   {...WINTER,id:'winter-'+y,start:new Date(y,11,15),end:new Date(y+1,0,7)}]}
 function current(){const n=nowD();return windows(n.getFullYear()).find(w=>n>=w.start&&n<w.end)||null}
 function upcoming(){const n=nowD(),y=n.getFullYear();return windows(y).concat(windows(y+1)).filter(w=>w.start>n).sort((a,b)=>a.start-b.start)[0]}
-const dateTxt=d=>{try{return d.toLocaleDateString(undefined,{day:'numeric',month:'long'})}catch(e){return ymd(d)}};
+const dateTxt=d=>{let lang;try{lang=window.SkylineI18n?SkylineI18n.active():undefined}catch(e){}try{return d.toLocaleDateString(lang,{day:'numeric',month:'long'})}catch(e){return ymd(d)}};
 const lastDay=w=>new Date(w.end.getTime()-864e5);
 
 /* ---------- rewards ---------- */
@@ -52,12 +52,13 @@ function giftReady(){const h=st();return !!h&&h.gifts<GIFTS.length&&h.last!==ymd
 function claimable(){const h=st();if(!h)return[];return TIERS.map((t,i)=>i).filter(i=>h.snow>=TIERS[i][0]&&!h.claimed.includes(i))}
 function openGift(){const h=st();if(!h||!giftReady())return null;const i=h.gifts,r=GIFTS[i],w=current();h.gifts++;h.last=ymd(nowD());pay(r,h.id+':gift'+i,w.name+' gift');return r}
 function claimTier(i){const h=st();if(!h||h.claimed.includes(i)||h.snow<TIERS[i][0])return null;h.claimed.push(i);const w=current();pay(TIERS[i][1],h.id+':tier'+i,w.name+' tier '+(i+1));return TIERS[i][1]}
-function howText(){const w=current();if(w)return L('Holiday token')+': '+L(`reach tier 10 of ${w.name}`)+` (${L('until')} ${dateTxt(lastDay(w))}). `+L('Keep it forever once earned.');
-  const u=upcoming();return L('Holiday token')+': '+L(`returns with ${u.name}`)+` (${L('from')} ${dateTxt(u.start)}). `+L('Keep it forever once earned.')}
+// Whole sentences (no dates inside) so the language layer can translate them.
+function howText(){const w=current();if(w)return w.kind==='winter'?'Holiday token: reach tier 10 of the Winter Lights event before it ends. Keep it forever once earned.':'Holiday token: reach tier 10 of the Spring Lights event before it ends. Keep it forever once earned.';
+  return upcoming().kind==='spring'?'Holiday token: it returns with the Spring Lights event at Easter. Keep it forever once earned.':'Holiday token: it returns with the Winter Lights event in December. Keep it forever once earned.'}
 
 /* match rewards: every finished match earns snowflakes while an event is on */
 if(typeof progressGameEnd==='function'){const _p=progressGameEnd;progressGameEnd=function(w){const r=_p.apply(this,arguments);try{const h=st();if(r&&h){const hum=typeof ownerHumans==='function'?ownerHumans():[];const won=hum.includes(w),n=SNOW_GAME+(won?SNOW_WIN:0);h.snow+=n;savePref();
-  if(!FAST)setTimeout(()=>{try{toast(`${current().uicon} +${n} ${current().unit} · ${current().name}`)}catch(e){}},900);bell()}}catch(e){}return r}}
+  if(!FAST)setTimeout(()=>{try{toast(`${current().uicon} +${n} ${current().unit}`)}catch(e){}},900);bell()}}catch(e){}return r}}
 
 /* sparkle trail behind the Firework Rocket while it moves */
 if(typeof hopTo==='function'){const _h=hopTo;hopTo=async function(p){if(!p||p.tok!==TOKEN||!window.SkylineClassicFx||!SkylineClassicFx.trail)return _h.apply(this,arguments);
@@ -89,17 +90,17 @@ const sty=document.createElement('style');sty.textContent=css;document.head.appe
 
 function body(){const w=current(),h=st();if(!w||!h)return `<p>${esc(howText())}</p>`;
   const today=giftReady()?h.gifts:-1;
-  const cal=GIFTS.map((g,i)=>`<div class="hol-g${i<h.gifts?' done':''}${i===today?' today':''}"><i>${i<h.gifts||i===today?icon(g,w):'🎁'}</i><span>${esc(L('Day'))} ${i+1}</span>${i<h.gifts||i===today?`<small>${esc(label(g,w))}</small>`:''}</div>`).join('');
+  const cal=GIFTS.map((g,i)=>`<div class="hol-g${i<h.gifts?' done':''}${i===today?' today':''}"><i>${i<h.gifts||i===today?icon(g,w):'🎁'}</i><span>Day ${i+1}</span>${i<h.gifts||i===today?`<small>${esc(label(g,w))}</small>`:''}</div>`).join('');
   const top=TIERS[TIERS.length-1][0],nx=TIERS.find(t=>h.snow<t[0]);
-  const tr=TIERS.map(([need,r],i)=>{const got=h.claimed.includes(i),ready=!got&&h.snow>=need;return `<button type="button" class="hol-t${got?' got':''}${ready?' ready':''}${i===9?' top':''}" data-tier="${i}"${ready?'':' tabindex="-1"'}><b>${esc(L('Tier'))} ${i+1}</b><i>${icon(r,w)}</i><span>${esc(label(r,w))}</span><small>${got?'✓':ready?esc(L('Claim')):need+' '+w.uicon}</small></button>`}).join('');
-  return `<p class="hol-sub">${esc(L('Open one free gift each day and play matches to light up the track.'))} ${esc(L('Ends'))} ${esc(dateTxt(lastDay(w)))}.</p>
-   <div class="hol-row"><b>${esc(L('Gift calendar'))}</b>${giftReady()?`<button type="button" class="ibtn gold" id="holGift">🎁 ${esc(L('Open today’s gift'))}</button>`:`<small>${h.gifts>=GIFTS.length?esc(L('All gifts opened')):esc(L('Next gift tomorrow'))}</small>`}</div>
+  const tr=TIERS.map(([need,r],i)=>{const got=h.claimed.includes(i),ready=!got&&h.snow>=need;return `<button type="button" class="hol-t${got?' got':''}${ready?' ready':''}${i===9?' top':''}" data-tier="${i}"${ready?'':' tabindex="-1"'}><b>Tier ${i+1}</b><i>${icon(r,w)}</i><span>${esc(label(r,w))}</span><small>${got?'✓':ready?'Claim':need+' '+w.uicon}</small></button>`}).join('');
+  return `<p class="hol-sub"><span>Open one free gift each day and play matches to light up the track.</span> <span>Ends:</span> <span>${esc(dateTxt(lastDay(w)))}</span></p>
+   <div class="hol-row"><b>Gift calendar</b>${giftReady()?`<button type="button" class="ibtn gold" id="holGift"><span aria-hidden="true">🎁</span> <span>Open today’s gift</span></button>`:`<small>${h.gifts>=GIFTS.length?'All gifts opened':'Next gift tomorrow'}</small>`}</div>
    <div class="hol-cal">${cal}</div>
-   <div class="hol-row"><b>${esc(L('Event track'))}</b><small>${w.uicon} ${Math.min(h.snow,top)} / ${top}${nx?'':' ✓'}</small></div>
+   <div class="hol-row"><b>Event track</b><small>${w.uicon} ${Math.min(h.snow,top)} / ${top}${nx?'':' ✓'}</small></div>
    <div class="hol-bar"><i style="width:${Math.min(100,h.snow/top*100)}%"></i></div>
-   <small>${esc(L(`Every finished match: +${SNOW_GAME} ${w.unit}, +${SNOW_WIN} more for a win.`))}</small>
+   <small>${esc(`Every finished match: +${SNOW_GAME} ${w.unit}, +${SNOW_WIN} more for a win.`)}</small>
    <div class="hol-tr">${tr}</div>
-   <div class="hol-tok"><i>${TOKEN}</i><span><b>${esc(L('Firework Rocket'))}</b> · ${esc(L('Midnight Payday: once per match, a pass of Start pays double. Gold sparkle trail.'))}<br><small>${esc(L('Only earned during holiday events. Yours to keep and play all year once earned. It returns at Easter.'))}${owned()?' '+esc(L('You own it.')):''}</small></span></div>`}
+   <div class="hol-tok"><i>${TOKEN}</i><span><b>Firework Rocket</b><br><span>Midnight Payday: once per match, a pass of Start pays double. Gold sparkle trail.</span><br><small><span>Only earned during holiday events. Yours to keep and play all year once earned. It returns at Easter.</span>${owned()?' <span>You own it.</span>':''}</small></span></div>`}
 async function open(){if(typeof modal!=='function')return;const w=current();
   if(!w){await modal({cls:'hol-m',html:`<div class="mh">${esc(L('Holiday events'))}</div><p>${esc(howText())}</p>`,btns:[{k:'x',label:L('Close'),primary:true}]});return}
   const bind=panel=>{const B=panel.querySelector('.hol-body');if(!B)return;const redraw=()=>{B.innerHTML=body();bindIn()};

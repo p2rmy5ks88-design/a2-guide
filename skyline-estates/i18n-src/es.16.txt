@@ -1,0 +1,77 @@
+3430|Luces de Invierno
+3431|Completa el tutorial de Skyline Origins ({#0}/{#1}) → desbloquea City Ventures
+3432|❄️ Luces de Invierno
+3433|Abre un regalo gratis cada día y juega partidas para iluminar el recorrido.
+3434|Termina:
+3435|Calendario de regalos
+3436|Abrir el regalo de hoy
+3437|Recorrido del evento
+3438|Cada partida terminada: {#0} copos de nieve, {#1} más si ganas.
+3439|Marco Luces de Fiesta
+3440|Día de cobro {@0}: una vez por partida, pasar por la Salida paga el doble. Estela de chispas {@1}.
+3441|Solo se consigue en eventos festivos. Una vez tuya, la conservas y la usas todo el año. Vuelve en Semana Santa.
+3442|Siguiente regalo mañana
+3443|Día de cobro {@0}
+3444|Doble cobro en la Salida una vez por partida
+3445|Día de cobro {#0} · Doble cobro en la Salida una vez por partida
+3446|Día de cobro {#0} · {#1} repetición de tirada por partida · Doble cobro en la Salida una vez por partida
+3447|Día de cobro {#0} · {#1} repetición de tirada por partida · Doble cobro en la Salida una vez por partida · XP del jugador {#2}
+3448|Llega a Caótica para fusionar esta ficha con otra ficha Caótica de Mar y Cielo.
+3449|Equipar ficha
+3450|Día de cobro {#0}
+3451|{#0} repetición de tirada
+3452|Desbloquear · {#0} monedas
+3453|Ficha festiva: llega al nivel {#0} del evento Luces de Invierno antes de que termine. Una vez tuya, es para siempre.
+3454|🎆 ¡Día de cobro {@0}! {@1} cobra el doble
+3455|Día de cobro {@1} de {@0}: ¡cobro doble!
+3456|Ficha festiva. Despega de casilla en casilla con una estela de chispas doradas.
+3457|Día de cobro {@0} · Día de cobro {#0} · {#1} repetición de tirada por partida · Doble cobro en la Salida una vez por partida
+3458|Un cobro doble
+3459|Luces de Fiesta
+3460|Recorrido del evento festivo, nivel {#0}
+3461|❄️ {#0} copos de nieve
+3462|Luces de Primavera
+3463|Cada partida terminada: {#0} huevos, {#1} más si ganas.
+3464|Ficha festiva: llega al nivel {#0} del evento Luces de Primavera antes de que termine. Una vez tuya, es para siempre.
+3465|Ficha festiva: vuelve con el evento Luces de Primavera en Semana Santa. Una vez tuya, es para siempre.
+3466|Ficha festiva: vuelve con el evento Luces de Invierno en diciembre. Una vez tuya, es para siempre.
+3467|Eventos festivos
+3468|{#0} huevos
+3469|{#0} copos de nieve
+3470|Kariobangi será mía antes del almuerzo. ¡Suerte, novata!
+3471|¡Nairobi es tuya! Rumbo a Lagos. Viaja ligera, la ciudad va rápido.
+3472|¡Lagos! Aquí cada calle pertenece a una familia de color, y las familias rinden más juntas.
+3473|Negocio rápido y negocio duro. ¿Hacemos un trato?
+3474|Consigue {#0} calles del mismo color. Compra al verla o intercambia la que te falte.
+3475|¡Una pareja a juego! Lagos te adora. Próxima parada: Mumbai, donde construimos.
+3476|{@0} resistió esta vez. Compra pronto e intercambia por una calle que combine con una tuya.
+3477|¡En Mumbai la brisa del mar es gratis, pero las casas no!
+3478|Dadar tiene la mejor comida de la ciudad. Yo construyo primero.
+3479|Con {#0} calles cualesquiera ya puedes construir. Pon {#1} casas en cualquier parte de Mumbai.
+3480|¡Mira ese horizonte de Mumbai! Brasil te llama, y paga alquiler.
+3481|Compra dos calles pronto y luego gasta en casas antes de quedarte sin dinero.
+3482|¡Temporada de {@0}! Multitudes por todas partes, y cada visitante paga alquiler.
+3483|Trae tus zapatos de baile, amiga. ¡Y tu cartera!
+3484|Cobra {#0} de alquiler a tus rivales. Las casas hacen crecer el alquiler rápido.
+3485|¡Tu libro de alquileres está lleno! Ahora Londres: hora de vencer al gran dinero.
+3486|Construye casas para subir tu alquiler y deja que los visitantes vengan a ti.
+3487|Londres. Dos rivales, una mesa y una provocación muy educada.
+3488|¿Southbank? ¿Soho? ¿Covent Garden? Me quedaré con todas.
+3489|Consigue Southbank, Soho o Covent Garden y termina la partida en primer lugar.
+3490|¡Primera en Londres! París te espera con algo muy alto.
+3491|Mantén tu dinero sano y elige bien tus batallas. Con una de esas tres basta.
+3492|París tiene la torre más famosa del mundo. Añadamos la tuya.
+3493|Saint-Germain no es para principiantes, chérie.
+3494|Construye dos de tus calles hasta el nivel {#0} en cualquier parte de París. Las calles baratas llegan antes.
+3495|¡Magnifique! Tus edificios iluminan París. Tokio, allá vamos.
+3496|Elige tus dos calles más baratas y súbelas nivel a nivel. Guarda algo de dinero para el alquiler.
+3497|¡Tokio! {@0}, multitudes y el cruce más concurrido de la Tierra. El premio es un grupo de color completo.
+3498|En Tokio planeamos diez jugadas por adelantado. ¿Y tú?
+3499|Consigue todas las calles de un color, el que sea. ¡Los intercambios cuentan!
+3500|Tokio brilla con tus colores. Queda una ciudad: Nueva York.
+3501|Aquí los grupos vuelan. Compra al verla e intercambia por la última calle que te falte.
+3502|Nueva York. La última parada. Tribeca y Billionaires’ Row: la cima de todo horizonte.
+3503|Todos quieren triunfar aquí. Solo uno de nosotros lo hará.
+3504|Consigue Tribeca o Billionaires’ Row y gana. Hazlo y todo el horizonte será tuyo.
+3505|¡Lo lograste! De Nairobi a Nueva York: el horizonte es tuyo. ¡{@0} completada! 🏆
+3506|El jefe final es duro. Guarda dinero para los precios de Nueva York y gana la mesa.

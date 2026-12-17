@@ -1,0 +1,77 @@
+3430|Kış Işıkları
+3431|Skyline Origins eğitimini tamamla ({#0}/{#1}) → City Ventures’ın kilidini açar
+3432|❄️ Kış Işıkları
+3433|Her gün bir ücretsiz hediye aç ve yolu aydınlatmak için maç oyna.
+3434|Bitiş:
+3435|Hediye takvimi
+3436|Bugünün hediyesini aç
+3437|Etkinlik yolu
+3438|Biten her maç: {#0} kar tanesi, kazanırsan {#1} daha.
+3439|Bayram Işıkları çerçevesi
+3440|{@0} Maaş Günü: maç başına bir kez, Başlangıç’tan geçmek iki kat öder. {@1} kıvılcım izi.
+3441|Yalnızca bayram etkinliklerinde kazanılır. Kazandıktan sonra senindir ve bütün yıl oynarsın. Paskalya’da geri döner.
+3442|Sonraki hediye yarın
+3443|{@0} Maaş Günü
+3444|Maç başına bir kez Başlangıç’ta çift maaş
+3445|Maaş günü {#0} · Maç başına bir kez Başlangıç’ta çift maaş
+3446|Maaş günü {#0} · oyun başına {#1} tekrar atış · Maç başına bir kez Başlangıç’ta çift maaş
+3447|Maaş günü {#0} · oyun başına {#1} tekrar atış · Maç başına bir kez Başlangıç’ta çift maaş · oyuncu XP {#2}
+3448|Bu piyonu başka bir Kaotik Deniz ve Gökyüzü piyonuyla birleştirmek için Kaotik’e ulaş.
+3449|Piyonu kuşan
+3450|Maaş günü {#0}
+3451|{#0} tekrar atış
+3452|Kilidi aç · {#0} jeton
+3453|Bayram piyonu: Kış Işıkları etkinliği bitmeden {#0}. seviyeye ulaş. Kazandıktan sonra sonsuza dek senindir.
+3454|🎆 {@0} Maaş Günü! {@1} çift maaş alıyor
+3455|{@0} için {@1} Maaş Günü: çift maaş!
+3456|Bayram piyonu. Altın bir kıvılcım iziyle kareden kareye fırlar.
+3457|{@0} Maaş Günü · Maaş günü {#0} · oyun başına {#1} tekrar atış · Maç başına bir kez Başlangıç’ta çift maaş
+3458|Bir kez çift maaş
+3459|Bayram Işıkları
+3460|Bayram etkinliği yolu, seviye {#0}
+3461|❄️ {#0} kar tanesi
+3462|Bahar Işıkları
+3463|Biten her maç: {#0} yumurta, kazanırsan {#1} daha.
+3464|Bayram piyonu: Bahar Işıkları etkinliği bitmeden {#0}. seviyeye ulaş. Kazandıktan sonra sonsuza dek senindir.
+3465|Bayram piyonu: Paskalya’da Bahar Işıkları etkinliğiyle geri döner. Kazandıktan sonra sonsuza dek senindir.
+3466|Bayram piyonu: Aralık’ta Kış Işıkları etkinliğiyle geri döner. Kazandıktan sonra sonsuza dek senindir.
+3467|Bayram etkinlikleri
+3468|{#0} yumurta
+3469|{#0} kar tanesi
+3470|Kariobangi öğle yemeğinden önce benim. Bol şans, çaylak!
+3471|Nairobi senin! Sırada Lagos. Hafif yolculuk et, şehir hızlı.
+3472|Lagos! Burada her sokak bir renk ailesine ait ve aileler birlikteyken daha çok kazandırır.
+3473|Hızlı takas ederim, sert takas ederim. Anlaşalım mı?
+3474|Aynı renkten {#0} sokağa sahip ol. Görür görmez al ya da eksik olanı takasla.
+3475|Eşleşen bir çift! Lagos seni seviyor. Sıradaki durak: inşa ettiğimiz Mumbai.
+3476|{@0} bu sefer dayandı. Erken al ve senin bir sokağınla eşleşen bir sokak için takas yap.
+3477|Mumbai’de deniz meltemi bedava ama evler değil!
+3478|Şehrin en iyi yemekleri Dadar’da. İlk ben inşa ediyorum.
+3479|Herhangi {#0} sokakla inşa edebilirsin. Mumbai’nin herhangi bir yerine {#1} ev koy.
+3480|Şu Mumbai silüetine bak! Brezilya çağırıyor ve kira ödüyor.
+3481|Erken iki sokak al, sonra paran bitmeden evlere harca.
+3482|{@0} sezonu! Her yer kalabalık ve her ziyaretçi kira ödüyor.
+3483|Dans ayakkabılarını getir, amigo. Cüzdanını da!
+3484|Rakiplerinden {#0} kira topla. Evler kirayı hızla büyütür.
+3485|Kira defterin doldu! Sırada Londra: büyük parayı yenme zamanı.
+3486|Kirani artırmak için ev inşa et, ziyaretçiler sana gelsin.
+3487|Londra. İki rakip, bir masa ve çok kibar laf sokmalar.
+3488|Southbank mı? Soho mu? Covent Garden mı? Hepsini alacağım.
+3489|Southbank, Soho ya da Covent Garden’a sahip ol ve maçı birinci bitir.
+3490|Londra’da zirvedesin! Paris çok yüksek bir şeyle bekliyor.
+3491|Kasanı sağlam tut ve savaşlarını seç. O üçünden biri yeter.
+3492|Paris dünyanın en ünlü kulesine sahip. Seninkini de ekleyelim.
+3493|Saint-Germain yeni başlayanlara göre değil, chérie.
+3494|Paris’in herhangi bir yerinde iki sokağını {#0}. seviyeye çıkar. Ucuz sokaklar oraya en hızlı ulaşır.
+3495|Magnifique! Binaların Paris’i aydınlatıyor. Tokyo, geliyoruz.
+3496|En ucuz iki sokağını seç ve seviye seviye yükselt. Kira için biraz para ayır.
+3497|Tokyo! {@0}, kalabalıklar ve dünyanın en yoğun kavşağı. Ödül tam bir renk seti.
+3498|Tokyo’da on hamle önceden plan yaparız. Ya sen?
+3499|Bir rengin tüm sokaklarına sahip ol, hangi renk olursa. Takaslar sayılır!
+3500|Tokyo senin renklerinle parlıyor. Bir şehir kaldı: New York.
+3501|Burada setler hızlı gider. Görür görmez al ve eksik son sokak için takas yap.
+3502|New York. Son durak. Tribeca ve Billionaires’ Row: her silüetin zirvesi.
+3503|Herkes burada başarmak ister. Yalnızca birimiz başaracak.
+3504|Tribeca ya da Billionaires’ Row’a sahip ol ve kazan. Başarırsan bütün silüet senin.
+3505|Başardın! Nairobi’den New York’a: silüet senin. {@0} tamamlandı! 🏆
+3506|Son patron zorlu. New York fiyatları için para ayır ve masayı kazan.

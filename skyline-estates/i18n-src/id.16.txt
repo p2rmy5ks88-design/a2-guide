@@ -1,0 +1,77 @@
+3430|Cahaya Musim Dingin
+3431|Selesaikan tutorial Skyline Origins ({#0}/{#1}) → membuka City Ventures
+3432|❄️ Cahaya Musim Dingin
+3433|Buka satu hadiah gratis setiap hari dan mainkan pertandingan untuk menerangi jalur.
+3434|Berakhir:
+3435|Kalender hadiah
+3436|Buka hadiah hari ini
+3437|Jalur acara
+3438|Setiap pertandingan selesai: {#0} kepingan salju, {#1} lagi jika menang.
+3439|Bingkai Cahaya Liburan
+3440|Hari Gajian {@0}: sekali per pertandingan, melewati Start membayar dua kali lipat. Jejak percikan {@1}.
+3441|Hanya didapat saat acara liburan. Setelah didapat, jadi milikmu dan bisa dimainkan sepanjang tahun. Kembali saat Paskah.
+3442|Hadiah berikutnya besok
+3443|Hari Gajian {@0}
+3444|Gajian ganda di Start sekali per permainan
+3445|Hari gajian {#0} · Gajian ganda di Start sekali per permainan
+3446|Hari gajian {#0} · {#1} lemparan ulang per permainan · Gajian ganda di Start sekali per permainan
+3447|Hari gajian {#0} · {#1} lemparan ulang per permainan · Gajian ganda di Start sekali per permainan · XP pemain {#2}
+3448|Capai Kaotis untuk menggabungkan token ini dengan token Kaotis Laut & Langit lainnya.
+3449|Pasang token
+3450|Hari gajian {#0}
+3451|{#0} lemparan ulang
+3452|Buka · {#0} koin
+3453|Token liburan: capai tingkat {#0} acara Cahaya Musim Dingin sebelum berakhir. Setelah didapat, jadi milikmu selamanya.
+3454|🎆 Hari Gajian {@0}! {@1} menerima gajian ganda
+3455|Hari Gajian {@1} milik {@0}: gajian ganda!
+3456|Token liburan. Meluncur dari petak ke petak dengan jejak percikan emas.
+3457|Hari Gajian {@0} · Hari gajian {#0} · {#1} lemparan ulang per permainan · Gajian ganda di Start sekali per permainan
+3458|Satu gajian ganda
+3459|Cahaya Liburan
+3460|Jalur acara liburan, tingkat {#0}
+3461|❄️ {#0} kepingan salju
+3462|Cahaya Musim Semi
+3463|Setiap pertandingan selesai: {#0} telur, {#1} lagi jika menang.
+3464|Token liburan: capai tingkat {#0} acara Cahaya Musim Semi sebelum berakhir. Setelah didapat, jadi milikmu selamanya.
+3465|Token liburan: kembali bersama acara Cahaya Musim Semi saat Paskah. Setelah didapat, jadi milikmu selamanya.
+3466|Token liburan: kembali bersama acara Cahaya Musim Dingin pada bulan Desember. Setelah didapat, jadi milikmu selamanya.
+3467|Acara liburan
+3468|{#0} telur
+3469|{#0} kepingan salju
+3470|Kariobangi jadi milikku sebelum makan siang. Semoga berhasil, pemula!
+3471|Nairobi milikmu! Lanjut ke Lagos. Bawa barang sedikit, kota ini bergerak cepat.
+3472|Lagos! Setiap jalan di sini masuk satu keluarga warna, dan keluarga menghasilkan lebih banyak bila bersama.
+3473|Aku berdagang cepat dan keras. Mau bikin kesepakatan?
+3474|Miliki {#0} jalan dengan warna yang sama. Beli begitu terlihat, atau tukar yang kamu butuhkan.
+3475|Pasangan serasi! Lagos menyukaimu. Perhentian berikutnya: Mumbai, tempat kita membangun.
+3476|{@0} bertahan kali ini. Beli lebih awal, dan tukar dengan jalan yang cocok dengan milikmu.
+3477|Di Mumbai angin laut gratis, tapi rumah tidak!
+3478|Dadar punya makanan terbaik di kota. Aku membangun duluan.
+3479|Dengan {#0} jalan apa saja kamu bisa membangun. Taruh {#1} rumah di mana saja di Mumbai.
+3480|Lihat cakrawala Mumbai itu! Brasil memanggil, dan membayar sewa.
+3481|Beli dua jalan lebih awal, lalu belanjakan untuk rumah sebelum uangmu habis.
+3482|Musim {@0}! Keramaian di mana-mana, dan setiap pengunjung membayar sewa.
+3483|Bawa sepatu dansamu, amigo. Dan dompetmu!
+3484|Kumpulkan {#0} sewa dari para rival. Rumah membuat sewa naik cepat.
+3485|Buku sewamu penuh! Berikutnya London: saatnya mengalahkan uang besar.
+3486|Bangun rumah untuk menaikkan sewa, lalu biarkan pengunjung datang padamu.
+3487|London. Dua rival, satu meja, dan ejekan yang sangat sopan.
+3488|Southbank? Soho? Covent Garden? Akan kuambil semuanya.
+3489|Miliki Southbank, Soho, atau Covent Garden dan selesaikan pertandingan di posisi pertama.
+3490|Teratas di London! Paris menunggu dengan sesuatu yang tinggi.
+3491|Jaga kas tetap sehat dan pilih pertarunganmu. Satu dari tiga itu sudah cukup.
+3492|Paris punya menara paling terkenal di dunia. Mari tambahkan milikmu.
+3493|Saint-Germain bukan untuk pemula, chérie.
+3494|Bangun dua jalanmu sampai level {#0} di mana saja di Paris. Jalan murah paling cepat sampai.
+3495|Magnifique! Bangunanmu menerangi Paris. Tokyo, kami datang.
+3496|Pilih dua jalan termurahmu dan bangun level demi level. Sisakan sedikit uang untuk sewa.
+3497|Tokyo! {@0}, keramaian, dan persimpangan tersibuk di Bumi. Hadiahnya satu set warna lengkap.
+3498|Di Tokyo kami merencanakan sepuluh langkah ke depan. Kamu?
+3499|Miliki semua jalan dari satu warna, warna apa saja. Tukar-menukar dihitung!
+3500|Tokyo bersinar dengan warnamu. Tinggal satu kota: New York.
+3501|Set cepat habis di sini. Beli begitu terlihat dan tukar jalan terakhir yang kamu butuhkan.
+3502|New York. Perhentian terakhir. Tribeca dan Billionaires’ Row: puncak setiap cakrawala.
+3503|Semua orang ingin sukses di sini. Hanya satu dari kita yang berhasil.
+3504|Miliki Tribeca atau Billionaires’ Row dan menang. Lakukan, dan seluruh cakrawala jadi milikmu.
+3505|Kamu berhasil! Dari Nairobi ke New York: cakrawala milikmu. {@0} selesai! 🏆
+3506|Bos terakhir tangguh. Simpan uang untuk harga New York dan menangkan meja.
