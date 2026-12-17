@@ -13,7 +13,7 @@ function token(){const now=Math.floor(Date.now()/1000),head=b64({alg:'ES256',kid
 async function api(method,p,body){const r=await fetch('https://api.appstoreconnect.apple.com'+p,{method,headers:{Authorization:'Bearer '+token(),'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined});
  const t=await r.text();if(!r.ok){const e=Error(method+' '+p.split('?')[0]+' -> '+r.status+' '+t.slice(0,400));e.status=r.status;throw e}return t?JSON.parse(t):{}}
 const versions=await api('GET',`/v1/apps/${APP}/appStoreVersions?filter[platform]=IOS&limit=10`);
-const EDITABLE=['PREPARE_FOR_SUBMISSION','DEVELOPER_REJECTED','REJECTED','METADATA_REJECTED','READY_FOR_REVIEW','READY_FOR_SUBMISSION','INVALID_BINARY'];
+const EDITABLE=['PREPARE_FOR_SUBMISSION','DEVELOPER_REJECTED','REJECTED','METADATA_REJECTED','READY_FOR_REVIEW','READY_FOR_SUBMISSION','WAITING_FOR_REVIEW','INVALID_BINARY'];
 const version=versions.data.find(v=>EDITABLE.includes(v.attributes.appStoreState||v.attributes.appVersionState));
 if(!version)throw Error('no editable iOS version: '+versions.data.map(v=>v.attributes.versionString+':'+(v.attributes.appStoreState||v.attributes.appVersionState)).join(', '));
 console.log('version',version.attributes.versionString,version.attributes.appStoreState||version.attributes.appVersionState);
