@@ -4145,7 +4145,7 @@ function captureEstate(g,me){const city=CITY_DATA[g.set?.city]?g.set.city:'skyli
 
 
 const perksOn=()=>!G||G.set.perks!==false;
-const perkOf=p=>{const lv=perksOn()&&p&&Number.isInteger(p.tl)?Math.max(1,Math.min(TL_MAX,p.tl)):1;if(G&&G.tokenPowerVersion!==2&&G.tokenPowerVersion!==3)return TOKEN_LV[lv];const R=p&&p.fx&&lv===6&&fuseOk(p.tok,p.fx)?fusedPower(p.tok,p.fx):tokenPower(p?.tok,lv);return estatePerks(p,R)};
+const perkOf=p=>{const lv=perksOn()&&p&&Number.isInteger(p.tl)?Math.max(1,Math.min(TL_MAX,p.tl)):1;if(G&&G.tokenPowerVersion!==2&&G.tokenPowerVersion!==3)return TOKEN_LV[lv];let R=p&&p.fx&&lv===6&&fuseOk(p.tok,p.fx)?fusedPower(p.tok,p.fx):tokenPower(p?.tok,lv);if(!perksOn()&&R.mid)R={...R,mid:0};return estatePerks(p,R)};
 function payday(p){return Math.round(PAYDAY*(1+perkOf(p).pay))}
 
 /* ---- premium cosmetics ---- */
