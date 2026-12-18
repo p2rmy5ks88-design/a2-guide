@@ -24,8 +24,13 @@ c=SC.content(raw,dec14);assert.equal(c.current,1);assert.deepEqual(c.seasons.map
 ok('The next Season is sent ahead so the app can switch the moment the clock rolls over');
 
 assert.equal(SC.sanitize(2,{name:'Hidden',enabled:false}),null);assert.equal(SC.sanitize(2,{name:'<b>x</b>'}),null);assert.equal(SC.sanitize(2,null),null);
-assert.deepEqual(SC.content(null,dec14).seasons,[]);
+assert.deepEqual(SC.content(null,dec14).seasons.map(s=>s.name),[SC.sanitize(2,SC.BUNDLED.s2).name]);
+assert.deepEqual(SC.content({s2:{name:'Hidden',enabled:false}},dec18+1000).seasons.map(s=>s.n),[3]);
 ok('Disabled, missing or unsafe content falls back to the built-in Season');
+{const b=SC.content({},dec18+1000);assert.deepEqual(b.seasons.map(s=>s.n),[2,3]);
+ for(const s of b.seasons){let cores=0;for(const t of ['free','prem'])for(const r of Object.values(s[t]||{}))cores+=r.cores||0;assert.equal(cores,6,s.name+' has six Forge Cores')}
+ assert.equal(SC.content({s2:{name:'From console'}},dec18+1000).seasons[0].name,'From console');}
+ok('Seasons in seasons/seasons.json ship with the service, and a console entry for the same Season wins');
 const IB=require('../competition/inbox.cjs');
 const box={b:{title:'Older',body:'Hi',at:dec14-1000},a:{title:'Newest',body:'Line one\nLine two',kind:'event',at:dec14},p:{title:'Pinned',body:'Read me',pinned:true,at:dec14-5000},
   late:{title:'Future',body:'Not yet',at:dec14+1e6},old:{title:'Gone',body:'Expired',until:dec14-1},bad:{title:'<b>x</b>',body:'x'},off:{title:'Off',body:'x',enabled:false},'bad id!':{title:'x',body:'y'}};
