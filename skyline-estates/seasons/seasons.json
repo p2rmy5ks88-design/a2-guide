@@ -1,0 +1,82 @@
+{
+  "s2": {
+    "name": "New Year Neon",
+    "tagline": "A fresh season: six Forge Cores and new looks on the track",
+    "accent": "#ff4fd8",
+    "free": {
+      "3": { "coins": 3750 },
+      "6": { "dice": "candy" },
+      "8": { "coins": 1125, "cores": 1 },
+      "9": { "coins": 4500, "boost": 2 },
+      "12": { "fin": "neon" },
+      "15": { "fin": "crystal" },
+      "18": { "coins": 6000, "boost": 2 },
+      "20": { "coins": 1125, "cores": 1 },
+      "21": { "dice": "marble" },
+      "24": { "fin": "gold" },
+      "27": { "coins": 9000, "boost": 3 },
+      "30": { "surr": "neon" },
+      "32": { "coins": 1125, "cores": 1 },
+      "33": { "coins": 10500 },
+      "36": { "dice": "gold" },
+      "40": { "coins": 25000, "boost": 5, "cores": 1 }
+    },
+    "prem": {
+      "1": { "coins": 7500 },
+      "4": { "dice": "midnight" },
+      "7": { "coins": 6000, "boost": 2 },
+      "10": { "fin": "ruby" },
+      "13": { "surr": "lagoon" },
+      "14": { "coins": 1500, "cores": 1 },
+      "16": { "coins": 9000, "boost": 3 },
+      "19": { "dice": "mint" },
+      "22": { "surr": "emerald" },
+      "25": { "fin": "obsidian" },
+      "28": { "surr": "sapphire", "cores": 1 },
+      "31": { "fin": "chrome" },
+      "34": { "surr": "ice" },
+      "37": { "coins": 30000, "boost": 5 },
+      "40": { "surr": "skydeck", "coins": 37500 }
+    }
+  },
+  "s3": {
+    "name": "Golden Hour",
+    "tagline": "Sunlit towers, six Forge Cores and a golden finish",
+    "accent": "#ffb347",
+    "free": {
+      "3": { "coins": 3750 },
+      "6": { "dice": "mint" },
+      "8": { "coins": 1125, "cores": 1 },
+      "9": { "coins": 4500, "boost": 2 },
+      "12": { "fin": "chrome" },
+      "15": { "fin": "ruby" },
+      "18": { "coins": 6000, "boost": 2 },
+      "20": { "coins": 1125, "cores": 1 },
+      "21": { "dice": "midnight" },
+      "24": { "fin": "obsidian" },
+      "27": { "coins": 9000, "boost": 3 },
+      "30": { "surr": "garden" },
+      "32": { "coins": 1125, "cores": 1 },
+      "33": { "coins": 10500 },
+      "36": { "dice": "gold" },
+      "40": { "coins": 25000, "boost": 5, "cores": 1 }
+    },
+    "prem": {
+      "1": { "coins": 7500 },
+      "4": { "dice": "candy" },
+      "7": { "coins": 6000, "boost": 2 },
+      "10": { "fin": "crystal" },
+      "13": { "surr": "marble" },
+      "14": { "coins": 1500, "cores": 1 },
+      "16": { "coins": 9000, "boost": 3 },
+      "19": { "dice": "marble" },
+      "22": { "surr": "lava" },
+      "25": { "fin": "neon" },
+      "28": { "surr": "confetti", "cores": 1 },
+      "31": { "fin": "gold" },
+      "34": { "surr": "lagoon" },
+      "37": { "coins": 30000, "boost": 5 },
+      "40": { "surr": "skydeck", "coins": 37500 }
+    }
+  }
+}

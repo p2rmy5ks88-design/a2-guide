@@ -7,6 +7,10 @@
 - The Skyline Duel ranked ladder runs on the same clock. Ratings get a soft reset (halfway back to 1500), and the Leagues rankings list starts again.
 - With no server content, a Season uses the app's built-in name (Season 2 is "Skyline Gala") and the built-in reward track.
 
+## Publishing from the repository (preferred)
+
+Edit `skyline-estates/seasons/seasons.json` (one entry per Season, `s2`, `s3`, …, same fields as below), merge it, then run the **Publish Skyline Season content** workflow. It checks every entry, writes it to `skylineV2/seasons`, and confirms the service sends it. Keep the next Season in the file before the current one ends.
+
 ## Changing a Season's name, tagline, colour or rewards
 
 Open Firebase console → project **eko-estates** → Realtime Database → Data → **skylineV2**. Add a child **seasons** if it doesn't exist yet. Under it, add one entry per Season, named `s` plus the Season number players see (`s2`, `s3`, …):
