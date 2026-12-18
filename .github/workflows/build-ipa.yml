@@ -63,6 +63,7 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 14
           name: build-log
           path: build.log
           if-no-files-found: ignore

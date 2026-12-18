@@ -49,6 +49,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 5
           name: skyline-security-emulator-results
           path: |
             skyline-estates/security/firestore-wallet-results.json

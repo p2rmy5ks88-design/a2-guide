@@ -147,6 +147,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 5
           name: skyline-stability-stability
           path: ${{ runner.temp }}/skyline-*
           if-no-files-found: ignore
@@ -176,6 +177,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 5
           name: skyline-stability-management
           path: ${{ runner.temp }}/skyline-*
           if-no-files-found: ignore
@@ -211,6 +213,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 5
           name: skyline-stability-rules_a
           path: ${{ runner.temp }}/skyline-*
           if-no-files-found: ignore
@@ -249,6 +252,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 5
           name: skyline-stability-rules_b
           path: ${{ runner.temp }}/skyline-*
           if-no-files-found: ignore
@@ -288,6 +292,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 5
           name: skyline-stability-offline_matches
           path: ${{ runner.temp }}/skyline-*
           if-no-files-found: ignore
@@ -435,6 +440,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 5
           name: skyline-visual-${{ matrix.engine }}
           path: |
             ${{ runner.temp }}/native-roadmap-*.png

@@ -27,6 +27,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 5
           name: skyline-management-diagnostics
           if-no-files-found: warn
           path: ${{ runner.temp }}/skyline-management-browser.json
