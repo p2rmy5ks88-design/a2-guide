@@ -19,7 +19,10 @@ function track(t){const out={};if(!t||typeof t!=='object')return out;
 function sanitize(n,raw){if(!raw||typeof raw!=='object'||raw.enabled===false)return null;const name=text(raw.name,24);if(!name)return null;
   const out={n,name};const tag=text(raw.tagline,80);if(tag)out.tagline=tag;if(typeof raw.accent==='string'&&HEX.test(raw.accent))out.accent=raw.accent.toLowerCase();
   const free=track(raw.free),prem=track(raw.prem);if(Object.keys(free).length)out.free=free;if(Object.keys(prem).length)out.prem=prem;return out}
+// Seasons kept in the repository (seasons/seasons.json) ship with the service. An entry in the database for the same
+// Season replaces the bundled one, so the Firebase console still wins.
+const BUNDLED=(()=>{try{return require('../seasons/seasons.json')}catch{return {}}})();
 // The current and next Season, so the app can show the next one the moment the clock rolls over, even offline.
-function content(all,now){const cur=seasonNumber(now),pick=n=>sanitize(n,all&&all['s'+n]);
+function content(all,now){const cur=seasonNumber(now),src=Object.assign({},BUNDLED,all&&typeof all==='object'?all:{}),pick=n=>sanitize(n,src['s'+n]);
   return{version:1,current:cur,endsAt:EPOCH+cur*SEASON_MS,seasons:[pick(cur),pick(cur+1)].filter(Boolean)}}
-module.exports={EPOCH,SEASON_MS,TIERS,seasonNumber,sanitize,content};
+module.exports={EPOCH,SEASON_MS,TIERS,seasonNumber,sanitize,content,BUNDLED};
