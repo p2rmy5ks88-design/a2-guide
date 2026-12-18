@@ -25,22 +25,16 @@ jobs:
           for(const [k,v] of Object.entries(all)){if(!/^s[1-9][0-9]*$/.test(k))throw Error('bad key '+k);const c=SC.sanitize(+k.slice(1),v);if(!c)throw Error(k+' has no usable name');
             for(const t of ['free','prem'])if(Object.keys(v[t]||{}).length!==Object.keys(c[t]||{}).length)throw Error(k+' '+t+' has a tier the server would drop');console.log(k,c.name,'ok')}"
       - uses: google-github-actions/auth@v3
-        id: auth
         with:
           workload_identity_provider: ${{ vars.SKYLINE_COMPETITION_WIF_PROVIDER || secrets.SKYLINE_COMPETITION_WIF_PROVIDER }}
           service_account: ${{ vars.SKYLINE_COMPETITION_SERVICE_ACCOUNT || secrets.SKYLINE_COMPETITION_SERVICE_ACCOUNT }}
-          token_format: access_token
-          access_token_scopes: https://www.googleapis.com/auth/firebase.database,https://www.googleapis.com/auth/userinfo.email,https://www.googleapis.com/auth/cloud-platform
       - name: Write to the Realtime Database
-        env:
-          TOKEN: ${{ steps.auth.outputs.access_token }}
-          DB: https://eko-estates-default-rtdb.europe-west1.firebasedatabase.app
         run: |
-          node -e "
-          const all=require('./skyline-estates/seasons/seasons.json');
-          (async()=>{for(const [k,v] of Object.entries(all)){
-            const r=await fetch(process.env.DB+'/skylineV2/seasons/'+k+'.json',{method:'PUT',headers:{Authorization:'Bearer '+process.env.TOKEN,'Content-Type':'application/json'},body:JSON.stringify(v)});
-            const t=await r.text();if(!r.ok)throw Error(k+' -> '+r.status+' '+t.slice(0,300));console.log('published',k,v.name)}})().catch(e=>{console.error(e.message);process.exit(1)})"
+          node -e "const all=require('./skyline-estates/seasons/seasons.json');for(const [k,v] of Object.entries(all))require('fs').writeFileSync('/tmp/'+k+'.json',JSON.stringify(v))"
+          for f in /tmp/s[0-9]*.json; do k=$(basename "$f" .json)
+            npx --yes firebase-tools@latest database:set "/skylineV2/seasons/$k" "$f" --project eko-estates --instance eko-estates-default-rtdb --force --non-interactive
+            echo "published $k"
+          done
       - name: Check what the service sends
         run: |
           sleep 70
