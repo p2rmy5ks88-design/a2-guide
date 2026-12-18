@@ -30,6 +30,7 @@ jobs:
       - name: Upload derived offline assets for auditable release
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 5
           name: board1-generated-offline-assets
           path: |
             skyline-estates/offline-assets.js

@@ -21,8 +21,8 @@ const TYPES={'.html':'text/html','.js':'text/javascript','.css':'text/css','.png
  check('the banner says how many rewards are ready',/3 rewards ready to claim/.test(mid.line));
  check('no season-complete card mid-season',await p.evaluate(()=>!document.querySelector('#title .sd-complete')));
  await p.evaluate(()=>{const S=season();S.sxp=41*TIER_XP;S.prem=true;for(let t=1;t<=40;t++){S.cf[t]=1;S.cp[t]=1}savePref();showTitle()});await p.waitForTimeout(900);
- const done=await p.evaluate(()=>{const k=document.querySelector('#title .sd-complete');const c=[...document.querySelectorAll('#title #track .scell')];return{card:k&&k.textContent,claimed:c.every(x=>x.dataset.sdState==='claimed'&&/Claimed/.test(x.querySelector('em').textContent))}});
- check('a finished season shows the complete card with the next season',!!done.card&&/SEASON COMPLETE/.test(done.card)&&/Starts/.test(done.card)&&/SEASON 2/.test(done.card));
+ const done=await p.evaluate(()=>{const k=document.querySelector('#title .sd-complete');const c=[...document.querySelectorAll('#title #track .scell')];return{next:seasonDisplay(seasonNo())+1,card:k&&k.textContent,claimed:c.every(x=>x.dataset.sdState==='claimed'&&/Claimed/.test(x.querySelector('em').textContent))}});
+ check('a finished season shows the complete card with the next season',!!done.card&&/SEASON COMPLETE/.test(done.card)&&/Starts/.test(done.card)&&done.card.includes('SEASON '+done.next));
  check('every cell reads ✓ Claimed',done.claimed);
  check('no page errors',errors.length===0);
  console.log(`season-design-browser: ${passed} checks passed`);

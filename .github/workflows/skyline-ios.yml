@@ -239,6 +239,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 14
           name: skyline-estates-ios-simulator
           path: |
             ${{ runner.temp }}/skyline-ios-simulator.tar.gz

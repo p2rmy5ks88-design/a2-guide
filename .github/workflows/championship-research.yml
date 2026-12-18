@@ -55,6 +55,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 5
           name: championship-endgame-research
           path: /tmp/championship-results/
           if-no-files-found: warn

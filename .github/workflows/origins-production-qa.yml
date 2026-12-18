@@ -50,6 +50,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 5
           name: origins-production-${{ matrix.engine }}-evidence
           path: origins-production-review/
           if-no-files-found: ignore

@@ -88,6 +88,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 5
           name: weekly-home-landscape-screenshots
           path: ${{ runner.temp }}/weekly-home/*.png
           if-no-files-found: warn

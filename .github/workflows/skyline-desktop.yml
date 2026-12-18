@@ -70,6 +70,7 @@ jobs:
           node ../skyline-estates/tests/verify-bundle.cjs .
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 14
           name: skyline-estates-steam-deck
           path: skyline-estates-desktop/dist/*.AppImage
 

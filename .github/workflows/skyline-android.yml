@@ -112,6 +112,7 @@ jobs:
             -Pandroid.injected.signing.key.password="$KEY_PASS"
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 14
           name: skyline-estates-android-${{ env.VERSION_NAME }}
           path: |
             skyline-estates-app/android/app/build/outputs/apk/debug/*.apk
