@@ -9,7 +9,7 @@
 
 ## Publishing from the repository (preferred)
 
-Edit `skyline-estates/seasons/seasons.json` (one entry per Season, `s2`, `s3`, …, same fields as below), merge it, then run the **Publish Skyline Season content** workflow. It checks every entry, writes it to `skylineV2/seasons`, and confirms the service sends it. Keep the next Season in the file before the current one ends.
+Edit `skyline-estates/seasons/seasons.json` (one entry per Season, `s2`, `s3`, …, same fields as below), merge it, then run the **Deploy isolated Skyline competition service** workflow. The file ships with the service, so the apps get it within about 30 minutes without an app update. Keep the next Season in the file before the current one ends. An entry for the same Season in the Firebase console (below) replaces the one from the file.
 
 ## Changing a Season's name, tagline, colour or rewards
 
