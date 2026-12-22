@@ -109,66 +109,6 @@ const css=`
 #title .hd-spot small{white-space:normal!important;overflow:visible!important}
 #title .home.hd-on #rprof .tpill,#title .home.hd-on #rprof .hd-gear,#title .hd-spot .go{position:relative}
 #title .home.hd-on #rprof .tpill:after,#title .home.hd-on #rprof .hd-gear:after{content:'';position:absolute;inset:-8px -4px}
-/* ---- refinement 2: physical 3D tiles, Canva Lagos art{gap:calc(.6*var(--hd-u));perspective:calc(90*var(--hd-u))}
-#title .home.hd-on .hd-logo b{-webkit-text-stroke:calc(.07*var(--hd-u)) #6b4510;font-size:calc(3.4*var(--hd-u))}
-#title .home.hd-on .hd-logo svg{width:calc(11*var(--hd-u));height:calc(4*var(--hd-u))}
-#title .home.hd-on .hd-logo span{border-top:0!important;padding-top:calc(.7*var(--hd-u));margin-top:calc(.35*var(--hd-u));font-size:calc(1.05*var(--hd-u))!important;letter-spacing:.42em;
- background:linear-gradient(90deg,transparent,rgba(242,196,87,.9) 20%,rgba(242,196,87,.9) 80%,transparent) top center/88% 2px no-repeat}
-#title .hd-spot{gap:calc(.9*var(--hd-u))}
-#title .hd-spot .th{width:calc(7.9*var(--hd-u))}
-#title .hd-spot{padding-right:calc(.3*var(--hd-u))!important}
-#title .hd-spot .go{margin-right:calc(.3*var(--hd-u))!important}
-#title .hd-spot small{font-size:max(10px,calc(.98*var(--hd-u)))!important}
-#title .hd-spot small.rw{color:#fff3c4}
-#title .hd-spot .tx{overflow:hidden}
-#title .hd-spot small{white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis}
-#title .hd-spot b{font-size:calc(1.9*var(--hd-u))}
-#title .home.hd-on .hd-bg.art .hd-photo{background-position:center center}
-#title .home.hd-on .hd-bg.art .hd-grade{background:linear-gradient(180deg,rgba(10,10,40,.12) 0%,rgba(255,156,100,.035) 23%,rgba(0,0,0,0) 58%,rgba(5,9,26,.25) 82%,rgba(5,9,26,.64) 100%)!important;mix-blend-mode:normal}
-#title .home.hd-on .hd-bg.art .hd-lights{display:none}
-#title .hd-spot .th.garden{background-position:center 64%!important;background-size:cover!important}
-#title .hd-spot small.rw{white-space:normal!important;overflow:hidden!important;text-overflow:clip!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.15}
-@media (max-height:540px){
- #title .home.hd-on #rprof .tpill{height:max(28px,calc(2.9*var(--hd-u)))!important;font-size:max(11px,calc(1.3*var(--hd-u)))!important}
- #title .home.hd-on #rprof .hd-gear{width:30px;height:30px}
- #title .home.hd-on #rprof .tpill{min-height:0!important;max-height:32px!important}
- 
- #title .home.hd-on #rprof #tbWho .ri>b{font-size:max(12px,calc(1.75*var(--hd-u)))!important}
- #title .home.hd-on #rprof #tbWho .ri>b small{font-size:max(9.5px,calc(1.12*var(--hd-u)))!important}
- #title .hd-spot{min-height:0}
- #title .hd-spot small{font-size:max(8.5px,calc(1.05*var(--hd-u)))!important}
- #title .hd-spot small{white-space:nowrap!important;overflow:hidden!important}
- #title .hd-spot b{font-size:max(11px,calc(1.75*var(--hd-u)))}
- #title .hd-spot .tag{font-size:max(7.5px,calc(.95*var(--hd-u)))}
- 
- 
- 
- 
- 
- #title .hd-spot .th{width:calc(6.2*var(--hd-u))}
- #title .hd-spot small.rw{white-space:normal!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.1;font-size:max(8.5px,calc(.98*var(--hd-u)))!important}
- #title .hd-spot b{font-size:max(11px,calc(1.6*var(--hd-u)))!important}
- #title .hd-spot .tx{gap:1px}
- #title .hd-spot{min-height:64px!important;height:auto!important}
- 
- 
- 
- 
- 
- 
- #title .home.hd-dock .hd-di{font-size:max(8.5px,calc(1.05*var(--hd-u)))!important}
- #title .home.hd-dock .hd-di svg{width:max(17px,calc(2.35*var(--hd-u)))!important;height:max(17px,calc(2.35*var(--hd-u)))!important}
- #title .home.hd-on #rprof.topbar{left:max(env(safe-area-inset-left,0px),12px);right:max(env(safe-area-inset-right,0px),12px)}
- #title .home.hd-on .hd-badge{display:none}
- #title .home.hd-on .hd-logo{width:calc(22*var(--hd-u))}
- #title .home.hd-on .hd-logo b{font-size:calc(2.8*var(--hd-u))}
- #title .home.hd-dock{--hd-dockh:max(48px,calc(6.3*var(--hd-u)))}
- #title .home.hd-dock .hd-di span{margin-top:1px}
- #title .home.hd-dock .hd-di{height:calc(var(--hd-dockh) - 4px)!important;max-height:none!important}
- 
-}
-@media (prefers-reduced-motion:reduce){#title .home.hd-dock .hd-di{transition:none}}
-
 /* ---------- Home v2: Cinematic Lagos ---------- */
 #title .home.hd-on .hd-deco,#title .home.hd-on #tbLeague,#title .home.hd-on #rprof .xpbar,#title .home.hd-on #tbWho .xprow,#title .home.hd-on .hd-badge,#title .home.hd-on .hd-logo,#title .home.hd-on .rf-profile-chevron{display:none!important}
 #title .skyline-sc-header-amount:before{content:'SC ';font-weight:700}
