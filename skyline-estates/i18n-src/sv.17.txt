@@ -1,0 +1,134 @@
+3507|Living City-rum är avstängda just nu. Prova klassiskt online.
+3508|Uppdatera Skyline Estates för att gå med i Living City-rum.
+3509|Vänner och lag är avstängda just nu.
+3510|Kontrollera koden och försök igen.
+3511|Inbjudan har gått ut. Be din vän skicka en ny.
+3512|Den spelaren är inte tillgänglig.
+3513|Skapa ett Living City-rum först och bjud sedan in en vän.
+3514|Spela klart {#0} lagmatcher och bidra själv med minst en först.
+3515|Godkänn varandra som vänner innan ni bjuder in.
+3516|Den åtgärden stöds inte.
+3517|Vänta en stund innan du försöker igen.
+3518|Det finns inget Living City-rum med den koden.
+3519|Rummet är fullt.
+3520|Du är inte i det rummet.
+3521|Bara värden kan starta spelet.
+3522|Ett rum behöver {#0} till {#1} spelare.
+3523|Det är inte din tur.
+3524|Det bygget eller den inteckningen är inte tillåten just nu.
+3525|Det draget är inte tillåtet.
+3526|Byten finns inte i Living City-onlinerum ännu.
+3527|Du kan hantera dina fastigheter på din tur.
+3528|Din tur.
+3529|{@0} erbjuder dig en affär
+3530|Väntar…
+3531|Living City-rum
+3532|Nya regler: Strategiska händelser, Stadsgranskning, byggsteg och Landmärken. Vänskapsmatch, inga rankade resultat.
+3533|Dator
+3534|Dela koden {#0} Väntar på att värden ska starta…
+3535|Datorspelare
+3536|Sista hyresvärden kvar vinner
+3537|Det spelet är slut.
+3538|Ditt senaste rum
+3539|Välj först ditt spelarnamn i Spela online.
+3540|Skriv in rumskoden på {#0} tecken.
+3541|Välj regler för ditt onlinerum.
+3542|Onlinerummen du känner igen.
+3543|Nya regler som servern kontrollerar. Bara vänskapsmatcher.
+3544|{@0}-rum
+3545|Living City-rum
+3546|· rating {#0} → {#1}
+3547|· revansch utan rating
+3548|Oavgjord duell
+3549|Duell vunnen
+3550|Duell förlorad
+3551|· {#0} mynt · {#1} XP
+3552|· dagens belöningsgräns nådd
+3553|· {#0} Smideskärna
+3554|· {@0} placeringsmatch kvar
+3555|· {@0} placeringsmatcher kvar
+3556|Du:
+3557|Spela {#0} rankade dueller för att få din nivå.
+3558|Inga rankade spelare den här säsongen ännu.
+3559|Skyline Duel · Säsong {#0}
+3560|Slutar om {#0} dag · {#1} rankad spelare
+3561|· Online
+3562|· Offline
+3563|Bjud in till rummet
+3564|· Ditt lag
+3565|Lagets inbjudningskod:
+3566|Kopiera lagkoden
+3567|/ {#0} medlemmar
+3568|Veckomål:
+3569|· Kapten
+3570|City Builders-märket hämtat
+3571|Hämta lagmärket
+3572|Lämna laget
+3573|Skapa ett lag
+3574|Gå med i ett lag
+3575|Din vänkod:
+3576|Kopiera koden
+3577|Dela koder privat. Ingen chatt och inga egna meddelanden. Vänner och lagmedlemmar ser om du är online.
+3578|Lägg till vän
+3579|Uppdatera
+3580|Godkänn vän
+3581|Rumsinbjudningar
+3582|Gå med i rummet
+3583|Avböj inbjudan
+3584|Ditt lag
+3585|Veckans lagtopplista
+3586|Veckan från
+3587|UTC · Bara verifierade rankade matcher · Målmärket är en dekoration
+3588|Koden är kopierad.
+3589|Dela koden som visas ovan.
+3590|· Du
+3591|poäng ·
+3592|Eventet är avstängt.
+3593|Pågår till
+3594|Nästa event
+3595|Inga eventresultat ännu.
+3596|Hall of fame
+3597|Märket hämtat
+3598|Träning är inte tillgänglig just nu.
+3599|Letar efter en rival…
+3600|Söker nära din nivå. Intervallet blir större medan du väntar.
+3601|Träna i stället
+3602|Ingen annan söker just nu. Fortsätt vänta eller träna mot datorn.
+3603|En spelares tid tog slut tre gånger: duellen är över.
+3604|Du kan använda den på din tur.
+3605|Blixtnedslag
+3606|Inspektör
+3607|Sköld
+3608|Hej!
+3609|Lycka till!
+3610|Bra drag!
+3611|Inte möjligt!
+3612|Het just nu!
+3613|Vill du byta?
+3614|Tänker…
+3615|För lätt
+3616|Var snäll, tack!
+3617|Lite långsammare 🙂
+3618|Skicka ett klistermärke
+3619|Visas · Tysta
+3620|Andras klistermärken
+3621|{@0}- och {@1}-kort kan också ge dig en förstärkning: ⚡ Blixtnedslag tar bort en nivå från en rivals byggnad (rivalen får tillbaka halva byggkostnaden), 🔎 Inspektör stoppar hyran på en rivals fastighet i en runda, 🛡️ Sköld blockerar nästa som riktas mot dig. Ledaren kan inte attackera. Alltid på i Skyline Duel.
+3622|Ta bort en nivå från en rivals byggnad. Rivalen får tillbaka halva byggkostnaden.
+3623|Stäng en rivals fastighet: den ger ingen hyra den här rundan eller nästa.
+3624|Stannar på din hand. Blockerar nästa Blixtnedslag eller Inspektör mot dig.
+3625|{#0} Du fick en förstärkning: {@0}!
+3626|Förstärkning:
+3627|Använd förstärkningar på din tur, innan du slår eller efter att du har landat.
+3628|Du ligger först, så du kan inte använda attackförstärkningar. Spara den: om rivalen går om dig kan du använda den.
+3629|Din rival har ingen byggnad att träffa ännu. Spara den till senare.
+3630|Det finns ingen rivalfastighet att inspektera just nu. Spara den till senare.
+3631|· torn
+3632|· {#0} hus
+3633|· {#0} hus
+3634|{#0} Välj ett mål:
+3635|Inga byten i en Skyline Duel.
+3636|Onlinedueller är inte tillgängliga just nu. Du kan fortfarande träna mot datorn.
+3637|{#0} mot {#1} mot en riktig spelare · {#2} rundor · förstärkningar på. Vinn troféer och klättra på duelltopplistan.
+3638|Hitta en onlinematch
+3639|Träna mot AI
+3640|Duelltopplista

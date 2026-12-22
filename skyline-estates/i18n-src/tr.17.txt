@@ -1,0 +1,134 @@
+3507|Living City odaları şu anda kapalı. Klasik çevrim içi oyunu dene.
+3508|Living City odalarına katılmak için Skyline Estates’i güncelle.
+3509|Arkadaşlar ve ekipler şu anda kapalı.
+3510|Kodu kontrol edip tekrar dene.
+3511|Bu davetin süresi doldu. Arkadaşından yeni bir tane göndermesini iste.
+3512|Bu oyuncu şu anda uygun değil.
+3513|Önce bir Living City odası oluştur, sonra arkadaşını davet et.
+3514|Önce {#0} ekip maçı tamamlayın ve sen de en az birine katkı yap.
+3515|Davet etmeden önce birbirinizi arkadaş olarak kabul edin.
+3516|Bu işlem desteklenmiyor.
+3517|Tekrar denemeden önce biraz bekle.
+3518|Bu koda sahip bir Living City odası yok.
+3519|Bu oda dolu.
+3520|Bu odada değilsin.
+3521|Oyunu yalnızca kurucu başlatabilir.
+3522|Bir oda için {#0} ila {#1} oyuncu gerekir.
+3523|Sıra sende değil.
+3524|Bu inşaat veya ipotek işlemine şu anda izin verilmiyor.
+3525|Bu hamleye izin verilmiyor.
+3526|Takas, Living City çevrim içi odalarında henüz yok.
+3527|Mülklerini kendi sıranda yönetebilirsin.
+3528|Sıra sende.
+3529|{@0} sana bir anlaşma öneriyor
+3530|Bekleniyor…
+3531|Living City odası
+3532|Yeni kurallar: Stratejik Etkinlikler, Belediye İncelemesi, inşaat aşamaları ve Simge yapılar. Dostluk maçı, dereceli sonuç yok.
+3533|Bilgisayar
+3534|Kodu paylaş {#0} Kurucunun başlatması bekleniyor…
+3535|Bilgisayar oyuncuları
+3536|Ayakta kalan son ev sahibi kazanır
+3537|Bu oyun bitti.
+3538|Son odan
+3539|Önce Çevrim içi oyna bölümünde oyuncu adını belirle.
+3540|{#0} karakterli oda kodunu gir.
+3541|Çevrim içi odan için kuralları seç.
+3542|Bildiğin çevrim içi odalar.
+3543|Sunucunun denetlediği yeni kurallar. Yalnızca dostluk maçı.
+3544|{@0} odaları
+3545|Living City odaları
+3546|· puan {#0} → {#1}
+3547|· puansız rövanş
+3548|Düello berabere
+3549|Düello kazanıldı
+3550|Düello kaybedildi
+3551|· {#0} jeton · {#1} XP
+3552|· günlük ödül sınırına ulaşıldı
+3553|· {#0} Ocak Çekirdeği
+3554|· {@0} yerleştirme maçı kaldı
+3555|· {@0} yerleştirme maçı kaldı
+3556|Sen:
+3557|Kademeni almak için {#0} dereceli Düello oyna.
+3558|Bu sezon henüz dereceli oyuncu yok.
+3559|Skyline Duel · Sezon {#0}
+3560|{#0} gün sonra bitiyor · {#1} dereceli oyuncu
+3561|· Çevrim içi
+3562|· Çevrim dışı
+3563|Odaya davet et
+3564|· Ekibin
+3565|Ekip davet kodu:
+3566|Ekip kodunu kopyala
+3567|/ {#0} üye
+3568|Haftalık hedef:
+3569|· Kaptan
+3570|City Builders rozeti alındı
+3571|Ekip rozetini al
+3572|Ekipten ayrıl
+3573|Ekip kur
+3574|Ekibe katıl
+3575|Arkadaş kodun:
+3576|Kodu kopyala
+3577|Kodları özel olarak paylaş. Sohbet veya özel mesaj yok. Çevrim içi durumunu arkadaşların ve ekip üyelerin görür.
+3578|Arkadaş ekle
+3579|Yenile
+3580|Arkadaşı kabul et
+3581|Oda davetleri
+3582|Odaya katıl
+3583|Daveti reddet
+3584|Ekibin
+3585|Haftalık ekip sıralaması
+3586|Hafta:
+3587|UTC · Yalnızca doğrulanmış dereceli maçlar · Süs amaçlı hedef rozeti
+3588|Kod kopyalandı.
+3589|Yukarıda gösterilen kodu paylaş.
+3590|· Sen
+3591|puan ·
+3592|Etkinlik kapalı.
+3593|Bitiş:
+3594|Sonraki etkinlik
+3595|Henüz etkinlik sonucu yok.
+3596|Şöhretler listesi
+3597|Rozet alındı
+3598|Alıştırma şu anda kullanılamıyor.
+3599|Rakip aranıyor…
+3600|Seviyene yakın rakip aranıyor. Bekledikçe aralık genişler.
+3601|Bunun yerine alıştırma yap
+3602|Şu anda başka arayan yok. Beklemeye devam et veya bilgisayara karşı alıştırma yap.
+3603|Bir oyuncunun süresi üç kez doldu: Düello bitti.
+3604|Kendi sıranda kullanabilirsin.
+3605|Yıldırım
+3606|Müfettiş
+3607|Kalkan
+3608|Selam!
+3609|Bol şans!
+3610|İyi hamle!
+3611|Yok artık!
+3612|Durdurulamıyorum!
+3613|Takas yapalım mı?
+3614|Düşünüyorum…
+3615|Çok kolay
+3616|Lütfen nazik ol!
+3617|Biraz yavaşla 🙂
+3618|Çıkartma gönder
+3619|Görünür · Sessize al
+3620|Diğerlerinin çıkartmaları
+3621|{@0} ve {@1} kartları sana güçlendirme de verebilir: ⚡ Yıldırım rakibin binasından bir seviye düşürür (inşaat bedelinin yarısını geri alır), 🔎 Müfettiş rakibin bir mülkünü bir tur kiraya kapatır, 🛡️ Kalkan sana yönelen bir sonrakini engeller. Lider saldırı kullanamaz. Skyline Duel’de her zaman açıktır.
+3622|Rakibin binasından bir seviye düşür. Rakip inşaat bedelinin yarısını geri alır.
+3623|Rakibin bir mülkünü kapat: bu tur ve sonraki tur kira toplamaz.
+3624|Elinde kalır. Sana yönelen bir sonraki Yıldırım veya Müfettişi engeller.
+3625|{#0} Bir güçlendirme aldın: {@0}!
+3626|Güçlendirme:
+3627|Güçlendirmeleri kendi sıranda, zar atmadan önce veya durduktan sonra kullan.
+3628|Birinci sıradasın, bu yüzden saldırı güçlendirmesi kullanamazsın. Sakla: rakibin seni geçerse kullanabilirsin.
+3629|Rakibinin henüz vurulacak binası yok. Sonrası için sakla.
+3630|Şu anda denetlenecek rakip mülkü yok. Sonrası için sakla.
+3631|· kule
+3632|· {#0} ev
+3633|· {#0} ev
+3634|{#0} Bir hedef seç:
+3635|Skyline Duel’de takas yok.
+3636|Çevrim içi Düellolar şu anda kullanılamıyor. Yine de bilgisayara karşı alıştırma yapabilirsin.
+3637|Gerçek bir oyuncuya karşı {#0} - {#1} · {#2} tur · güçlendirmeler açık. Kupalar kazan ve Düello sıralamasında yüksel.
+3638|Çevrim içi maç bul
+3639|Yapay zekâya karşı alıştırma
+3640|Düello sıralaması

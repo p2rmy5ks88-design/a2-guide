@@ -1,0 +1,134 @@
+3507|Living-City-Räume sind gerade ausgeschaltet. Probiere Klassisch online.
+3508|Aktualisiere Skyline Estates, um Living-City-Räumen beizutreten.
+3509|Freunde und Crews sind gerade ausgeschaltet.
+3510|Prüfe den Code und versuche es noch einmal.
+3511|Diese Einladung ist abgelaufen. Bitte deinen Freund, eine neue zu senden.
+3512|Dieser Spieler ist nicht verfügbar.
+3513|Erstelle zuerst einen Living-City-Raum und lade dann einen Freund ein.
+3514|Schließt zuerst {#0} Crew-Partien ab und trage selbst eine bei.
+3515|Nehmt euch gegenseitig als Freunde an, bevor ihr einladet.
+3516|Diese Aktion wird nicht unterstützt.
+3517|Bitte warte einen Moment, bevor du es erneut versuchst.
+3518|Kein Living-City-Raum mit diesem Code.
+3519|Dieser Raum ist voll.
+3520|Du bist nicht in diesem Raum.
+3521|Nur der Gastgeber kann das Spiel starten.
+3522|Ein Raum braucht {#0} bis {#1} Spieler.
+3523|Du bist nicht am Zug.
+3524|Dieser Bau oder diese Hypothek ist gerade nicht erlaubt.
+3525|Dieser Zug ist nicht erlaubt.
+3526|Tauschen ist in Living-City-Onlineräumen noch nicht möglich.
+3527|Du kannst deine Grundstücke in deinem Zug verwalten.
+3528|Du bist dran.
+3529|{@0} bietet dir einen Deal an
+3530|Warten…
+3531|Living-City-Raum
+3532|Neue Regeln: Strategische Ereignisse, Bürgerprüfung, Baustufen und Wahrzeichen. Lockeres Spiel, keine Ranglistenwertung.
+3533|Computer
+3534|Teile den Code {#0} Warten auf den Start durch den Gastgeber…
+3535|Computerspieler
+3536|Der letzte Vermieter gewinnt
+3537|Dieses Spiel ist beendet.
+3538|Dein letzter Raum
+3539|Lege zuerst deinen Spielernamen unter Online spielen fest.
+3540|Gib den {#0}-stelligen Raumcode ein.
+3541|Wähle die Regeln für deinen Onlineraum.
+3542|Die Onlineräume, die du kennst.
+3543|Neue Regeln, vom Server geprüft. Nur locker.
+3544|{@0}-Räume
+3545|Living-City-Räume
+3546|· Wertung {#0} → {#1}
+3547|· Revanche ohne Wertung
+3548|Duell unentschieden
+3549|Duell gewonnen
+3550|Duell verloren
+3551|· {#0} Münzen · {#1} XP
+3552|· tägliches Belohnungslimit erreicht
+3553|· {#0} Schmiedekern
+3554|· noch {@0} Einstufungsspiel
+3555|· noch {@0} Einstufungsspiele
+3556|Du:
+3557|Spiele {#0} Ranglisten-Duelle, um deinen Rang zu erhalten.
+3558|In dieser Saison gibt es noch keine gewerteten Spieler.
+3559|Skyline Duel · Saison {#0}
+3560|Endet in {#0} Tag · {#1} gewerteter Spieler
+3561|· Online
+3562|· Offline
+3563|In den Raum einladen
+3564|· Deine Crew
+3565|Crew-Einladungscode:
+3566|Crew-Code kopieren
+3567|/ {#0} Mitglieder
+3568|Wochenziel:
+3569|· Kapitän
+3570|City-Builders-Abzeichen abgeholt
+3571|Crew-Abzeichen abholen
+3572|Crew verlassen
+3573|Crew gründen
+3574|Crew beitreten
+3575|Dein Freundescode:
+3576|Code kopieren
+3577|Teile Codes nur privat. Kein Chat und keine eigenen Nachrichten. Freunde und Crew-Mitglieder sehen, ob du online bist.
+3578|Freund hinzufügen
+3579|Aktualisieren
+3580|Freund annehmen
+3581|Raumeinladungen
+3582|Raum beitreten
+3583|Einladung ablehnen
+3584|Deine Crew
+3585|Wöchentliche Crew-Rangliste
+3586|Woche vom
+3587|UTC · Nur geprüfte Ranglistenspiele · Dekoratives Zielabzeichen
+3588|Code kopiert.
+3589|Teile den oben gezeigten Code.
+3590|· Du
+3591|Punkte ·
+3592|Das Event ist ausgeschaltet.
+3593|Läuft bis
+3594|Nächstes Event
+3595|Noch keine Event-Ergebnisse.
+3596|Ruhmeshalle
+3597|Abzeichen abgeholt
+3598|Üben ist gerade nicht verfügbar.
+3599|Rivale wird gesucht…
+3600|Suche in der Nähe deiner Spielstärke. Der Bereich wird beim Warten größer.
+3601|Stattdessen üben
+3602|Gerade sucht sonst niemand. Warte weiter oder übe gegen den Computer.
+3603|Bei einem Spieler ist die Zeit dreimal abgelaufen: Das Duell ist vorbei.
+3604|Du kannst es in deinem Zug einsetzen.
+3605|Blitzschlag
+3606|Inspektor
+3607|Schild
+3608|Hi!
+3609|Viel Glück!
+3610|Guter Zug!
+3611|Unglaublich!
+3612|Läuft bei mir!
+3613|Wollen wir tauschen?
+3614|Ich überlege…
+3615|Zu einfach
+3616|Bitte sei nett!
+3617|Etwas langsamer 🙂
+3618|Sticker senden
+3619|Sichtbar · Stumm
+3620|Sticker der anderen
+3621|{@0}- und {@1}-Karten können dir auch ein Power-up geben: ⚡ Blitzschlag nimmt einem Gebäude des Rivalen eine Stufe (er bekommt die halben Baukosten zurück), 🔎 Inspektor sperrt die Miete eines Rivalen-Grundstücks für eine Runde, 🛡️ Schild blockt das nächste, das auf dich zielt. Der Führende kann nicht angreifen. In Skyline Duel immer aktiv.
+3622|Nimm einem Gebäude des Rivalen eine Stufe. Er bekommt die halben Baukosten zurück.
+3623|Sperre ein Grundstück des Rivalen: Es bringt in dieser und der nächsten Runde keine Miete.
+3624|Bleibt auf deiner Hand. Blockt den nächsten Blitzschlag oder Inspektor gegen dich.
+3625|{#0} Du hast ein Power-up bekommen: {@0}!
+3626|Power-up:
+3627|Setze Power-ups in deinem Zug ein, vor dem Würfeln oder nach dem Landen.
+3628|Du liegst vorn und kannst daher keine Angriffs-Power-ups einsetzen. Behalte es: Wenn dein Rivale dich überholt, kannst du es nutzen.
+3629|Dein Rivale hat noch kein Gebäude zum Treffen. Behalte es für später.
+3630|Gerade gibt es kein Rivalen-Grundstück zu prüfen. Behalte es für später.
+3631|· Turm
+3632|· {#0} Haus
+3633|· {#0} Häuser
+3634|{#0} Wähle ein Ziel:
+3635|Im Skyline Duel wird nicht getauscht.
+3636|Online-Duelle sind gerade nicht verfügbar. Du kannst weiter gegen den Computer üben.
+3637|{#0} gegen {#1} gegen einen echten Spieler · {#2} Runden · Power-ups an. Gewinne Trophäen und steige in der Duell-Rangliste auf.
+3638|Online-Partie finden
+3639|Gegen die KI üben
+3640|Duell-Rangliste
