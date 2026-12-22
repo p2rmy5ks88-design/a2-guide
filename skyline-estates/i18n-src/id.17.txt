@@ -1,0 +1,134 @@
+3507|Ruang Living City sedang dimatikan. Coba klasik online.
+3508|Perbarui Skyline Estates untuk bergabung ke ruang Living City.
+3509|Fitur teman dan kru sedang dimatikan.
+3510|Periksa kodenya lalu coba lagi.
+3511|Undangan itu sudah kedaluwarsa. Minta temanmu mengirim yang baru.
+3512|Pemain itu tidak tersedia.
+3513|Buat ruang Living City dulu, lalu undang teman.
+3514|Selesaikan {#0} pertandingan kru dan sumbang satu sendiri dulu.
+3515|Saling terima sebagai teman sebelum mengundang.
+3516|Tindakan itu tidak didukung.
+3517|Tunggu sebentar sebelum mencoba lagi.
+3518|Tidak ada ruang Living City dengan kode itu.
+3519|Ruang itu penuh.
+3520|Kamu tidak berada di ruang itu.
+3521|Hanya tuan rumah yang bisa memulai permainan.
+3522|Sebuah ruang butuh {#0} sampai {#1} pemain.
+3523|Bukan giliranmu.
+3524|Pembangunan atau gadai itu tidak diizinkan sekarang.
+3525|Langkah itu tidak diizinkan.
+3526|Tukar-menukar belum tersedia di ruang online Living City.
+3527|Kamu bisa mengelola properti saat giliranmu.
+3528|Giliranmu.
+3529|{@0} menawarkan kesepakatan
+3530|Menunggu…
+3531|Ruang Living City
+3532|Aturan baru: Acara Strategis, Tinjauan Kota, tahap bangunan, dan Landmark. Permainan santai, tanpa hasil peringkat.
+3533|Komputer
+3534|Bagikan kode {#0} Menunggu tuan rumah memulai…
+3535|Pemain komputer
+3536|Tuan tanah terakhir yang bertahan menang
+3537|Permainan itu sudah selesai.
+3538|Ruang terakhirmu
+3539|Atur dulu nama pemainmu di Main online.
+3540|Masukkan kode ruang {#0} karakter.
+3541|Pilih aturan untuk ruang online-mu.
+3542|Ruang online yang sudah kamu kenal.
+3543|Aturan baru, diperiksa server. Santai saja.
+3544|Ruang {@0}
+3545|Ruang Living City
+3546|· nilai {#0} → {#1}
+3547|· tanding ulang tanpa nilai
+3548|Duel seri
+3549|Duel menang
+3550|Duel kalah
+3551|· {#0} koin · {#1} XP
+3552|· batas hadiah harian tercapai
+3553|· {#0} Inti Tempa
+3554|· sisa {@0} pertandingan penempatan
+3555|· sisa {@0} pertandingan penempatan
+3556|Kamu:
+3557|Mainkan {#0} Duel peringkat untuk mendapat tingkatmu.
+3558|Belum ada pemain peringkat musim ini.
+3559|Skyline Duel · Musim {#0}
+3560|Berakhir dalam {#0} hari · {#1} pemain peringkat
+3561|· Online
+3562|· Offline
+3563|Undang ke ruang
+3564|· Krumu
+3565|Kode undangan kru:
+3566|Salin kode kru
+3567|/ {#0} anggota
+3568|Target mingguan:
+3569|· Kapten
+3570|Lencana City Builders diambil
+3571|Ambil lencana kru
+3572|Keluar dari kru
+3573|Buat kru
+3574|Gabung kru
+3575|Kode temanmu:
+3576|Salin kode
+3577|Bagikan kode secara pribadi. Tidak ada obrolan atau pesan khusus. Status online terlihat oleh teman dan anggota kru.
+3578|Tambah teman
+3579|Segarkan
+3580|Terima teman
+3581|Undangan ruang
+3582|Gabung ruang
+3583|Tolak undangan
+3584|Krumu
+3585|Papan peringkat kru mingguan
+3586|Pekan
+3587|UTC · Hanya pertandingan peringkat terverifikasi · Lencana target kosmetik
+3588|Kode disalin.
+3589|Bagikan kode yang ditampilkan di atas.
+3590|· Kamu
+3591|poin ·
+3592|Acara dimatikan.
+3593|Berlangsung hingga
+3594|Acara berikutnya
+3595|Belum ada hasil acara.
+3596|Aula ketenaran
+3597|Lencana diambil
+3598|Latihan sedang tidak tersedia.
+3599|Mencari rival…
+3600|Mencari yang setara dengan kemampuanmu. Rentangnya melebar selama kamu menunggu.
+3601|Latihan saja
+3602|Belum ada yang mencari saat ini. Tetap menunggu, atau berlatih melawan komputer.
+3603|Seorang pemain kehabisan waktu tiga kali: Duel berakhir.
+3604|Kamu bisa memakainya saat giliranmu.
+3605|Sambaran Petir
+3606|Inspektur
+3607|Perisai
+3608|Hai!
+3609|Semoga beruntung!
+3610|Langkah bagus!
+3611|Tidak mungkin!
+3612|Lagi panas!
+3613|Mau tukar?
+3614|Berpikir…
+3615|Terlalu mudah
+3616|Tolong yang ramah, ya!
+3617|Pelan sedikit 🙂
+3618|Kirim stiker
+3619|Tampil · Bisukan
+3620|Stiker pemain lain
+3621|Kartu {@0} dan {@1} juga bisa memberimu kekuatan: ⚡ Sambaran Petir menurunkan satu tingkat bangunan rival (ia mendapat kembali separuh biaya), 🔎 Inspektur menutup sewa properti rival selama satu ronde, 🛡️ Perisai menahan serangan berikutnya kepadamu. Pemimpin tidak bisa menyerang. Selalu aktif di Skyline Duel.
+3622|Turunkan satu tingkat bangunan rival. Ia mendapat kembali separuh biaya bangun.
+3623|Tutup properti rival: tidak memungut sewa ronde ini dan ronde berikutnya.
+3624|Disimpan di tanganmu. Menahan Sambaran Petir atau Inspektur berikutnya kepadamu.
+3625|{#0} Kamu mendapat kekuatan: {@0}!
+3626|Kekuatan:
+3627|Pakai kekuatan saat giliranmu, sebelum melempar dadu atau setelah mendarat.
+3628|Kamu di posisi pertama, jadi tidak bisa memakai kekuatan serangan. Simpan: kalau rival menyalipmu, kamu bisa memakainya.
+3629|Rivalmu belum punya bangunan untuk disambar. Simpan untuk nanti.
+3630|Tidak ada properti rival untuk diperiksa sekarang. Simpan untuk nanti.
+3631|· menara
+3632|· {#0} rumah
+3633|· {#0} rumah
+3634|{#0} Pilih sasaran:
+3635|Tidak ada tukar-menukar di Skyline Duel.
+3636|Duel online sedang tidak tersedia. Kamu tetap bisa berlatih melawan komputer.
+3637|{#0} lawan {#1} melawan pemain sungguhan · {#2} ronde · kekuatan aktif. Menangkan trofi dan naiki papan peringkat Duel.
+3638|Cari pertandingan online
+3639|Latihan lawan AI
+3640|Papan peringkat Duel

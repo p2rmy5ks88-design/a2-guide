@@ -156,13 +156,24 @@ const css=`
    Career has its own button on the home screen, so it is not added to this list. */
 #title .hd-stage.v2 .hd-gm-list>*{order:1}
 #title .hd-stage.v2 .hd-gm-list>#qDuel,#title .hd-stage.v2 .hd-gm-list>#qRing{order:3;min-height:44px;opacity:.92}
-#title .hd-stage.v2 .hd-gm-list:has(#qDuel,#qRing)::after{content:'More ways to play';order:2;grid-column:1/-1;font:700 11px system-ui;letter-spacing:.08em;text-transform:uppercase;color:#c9b17a;margin-top:4px}
+#title .hd-stage.v2 .hd-gm-list:has(#qDuel,#qRing)::after{content:var(--gm-more,'More ways to play');order:2;grid-column:1/-1;font:700 11px system-ui;letter-spacing:.08em;text-transform:uppercase;color:#c9b17a;margin-top:4px}
 #title .hd-stage.v2 .hd-gm-item{display:flex;align-items:center;gap:calc(1*var(--hd-u));min-height:max(52px,calc(6.6*var(--hd-u)));min-width:0;padding:calc(.6*var(--hd-u)) calc(1*var(--hd-u));border-radius:calc(1.2*var(--hd-u));border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:#fff;text-align:left;cursor:pointer;transition:background .15s,border-color .15s}
 #title .hd-stage.v2 .hd-gm-item:hover{background:rgba(255,255,255,.1);border-color:rgba(242,196,87,.6)}
 #title .hd-stage.v2 .hd-gm-item .ic{flex:none;display:grid;place-items:center;width:max(34px,calc(4.2*var(--hd-u)));height:max(34px,calc(4.2*var(--hd-u)));border-radius:calc(1*var(--hd-u));background:rgba(242,196,87,.14);color:#f2c457}
 #title .hd-stage.v2 .hd-gm-item .ic svg{width:60%;height:60%}
 #title .hd-stage.v2 .hd-gm-item .tx{min-width:0;display:flex;flex-direction:column;gap:2px}
-#title .hd-stage.v2 .hd-gm-item b{font:700 max(13.5px,calc(1.65*var(--hd-u)))/1.1 var(--display,'Outfit',system-ui,sans-serif);white-space:nowrap}
+#title .hd-stage.v2 .hd-gm-item b{font:700 max(13.5px,calc(1.65*var(--hd-u)))/1.1 var(--display,'Outfit',system-ui,sans-serif);overflow-wrap:anywhere;hyphens:auto}
+html:lang(es){--gm-more:'Más formas de jugar'}
+html:lang(pt){--gm-more:'Mais formas de jogar'}
+html:lang(fr){--gm-more:'Autres façons de jouer'}
+html:lang(de){--gm-more:'Weitere Spielarten'}
+html:lang(it){--gm-more:'Altri modi di giocare'}
+html:lang(tr){--gm-more:'Diğer oyun yolları'}
+html:lang(id){--gm-more:'Cara main lainnya'}
+html:lang(ja){--gm-more:'その他の遊び方'}
+html:lang(ko){--gm-more:'다른 플레이 방법'}
+html:lang(zh){--gm-more:'更多玩法'}
+html:lang(sv){--gm-more:'Fler sätt att spela'}
 #title .hd-stage.v2 .hd-gm-item small{font:600 max(10.5px,calc(1.1*var(--hd-u)))/1.2 var(--body,'Manrope',system-ui,sans-serif);color:#c9d3e6}
 #title .hd-stage.v2 .hd-gm-item.duel{border-color:rgba(242,196,87,.55);background:linear-gradient(180deg,rgba(122,31,43,.85),rgba(74,15,25,.9))}
 #title .hd-stage.v2 .hd-gm-item.duel .ic{background:rgba(242,196,87,.2)}

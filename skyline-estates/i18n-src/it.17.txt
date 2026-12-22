@@ -1,0 +1,134 @@
+3507|Le stanze Living City sono disattivate al momento. Prova il classico online.
+3508|Aggiorna Skyline Estates per entrare nelle stanze Living City.
+3509|Amici e squadre sono disattivati al momento.
+3510|Controlla il codice e riprova.
+3511|Quell’invito è scaduto. Chiedi al tuo amico di mandarne un altro.
+3512|Quel giocatore non è disponibile.
+3513|Crea prima una stanza Living City, poi invita un amico.
+3514|Completate {#0} partite di squadra e contribuisci tu stesso ad almeno una.
+3515|Accettatevi come amici prima di invitare.
+3516|Quell’azione non è supportata.
+3517|Aspetta un momento prima di riprovare.
+3518|Nessuna stanza Living City con quel codice.
+3519|Quella stanza è piena.
+3520|Non sei in quella stanza.
+3521|Solo l’host può avviare la partita.
+3522|Una stanza richiede da {#0} a {#1} giocatori.
+3523|Non è il tuo turno.
+3524|Quella costruzione o ipoteca non è consentita ora.
+3525|Quella mossa non è consentita.
+3526|Gli scambi non sono ancora disponibili nelle stanze online Living City.
+3527|Puoi gestire le proprietà nel tuo turno.
+3528|Tocca a te.
+3529|{@0} ti propone un accordo
+3530|In attesa…
+3531|Stanza Living City
+3532|Nuove regole: Eventi strategici, Revisione civica, fasi di costruzione e Monumenti. Partita amichevole, senza risultati classificati.
+3533|Computer
+3534|Condividi il codice {#0} In attesa che l’host inizi…
+3535|Giocatori del computer
+3536|Vince l’ultimo proprietario rimasto
+3537|Quella partita è finita.
+3538|La tua ultima stanza
+3539|Imposta prima il tuo nome giocatore in Gioca online.
+3540|Inserisci il codice stanza di {#0} caratteri.
+3541|Scegli le regole della tua stanza online.
+3542|Le stanze online che conosci.
+3543|Nuove regole, verificate dal server. Solo amichevole.
+3544|Stanze {@0}
+3545|Stanze Living City
+3546|· punteggio {#0} → {#1}
+3547|· rivincita senza punteggio
+3548|Duello pari
+3549|Duello vinto
+3550|Duello perso
+3551|· {#0} monete · {#1} XP
+3552|· limite giornaliero di ricompense raggiunto
+3553|· {#0} Nucleo della forgia
+3554|· manca {@0} partita di piazzamento
+3555|· mancano {@0} partite di piazzamento
+3556|Tu:
+3557|Gioca {#0} Duelli classificati per ottenere il tuo grado.
+3558|Ancora nessun giocatore classificato in questa stagione.
+3559|Skyline Duel · Stagione {#0}
+3560|Termina tra {#0} giorno · {#1} giocatore classificato
+3561|· Online
+3562|· Offline
+3563|Invita nella stanza
+3564|· La tua squadra
+3565|Codice invito della squadra:
+3566|Copia codice squadra
+3567|/ {#0} membri
+3568|Obiettivo settimanale:
+3569|· Capitano
+3570|Distintivo City Builders ritirato
+3571|Ritira distintivo della squadra
+3572|Lascia la squadra
+3573|Crea una squadra
+3574|Entra nella squadra
+3575|Il tuo codice amico:
+3576|Copia codice
+3577|Condividi i codici in privato. Niente chat né messaggi personalizzati. Amici e membri della squadra vedono se sei online.
+3578|Aggiungi amico
+3579|Aggiorna
+3580|Accetta amico
+3581|Inviti alle stanze
+3582|Entra nella stanza
+3583|Rifiuta invito
+3584|La tua squadra
+3585|Classifica settimanale delle squadre
+3586|Settimana del
+3587|UTC · Solo partite classificate verificate · Distintivo decorativo
+3588|Codice copiato.
+3589|Condividi il codice mostrato sopra.
+3590|· Tu
+3591|punti ·
+3592|L’evento è disattivato.
+3593|Attivo fino al
+3594|Prossimo evento
+3595|Ancora nessun risultato dell’evento.
+3596|Albo d’oro
+3597|Distintivo ritirato
+3598|L’allenamento non è disponibile al momento.
+3599|Ricerca di un rivale…
+3600|Ricerca vicino al tuo livello. L’intervallo si allarga mentre aspetti.
+3601|Allenati invece
+3602|Nessun altro sta cercando ora. Continua ad aspettare o allenati contro il computer.
+3603|Un giocatore ha esaurito il tempo tre volte: il Duello è finito.
+3604|Puoi usarlo nel tuo turno.
+3605|Fulmine
+3606|Ispettore
+3607|Scudo
+3608|Ciao!
+3609|Buona fortuna!
+3610|Bella mossa!
+3611|Non ci credo!
+3612|Inarrestabile!
+3613|Facciamo uno scambio?
+3614|Ci penso…
+3615|Troppo facile
+3616|Sii gentile, per favore!
+3617|Vai più piano 🙂
+3618|Invia un adesivo
+3619|Visibili · Silenzia
+3620|Adesivi degli altri
+3621|Anche le carte {@0} e {@1} possono darti un potenziamento: ⚡ Fulmine toglie un livello a un edificio rivale (recupera metà del costo), 🔎 Ispettore chiude una proprietà rivale all’affitto per un round, 🛡️ Scudo blocca il prossimo rivolto a te. Chi è in testa non può attaccare. Sempre attivi in Skyline Duel.
+3622|Togli un livello a un edificio rivale. Recupera metà del costo di costruzione.
+3623|Chiudi una proprietà rivale: non incassa affitto in questo round e nel prossimo.
+3624|Resta nella tua mano. Blocca il prossimo Fulmine o Ispettore rivolto a te.
+3625|{#0} Hai ottenuto un potenziamento: {@0}!
+3626|Potenziamento:
+3627|Usa i potenziamenti nel tuo turno, prima di tirare o dopo l’arrivo.
+3628|Sei in testa, quindi non puoi usare potenziamenti d’attacco. Tienilo: se il rivale ti supera, potrai usarlo.
+3629|Il tuo rivale non ha ancora edifici da colpire. Tienilo per dopo.
+3630|Nessuna proprietà rivale da ispezionare ora. Tienilo per dopo.
+3631|· torre
+3632|· {#0} casa
+3633|· {#0} case
+3634|{#0} Scegli un bersaglio:
+3635|Niente scambi in uno Skyline Duel.
+3636|I Duelli online non sono disponibili al momento. Puoi comunque allenarti contro il computer.
+3637|{#0} contro {#1} con un giocatore reale · {#2} round · potenziamenti attivi. Vinci trofei e scala la classifica dei Duelli.
+3638|Trova una partita online
+3639|Allenati contro l’IA
+3640|Classifica dei Duelli
