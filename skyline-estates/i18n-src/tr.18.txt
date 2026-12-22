@@ -1,0 +1,576 @@
+3641|{#0} nakit
+3642|Yalnızca sokak
+3643|Semtle birlikte
+3644|Buraya gel ve al: {#0} {#1} maaş, kendi başlangıcından her tam turda ödenir.
+3645|Sahip olduğun bir semtte bedava bir ev veya kule.
+3646|Bir sokağını rakibinin bir sokağıyla değiştir; fiyat farkını ve şunu öde: {#0} Tam semtler korunur.
+3647|Bir sonraki sırana kadar kiraların {#0}.
+3648|Rastgele bir şehir etkinliği: para gelir veya gider.
+3649|Nakdinin {#0} kadarını öde.
+3650|İstediğin köşeye yelken aç ve onu kullan.
+3651|· semt tamam
+3652|(şimdi)
+3653|Korumalı: {@0} tam bir semt olduğu sürece devralma veya Exchange yok.
+3654|{#0}. tura kadar devralmaya kapalı
+3655|{#0}Fiyat {#1}
+3656|Henüz hamle yok.
+3657|Net servet {#0}
+3658|Nakit {#0}
+3659|Sokaklar {#0} · kuleler {#1}
+3660|Tamam: {@0}
+3661|Maç akışı
+3662|Bilgisayara karşı {#0} · {#1} tur · oynarken kaydedilir · XP, jeton, kupa ve birikmiş SC kazandırır
+3663|Sürdür
+3664|Sıra süresi: {#0}
+3665|{#0} saniye, sonra bilgisayar senin yerine oynar
+3666|Kaydet ve çık
+3667|Daha sonra Oyun modları’ndan devam et
+3668|Maçı bırak
+3669|Bir değişim seç
+3670|Kazandın!
+3671|Puan {#0}
+3672|Nakit {#0} · sokaklar {#1} · kuleler {#2}
+3673|Birikmiş SC günde en fazla {#0} geçerli maç için ödenir.
+3674|Birikmiş SC
+3675|Süre doldu: bilgisayar senin yerine seçti
+3676|Sıra sende, {#0} saniye kaldı
+3677|Devam · tur {#0} / {#1}
+3678|{#0} / {#1} {@0} toplandı
+3679|· Sabitlendi
+3680|{#0} galibiyet
+3681|{#0} galibiyet
+3682|Şehir Şampiyonu
+3683|Taş kaide
+3684|Güneş enerjili kaide
+3685|Havuzlu kaide
+3686|{@0} kaidesi
+3687|Kaide
+3688|Simge yapılar vitrinin için bir kaide.
+3689|{#0} {@0} simge yapı seti tamam! {#1} jeton
+3690|{@0} simge yapı seti tamam! {#0} jeton
+3691|Yeni {@0} simge yapısı: {@1}
+3692|Yeni Harika açıldı
+3693|Önce Şehir değiştir bölümünde {@0} kilidini aç
+3694|{@0} seçildi. Tek başına oyna’ya dokun
+3695|{#0} şehrinde oyna
+3696|Ülke
+3697|Tümü (
+3698|Kilitli (
+3699|Henüz burada bir şey yok.
+3700|Set tamam ✓ Ödül alındı.
+3701|{@0} içindeki tüm Bronz simge yapıları kazan (her şehirde {#0} galibiyet)
+3702|Bronz simge yapıyı kazan (International tahtasında {#0} galibiyet)
+3703|Set tamam!
+3704|: kira
+3705|🥇 {@0} ustalığı {#0}
+3706|Set bonusu
+3707|Ev {#0}
+3708|{#0} geri
+3709|· deneme
+3710|Skyline Duel · {#0} - {#1} tur
+3711|{#0} · {#1} · {#2} galibiyet
+3712|Living City kuralları
+3713|Bu maç, Skyline Estates’in Living City kurallarını kullanır. Kayıtlı klasik maçlar ve çevrim içi oyunlar klasik kurallarla sürer.
+3714|şehir festivali
+3715|Ulaşım koridoru
+3716|Yeni bir hızlı ulaşım koridoru açılıyor. {@0} durağına git ya da kal ve yolcu indirimini al.
+3717|{@0} durağına git
+3718|Sahipsiz: satın alabilirsin.
+3719|Normal kirayı öde
+3720|Kendi durağın.
+3721|Başlangıç’ta maaşını al.
+3722|Kal · {#0}
+3723|Yolcu indirimini al ve burada kal.
+3724|Sponsor ol: {#0}
+3725|{#0} sponsor arıyor. En güçlü semtinde kısa süreli kira artışı için destek ol ya da küçük bir ödeme için gönüllü ol.
+3726|Sponsor ol · {#0}
+3727|{@0} sokakların {#1} tur boyunca {#0} kira kazandırır (şehir kira değişimleri en fazla {#2}).
+3728|İpoteksiz bir sokağın olmalı.
+3729|Gönüllü ol · {#0}
+3730|Gönüllülük ödemesi al.
+3731|Kalkınma desteği
+3732|{@0} kalkınma desteği sunuyor: sonraki turun sonuna kadar bir sonraki inşaat seviyende {#0} indirim (normal kurallar), ya da nakdi al.
+3733|Desteği al
+3734|Sonraki inşaatın {#0} daha ucuz. Sonraki turdan sonra biter. İnşaat kuralları aynı.
+3735|Nakdi şimdi al.
+3736|Piyasa tahmini
+3737|Bir analist sonraki şehir etkinliğinin tahminini sunuyor. Hangi semti nasıl etkileyeceğini görmek için öde ya da küçük bir kâr payı al.
+3738|Bu maçta şehir etkinlikleri kapalı. Küçük bir piyasa kâr payı al.
+3739|Tahmini satın al · {#0}
+3740|Sonraki etkinliği şimdi gör (tur
+3741|Kâr payı · {#0}
+3742|Küçük bir kâr payı al.
+3743|{#0} al
+3744|Tahmin
+3745|Planlama durdurması
+3746|Planning Office evraklarını sorguluyor. Dosyan Belediye İncelemesi’ne gidiyor.
+3747|Serbest Geçiş: bir Belediye İncelemesi’ni hemen kapatır. Bu kartı sakla.
+3748|Yeşil girişim
+3749|Şehrin güneş çatısı programına katıl: Kira Kalkanı ve küçük bir kira artışı için sahip olduğun her sokak başına öde ya da dışarıda kal.
+3750|Katıl · {#0}
+3751|{#0} tur boyunca: sokaklarında {#1} kira ve kira düşüren etkinlikler bunu azaltamaz.
+3752|En az bir sokağın olmalı.
+3753|Dışarıda kal
+3754|Hiçbir şey değişmez.
+3755|Şehir altyapı tahvili
+3756|Şehir altyapı tahvili satıyor: şimdi öde, Başlangıç’a tekrar ulaşınca daha fazlasını al.
+3757|Tahvil al · {#0}
+3758|Zaten bir tahvilin var.
+3759|Başlangıç’tan bir sonraki geçişinde veya duruşunda {#0} al.
+3760|Hayır, teşekkürler
+3761|Nakdin sende kalsın.
+3762|Sokak lambaları
+3763|Akıllı şebeke bağlantısı
+3764|Yeni akıllı şebeke binalarına ulaşıyor. Yapılaşmış sokaklarında {#0} tur kira artışı için inşaat seviyesi başına öde ya da geç.
+3765|Bağlan · {#0}
+3766|Bina yok
+3767|Yapılaşmış sokaklarında {#1} tur boyunca {#0} kira.
+3768|Bağlanacak binan yok.
+3769|Otobüs şeritleri
+3770|{@0}, ulaşım sahiplerinden yeni otobüs şeritlerine ortak olmalarını istiyor. Katılırsan durakların {#0} tur daha çok kazandırır.
+3771|Ortak ol · {#0}
+3772|{#1} durağında {#2} tur boyunca {#0} kira.
+3773|{#1} durağında {#2} tur boyunca {#0} kira.
+3774|Hiç durağın yok.
+3775|Reddet · {#0}
+3776|Danışmanlık ücreti al.
+3777|Yeşil inşaat izni
+3778|Yeşil bina izni var: sonraki turun sonuna kadar bir sonraki inşaat seviyende {#0} indirim ya da şimdi küçük bir iade.
+3779|İzni al
+3780|Sonraki inşaatında {#0} indirim (sonraki turdan sonra biter). Kurallar aynı.
+3781|İade · {#0}
+3782|Şimdi al.
+3783|Belediye İncelemesi bildirimi
+3784|Bir komşu planlarına karşı çıkıyor. {@0} dosyan için Belediye İncelemesi açıyor.
+3785|Piyasa patlaması
+3786|Alıcılar arsa için sırada. Boş ve ipoteksiz bir sokağını fiyatının {#0} karşılığında şehre sat ya da elinde tut.
+3787|{@0} sat · {#0}
+3788|Bankaya döner, sahipsiz kalır.
+3789|Elinde tut
+3790|Sokakların sende kalsın.
+3791|Şehir ulaşım kartı
+3792|Ulaşım kartın bugün geçerli: sahip olduğun bir durağa git ya da ücret iadesi al.
+3793|İade · {#0}
+3794|Burada kal.
+3795|{#1} sokakta {#0} kira
+3796|inşaat {#0} daha ucuz {@0}
+3797|{@0}, {#0}. turda başlıyor: {#1}
+3798|inşaat denetimi
+3799|planlama denetimi
+3800|{@0}: Belediye İncelemesi açıldı
+3801|{@0} Belediye İncelemesi altında. Bugün kira yok.
+3802|{@0}: Standart İnceleme, sıra atlandı
+3803|Bu sırada bir seviye daha inşa etmek Belediye İncelemesi başlatır (inşaat denetimi)
+3804|İnşaat denetimi: sıranın sonunda Belediye İncelemesi açılır
+3805|Belediye İncelemesi
+3806|Hücre’nin yerini alır. Planlama durdurması kartı, planlama denetimi veya inşaat denetimiyle (bir sırada {#0} veya daha fazla seviye) açılır. İnceleme sürerken kira almazsın. Sonraki sıranda: Hızlı İzin öde, Serbest Geçiş kullan ya da Standart İnceleme’yi seç (o sırayı atla). Üç çift atış trafiği kilitler: sıran sadece biter.
+3807|Alçak bina
+3808|Orta bina
+3809|Yüksek bina
+3810|Gökdelen
+3811|Skyline Gelişimi
+3812|Sokaklar büyür: Arsa → Alçak bina → Orta bina → Yüksek bina → Gökdelen. Her aşama daha pahalıdır (inşaat fiyatının {#0}×, {#1}×, {#2}×, {#3}× katı). Yüksek bina kirası klasik üç ev kirasının {#4} üstündedir; Yüksek bina ve Gökdelen kira düşüren etkinliklerden etkilenmez. Yalnızca bir semtin Simge yapısı Gökdelen olabilir. Satışta aşama bedelinin yarısı geri gelir.
+3813|{@0} artık bir Simge yapı
+3814|Tam renk seti kirayı kendiliğinden ikiye katlamaz. Bir semtte {#0} veya daha fazla sokağın varsa {#1} kira alırlar. Tüm semt seninse bir Simge yapı seç (bedeli fiyatının {#2} kadarı): boşken çift kira, {#3} kira ve Gökdelen olabilen tek sokak. Semtin bir kısmını satmak veya takas etmek Simge yapıyı kaldırır. Tüm şehir kira değişimlerinin toplamı en fazla {#4}.
+3815|Skyline HQ’da durdun. Bir merkez ofis bonusu seç.
+3816|Ek maaş · {#0}
+3817|Az önce aldığın maaşın üstüne yarım maaş daha.
+3818|Kalkınma desteği ({#0})
+3819|Sonraki turun sonuna kadar bir sonraki inşaat seviyende {#0} indirim.
+3820|İzin masası Ön Onay sunuyor: sana açılacak bir sonraki Belediye İncelemesi iptal edilir.
+3821|Ön Onay · {#0}
+3822|Tek kullanımlık. Kiran gelmeye devam eder.
+3823|Sadece ziyaret
+3824|Ücretini öde ve istediğin durağa git. Orada normal kira geçerlidir ya da satın alabilirsin. Skyline HQ’dan geçersen maaşını alırsın.
+3825|Senin durağın
+3826|Burada dinlen.
+3827|Yatırımcılar arsa sunuyor. Sahipsiz herhangi bir sokağı kendi fiyatına al {#0} ya da bir ödeme için bağlantı kur.
+3828|{@0} satın al · {#0}
+3829|Bağlantı kur · {#0}
+3830|Bir ödeme al.
+3831|{@0}: Ön Onay kullanıldı
+3832|Şehir köşeleri
+3833|Skyline HQ (gelince: ek maaş veya {#0} destek) · Planning Office (Ön Onay sonraki Belediye İncelemeni iptal eder) · Transit Exchange (ücretle istediğin durağa git) · Investment Forum (sahipsiz herhangi bir sokağı {#1} karşılığında al ya da ödeme al). Kimse alıkonmaz.
+3834|Şehir etkinliği:
+3835|Şehir etkinlikleri:
+3836|{#0} Living City kuralları
+3837|Living City kuralları (bu maç)
+3838|Yeni çevrim dışı maçlar: stratejik şehir etkinlikleri ve Skyline Estates’in kendi şehir kuralları. Klasik kurallar için kapat. Çevrim içi oyunlar her zaman klasik kuralları kullanır.
+3839|Belediye İncelemesi: çözülene kadar kira yok
+3840|Aşama
+3841|★ Gökdelen: yalnızca Simge yapı sokağı. Yüksek bina ve Gökdelen kira düşüren etkinliklerden etkilenmez. Satışta aşama bedelinin yarısı geri gelir.
+3842|İnşa et: {@0}
+3843|· Yalnızca Simge yapı
+3844|{#0} · kira → {#1}
+3845|{#0}{@0} Simge yapısı: {#1} kira, Gökdelen olabilir
+3846|{@0} bu semtin Simge yapısı
+3847|{#0}Semt Büyümesi: burada en az {#1} sokağın olsun, {#2} kira al
+3848|(Yeterli nakit yok.)
+3849|Kullan: {#0} adet
+3850|Serbest Geçiş’in yok.
+3851|{@0}, dosyan {#0}. turdan beri inceleniyor. Açık olduğu sürece aldığın kira:
+3852|Hızlı İzin · {#0}
+3853|Şimdi öde, inceleme kapanır ve bu sırayı normal oynarsın.{#0}
+3854|Standart İnceleme
+3855|Bu sıranın tamamını atla (zar, inşaat, takas yok). Sonunda inceleme kapanır.
+3856|Hızlı · {#0}
+3857|Bir Simge yapı seç · {@0}
+3858|Tüm semt senin. Bir sokak onun Simge yapısı olabilir: boşken çift kira, her aşamada {#0} kira ve burada Gökdelen’e çıkabilen tek sokak. Diğerleri Semt Büyümesi’ni korur ({#1}). Bedel: sokak fiyatının {#2} kadarı.
+3859|Piyasa Nabzı + seçimler
+3860|Yalnızca yerel oyunlar. Diğer şehir etkinliklerinin yerini alır. {#0}. turdan itibaren sırayla bir semt iki tur boyunca {#1} kira, {#2} daha ucuz inşaat veya {#3} kira alır, ardından bir tarafsız tur gelir. Sıra başında etkilenen sahipler nakdini tutabilir ya da etkinlik bitene kadar o semtte ek {#5} inşaat indirimi için maç nakdinin {#4} kadarını öder (en fazla {#6}).
+3861|Semt Talebi
+3862|Daha çok ziyaretçi sokak kirasını bir süre hafifçe artırır.
+3863|İzin Dönemi
+3864|Kısa bir izin dönemi bir semtte inşaat maliyetini düşürür.
+3865|Sakin Piyasa
+3866|Düşük talep, bir semtte ziyaretçilere geçici kira kolaylığı sağlar.
+3867|{#0} Piyasa Nabzı · {@0}
+3868|sokak kirası: {#0}
+3869|{#0} semtinde inşaat {#1} daha ucuz
+3870|semt izni için maç nakdinin {#0} kadarını ödedi ({#2} semtinde {#3}. tura kadar {#1} inşaat indirimi)
+3871|Piyasa Nabzı sırasında nakdini tuttu
+3872|Öneri: nakdini tut.
+3873|Şu anda {#0} semtinde inşa edemezsin (oradaki tüm sokaklar ipoteksiz senin olmalı). İzin yalnızca semti tamamlar ve {#2}. tur bitmeden {#1} ev yaparsan kazandırır
+3874|Şu anda {#0} semtinde inşa edemezsin (oradaki tüm sokaklar ipoteksiz senin olmalı). İzin yalnızca semti tamamlar ve {#2}. tur bitmeden {#1} ev yaparsan kazandırır
+3875|{#2}. tur bitmeden {#1} semtinde en az {#0} ev yaparsan değer
+3876|{#2}. tur bitmeden {#1} semtinde en az {#0} ev yaparsan değer
+3877|Şimdi {#0} sokakta inşa edebilirsin ve her evde ek tasarruf:
+3878|Şimdi {#0} sokakta inşa edebilirsin ve her evde ek tasarruf:
+3879|izinle.
+3880|{@0} · Semt kararı
+3881|Maç nakdini tut ya da semt izni al:
+3882|inşaatta {#0} indirim
+3883|Normal sahiplik, eşit inşaat, ipotek ve banka stoğu kuralları geçerlidir.
+3884|Kullanılabilir maç nakdi:
+3885|Nakdi tut
+3886|İzin · {#0}
+3887|📊 Piyasa Nabzı
+3888|Tarafsız piyasa · sıradaki {#0}. turda
+3889|· iznin: inşaatta ek {#0} indirim
+3890|İznin inşaata {#0} indirim ekler.
+3891|Senin için izin indirimi yok.
+3892|{@0} için inşaat fiyatları. {#0}
+3893|Tarafsız piyasa: normal kira ve inşaat maliyeti.
+3894|Yalnızca yerel maçlar. Birikmiş SC ve jetonlar etkilenmez. Eski kayıtlı maçlar kendi etkinlik kurallarını korur.
+3895|· semt izni dahil
+3896|{@0}: inşaat {#0} Alış ve satış fiyatları değişmez.
+3897|İflas ilan edilsin mi?
+3898|şimdi oyundan ayrılır. Mülkler ve binalar bankaya döner ve yeniden satın alınabilir. Bu geri alınamaz.
+3899|Toplam sezon XP:
+3900|Muson Yeşimi
+3901|· 🌊 Sürüklendi {#0}
+3902|🌧️ Fırtına: {#0} kenarı
+3903|akıntı {#0}
+3904|🌈 Bereketli: {#0} kenarı {#1} kira
+3905|🌊 Akıntı seni sürükledi! {#0} kare
+3906|Derin Uzay
+3907|🌕 Dolunay
+3908|🌙 Ay
+3909|Altındaki sokaklar ×{#0} kira öder
+3910|Dolunay
+3911|· çekim {#0}
+3912|{#0} {@0} üzerinde → {@1}
+3913|🪐 Altına gelirsen: ±{#0} çekilirsin
+3914|🪐 Ay çekimi
+3915|Ay seni çekiyor. Hangi yöne?
+3916|⬆️ İleri: {@0}
+3917|⬇️ Geri: {@0}
+3918|🪐 Ay çekimi: bir kare ileri
+3919|🔦 Spot ışığı! {#0} kira
+3920|Maç bitti: mülk değişiklikleri kapandı.
+3921|Yalnızca görüntüleme: işlemler kendi sıranda açılır.
+3922|Şu anda inşaat yapılamaz.
+3923|Bankada bu kuleyi bölmeye yetecek ev yok.
+3924|Eşit sat: semtteki en gelişmiş sokaktan başla.
+3925|İpotek etmeden önce bu semtin binalarını sat.
+3926|{#0} daha maç nakdi gerekiyor (sende {#1} var).
+3927|Maç bitti
+3928|Yalnızca görüntüleme
+3929|Maç nakdi
+3930|Tam setler
+3931|Tüm mülkler
+3932|Eksik setler
+3933|Şu anda inşa edilecek bir şey yok. Bir semti tamamla, ipoteklerini kaldır ve yeterli maç nakdi bulundur.
+3934|· Tam set
+3935|İpotekliyken kira yok
+3936|Kira {#0}–{#1}× zar
+3937|Sat
+3938|Bul
+3939|tahtada
+3940|İpotekli · kira yok
+3941|İpotek kaldırma bedeli
+3942|Maç nakdi {#0}
+3943|{@0} ipoteğini {#0} ile kaldır
+3944|İpotek kaldırılamıyor.
+3945|Başlanmış semt yok. Set başlatmak için bir sokak al.
+3946|{#0} / {#1} senin · {#2} eksik
+3947|Sahipsiz · fiyat
+3948|Destekli alıştırma (birikmiş SC başlangıç bonusu): kupa, Kariyer galibiyeti veya Sezon ilerlemesi yok. Yarışmak için bonussuz başla.
+3949|Bu maçın sonuçları zaten bir kez kaydedildi.
+3950|Yalnızca yapay zekâ maçı: kupa yok.
+3951|Bu çevrim içi maçta yerin yoktu.
+3952|Elden ele oyna: kupalar yalnızca cihaz sahibinin yerine gider.
+3953|Bu maç türü kupa vermez.
+3954|Güçlü bitiriş
+3955|Bu sıralama için kupa yok: kazan ya da en az {#1} oyunculu oyunda {#0}. ol
+3956|{#0} 🏆 kupa
+3957|Bu maç için kupa yok
+3958|Almaya hazır
+3959|{#0} ödül almaya hazır
+3960|{#0} ödül almaya hazır
+3961|· sıradaki:
+3962|{#1}. seviyeye {#0} XP
+3963|Bu sezon
+3964|· {#0} sezon XP
+3965|{@0}: tüm {#0} seviye
+3966|Bir oyuncu
+3967|Hızlı İzin ödedi
+3968|sahip olduğun her sokak için bonus al
+3969|Ödülünü al
+3970|Ücreti öde
+3971|Seçimini yap.
+3972|Sistem İngilizcesi (otomatik)
+3973|Ses paketi
+3974|Konuşma hızı
+3975|Stil
+3976|Standart İngilizce
+3977|Sesleri denetle
+3978|{#0} ses bu cihazda çalışmadı ve gizlendi.
+3979|{#0} ses bu cihazda çalışmadı ve gizlendi.
+3980|Uygulamada yerleşik, kaydedilmiş doğal bir ses. Hız ve Nijerya Pidgini cihaz sesleri için geçerlidir.
+3981|Yalnızca sesli duyurular; ekranda bir şey görünmez. Coach konuşurken müzik ve şehir sesleri kısılır.
+3982|Bu cihazda veya tarayıcıda yerleşik ses yok. Doğal sesi seç.
+3983|Ses
+3984|Doğal ses · Kadın (önerilen)
+3985|Coach ses düzeyi
+3986|Anlatım
+3987|Önemli olaylar
+3988|Benim sıram + büyük olaylar
+3989|▶ Sesi dinle
+3990|Doğal ses bu cihazda çalınamadı
+3991|“{#0}” bu cihazda çalışmadı; gizlendi ve Otomatik kullanılıyor.
+3992|Bu cihazda İngilizce ses bulunamadı.
+3993|Ses paketi çevrim dışı kullanılamıyor. Doğal sesi kullanmak için bir kez internete bağlan.
+3994|✓ Uygulamada mevcut · {#0} MB · çevrim dışı çalışır
+3995|· {@0}% kaydedildi
+3996|{#0} klip kaydedilemedi. Bağlantını kontrol edip tekrar dene.
+3997|Ücretsiz Sezon seviyesi
+3998|Tek kişilik bonuslar için güvenli cüzdanlı bir tarayıcı gerekir. SC’n korunur.
+3999|Kayıtlı alıştırma seçimi okunamadı.
+4000|Alıştırma · kupa veya Kariyer galibiyeti yok
+4001|Birikmiş SC ödülleri:
+4002|Son sıralama maçtaki net serveti gösterir, cüzdana yatırılan parayı değil.
+4003|Alıştırma tamamlandı: kupa, Kariyer galibiyeti veya bina yükseltme hakkı verilmedi. İlerlemek için alıştırma bonusu olmadan oyna.
+4004|Tek kişilik alıştırma için birikmiş SC kullanılsın mı?
+4005|En fazla
+4006|, normal başlangıç nakdinin {#0} kadarıyla sınırlı; sonraki yeni çevrim dışı tek kişilik oyunun başlayınca bir kez harcanır.
+4007|Destekli alıştırma Kariyer galibiyeti, bina yükseltme hakkı, XP, kupa, Sezon ilerlemesi, görev veya birikmiş SC kazandırmaz.
+4008|Çevrim içi, elden ele ve sürdürülen oyunlar bu bonusu kullanamaz. Başlamadan önce iptal edebilirsin.
+4009|SC’m kalsın
+4010|İlerlemesiz alıştırmaya başla
+4011|Kullanılamıyor
+4012|Ücretsiz Sezon seviyeleri {#0}…{#1}:
+4013|her biri.
+4014|Tamamlanan haftalık görev:
+4015|Geçerli günlük görev:
+4016|Geçerli yerel maç:
+4017|, her biri bir kez.
+4018|Başlangıç rezervi:
+4019|Tek kişilik alıştırma bonusu açık. Aşağıdan iptal edebilirsin.
+4020|Tek kişilik bonusu iptal et
+4021|Skyline Cash cüzdanı:
+4022|Alınabilir
+4023|Ücretsiz seviye
+4024|Jeton · SC
+4025|Kazanılan SC cüzdanı:
+4026|Tamamlanan geçerli görevler de SC kazandırır
+4027|Birikmiş SC aşamaları: ilk kule SC’si
+4028|M · üç kule SC’si
+4029|M · tüm Şehir Ödülleri SC’si
+4030|Devreden SC rezervi
+4031|Daha önce alınan Sezon ödülü
+4032|Sezon seviyesi
+4033|(geriye dönük)
+4034|Daha önce tamamlanan haftalık görev
+4035|Yerel maç başladı
+4036|Tamamlanan maç + galibiyet
+4037|Tamamlanan maç
+4038|Tek kişilik alıştırma başlangıç bonusu
+4039|Satın alma durumu kullanılamıyor
+4040|{#0}, {@0} ailesinde. Yalnızca aynı ailenin piyonları birleşebilir.
+4041|{#0} zaten bir birleşimde. Önce onu ayır.
+4042|{#0} önce Kaotik’e ulaşmalı.
+4043|{#0} Ocak Çekirdeği gerekiyor (sende {#1} var). Kazanmak için dereceli Skyline Duel kazan veya Sezon seviyelerine ulaş.
+4044|{#0} jeton gerekiyor.
+4045|Bu piyon bir birleşimde değil.
+4046|Birleşimler ilk saatten sonra {#0} gün kilitlidir. Ayırabileceğin tarih: {#1}
+4047|Ayırma iadesi
+4048|Şununla birleştir
+4049|Ocak geçmişi: {#0}
+4050|⬢ {#0} Ocak Çekirdeği · {#1} jeton
+4051|⬢ {#0} Ocak Çekirdeği · {#1} jeton
+4052|{#0} temel piyon: şeklini ve güçlerini korur. {@0} ailesinden bir verici seç: güçleri eklenir, rengi yeni piyonu süsler. İki piyon da koleksiyonunda kalır.
+4053|{#0} {#1} birleştirilsin mi?
+4054|{#0} tahtada onun etrafında döner.
+4055|{@0} olarak oynamak için {#0} kuşan.{@1}
+4056|Kilitli: ayırabileceğin tarih {#0} Birleşim bir saat içinde geri alınabilir, sonra en az {#1} gün kalır.
+4057|{@0} kaybolur, {#0} ve {#1} yeniden serbest kalır. {#2} Ocak Çekirdeği ve {#3} jeton geri alırsın (bedelin yarısı).
+4058|Ayrıldı · {#0} Ocak Çekirdeği · {#1} jeton
+4059|Birleştiği piyon
+4060|Birleşerek oluşan
+4061|{@0} oldu
+4062|İki gücü de taşıyan bir Yükselmiş piyon için başka bir Kaotik {@0} piyonuyla birleştir. ⬢ {#0} Ocak Çekirdeği
+4063|İki gücü de taşıyan bir Yükselmiş piyon için başka bir Kaotik {@0} piyonuyla birleştir. ⬢ {#0} Ocak Çekirdeği
+4064|Bu piyonu başka bir Kaotik {@0} piyonuyla birleştirmek için Kaotik’e ulaş.
+4065|Mahalle
+4066|Yükselen
+4067|Canlı
+4068|Şık
+4069|Seçkin
+4070|Satılık · {#0}
+4071|Ödenecek kira · {#0} → {@0}
+4072|sonraki durak
+4073|🚋 Tramvay durağı
+4074|Git:
+4075|İneceğin yer:
+4076|Sıra başına bir yolculuk · yolculuk için maaş yok
+4077|🚋 Bin · {#0}
+4078|Burada kal
+4079|🚋 {@0} tramvaya biniyor
+4080|{#0} · Sıra: {@0} · tur {#1} · adım {#2}
+4081|Bu maçta bir şeyler sürekli ters gidiyor. Lütfen Ayarlar → Yardım ve veriler bölümünden sorun raporu gönder.
+4082|⚙️ Takılan bir sıra atlandı. Maç sürüyor.
+4083|Sıra hatası:
+4084|Bilgisayarın sırası {#0} sn takıldı
+4085|Sokaklar
+4086|Son Çan: son {#0} tur
+4087|Alçak
+4088|Orta
+4089|Yüksek
+4090|Gök
+4091|Yalnızca bir Simge yapı Gökdelen olur
+4092|Öde, Serbest Geçiş kullan veya bir sıra bekle
+4093|Kefalet öde veya çift at
+4094|Takas et, ipotek et veya sat
+4095|Nasıl kazanırsın
+4096|Tek başına oyna, bilgisayara karşı {#0} turluk bir Şampiyonadır. Son tur bitince en yüksek Şampiyona Puanı kazanır: nakdin ile sahip olduğun ve inşa ettiğin her şey. Diğer herkesi iflas ettirirsen erken kazanırsın.
+4097|Zar at, satın al veya teklif ver
+4098|Sokaklarını büyüt
+4099|Bir rengin tüm sokakları seninse kira ikiye katlanır. Sonra eşit şekilde ev, dört evden sonra da kule yap. Her bina kirayı çok artırır. Oyunlar böyle kazanılır.
+4100|Yaşayan bir şehir
+4101|Kartlar, Hücre ve nakit
+4102|Şehir oynadıkça değişir: festivaller kirayı artırır, canlanmalar inşaatı ucuzlatır. Hapis yoktur: onun yerine Belediye İncelemesi kiranı durdurabilir. Her biri ilk kez olduğunda kısa bir ipucu görürsün. Nakdin mi azaldı? Takas et, ipotek et veya bina sat.
+4103|{@0} ve {@1} karelerinde kart çekersin. {@2} seni Hücre’ye gönderir: kefalet öde veya çift at. Nakdin mi azaldı? Takas et, bir sokağı yarı fiyatına ipotek et veya bina sat.
+4104|Durum:
+4105|: bitene kadar kira almazsın. Sonraki sıranda Hızlı İzin öde, Serbest Geçiş kullan ya da Standart İnceleme’yi seç.
+4106|Bütün bir semt senin! Aç:
+4107|ve inşa et: Alçak, Orta, Yüksek bina. Gökdelen için bir Simge yapı seç.
+4108|Buradan başla
+4109|Tek başına oyna, bilgisayara karşı {#0} turluk Şampiyona başlatır. Maçtan çıkarsan bu düğme Maça devam et olur.
+4110|Diğer oyun yolları
+4111|Oyun modları’nda tek telefonda Elden ele oyna, arkadaşlarla Çevrim içi oyna, Özel oyun, Skyline Duel ve Harbour Ring var.
+4112|Haftalık hedefler ve şehrin
+4113|Kart bu haftanın City Spotlight’ını veya sezonu gösterir. Alttaki çubuk Portföy, Koleksiyon, Mağaza, Ödüller ve İlerleme’yi açar.
+4114|Tek başına, Elden ele ve Özel · klasik kurallar
+4115|Tek başına oyna {#0} turluk bir Şampiyonadır: en yüksek Şampiyona Puanı kazanır. Erken kazanmak için herkesi iflas ettir.
+4116|{@0} ve {@1} kart çektirir. {@2} seni Hücre’ye gönderir: kefalet öde veya çift at.
+4117|Takas et, bir sokağı yarı fiyatına ipotek et veya binaları yarı bedele sat.
+4118|Tahta {#0} · Kolay · Living City kurallarıyla International tahtası
+4119|Klasik {#0} karelik International tahtası. Standart maçtaki her şey geçerli: semtler, Alçak binadan Gökdelen’e, Şehir Etkinlikleri ve Son Çan.
+4120|Hızlı {#0} tur, Standart {#1} Uzun {#2} veya tek oyuncu kalana kadar Sınırsız. En yüksek Şampiyona Puanı kazanır.
+4121|Sayılan galibiyetler
+4122|Bir galibiyetin Kariyer’e sayılması için maç en az {#0} tur ve {#1} dakika sürmeli, en az {#2} alım, inşaat veya takas yapmalısın ve bilgisayar Normal ya da Zor olmalı.
+4123|Sıradakini aç
+4124|City Ventures’ı açmak için Origins eğitimini bitir ve {#0} geçerli Origins galibiyeti kazan.
+4125|Tahta {#0} · Normal · dağınık renkli ve ⚡ zincirli klasik tahta
+4126|{#0} tur sonunda (Hızlı: {#1}) en zengin oyuncu ol ya da ayakta kalan son kişi ol.
+4127|Dağınık renkler
+4128|Bu klasik tahtadır ama her rengin sokakları farklı kenarlara dağılmıştır, aralarında başka sokaklar vardır. Bir rengi bitirmek için tüm tahtayı dolaşırsın.
+4129|⚡ Zincir
+4130|Bir renkten iki sokağın olunca ikisi de yüklenir: üzerlerinde şimşek çakar, {#0} kira alırlar ve oraya gelen rakip çarpılır. Rengin tamamı seninse klasik tahtadaki gibi çift kira alır ve inşa edersin.
+4131|Klasik tahtadaki gibi zar at, ilerle, satın al veya açık artırmaya çıkar, kira öde, inşa et ve takas yap.
+4132|Geçerli bir Standart galibiyet, normal jeton ve SC’nin {#0}× katını öder.
+4133|{#0} geçerli City Ventures galibiyeti ve {#1} semt görevi (sonda bir rengin tamamına sahip ol) Skyline After Hours’ı açar.
+4134|Tahta {#0} · Orta · Gece Pazarlı klasik tahta
+4135|Pazar çiftleri
+4136|Her kenarda iki farklı renkten işaretli bir komşu sokak çifti vardır (altın köşeli ayraç ve 🌙 rozeti).
+4137|Gece Pazarı
+4138|Bir çiftin iki sokağı da seninse arkalarında bir pazar açılır. Her turda bir rakip orada ilk kez kira ödediğinde şehir sana o kiranın {#0} kadarını öder. Rakip normal kira öder.
+4139|Klasik tahtadaki gibi satın al, kira al, inşa et ve takas yap. Bir rengin tamamı kirayı ikiye katlar ve inşa etmeni sağlar.
+4140|{#0} geçerli After Hours galibiyeti ve maç sonunda elde tutulan {#1} Gece Pazarı Skyline Tramline’ı açar.
+4141|Tahta {#0} · İleri · tramvay hatlı klasik tahta
+4142|Tramvay durakları
+4143|Dört ulaşım karesi tramvay durağıdır. Birine gelince {#0} ödeyip sonraki durağa gidebilirsin.
+4144|Binmeden önce
+4145|Oyun ineceğin sokağı, satılık olup olmadığını ve ödenecek kirayı gösterir. Sıra başına bir yolculuk, yolculuk için maaş yok.
+4146|Klasik tahtadaki gibi satın al, kira al, inşa et ve takas yap.
+4147|{#0} geçerli Tramline galibiyeti ve sayılan bir maçta tamamlanan bir takas Skyline Apex’i açar.
+4148|Tahta {#0} · Uzman · Grand Apex’i inşa et
+4149|{#0} tur sonunda (Hızlı: {#1}) en zengin oyuncu ol ya da ayakta kalan son kişi ol. Apex ödemeleri sayılır.
+4150|Kent Yapıları
+4151|İki vergi karesi Kent Yapıları’dır. Oraya gelmek Grand Apex’in sonraki aşaması için kapalı bir müzayede açar: Podyum, Kule, {@0}.
+4152|Kim teklif verebilir
+4153|Tahtanın en az iki kenarında sokağın olmalı ve yalnızca bir aşama tutabilirsin.
+4154|Teklifini şimdi öde. Sonda hâlâ ödeme gücün varsa teklifini bonusla geri alırsın: Podyum {#0}, Kule {#1}, {@0} {#2}.
+4155|{@0} bonusları
+4156|{@0} yerine oturunca her aşama sahibi {#0} alır. Sonra Apex gölgesi her tur tahtada dolaşır: gölgedeki sokakta ödenen kira {@1} sahibine ek {#1} kazandırır.
+4157|{#0} geçerli Apex galibiyeti ve sayılan bir maçın sonunda tutulan bir Apex aşaması Skyline Aurora’yı açar.
+4158|Tahta {#0} · Usta · kutup ışığını izle
+4159|Aurora Prizması
+4160|Her tur donmuş gölün üstündeki prizma bir rengi aydınlatır. Aydınlık sokakta kira ×{#0} olur ve ödenince aurora şimşeği çakar.
+4161|Üstteki gösterge aydınlık rengi ve sonrakini gösterir; alım ve inşaatını planlayabilirsin.
+4162|Ayaz
+4163|Kutup ışığının karşısındaki kenar donar. O tur sokakları yarım kira öder.
+4164|Kendi aydınlık sokağına gelince, aydınlık sokak alınca veya rakip orada sana kira ödeyince ❄️ parçası al. {#0} parça bir Kuzey Dileği eder: tamamı senin olan bir renkte bedava ev ya da {#1}.
+4165|{#0} geçerli Aurora galibiyeti ve sayılan bir maçta bir Kuzey Dileği Skyline Monsoon’u açar.
+4166|Tahta {#0} · Usta · Akıntıya kapıl
+4167|Fırtına
+4168|Her tur bir kenarın üstünde fırtına durur. Oraya gelirsen (köşeler hariç) akıntı seni {#0} kare ileri sürükler.
+4169|Bereketli kenar
+4170|Fırtınanın az önce ayrıldığı kenar bereketlidir: o tur sokakları {#0} kira alır.
+4171|Önceden planla
+4172|Gösterge fırtınalı kenarı, bereketli kenarı ve fırtınanın sonraki yerini gösterir.
+4173|{#0} geçerli Monsoon galibiyeti ve sayılan bir maçta bir akıntı görevi Skyline Ember Isle’ı açar.
+4174|Tahta {#0} · Usta · Patlamalara meydan oku
+4175|Her {#0} turda yanardağ bir kenara püskürür; gösterge önceden bildirir. Oradaki yapılaşmış her sokak bir ev kaybeder (otel {#1} eve iner).
+4176|Lav kalkanı
+4177|O kenardaki istasyon seninse oradaki sokakların korunur.
+4178|Kor taşları
+4179|Her patlama o kenarda {#0} taş bırakır. Birine gelirsen {#1} alırsın.
+4180|{#0} geçerli Ember Isle galibiyeti ve sayılan bir maçta bir taş görevi Skyline Orbit’i açar.
+4181|Tahta {#0} · Usta · Ayın çekimini kullan
+4182|Ay
+4183|Bir ay {#0} karenin üstünde süzülür ve her tur ilerler. Gösterge yerini gösterir.
+4184|Yer çekimi
+4185|Altına gelirsen bir kare ileri veya geri çekilirsin. Yönü sen seçersin.
+4186|Her üçüncü turda dolunay altındaki sokaklar çift kira öder.
+4187|{#0} geçerli Orbit galibiyeti ve sayılan bir maçta bir yörünge görevi Skyline {@0} tahtasını açar.
+4188|Tahta {#0} · Efsane · {@0} Kasası’nı ele geçir
+4189|Bankaya ödenen her vergi ve ücret kasaya gider; kasa {#0} ile başlar.
+4190|Ele geçir
+4191|Sıranın başında iki farklı kenarda renklerin tamamı seninse kasayı alırsın (içinde en az {#0} varsa).
+4192|Her tur önceki bir tahtayı geri getirir: Aurora (bir renk ×{#0}), Monsoon (bir kenar {#1}) veya Ventures (bir renk çifti {#2}).
+4193|Açıldı.
+4194|İlerlemen:
+4195|İpuçları yeniden açık
+4196|⚡ Çarpıldı! {#0} kira
+4197|Tüm haftalık sözleşmeler tamam
+4198|Haftalık sözleşmeler,
+4199|tamam. Sözleşmeleri gör
+4200|Hedefe ulaşıldı
+4201|{#0} Maçı kazan
+4202|{#0} {@0}, {#1}. tura kadar
+4203|Maçı başlat
+4204|M / {#0} kira
+4205|/ {#0} (kule)
+4206|Sokak senin · şimdi birinci bitir
+4207|{#0} / {#1} senin
+4208|{@0} hedefi: {#0} Yıldızlar: hedef, maçı kazan, {#1}. tura kadar hedef
+4209|Hedef hazır! Geçmek için şimdi birinci bitir:
+4210|★ Hedefe ulaşıldı!
+4211|maç bitince geçilmiş olur.
+4212|✓ Tamam · ★★ için maçı kazan
+4213|· erken ★ kaçtı
+4214|· ★ son tur:
+4215|Şehir hedefi: {#0}
+4216|🪐 Ay çekimi: bir kare geri

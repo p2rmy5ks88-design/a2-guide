@@ -1,0 +1,201 @@
+4217|À partir de la manche {#0}, toutes les {#1} manches, un événement change un quartier : loyers de festival, construction moins chère ou boom immobilier. Un seul événement à la fois ; touche l’indicateur pour voir les rues et la manche de fin.
+4218|aucun loyer
+4219|. Choisis une option :
+4220|toutes les rues
+4221|{@0} utilise une aide au développement : {#0} de réduction
+4222|{@0} parraine {@1} : {#0} de loyer à {@2} jusqu’à la manche {#1}
+4223|{@0} a une aide au développement de {#0} jusqu’à la manche {#1}
+4224|{@0} achète une prévision du marché
+4225|{@0} rejoint le programme de toits solaires jusqu’à la manche {#0}
+4226|{@0} achète une obligation de la ville
+4227|{@0} se raccorde au réseau intelligent jusqu’à la manche {#0}
+4228|{@0} cofinance des voies de bus jusqu’à la manche {#0}
+4229|{@0} vend {@1} à la ville
+4230|L’obligation de {@0} rapporte {#0}
+4231|{@0} tire {@1} et choisit : {@2}
+4232|blocage du permis
+4233|{@0} passe un Examen civique ({@1}). Aucun loyer avant la fin.
+4234|{@0} est coincé après trois doubles. Fin du tour.
+4235|Embouteillage ! Ton tour se termine
+4236|{@0} ne doit aucun loyer : {@1} passe un Examen civique
+4237|{@0} utilise un laissez-passer pour clore l’examen
+4238|{@0} termine un examen standard et passe ce tour
+4239|{@0} n’est plus un monument : le quartier a changé de mains
+4240|{@0} fait de {@1} le monument de {@2} ({#0})
+4241|Croissance du quartier et monuments
+4242|{@0} prend une aide au développement du siège
+4243|{@0} a une préapprobation
+4244|La préapprobation de {@0} annule l’Examen civique
+4245|🛡️ Le bouclier de {@0} bloque {@2} de {@1}.
+4246|⚡ {@0} frappe {@1} : le bâtiment de {@2} perd un niveau (moitié du coût remboursée).
+4247|🔎 {@0} envoie l’inspecteur à {@1} : aucun loyer jusqu’à la fin de la prochaine manche.
+4248|Cette équipe a déjà {#0} membres.
+4249|Ce salon a déjà commencé.
+4250|Cette partie a déjà commencé.
+4251|La partie a avancé. Mise à jour…
+4252|aucun pour l’instant
+4253|Demandes
+4254|Amis
+4255|Vérification…
+4256|⬇ Télécharger
+4257|✓ Téléchargé · {#0} Mo · fonctionne hors ligne
+4258|Téléchargement… {#0}
+4259|Duel gagné ! Bien joué.
+4260|Duel perdu. Ton rival l’emporte cette fois.
+4261|à vendre
+4262|Loyers {#0}
+4263|En jeu…
+4264|Stats
+4265|Trophées
+4266|Événements de la ville
+4267|Un quartier change toutes les {#0} manches
+4268|Bonus, aides et raccourcis
+4269|Cartes
+4270|Gain
+4271|Éclats
+4272|Éruptions
+4273|Double !
+4274|Or
+4275|Détails
+4276|✓ Récupéré
+4277|Récupéré
+4278|Parties enregistrées
+4279|Coûte
+4280|dans toutes les parties futures. Aucune pièce utilisée.
+4281|dans toutes les parties futures, et la posséder débloque les extras Mythiques et ton atout Mythique. Aucune pièce utilisée.
+4282|Gestes désactivés. Active les gestes et réactions
+4283|Gestes et réactions activés
+4284|Gestes et réactions désactivés
+4285|🌙 Bonus du marché de nuit : la ville verse {#0} à {@0}
+4286|🚋 {@0} prend le tram jusqu’à {@1} et descend à {@2}
+4287|Travaux publics : aucun enchérisseur admis pour {@0}
+4288|Travaux publics : personne n’a enchéri pour {@0}
+4289|🏗️ {@0} remporte {@1} pour {#0} (gain à la fin : {#1})
+4290|🌗 Ombre de l’Apex : {@0} paie {#0} de plus à {@1}
+4291|🏗️ Gain du Grand Apex : {@0} reçoit {#0}
+4292|❄️ Éclats {#0}/{#1}
+4293|🌌 Loyer aurore ×{#0} : {@0} paie {#1}
+4294|🌌 Vœu du nord : {@0} reçoit une maison gratuite à {@1}
+4295|🌌 Vœu du nord : {@0} reçoit {#0}
+4296|❄️ {@0} ramasse un éclat d’aurore : {@1} ({#0}/{#1})
+4297|Prochaine tempête : côté {@0}
+4298|💎 {@0} ramasse une gemme de braise : {#0}
+4299|prochaine manche
+4300|🪐 La gravité lunaire avance {@0} d’une case
+4301|🪐 La gravité lunaire recule {@0} d’une case
+4302|👑 {@0} ouvre le coffre de Crown : {#0}
+4303|Ventures : paires d’une couleur {#0}
+4304|Couleurs complètes sur {#0} côtés pour le gagner
+4305|Tous les cadeaux sont ouverts
+4306|Chaque partie terminée : {#0} {@0}, {#1} de plus en cas de victoire.
+4307|Il est à toi.
+4308|récompenses prêtes
+4309|Toutes les récompenses sont récupérées. Tes objectifs de la semaine rapportent encore XP, pièces et SC.
+4310|Nouveaux paliers, nouvelles récompenses
+4311|Le plus riche après {#0} manches (Rapide : {#1}).
+4312|Le plus riche après {#0} manches (Rapide : {#1}), gains de l’Apex compris.
+4313|elle a duré moins de {#0} minutes
+4314|moins de {#0} achats, constructions ou échanges
+4315|Partie comptée, victoire non comptée
+4316|{#0} manches · compte pour les déblocages
+4317|Partie complète · compte pour les déblocages
+4318|Partie plus longue · compte pour les déblocages
+4319|{#0}× les récompenses de victoire habituelles
+4320|Adversaires
+4321|plateaux débloqués
+4322|Ce code promo a expiré.
+4323|Synchronisé.
+4324|Restauré
+4325|Achats
+4326|{@0} est envoyé au poste
+4327|Posséder les deux services multiplie ce que paient les visiteurs.
+4328|{@0} remporte {@1} aux enchères pour {#0}
+4329|Aucune enchère pour {@0}
+4330|{@0} refuse une offre de {@1}
+4331|{@0} fait une contre-offre à {@1}
+4332|{@0} et {@1} concluent un échange
+4333|{@0} paie la caution
+4334|{@0} utilise un laissez-passer
+4335|Double ! Tu sors du poste
+4336|relance les dés
+4337|à toi
+4338|Hypothèques
+4339|Hypothéqué
+4340|Aucune propriété hypothéquée.
+4341|Services
+4342|Complète
+4343|propose en retour
+4344|te propose
+4345|Construire sur les groupes complets
+4346|Groupes de couleur
+4347|Connexion…
+4348|Les données de la partie semblent endommagées.
+4349|Enchères
+4350|Lever l’hypothèque coûte son montant plus {#0}.
+4351|Paies au Départ triplées
+4352|Pion de fête : gagné pendant les événements de fêtes
+4353|Termine {#0} parties valides avec Pouls du marché
+4354|Promu
+4355|{@0} reçoit l’aide de départ de {#0}
+4356|{@0} gagne le tirage de {#0}
+4357|{@0} rafle le jackpot de {#0} !
+4358|{@0} utilise un passe chance et évite le poste
+4359|Déferlante du Chaos de {@0} : paie triple !
+4360|{@0} relance les dés
+4361|Temps forts
+4362|Le bouclier de loyer de {@0} réduit la note à {#0}
+4363|Options
+4364|Manches
+4365|Compte à la fin de la partie.
+4366|Saisons
+4367|Par défaut
+4368|La progression et les pièces sont enregistrées sur cet appareil.
+4369|Tu as déjà utilisé ce code.
+4370|Ce code a expiré.
+4371|Tous les paliers atteints
+4372|Tout récupérer ({#0})
+4373|🤖 {@0} a quitté la partie, l’IA joue à sa place
+4374|{@0} a quitté la partie
+4375|✓ Récompensé
+4376|Atouts
+4377|Les classements nécessitent une connexion internet.
+4378|(les défaites ne sont jamais multipliées).
+4379|purement décoratif
+4380|Les cartes courantes et celles des autres joueurs s’affichent en brefs messages, pas en fenêtres.
+4381|Libellés, commandes et descriptions agrandis.
+4382|Règles, cases, construction et échanges.
+4383|Maisons / tours
+4384|Cartes et taxes
+4385|maisons et tours à {@0} coûtent {#0} de moins
+4386|dernière manche
+4387|Déjà possédé · tu reçois {#0} pièces
+4388|Toits
+4389|{#0} sur {#1}
+4390|. Tu as {#0} secondes.
+4391|. Touche pour éteindre la radio
+4392|. Le dernier joueur qui n’a pas fait faillite gagne.
+4393|. Voir gains, historique et utilisations.
+4394|. Tu peux revenir depuis Jouer en ligne.
+4395|. Le rival paie le loyer normal. Un bonus par propriétaire et par manche.
+4396|. Il ajoute
+4397|. Chaque coffre de Crown gagné compte comme défi de la couronne.
+4398|. Chaque Vœu du nord compte comme défi de vœu.
+4399|. Chaque gemme de braise ramassée compte comme défi de gemmes.
+4400|. Chaque attraction de la lune compte comme défi d’orbite.
+4401|. Chaque passage du courant compte comme défi du courant.
+4402|. Le loyer d’une rue éclairée est
+4403|Skyline Crown rapporte
+4404|City Ventures rapporte
+4405|After Hours rapporte
+4406|ramène un plateau précédent :
+4407|(une couleur, loyer ×{#0}),
+4408|⚡ Électrocuté !
+4409|Rapport de problème
+4410|Si quelque chose ne marche pas, ce rapport aide à le corriger. Il reste sur cet appareil. Rien n’est envoyé sauf si tu touches E-mail ou Copier.
+4411|Envoyer par e-mail
+4412|Copier le rapport
+4413|Effacer
+4414|Aucun problème enregistré sur cet appareil.
+4415|Copié. Colle-le dans un message au support.
+4416|Toutes les deux manches, un événement change la donne pendant une manche : coupures de courant, week-ends de fête, pénuries de carburant, congés fiscaux, bonus de City Hall, tempêtes, booms de construction, aides de départ, tirages au sort, jours fériés, embouteillages et jours de marché. Chaque ville a aussi son propre festival.
+4417|Un quiz sur le pays où tu joues, son plateau et le monde sur les cases Lucky Break et City Hall, et Attrape l’argent dans la monnaie locale en tombant sur le Départ ou l’aire de repos.

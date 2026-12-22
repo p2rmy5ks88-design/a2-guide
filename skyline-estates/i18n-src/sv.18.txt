@@ -1,0 +1,576 @@
+3641|{#0} i pengar
+3642|Bara gatan
+3643|Med kvarteret
+3644|Landa här och få {#0} Lönen på {#1} betalas för varje helt varv från din egen start.
+3645|Ett gratis hus eller torn i ett kvarter du äger.
+3646|Byt en av dina gator mot en av rivalens och betala prisskillnaden plus {#0} Hela kvarter är skyddade.
+3647|Dina hyror är {#0} fram till din nästa tur.
+3648|En slumpad stadshändelse: pengar in eller ut.
+3649|Betala {#0} av dina pengar.
+3650|Segla till valfritt hörn och använd det.
+3651|· kvarteret komplett
+3652|(nu)
+3653|Skyddad: inget övertagande eller Exchange så länge {@0} är ett komplett kvarter.
+3654|Låst mot övertagande till runda {#0}
+3655|{#0}Pris {#1}
+3656|Inga drag ännu.
+3657|Nettoförmögenhet {#0}
+3658|Pengar {#0}
+3659|Gator {#0} · torn {#1}
+3660|Komplett: {@0}
+3661|Matchlogg
+3662|{#0} mot datorn · {#1} rundor · sparas medan du spelar · ger XP, mynt, troféer och sparat SC
+3663|Återuppta
+3664|Turtimer: {#0}
+3665|{#0} sekunder, sedan spelar datorn åt dig
+3666|Spara och lämna
+3667|Fortsätt senare från Spellägen
+3668|Avbryt matchen
+3669|Välj ett byte
+3670|Du vinner!
+3671|Poäng {#0}
+3672|Pengar {#0} · gator {#1} · torn {#2}
+3673|Sparat SC betalas för upp till {#0} giltiga matcher per dag.
+3674|Sparat SC
+3675|Tiden tog slut: datorn valde åt dig
+3676|Din tur, {#0} sekunder kvar
+3677|Fortsätt · runda {#0} av {#1}
+3678|{#0} av {#1} {@0} samlade
+3679|· Fäst
+3680|{#0} vinst
+3681|{#0} vinster
+3682|Stadsmästare
+3683|Stensockel
+3684|Solsockel
+3685|Poolsockel
+3686|{@0}-sockel
+3687|Sockel
+3688|En sockel till din monter med Landmärken.
+3689|{#0} Landmärkessetet för {@0} är komplett! {#1} mynt
+3690|Landmärkessetet för {@0} är komplett! {#0} mynt
+3691|Nytt landmärke i {@0}: {@1}
+3692|Nytt underverk upplåst
+3693|Lås upp {@0} först i Byt stad
+3694|{@0} vald. Tryck på Spela solo
+3695|Spela i {#0}
+3696|Land
+3697|Alla (
+3698|Låsta (
+3699|Inget här ännu.
+3700|Set komplett ✓ Belöning hämtad.
+3701|Vinn alla bronslandmärken i {@0} ({#0} vinst i varje stad)
+3702|Vinn bronslandmärket ({#0} vinst på International-brädet)
+3703|Hela setet!
+3704|: hyra
+3705|🥇 {@0}-mästerskap {#0}
+3706|Setbonus
+3707|Hus {#0}
+3708|{#0} tillbaka
+3709|· test
+3710|Skyline Duel · {#0} mot {#1} rundor
+3711|{#0} · {#1} · {#2} vinster
+3712|Living City-regler
+3713|Den här matchen använder Skyline Estates Living City-regler. Sparade klassiska matcher och onlinespel behåller de klassiska reglerna.
+3714|stadsfestivalen
+3715|Trafikkorridor
+3716|En ny snabb trafikled öppnar. Åk till {@0}, eller stanna och ta pendlarrabatten.
+3717|Åk till {@0}
+3718|Utan ägare: du får köpa den.
+3719|Betala normal hyra
+3720|Din egen station.
+3721|Hämta lönen vid Start.
+3722|Stanna · {#0}
+3723|Ta pendlarrabatten och stanna här.
+3724|Sponsra {#0}
+3725|{#0} söker sponsorer. Stötta för en kort hyreshöjning i ditt starkaste kvarter, eller hjälp till frivilligt mot en liten ersättning.
+3726|Sponsra · {#0}
+3727|Dina gator i {@0} ger {#0} hyra i {#1} rundor (stadens hyresändringar har ett tak på {#2}).
+3728|Du behöver en gata utan inteckning.
+3729|Hjälp till · {#0}
+3730|Få en liten ersättning.
+3731|Byggbidrag
+3732|{@0} erbjuder ett byggbidrag: {#0} rabatt på ditt nästa byggsteg (vanliga byggregler) före nästa rundas slut, eller ta pengarna.
+3733|Ta bidraget
+3734|Ditt nästa bygge kostar {#0} mindre. Går ut efter nästa runda. Byggreglerna är oförändrade.
+3735|Ta pengarna nu.
+3736|Marknadsprognos
+3737|En analytiker erbjuder en prognos för nästa stadshändelse. Betala för att se vilket kvarter den träffar och vad den gör, eller ta en liten utdelning.
+3738|Stadshändelser är av i den här matchen. Ta en liten marknadsutdelning.
+3739|Köp prognos · {#0}
+3740|Se nästa händelse nu (runda
+3741|Utdelning · {#0}
+3742|Ta en liten utdelning.
+3743|Hämta {#0}
+3744|Prognos
+3745|Planeringsstopp
+3746|Planning Office har frågor om dina papper. Ditt ärende går till Stadsgranskning.
+3747|Fripass: avslutar en Stadsgranskning direkt. Behåll det här kortet.
+3748|Grönt initiativ
+3749|Gå med i stadens soltaksprogram: betala per gata du äger för ett Hyresskydd och lite högre hyra, eller stå utanför.
+3750|Gå med · {#0}
+3751|I {#0} rundor: {#1} hyra på dina gator, och hyressänkningar kan inte minska den.
+3752|Du behöver minst en gata.
+3753|Stå utanför
+3754|Inget ändras.
+3755|Stadens infrastrukturobligation
+3756|Staden säljer infrastrukturobligationer: betala nu och få mer när du når Start nästa gång.
+3757|Köp obligation · {#0}
+3758|Du har redan en obligation.
+3759|Få {#0} nästa gång du passerar eller landar på Start.
+3760|Nej tack
+3761|Behåll dina pengar.
+3762|Gatlyktor
+3763|Anslutning till smart elnät
+3764|Det nya smarta elnätet når dina byggnader. Betala per byggnivå för högre hyra i {#0} rundor på dina bebyggda gator, eller hoppa över.
+3765|Anslut · {#0}
+3766|Inga byggnader
+3767|{#0} hyra på dina bebyggda gator i {#1} rundor.
+3768|Du har inga byggnader att ansluta.
+3769|Bussfiler
+3770|{@0} ber trafikägare att vara med och betala nya bussfiler. Går du med ger dina stationer mer i {#0} rundor.
+3771|Var med och betala · {#0}
+3772|{#0} hyra på din {#1} station i {#2} rundor.
+3773|{#0} hyra på dina {#1} stationer i {#2} rundor.
+3774|Du äger inga stationer.
+3775|Avböj · {#0}
+3776|Få ett konsultarvode.
+3777|Grönt bygglov
+3778|Ett grönt bygglov finns: {#0} rabatt på ditt nästa byggsteg före nästa rundas slut, eller en liten återbäring nu.
+3779|Ta bygglovet
+3780|{#0} rabatt på ditt nästa bygge (går ut efter nästa runda). Reglerna är oförändrade.
+3781|Återbäring · {#0}
+3782|Hämta nu.
+3783|Besked om Stadsgranskning
+3784|En granne är emot dina planer. {@0} öppnar en Stadsgranskning av ditt ärende.
+3785|Marknadsrusning
+3786|Köparna står i kö. Sälj en obebyggd gata utan inteckning till staden för {#0} av priset, eller behåll den.
+3787|Sälj {@0} · {#0}
+3788|Tillbaka till banken, utan ägare.
+3789|Behåll
+3790|Behåll dina gator.
+3791|Stadens trafikkort
+3792|Ditt trafikkort gäller i dag: åk till en station du äger, eller få pengarna tillbaka.
+3793|Återbetalning · {#0}
+3794|Stanna här.
+3795|hyra {#0} på {#1} gator
+3796|bygga {#0} billigare {@0}
+3797|{@0} börjar i runda {#0}: {#1}
+3798|byggrevision
+3799|planinspektion
+3800|{@0}: Stadsgranskning öppnad
+3801|{@0} är under Stadsgranskning. Ingen hyra i dag.
+3802|{@0}: Standardgranskning, turen hoppas över
+3803|En byggnivå till den här turen utlöser en Stadsgranskning (byggrevision)
+3804|Byggrevision: en Stadsgranskning öppnas när din tur slutar
+3805|Stadsgranskning
+3806|Ersätter Arresten. Öppnas av ett Planeringsstopp-kort, en planinspektion eller en byggrevision ({#0} eller fler byggnivåer på en tur). Under granskningen får du ingen hyra. På din nästa tur: betala ett Snabblov, använd ett Fripass eller ta en Standardgranskning (hoppa över turen). Tre dubblar ger trafikstockning: din tur tar helt enkelt slut.
+3807|Låghus
+3808|Mellanhus
+3809|Höghus
+3810|Skyskrapa
+3811|Skyline-utveckling
+3812|Gator växer: Tomt → Låghus → Mellanhus → Höghus → Skyskrapa. Varje steg kostar mer ({#0}×, {#1}×, {#2}×, {#3}× byggpriset). Höghusets hyra är {#4} över den klassiska hyran med tre hus, och Höghus och Skyskrapa påverkas inte av hyressänkningar. Bara ett kvarters Landmärke kan bli Skyskrapa. Vid försäljning får du tillbaka halva stegpriset.
+3813|{@0} är nu ett Landmärke
+3814|Ingen automatisk dubbel hyra för en hel färggrupp. Äger du {#0} eller fler gator i ett kvarter får de {#1} hyra. Äger du hela kvarteret utser du ett Landmärke (avgift {#2} av priset): dubbel hyra obebyggt, {#3} hyra, och den enda gatan som kan bli Skyskrapa. Säljer eller byter du bort en del av kvarteret försvinner Landmärket. Alla stadens hyresändringar tillsammans har ett tak på {#4}.
+3815|Du stannade på Skyline HQ. Välj en bonus från huvudkontoret.
+3816|Extra lön · {#0}
+3817|En halv lön utöver den du just fick.
+3818|Byggbidrag ({#0})
+3819|{#0} rabatt på ditt nästa byggsteg, före nästa rundas slut.
+3820|Bygglovsdisken erbjuder ett Förhandsgodkännande: nästa Stadsgranskning mot dig ställs in.
+3821|Förhandsgodkännande · {#0}
+3822|Kan användas en gång. Hyran fortsätter att komma.
+3823|Bara på besök
+3824|Betala en biljett och åk till valfri station. Där gäller normal hyra, eller så får du köpa den. Passerar du Skyline HQ får du din lön.
+3825|Din station
+3826|Vila här.
+3827|Investerare erbjuder mark. Köp valfri gata utan ägare till dess pris {#0}, eller nätverka mot en ersättning.
+3828|Köp {@0} · {#0}
+3829|Nätverka · {#0}
+3830|Få en ersättning.
+3831|{@0}: Förhandsgodkännande använt
+3832|Stadens hörn
+3833|Skyline HQ (landning: extra lön eller {#0} bidrag) · Planning Office (Förhandsgodkännande ställer in din nästa Stadsgranskning) · Transit Exchange (biljett till valfri station) · Investment Forum (köp valfri gata utan ägare för {#1}, eller en ersättning). Ingen hålls kvar.
+3834|Stadshändelse:
+3835|Stadshändelser:
+3836|{#0} Living City-regler
+3837|Living City-regler (den här matchen)
+3838|Nya offlinematcher: strategiska stadshändelser och Skyline Estates egna stadsregler. Stäng av för klassiska regler. Onlinespel använder alltid klassiska regler.
+3839|Stadsgranskning: ingen hyra förrän den är klar
+3840|Steg
+3841|★ Skyskrapa: bara på Landmärkesgatan. Höghus och Skyskrapa påverkas inte av hyressänkningar. Vid försäljning får du tillbaka halva stegpriset.
+3842|Bygg {@0}
+3843|· bara Landmärke
+3844|{#0} · hyra → {#1}
+3845|{#0}Landmärke i {@0}: {#1} hyra, Skyskrapa tillåten
+3846|{@0} är kvarterets Landmärke
+3847|{#0}Kvarterstillväxt: äg minst {#1} gator här för {#2} hyra
+3848|(Inte tillräckligt med pengar.)
+3849|Använd {#0} av dina
+3850|Du har inget Fripass.
+3851|{@0}, ditt ärende har granskats sedan runda {#0} Så länge det är öppet får du
+3852|Snabblov · {#0}
+3853|Betala nu, granskningen avslutas och du spelar turen som vanligt.{#0}
+3854|Standardgranskning
+3855|Hoppa över hela turen (inget kast, bygge eller byte). Granskningen avslutas när den är slut.
+3856|Snabbt · {#0}
+3857|Välj ett Landmärke · {@0}
+3858|Du äger hela kvarteret. En gata kan bli dess Landmärke: dubbel hyra obebyggt, {#0} hyra i varje steg, och den enda här som kan bli Skyskrapa. De andra behåller Kvarterstillväxten ({#1}). Avgift: {#2} av gatans pris.
+3859|Marknadspuls + val
+3860|Bara lokala matcher. Ersätter andra stadshändelser. Från runda {#0} får ett växlande kvarter {#1} hyra, {#2} billigare byggen eller {#3} hyra i två rundor, sedan en neutral runda. När turen börjar kan berörda ägare behålla sina pengar eller betala {#4} av matchpengarna för {#5} extra byggrabatt i kvarteret tills händelsen är slut (högst {#6}).
+3861|Efterfrågan i kvarteret
+3862|Fler besökare höjer gatuhyran lite under en tid.
+3863|Bygglovsfönster
+3864|Ett kort bygglovsfönster sänker byggkostnaderna i ett kvarter.
+3865|Lugn marknad
+3866|Lägre efterfrågan ger besökare tillfälligt lägre hyra i ett kvarter.
+3867|{#0} Marknadspuls · {@0}
+3868|gatuhyra i {#0}
+3869|att bygga i {#0} kostar {#1} mindre
+3870|betalade {#0} av matchpengarna för ett kvarterslov ({#1} byggrabatt i {#2} till och med runda {#3})
+3871|behöll sina pengar under Marknadspulsen
+3872|Förslag: behåll pengarna.
+3873|Du kan inte bygga i {#0} just nu (du behöver alla gator där utan inteckning). Ett lov lönar sig bara om du gör kvarteret komplett och bygger {#1} hus före slutet av runda {#2}
+3874|Du kan inte bygga i {#0} just nu (du behöver alla gator där utan inteckning). Ett lov lönar sig bara om du gör kvarteret komplett och bygger {#1} hus före slutet av runda {#2}
+3875|Lönar sig om du bygger minst {#0} hus i {#1} före slutet av runda {#2}
+3876|Lönar sig om du bygger minst {#0} hus i {#1} före slutet av runda {#2}
+3877|Du kan bygga på {#0} gata nu, och varje hus sparar ytterligare
+3878|Du kan bygga på {#0} gator nu, och varje hus sparar ytterligare
+3879|med ett lov.
+3880|{@0} · Kvartersbeslut
+3881|Behåll dina matchpengar, eller köp ett kvarterslov för
+3882|{#0} rabatt på byggen
+3883|Vanliga regler för ägande, jämnt byggande, inteckning och bankens lager gäller fortfarande.
+3884|Tillgängliga matchpengar:
+3885|Behåll pengarna
+3886|Lov · {#0}
+3887|📊 Marknadspuls
+3888|Neutral marknad · nästa i runda {#0}
+3889|· ditt lov: {#0} extra byggrabatt
+3890|Ditt lov ger {#0} extra byggrabatt.
+3891|Ingen lovrabatt för dig.
+3892|Byggpriser för {@0}. {#0}
+3893|Neutral marknad: normala hyror och byggkostnader.
+3894|Bara lokala matcher. Sparat SC och mynt påverkas inte. Äldre sparade matcher behåller sina händelseregler.
+3895|· inklusive kvarterslov
+3896|{@0}: bygga {#0} Köp- och säljpriser är oförändrade.
+3897|Gå i konkurs?
+3898|lämnar spelet nu. Fastigheter och byggnader går tillbaka till banken och kan köpas igen. Det går inte att ångra.
+3899|Totalt säsongs-XP:
+3900|Monsunjade
+3901|· 🌊 Svept {#0}
+3902|🌧️ Storm: sida {#0}
+3903|ström {#0}
+3904|🌈 Bördig: sida {#0}, {#1} hyra
+3905|🌊 Svept av strömmen! {#0} rutor
+3906|Yttre rymden
+3907|🌕 Fullmåne
+3908|🌙 Måne
+3909|Gator under den ger ×{#0} hyra
+3910|Fullmåne
+3911|· drar {#0}
+3912|{#0} över {@0} → {@1}
+3913|🪐 Landa under den: dras ±{#0}
+3914|🪐 Måndragning
+3915|Månen drar i dig. Åt vilket håll?
+3916|⬆️ Framåt till {@0}
+3917|⬇️ Tillbaka till {@0}
+3918|🪐 Måndragning: en ruta framåt
+3919|🔦 Strålkastare! {#0} hyra
+3920|Matchen är slut: fastigheter kan inte ändras längre.
+3921|Bara visning: åtgärder öppnas på din egen tur.
+3922|Det går inte att bygga just nu.
+3923|Banken har för få hus för att dela upp tornet.
+3924|Sälj jämnt: börja med den mest bebyggda gatan i kvarteret.
+3925|Sälj kvarterets byggnader innan du intecknar.
+3926|Du behöver {#0} mer i matchpengar (du har {#1}).
+3927|Matchen är slut
+3928|Bara visning
+3929|Matchpengar
+3930|Kompletta set
+3931|Alla fastigheter
+3932|Ofullständiga set
+3933|Inget kan byggas just nu. Gör ett kvarter komplett, lös inteckningarna och ha tillräckligt med pengar.
+3934|· Komplett set
+3935|Ingen hyra vid inteckning
+3936|Hyra {#0}–{#1}× tärningarna
+3937|Sälj
+3938|Hitta
+3939|på brädet
+3940|Intecknad · ingen hyra
+3941|Kostnad att lösa
+3942|Matchpengar {#0}
+3943|Lös {@0} för {#0}
+3944|Det går inte att lösa inteckningen.
+3945|Inga påbörjade kvarter. Köp en gata för att börja ett set.
+3946|{#0} / {#1} dina · {#2} saknas
+3947|Utan ägare · pris
+3948|Träning med hjälp (startbonus av sparat SC): inga troféer, karriärvinster eller säsongsframsteg. Starta utan bonusen för att tävla.
+3949|Matchens resultat har redan registrerats en gång.
+3950|Match mellan bara AI: inga troféer.
+3951|Du hade ingen plats i den här onlinematchen.
+3952|Skicka runt: troféer går bara till enhetsägarens plats.
+3953|Den här matchtypen ger inga troféer.
+3954|Stark avslutning
+3955|Inga troféer för den här placeringen: vinn, eller bli {#0}:a i ett spel med minst {#1} spelare
+3956|{#0} 🏆 troféer
+3957|Inga troféer för den här matchen
+3958|Redo att hämta
+3959|{#0} belöning att hämta
+3960|{#0} belöningar att hämta
+3961|· nästa:
+3962|{#0} XP till nivå {#1}
+3963|Den här säsongen
+3964|· {#0} säsongs-XP
+3965|{@0}: alla {#0} nivåer
+3966|En spelare
+3967|betalade för ett Snabblov
+3968|få en bonus för varje gata du äger
+3969|Hämta din belöning
+3970|Betala avgiften
+3971|Gör ditt val.
+3972|Systemengelska (automatisk)
+3973|Röstpaket
+3974|Talhastighet
+3975|Stil
+3976|Standardengelska
+3977|Kontrollera röster
+3978|{#0} röst fungerade inte på den här enheten och är dold.
+3979|{#0} röster fungerade inte på den här enheten och är dolda.
+3980|En inspelad naturlig röst som ingår i appen. Hastighet och nigeriansk pidgin gäller enhetens röster.
+3981|Bara talade meddelanden, inget visas på skärmen. Musik och stadsljud tonas ned medan Coachen talar.
+3982|Enheten eller webbläsaren har ingen inbyggd röst. Välj den naturliga rösten.
+3983|Röst
+3984|Naturlig röst · kvinna (rekommenderas)
+3985|Coachens volym
+3986|Kommentarer
+3987|Viktiga händelser
+3988|Min tur + stora händelser
+3989|▶ Lyssna på rösten
+3990|Den naturliga rösten kunde inte spelas på den här enheten
+3991|”{#0}” fungerade inte på den här enheten, så den är dold och Automatisk används.
+3992|Inga engelska röster hittades på den här enheten.
+3993|Röstpaketet är inte tillgängligt offline. Anslut till internet en gång för att använda den naturliga rösten.
+3994|✓ Ingår i appen · {#0} MB · fungerar offline
+3995|· {@0}% sparat
+3996|{#0} klipp kunde inte sparas. Kontrollera anslutningen och försök igen.
+3997|Gratis säsongsnivå
+3998|Solobonusar kräver en webbläsare med säker plånbok. Ditt SC är kvar.
+3999|Det sparade träningsvalet kunde inte läsas.
+4000|Träning · inga troféer eller karriärvinster
+4001|Belöningar i sparat SC:
+4002|Slutställningen visar matchens nettoförmögenhet, inte en insättning i plånboken.
+4003|Träningen är klar: inga troféer, karriärvinster eller rätt till byggnadsuppgraderingar delades ut. Spela utan träningsbonusen för att komma vidare.
+4004|Använda sparat SC till soloträning?
+4005|Upp till
+4006|, högst {#0} av de vanliga startpengarna, används en gång när ditt nästa nya offlinespel solo börjar.
+4007|Träning med hjälp ger inga karriärvinster, byggnadsuppgraderingar, XP, troféer, säsongsframsteg, utmaningar eller sparat SC.
+4008|Onlinespel, skicka runt och återupptagna spel kan inte använda bonusen. Du kan avbryta innan du börjar.
+4009|Behåll mitt SC
+4010|Starta träning utan framsteg
+4011|Inte tillgänglig
+4012|Gratis säsongsnivåer {#0}…{#1}:
+4013|vardera.
+4014|Klarad veckoutmaning:
+4015|Giltigt dagligt uppdrag:
+4016|Giltig lokal match:
+4017|, en gång vardera.
+4018|Startreserv:
+4019|Bonusen för soloträning är på. Du kan avbryta nedan.
+4020|Avbryt solobonusen
+4021|Skyline Cash-plånbok:
+4022|Att hämta
+4023|Gratisnivå
+4024|Mynt · SC
+4025|Plånbok för intjänat SC:
+4026|Giltiga klarade uppdrag ger också SC
+4027|Milstolpar för sparat SC: SC för första tornet
+4028|M · SC för tre torn
+4029|M · SC för alla stadens utmärkelser
+4030|Överförd SC-reserv
+4031|Redan hämtad säsongsbelöning
+4032|Säsongsnivå
+4033|(retroaktivt)
+4034|Redan klarad veckoutmaning
+4035|Lokal match startad
+4036|Klar match + vinst
+4037|Klar match
+4038|Startbonus för soloträning
+4039|Köpstatus är inte tillgänglig
+4040|{#0} är i {@0}. Bara pjäser i samma familj kan smältas samman.
+4041|{#0} är redan sammansmält. Dela den först.
+4042|{#0} måste nå Kaotisk först.
+4043|Du behöver {#0} Smideskärnor (du har {#1}). Vinn rankade Skyline Duels eller nå säsongsnivåer för att få dem.
+4044|Du behöver {#0} mynt.
+4045|Den här pjäsen är inte sammansmält.
+4046|Sammansmältningar är låsta i {#0} dagar efter första timmen. Du kan dela dem från {#1}
+4047|Återbetalning vid delning
+4048|Smält samman med
+4049|Smideshistorik: {#0}
+4050|⬢ {#0} Smideskärna · {#1} mynt
+4051|⬢ {#0} Smideskärnor · {#1} mynt
+4052|{#0} är basen: den behåller form och krafter. Välj en givare från {@0}: dess krafter läggs till och dess färg pryder den nya pjäsen. Båda pjäserna finns kvar i din samling.
+4053|Smälta samman {#0} {#1}?
+4054|{#0} kretsar runt den på brädet.
+4055|Utrusta {#0} för att spela som {@0}.{@1}
+4056|Låst: du kan dela den från {#0} En sammansmältning kan ångras inom en timme och varar sedan i minst {#1} dagar.
+4057|{@0} försvinner och {#0} och {#1} blir fria igen. Du får tillbaka {#2} Smideskärnor och {#3} mynt (halva kostnaden).
+4058|Delad · {#0} Smideskärnor · {#1} mynt
+4059|Sammansmält med
+4060|Sammansmält till
+4061|Sammansmält till {@0}
+4062|Smält samman den med en annan Kaotisk pjäs från {@0} till en Uppstigen pjäs med båda krafterna. ⬢ {#0} Smideskärna
+4063|Smält samman den med en annan Kaotisk pjäs från {@0} till en Uppstigen pjäs med båda krafterna. ⬢ {#0} Smideskärnor
+4064|Nå Kaotisk för att smälta samman den här pjäsen med en annan Kaotisk pjäs från {@0}.
+4065|Lokal
+4066|På väg upp
+4067|Livlig
+4068|Stilig
+4069|Toppläge
+4070|Till salu · {#0}
+4071|Hyra att betala · {#0} till {@0}
+4072|nästa hållplats
+4073|🚋 Spårvagnshållplats
+4074|Åk till
+4075|Du kliver av vid
+4076|En resa per tur · ingen lön för resan
+4077|🚋 Åk · {#0}
+4078|Stanna här
+4079|🚋 {@0} tar spårvagnen
+4080|{#0} · {@0}s tur · runda {#1} · steg {#2}
+4081|Något fortsätter att gå fel i den här matchen. Skicka problemrapporten från Inställningar → Hjälp och data.
+4082|⚙️ En tur som fastnat hoppades över. Matchen fortsätter.
+4083|Turfel:
+4084|Datorns tur stod still i {#0} s
+4085|Gator
+4086|Slutklockan: de sista {#0} rundorna
+4087|Låg
+4088|Mellan
+4089|Hög
+4090|Sky
+4091|Bara ett Landmärke blir Skyskrapa
+4092|Betala, använd ett Fripass eller vänta en tur
+4093|Betala borgen eller slå dubbelt
+4094|Byt, inteckna eller sälj
+4095|Så vinner du
+4096|Spela solo är ett mästerskap på {#0} rundor mot datorn. När sista rundan är slut vinner högst mästerskapspoäng: dina pengar plus allt du äger och har byggt. Driv alla andra i konkurs så vinner du tidigare.
+4097|Slå, köp eller bjud
+4098|Låt dina gator växa
+4099|Äg alla gator i en färg så fördubblas hyran. Bygg sedan hus jämnt, och ett torn efter fyra hus. Varje byggnad höjer hyran mycket. Så vinner man.
+4100|En levande stad
+4101|Kort, Arresten och pengar
+4102|Staden förändras medan du spelar: festivaler höjer hyror och högkonjunktur gör det billigare att bygga. Det finns inget fängelse: en Stadsgranskning kan pausa din hyra i stället. Du får ett kort tips första gången. Ont om pengar? Byt, inteckna eller sälj byggnader.
+4103|På rutorna {@0} och {@1} drar du ett kort. {@2} skickar dig till Arresten: betala borgen eller slå dubbelt. Ont om pengar? Byt, inteckna en gata för halva priset eller sälj byggnader.
+4104|Under
+4105|: du får ingen hyra förrän den är slut. På din nästa tur kan du betala ett Snabblov, använda ett Fripass eller ta en Standardgranskning.
+4106|Du äger ett helt kvarter! Öppna
+4107|för att bygga: Låghus, Mellanhus, Höghus. Utse ett Landmärke för att nå Skyskrapa.
+4108|Börja här
+4109|Spela solo startar ett mästerskap på {#0} rundor mot datorn. Lämnar du en match blir knappen Fortsätt matchen.
+4110|Fler sätt att spela
+4111|Under Spellägen finns Skicka runt på en telefon, Spela online med vänner, Eget spel, Skyline Duel och Harbour Ring.
+4112|Veckomål och din stad
+4113|Kortet visar veckans City Spotlight eller säsongen. Raden längst ned öppnar Portfölj, Samling, Butik, Utmärkelser och Framsteg.
+4114|Spela solo, Skicka runt och Eget spel · klassiska regler
+4115|Spela solo är ett mästerskap på {#0} rundor: högst mästerskapspoäng vinner. Driv alla andra i konkurs för att vinna tidigare.
+4116|{@0} och {@1} ger kort. {@2} skickar dig till Arresten: betala borgen eller slå dubbelt.
+4117|Byt, inteckna en gata för halva priset, eller sälj byggnader och få tillbaka hälften.
+4118|Bräde {#0} · Lätt · International-brädet med Living City-regler
+4119|Det klassiska International-brädet med {#0} rutor. Allt i standardmatchen gäller: kvarter, Låghus till Skyskrapa, stadshändelser och Slutklockan.
+4120|Snabb {#0} rundor, Standard {#1} Lång {#2} eller Obegränsad tills en spelare är kvar. Högst mästerskapspoäng vinner.
+4121|Vinster som räknas
+4122|En vinst räknas i Karriären när matchen varar minst {#0} rundor och {#1} minuter, du gör minst {#2} köp, byggen eller byten, och datorn är på Normal eller Svår.
+4123|Lås upp nästa
+4124|Gör klart Origins-guiden och ta {#0} giltiga Origins-vinster för att öppna City Ventures.
+4125|Bräde {#0} · Normal · klassiskt bräde med utspridda färger och ⚡ kedjor
+4126|Var rikast efter {#0} rundor (Snabb: {#1}), eller sist kvar.
+4127|Utspridda färger
+4128|Det är det klassiska brädet, men gatorna i varje färg ligger på olika sidor med andra emellan. Du reser över hela brädet för att få klart en färg.
+4129|⚡ Kedja
+4130|Äger du två gator i en färg laddas båda: blixtar sprakar, de tar {#0} hyra, och en rival som landar där får en stöt. Med hela färgen får du dubbel hyra och får bygga, som på det klassiska brädet.
+4131|Slå, flytta, köp eller auktionera, betala hyra, bygg och byt som på det klassiska brädet.
+4132|En giltig Standard-vinst ger {#0}× de vanliga mynten och SC.
+4133|{#0} giltiga City Ventures-vinster och {#1} kvartersutmaningar (äg en hel färg i slutet) öppnar Skyline After Hours.
+4134|Bräde {#0} · Medel · klassiskt bräde med Nattmarknader
+4135|Marknadspar
+4136|Varje sida har ett markerat par grannar i två olika färger (guldklammer och 🌙-märke).
+4137|Nattmarknad
+4138|Äger du båda gatorna i ett par öppnar en marknad bakom dem. Första gången varje runda som en rival betalar hyra där ger staden dig {#0} av den hyran. Rivalen betalar normal hyra.
+4139|Köp, hyr ut, bygg och byt som på det klassiska brädet. En hel färg fördubblar hyran och låter dig bygga.
+4140|{#0} giltiga After Hours-vinster och {#1} Nattmarknader i slutet av matcher öppnar Skyline Tramline.
+4141|Bräde {#0} · Avancerad · klassiskt bräde med spårvagnslinje
+4142|Spårvagnshållplatser
+4143|De fyra trafikrutorna är hållplatser. Landa på en och betala {#0} för att åka till nästa.
+4144|Innan du åker
+4145|Spelet visar gatan där du kliver av, om den är till salu och vilken hyra som gäller. En resa per tur, ingen lön för resan.
+4146|Köp, hyr ut, bygg och byt som på det klassiska brädet.
+4147|{#0} giltiga Tramline-vinster och ett genomfört byte i en räknad match öppnar Skyline Apex.
+4148|Bräde {#0} · Expert · bygg Grand Apex
+4149|Var rikast efter {#0} rundor (Snabb: {#1}), eller sist kvar. Apex-utbetalningar räknas.
+4150|Stadsbyggen
+4151|De två skatterutorna är Stadsbyggen. Landar du där öppnas en hemlig auktion om nästa steg av Grand Apex: Podium, Torn, {@0}.
+4152|Vem får bjuda
+4153|Du behöver gator på minst två sidor av brädet och kan bara ha ett steg.
+4154|Betala ditt bud nu. Är du fortfarande solvent i slutet får du tillbaka det plus en bonus: Podium {#0}, Torn {#1}, {@0} {#2}.
+4155|{@0}-bonusar
+4156|När {@0} är på plats får varje stegägare {#0}. Sedan rör sig Apex skugga runt brädet varje runda: hyra på en gata i skugga ger ägaren av {@1} {#1} extra.
+4157|{#0} giltiga Apex-vinster och ett Apex-steg i slutet av en räknad match öppnar Skyline Aurora.
+4158|Bräde {#0} · Mästare · följ norrskenet
+4159|Norrskensprisma
+4160|Varje runda lyser prismat över den frusna sjön upp en färg. Hyran på en upplyst gata är ×{#0}, och en norrskensblixt slår ned när den betalas.
+4161|Märket högst upp visar den upplysta färgen och nästa, så att du kan planera köp och byggen.
+4162|Frost
+4163|Sidan mitt emot norrskenet fryser. Dess gator ger halv hyra den rundan.
+4164|Få en ❄️-skärva när du landar på en egen upplyst gata, köper en, eller när en rival betalar hyra där. {#0} skärvor ger en Nordlig önskan: ett gratis hus på en hel färg du äger, eller {#1}.
+4165|{#0} giltiga Aurora-vinster och en Nordlig önskan i en räknad match öppnar Skyline Monsoon.
+4166|Bräde {#0} · Mästare · Rid på strömmen
+4167|Storm
+4168|Varje runda ligger en storm över en sida. Landar du där (utom i hörnen) sveper strömmen dig {#0} rutor framåt innan du landar.
+4169|Bördig sida
+4170|Sidan som stormen just lämnat är bördig: dess gator tar {#0} hyra den rundan.
+4171|Planera i förväg
+4172|Märket visar stormsidan, den bördiga sidan och vart stormen går härnäst.
+4173|{#0} giltiga Monsoon-vinster och en strömutmaning i en räknad match öppnar Skyline Ember Isle.
+4174|Bräde {#0} · Mästare · Trotsa utbrotten
+4175|Var {#0}:e runda får vulkanen ett utbrott över en sida, vilket märket visar i förväg. Varje bebyggd gata där förlorar ett hus (ett hotell sjunker till {#1} hus).
+4176|Lavasköld
+4177|Äg stationen på den sidan så skyddas dina gator där.
+4178|Glödstenar
+4179|Varje utbrott lämnar {#0} ädelstenar på sidan. Landa på en och få {#1}.
+4180|{#0} giltiga Ember Isle-vinster och en ädelstensutmaning i en räknad match öppnar Skyline Orbit.
+4181|Bräde {#0} · Mästare · Använd månens dragning
+4182|Månen
+4183|En måne svävar över {#0} rutor och flyttar sig varje runda. Märket visar var den är.
+4184|Gravitation
+4185|Landar du under den dras du en ruta framåt eller bakåt. Du väljer.
+4186|Var tredje runda ger gator under fullmånen dubbel hyra.
+4187|{#0} giltiga Orbit-vinster och en omloppsutmaning i en räknad match öppnar Skyline {@0}.
+4188|Bräde {#0} · Legend · Ta valvet i {@0}
+4189|Alla skatter och avgifter till banken går till valvet, som börjar på {#0}.
+4190|Ta det
+4191|Äger du hela färger på två olika sidor när din tur börjar får du valvet (när det innehåller minst {#0}).
+4192|Varje runda återkommer ett tidigare bräde: Aurora (en färg ×{#0}), Monsoon (en sida {#1}) eller Ventures (ett färgpar {#2}).
+4193|Upplåst.
+4194|Dina framsteg:
+4195|Tipsen är på igen
+4196|⚡ Stöt! {#0} hyra
+4197|Alla veckokontrakt klara
+4198|Veckokontrakt,
+4199|klara. Visa kontrakt
+4200|Målet nått
+4201|{#0} Vinn matchen
+4202|{#0} {@0} senast runda {#1}
+4203|Starta matchen
+4204|M / {#0} hyra
+4205|/ {#0} (torn)
+4206|Gatan är din · sluta nu först
+4207|{#0} / {#1} dina
+4208|Mål i {@0}: {#0} Stjärnor: målet, vinn matchen, målet senast runda {#1}
+4209|Målet är förberett! Sluta nu först för att klara
+4210|★ Målet nått!
+4211|är klarad när matchen tar slut.
+4212|✓ Klart · vinn matchen för ★★
+4213|· tidig ★ missad
+4214|· ★ senast runda
+4215|Stadens mål: {#0}
+4216|🪐 Måndragning: en ruta bakåt

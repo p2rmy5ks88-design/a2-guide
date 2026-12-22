@@ -1,0 +1,201 @@
+4217|Från runda {#0}, var {#1}:e runda, ändrar en stadshändelse ett kvarter: festivalhyra, billigare byggen eller en byggboom. En händelse i taget; tryck på märket för att se gatorna och slutrundan.
+4218|ingen hyra
+4219|. Välj ett alternativ:
+4220|alla gator
+4221|{@0} använde ett byggbidrag: {#0} rabatt
+4222|{@0} sponsrar {@1}: {#0} hyra i {@2} till runda {#1}
+4223|{@0} har ett byggbidrag på {#0} till runda {#1}
+4224|{@0} köpte en marknadsprognos
+4225|{@0} är med i soltaksprogrammet till runda {#0}
+4226|{@0} köpte en stadsobligation
+4227|{@0} ansluter till det smarta elnätet till runda {#0}
+4228|{@0} är med och betalar bussfiler till runda {#0}
+4229|{@0} sålde {@1} till staden
+4230|{@0} får {#0} från sin stadsobligation
+4231|{@0} drog {@1} och valde: {@2}
+4232|planeringsstopp
+4233|{@0} är under Stadsgranskning ({@1}). Ingen hyra förrän den är klar.
+4234|{@0} fastnar i trafiken efter tre dubblar. Turen är slut.
+4235|Trafikstockning! Din tur är slut
+4236|{@0} betalar ingen hyra: {@1} är under Stadsgranskning
+4237|{@0} avslutade granskningen med ett Fripass
+4238|{@0} gör en Standardgranskning och hoppar över turen
+4239|{@0} är inte längre ett Landmärke: kvarteret har bytt ägare
+4240|{@0} gjorde {@1} till Landmärke i {@2} ({#0})
+4241|Kvarterstillväxt och Landmärken
+4242|{@0} tar ett byggbidrag från huvudkontoret
+4243|{@0} har ett Förhandsgodkännande
+4244|{@0}: Förhandsgodkännandet ställer in Stadsgranskningen
+4245|🛡️ {@0}s sköld stoppade {@2} från {@1}.
+4246|⚡ {@0} träffade {@1}: {@2}s byggnad sjunker en nivå (halva byggkostnaden tillbaka).
+4247|🔎 {@0} skickade inspektören till {@1}: ingen hyra där till nästa rundas slut.
+4248|Det här laget har redan {#0} medlemmar.
+4249|Rummet har redan startat.
+4250|Spelet har redan startat.
+4251|Spelet har gått vidare. Uppdaterar…
+4252|inga ännu
+4253|Förfrågningar
+4254|Vänner
+4255|Kontrollerar…
+4256|⬇ Ladda ned
+4257|✓ Nedladdat · {#0} MB · fungerar offline
+4258|Laddar ned… {#0}
+4259|Duellen vunnen! Strålande spelat.
+4260|Duellen förlorad. Din rival tog den här.
+4261|till salu
+4262|Hyror {#0}
+4263|Spelar…
+4264|Statistik
+4265|Troféer
+4266|Stadshändelser
+4267|Ett kvarter ändras var {#0}:e runda
+4268|Bonusar, bidrag och genvägar
+4269|Kort
+4270|Utbetalning
+4271|Skärvor
+4272|Utbrott
+4273|Dubbelt!
+4274|Guld
+4275|Detaljer
+4276|✓ Hämtad
+4277|Hämtad
+4278|Registrerade matcher
+4279|Kostar
+4280|i alla kommande matcher. Mynt används inte.
+4281|i alla kommande matcher, och att äga den låser upp de Mytiska extrasakerna och ditt Mytiska förmånsval. Mynt används inte.
+4282|Gester av. Slå på gester och reaktioner
+4283|Gester och reaktioner på
+4284|Gester och reaktioner av
+4285|🌙 Nattmarknadsbonus: staden betalade {@0} {#0}
+4286|🚋 {@0} tog spårvagnen till {@1} och klev av vid {@2}
+4287|Stadsbyggen: ingen får bjuda på {@0}
+4288|Stadsbyggen: ingen bjöd på {@0}
+4289|🏗️ {@0} vann {@1} för {#0} (utbetalning i slutet: {#1})
+4290|🌗 Apex skugga: {@0} betalar {@1} {#0} extra
+4291|🏗️ Grand Apex-utbetalning: {@0} får {#0}
+4292|❄️ Skärvor {#0}/{#1}
+4293|🌌 Norrskenshyra ×{#0}: {@0} betalar {#1}
+4294|🌌 Nordlig önskan: {@0} får ett gratis hus på {@1}
+4295|🌌 Nordlig önskan: {@0} får {#0}
+4296|❄️ {@0} får en norrskensskärva: {@1} ({#0}/{#1})
+4297|Nästa storm: sida {@0}
+4298|💎 {@0} tar en glödsten: {#0}
+4299|nästa runda
+4300|🪐 Månen drar {@0} en ruta framåt
+4301|🪐 Månen drar {@0} en ruta bakåt
+4302|👑 {@0} öppnar Crown-valvet: {#0}
+4303|Ventures: färgpar {#0}
+4304|Hela färger på {#0} sidor för att ta det
+4305|Alla gåvor öppnade
+4306|Varje avslutad match: {#0} {@0}, {#1} till vid vinst.
+4307|Du äger den.
+4308|belöningar redo
+4309|Alla belöningar är hämtade. Dina veckomål ger fortfarande XP, mynt och SC.
+4310|Nya nivåer, nya belöningar
+4311|Rikast efter {#0} rundor (Snabb: {#1}).
+4312|Rikast efter {#0} rundor (Snabb: {#1}), Apex-utbetalningar inräknade.
+4313|den varade under {#0} minuter
+4314|färre än {#0} köp, byggen eller byten gjordes
+4315|Matchen räknas, vinsten räknas inte
+4316|{#0} rundor · räknas för upplåsning
+4317|Hel match · räknas för upplåsning
+4318|Längre match · räknas för upplåsning
+4319|{#0}× de vanliga vinstbelöningarna
+4320|Motståndare
+4321|bräden upplåsta
+4322|Kampanjkoden har gått ut.
+4323|Synkat.
+4324|Återställt
+4325|Köp
+4326|{@0} skickades till Arresten
+4327|Äger du båda verken mångdubblas det besökare betalar.
+4328|{@0} vann {@1} på auktion för {#0}
+4329|Inga bud på {@0}
+4330|{@0} tackade nej till ett byte från {@1}
+4331|{@0} gav {@1} ett motbud
+4332|{@0} och {@1} gjorde upp
+4333|{@0} betalade borgen
+4334|{@0} använde ett Fripass
+4335|Dubbelt! Ute ur Arresten
+4336|slå igen
+4337|din tur
+4338|Inteckningar
+4339|Intecknade
+4340|Inga intecknade fastigheter.
+4341|Verk
+4342|Fullbordar
+4343|bjuder i stället
+4344|erbjuder dig
+4345|Bygg på hela färggrupper
+4346|Färggrupper
+4347|Ansluter…
+4348|Speldatan verkar skadad.
+4349|Auktioner
+4350|Att lösa kostar inteckningen plus {#0}.
+4351|Lönen vid Start tredubblas
+4352|Helgpjäs: fås i helgevenemang
+4353|Avsluta {#0} giltiga Marknadspuls-matcher
+4354|Uppflyttad
+4355|{@0} fick startbidraget på {#0}
+4356|{@0} vann dragningen på {#0}
+4357|{@0} tar hem jackpotten på {#0}!
+4358|{@0} använde ett Turpass och slipper Arresten
+4359|{@0}s Kaosvåg: trippel lön!
+4360|{@0} slog om
+4361|Höjdpunkter
+4362|{@0}s Hyresskydd halverar notan till {#0}
+4363|Alternativ
+4364|Rundor
+4365|Räknas när spelet är slut.
+4366|Säsonger
+4367|Standardval
+4368|Framsteg och mynt sparas på den här enheten.
+4369|Du har redan löst in koden.
+4370|Koden har gått ut.
+4371|Alla nivåer nådda
+4372|Hämta alla ({#0})
+4373|🤖 {@0} lämnade spelet, så AI:n spelar i stället
+4374|{@0} lämnade spelet
+4375|✓ Belönad
+4376|Förmåner
+4377|Rankningen kräver internetanslutning.
+4378|(förluster multipliceras aldrig).
+4379|bara utseende
+4380|Vanliga kort och andra spelares kort visas som korta notiser i stället för fönster.
+4381|Större etiketter, knappar och beskrivningar.
+4382|Regler, rutor, byggen och byten.
+4383|Hus / torn
+4384|Kort och skatter
+4385|hus och torn i {@0} kostar {#0} mindre
+4386|sista rundan
+4387|Ägs redan · du får {#0} mynt
+4388|Tak
+4389|{#0} av {#1}
+4390|. Du har {#0} sekunder.
+4391|. Tryck för att stänga av radion
+4392|. Den sista som inte gått i konkurs vinner.
+4393|. Se intäkter, historik och användning.
+4394|. Du kan gå med igen från Spela online.
+4395|. Rivalen betalar normal hyra. En bonus per ägare och runda.
+4396|. Det ger
+4397|. Varje taget Crown-valv räknas som en kronutmaning.
+4398|. Varje Nordlig önskan räknas som en önskeutmaning.
+4399|. Varje glödsten räknas som en ädelstensutmaning.
+4400|. Varje måndragning räknas som en omloppsutmaning.
+4401|. Varje svep räknas som en strömutmaning.
+4402|. Hyran på en upplyst gata är
+4403|Skyline Crown ger
+4404|City Ventures ger
+4405|After Hours ger
+4406|tar tillbaka ett tidigare bräde:
+4407|(en färg ×{#0} hyra),
+4408|⚡ Stöt!
+4409|Problemrapport
+4410|Om något inte fungerar hjälper rapporten till att rätta det. Den stannar på enheten. Inget skickas om du inte trycker på Mejla eller Kopiera.
+4411|Mejla rapporten
+4412|Kopiera rapporten
+4413|Rensa
+4414|Inga problem har registrerats på enheten.
+4415|Kopierat. Klistra in det i ett meddelande till supporten.
+4416|Varannan runda ändrar en stadshändelse läget i en runda: strömavbrott, festhelger, bränslebrist, skattefria dagar, City Hall-bonusar, stormar, byggboomar, startbidrag, dragningar, helgdagar, trafikstockningar och marknadsdagar. Varje stad har också sin egen festival.
+4417|Frågesport om landet du spelar i, dess bräde och världen på rutorna Lucky Break och City Hall, och Fånga pengarna i lokal valuta när du landar på Start eller rastplatsen.

@@ -1,0 +1,201 @@
+4217|A partir da rodada {#0}, a cada {#1} rodadas, um evento da cidade muda um distrito: aluguel de festival, construção mais barata ou um boom imobiliário. Um evento por vez; toque no indicador para ver as ruas e a rodada final.
+4218|nenhum aluguel
+4219|. Escolha uma opção:
+4220|todas as ruas
+4221|{@0} usou um subsídio de desenvolvimento: {#0} de desconto
+4222|{@0} patrocina {@1}: {#0} de aluguel em {@2} até a rodada {#1}
+4223|{@0} tem um subsídio de desenvolvimento de {#0} até a rodada {#1}
+4224|{@0} comprou uma previsão de mercado
+4225|{@0} entra no programa de telhados solares até a rodada {#0}
+4226|{@0} comprou um título da cidade
+4227|{@0} se conecta à rede inteligente até a rodada {#0}
+4228|{@0} cofinancia faixas de ônibus até a rodada {#0}
+4229|{@0} vendeu {@1} para a cidade
+4230|O título da cidade de {@0} paga {#0}
+4231|{@0} tirou {@1} e escolheu: {@2}
+4232|suspensão de planejamento
+4233|{@0} está em Revisão Cívica ({@1}). Sem aluguel até ser resolvida.
+4234|{@0} fica no trânsito após três duplas. Fim do turno.
+4235|Trânsito parado! Seu turno termina
+4236|{@0} não deve aluguel: {@1} está em Revisão Cívica
+4237|{@0} usou um passe de fiança para encerrar a revisão
+4238|{@0} conclui uma revisão padrão e perde este turno
+4239|{@0} não é mais um marco: a posse do distrito mudou
+4240|{@0} fez de {@1} o marco de {@2} ({#0})
+4241|Crescimento do distrito e marcos
+4242|{@0} recebe um subsídio da sede
+4243|{@0} tem uma pré-aprovação
+4244|A pré-aprovação de {@0} cancela a Revisão Cívica
+4245|🛡️ O escudo de {@0} bloqueou {@2} de {@1}.
+4246|⚡ {@0} atingiu {@1}: o prédio de {@2} cai um nível (metade do custo é devolvida).
+4247|🔎 {@0} enviou o inspetor a {@1}: sem aluguel até o fim da próxima rodada.
+4248|Esta equipe já tem {#0} membros.
+4249|Essa sala já começou.
+4250|Esse jogo já começou.
+4251|O jogo avançou. Atualizando…
+4252|nenhum ainda
+4253|Pedidos
+4254|Amigos
+4255|Verificando…
+4256|⬇ Baixar
+4257|✓ Baixado · {#0} MB · funciona offline
+4258|Baixando… {#0}
+4259|Duelo vencido! Brilhante.
+4260|Duelo perdido. Seu rival levou esta.
+4261|à venda
+4262|Aluguéis {#0}
+4263|Jogando…
+4264|Estatísticas
+4265|Troféus
+4266|Eventos da cidade
+4267|Um distrito muda a cada {#0} rodadas
+4268|Bônus, subsídios e atalhos
+4269|Cartas
+4270|Pagamento
+4271|Fragmentos
+4272|Erupções
+4273|Dupla!
+4274|Ouro
+4275|Detalhes
+4276|✓ Resgatado
+4277|Resgatado
+4278|Partidas registradas
+4279|Custa
+4280|em todas as partidas futuras. Moedas não são usadas.
+4281|em todas as partidas futuras, e tê-la libera os extras Míticos e sua vantagem Mítica. Moedas não são usadas.
+4282|Gestos desligados. Ligue gestos e reações
+4283|Gestos e reações ligados
+4284|Gestos e reações desligados
+4285|🌙 Bônus do mercado noturno: a cidade pagou {#0} a {@0}
+4286|🚋 {@0} foi de bonde até {@1} e desceu em {@2}
+4287|Obras cívicas: ninguém pode dar lance em {@0}
+4288|Obras cívicas: ninguém deu lance em {@0}
+4289|🏗️ {@0} levou {@1} por {#0} (pagamento no fim: {#1})
+4290|🌗 Sombra do Apex: {@0} paga {#0} extra a {@1}
+4291|🏗️ Pagamento do Grand Apex: {@0} recebe {#0}
+4292|❄️ Fragmentos {#0}/{#1}
+4293|🌌 Aluguel aurora ×{#0}: {@0} paga {#1}
+4294|🌌 Desejo do norte: {@0} ganha uma casa grátis em {@1}
+4295|🌌 Desejo do norte: {@0} recebe {#0}
+4296|❄️ {@0} pega um fragmento de aurora: {@1} ({#0}/{#1})
+4297|Próxima tempestade: lado {@0}
+4298|💎 {@0} pega uma gema de brasa: {#0}
+4299|próxima rodada
+4300|🪐 A gravidade lunar puxa {@0} uma casa para a frente
+4301|🪐 A gravidade lunar puxa {@0} uma casa para trás
+4302|👑 {@0} abre o cofre de Crown: {#0}
+4303|Ventures: pares de uma cor {#0}
+4304|Cores completas em {#0} lados para resgatar
+4305|Todos os presentes abertos
+4306|Cada partida concluída: {#0} {@0}, {#1} a mais por vitória.
+4307|É seu.
+4308|recompensas prontas
+4309|Todas as recompensas foram resgatadas. Suas metas semanais ainda dão XP, moedas e SC.
+4310|Novos níveis, novas recompensas
+4311|O mais rico após {#0} rodadas (Rápida: {#1}).
+4312|O mais rico após {#0} rodadas (Rápida: {#1}), com os pagamentos do Apex.
+4313|durou menos de {#0} minutos
+4314|houve menos de {#0} compras, construções ou trocas
+4315|Partida contada, vitória não contada
+4316|{#0} rodadas · conta para desbloqueios
+4317|Partida completa · conta para desbloqueios
+4318|Partida mais longa · conta para desbloqueios
+4319|{#0}× as recompensas normais de vitória
+4320|Oponentes
+4321|tabuleiros desbloqueados
+4322|Esse código promocional expirou.
+4323|Sincronizado.
+4324|Restaurado
+4325|Compras
+4326|{@0} foi para a detenção
+4327|Ter os dois serviços multiplica o que os visitantes pagam.
+4328|{@0} arrematou {@1} no leilão por {#0}
+4329|Nenhum lance por {@0}
+4330|{@0} recusou um acordo de {@1}
+4331|{@0} fez uma contraproposta a {@1}
+4332|{@0} e {@1} fecharam um acordo
+4333|{@0} pagou a fiança
+4334|{@0} usou um passe de fiança
+4335|Dupla! Você saiu da detenção
+4336|role de novo
+4337|sua vez
+4338|Hipotecas
+4339|Hipotecadas
+4340|Nenhuma propriedade hipotecada.
+4341|Serviços
+4342|Completa
+4343|contrapropõe
+4344|oferece a você
+4345|Construir em grupos completos
+4346|Grupos de cor
+4347|Conectando…
+4348|Os dados do jogo parecem danificados.
+4349|Leilões
+4350|Quitar custa a hipoteca mais {#0}.
+4351|Pagamentos do Início triplicados
+4352|Peão festivo: ganho em eventos de festas
+4353|Conclua {#0} partidas válidas com Pulso do mercado
+4354|Promovido
+4355|{@0} recebeu o auxílio inicial de {#0}
+4356|{@0} ganhou o sorteio de {#0}
+4357|{@0} leva o jackpot de {#0}!
+4358|{@0} usou um passe da sorte e evita a detenção
+4359|Surto do Caos de {@0}: pagamento triplo!
+4360|{@0} rolou de novo
+4361|Destaques
+4362|O escudo de aluguel de {@0} reduz a conta a {#0}
+4363|Opções
+4364|Rodadas
+4365|Conta quando o jogo termina.
+4366|Temporadas
+4367|Padrões
+4368|O progresso e as moedas ficam salvos neste aparelho.
+4369|Você já resgatou este código.
+4370|Este código expirou.
+4371|Todos os níveis alcançados
+4372|Resgatar tudo ({#0})
+4373|🤖 {@0} saiu do jogo e a IA joga no lugar
+4374|{@0} saiu do jogo
+4375|✓ Recompensado
+4376|Vantagens
+4377|Os rankings precisam de conexão com a internet.
+4378|(derrotas nunca são multiplicadas).
+4379|apenas visual
+4380|Cartas de rotina e de outros jogadores aparecem como avisos curtos em vez de janelas.
+4381|Textos, controles e descrições maiores.
+4382|Regras, casas, construção e trocas.
+4383|Casas / torres
+4384|Cartas e impostos
+4385|casas e torres em {@0} custam {#0} menos
+4386|última rodada
+4387|Já é seu · resgate dá {#0} moedas
+4388|Terraços
+4389|{#0} de {#1}
+4390|. Você tem {#0} segundos.
+4391|. Toque para desligar o rádio
+4392|. Vence o último jogador que não falir.
+4393|. Ver ganhos, histórico e usos.
+4394|. Você pode voltar em Jogar online.
+4395|. O rival paga o aluguel normal. Um bônus por dono por rodada.
+4396|. Ela dá
+4397|. Cada cofre de Crown resgatado conta como desafio da coroa.
+4398|. Cada Desejo do norte conta como desafio de desejos.
+4399|. Cada gema de brasa coletada conta como desafio de gemas.
+4400|. Cada puxão da lua conta como desafio de órbita.
+4401|. Cada arrasto da corrente conta como desafio da corrente.
+4402|. O aluguel numa rua iluminada é
+4403|Skyline Crown paga
+4404|City Ventures paga
+4405|After Hours paga
+4406|traz de volta um tabuleiro anterior:
+4407|(uma cor com aluguel ×{#0}),
+4408|⚡ Choque!
+4409|Relatório de problemas
+4410|Se algo não funciona, este relatório ajuda a corrigir. Ele fica neste aparelho. Nada é enviado a menos que você toque em E-mail ou Copiar.
+4411|Enviar por e-mail
+4412|Copiar relatório
+4413|Limpar
+4414|Nenhum problema registrado neste aparelho.
+4415|Copiado. Cole em uma mensagem para o suporte.
+4416|A cada duas rodadas, um evento da cidade muda as coisas por uma rodada: apagões, fins de semana de festa, falta de combustível, isenções de impostos, bônus de City Hall, tempestades, booms de construção, auxílios iniciais, sorteios, feriados, congestionamentos e dias de feira. Cada cidade também tem seu próprio festival.
+4417|Um quiz sobre o país em que você joga, seu tabuleiro e o mundo nas casas Lucky Break e City Hall, e Pegue o Dinheiro na moeda local ao cair no Início ou na parada.
