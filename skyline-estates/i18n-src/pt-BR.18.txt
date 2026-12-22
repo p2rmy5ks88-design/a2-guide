@@ -1,0 +1,576 @@
+3641|{#0} em dinheiro
+3642|Só a rua
+3643|Com o distrito
+3644|Pare aqui e receba {#0} O salário de {#1} é pago a cada volta completa desde a sua própria partida.
+3645|Uma casa ou torre grátis em um distrito seu.
+3646|Troque uma de suas ruas por uma do rival, pagando a diferença de preço mais {#0} Distritos completos são protegidos.
+3647|Seus aluguéis ficam em {#0} até a sua próxima vez.
+3648|Um evento de cidade aleatório: dinheiro entra ou sai.
+3649|Pague {#0} do seu dinheiro.
+3650|Navegue até qualquer canto e use-o.
+3651|· distrito completo
+3652|(agora)
+3653|Protegida: sem tomada nem Exchange enquanto {@0} for um distrito completo.
+3654|Bloqueada contra tomadas até a rodada {#0}
+3655|{#0}Preço {#1}
+3656|Nenhuma jogada ainda.
+3657|Patrimônio líquido {#0}
+3658|Dinheiro {#0}
+3659|Ruas {#0} · torres {#1}
+3660|Completo: {@0}
+3661|Registro da partida
+3662|{#0} contra o computador · {#1} rodadas · salvo enquanto você joga · rende XP, moedas, troféus e SC salvo
+3663|Retomar
+3664|Tempo por vez: {#0}
+3665|{#0} segundos e o computador joga por você
+3666|Salvar e sair
+3667|Continue depois em Modos de jogo
+3668|Abandonar partida
+3669|Escolha uma troca
+3670|Você venceu!
+3671|Pontuação {#0}
+3672|Dinheiro {#0} · ruas {#1} · torres {#2}
+3673|O SC salvo é pago em até {#0} partidas válidas por dia.
+3674|SC salvo
+3675|O tempo acabou: o computador escolheu por você
+3676|Sua vez, restam {#0} segundos
+3677|Continuar · rodada {#0} de {#1}
+3678|{#0} de {#1} {@0} coletados
+3679|· Fixado
+3680|{#0} vitória
+3681|{#0} vitórias
+3682|Campeão da cidade
+3683|Pedestal de pedra
+3684|Pedestal solar
+3685|Pedestal com piscina
+3686|Pedestal {@0}
+3687|Pedestal
+3688|Um pedestal para a sua vitrine de Marcos.
+3689|{#0} Coleção de marcos de {@0} completa! {#1} moedas
+3690|Coleção de marcos de {@0} completa! {#0} moedas
+3691|Novo marco de {@0}: {@1}
+3692|Nova Maravilha desbloqueada
+3693|Desbloqueie {@0} primeiro em Mudar cidade
+3694|{@0} selecionada. Toque em Jogar solo
+3695|Jogar em {#0}
+3696|País
+3697|Todos (
+3698|Bloqueados (
+3699|Nada aqui ainda.
+3700|Coleção completa ✓ Recompensa coletada.
+3701|Ganhe todos os marcos de Bronze em {@0} ({#0} vitória em cada cidade)
+3702|Ganhe o marco de Bronze ({#0} vitória no tabuleiro International)
+3703|Coleção completa!
+3704|: aluguel
+3705|🥇 Maestria de {@0} {#0}
+3706|Bônus de conjunto
+3707|Casa {#0}
+3708|{#0} de volta
+3709|· teste
+3710|Skyline Duel · {#0} contra {#1} rodadas
+3711|{#0} · {#1} · {#2} vitórias
+3712|Regras Living City
+3713|Esta partida usa as regras Living City do Skyline Estates. Partidas clássicas salvas e jogos online mantêm as regras clássicas.
+3714|o festival da cidade
+3715|Corredor de transporte
+3716|Um novo corredor de transporte rápido foi aberto. Vá até {@0} ou fique e receba o reembolso do passageiro.
+3717|Ir até {@0}
+3718|Sem dono: você pode comprar.
+3719|Pague o aluguel normal
+3720|Sua própria estação.
+3721|Receba o pagamento na Partida.
+3722|Ficar · {#0}
+3723|Receba o reembolso do passageiro e fique aqui.
+3724|Patrocinar {#0}
+3725|{#0} procura patrocinadores. Apoie para um breve aumento de aluguel no seu distrito mais forte ou seja voluntário por uma pequena ajuda.
+3726|Patrocinar · {#0}
+3727|Suas ruas em {@0} rendem {#0} de aluguel por {#1} rodadas (as mudanças de aluguel da cidade têm limite de {#2}).
+3728|Você precisa de uma rua sem hipoteca.
+3729|Voluntariado · {#0}
+3730|Receba uma ajuda de voluntário.
+3731|Verba de desenvolvimento
+3732|{@0} oferece uma verba de desenvolvimento: {#0} de desconto no próximo nível de construção (regras normais) antes do fim da próxima rodada, ou fique com o dinheiro.
+3733|Aceitar a verba
+3734|Sua próxima obra custa {#0} a menos. Expira após a próxima rodada. Regras de construção iguais.
+3735|Receba o dinheiro agora.
+3736|Previsão do mercado
+3737|Um analista oferece uma previsão do próximo evento de cidade. Pague para ver qual distrito será afetado e como, ou fique com um pequeno dividendo.
+3738|Os eventos de cidade estão desativados nesta partida. Receba um pequeno dividendo do mercado.
+3739|Comprar previsão · {#0}
+3740|Ver o próximo evento agora (rodada
+3741|Dividendo · {#0}
+3742|Receba um pequeno dividendo.
+3743|Receber {#0}
+3744|Previsão
+3745|Bloqueio de planejamento
+3746|A Planning Office tem dúvidas sobre seus papéis. Seu processo vai para a Revisão Cívica.
+3747|Passe de Fiança: encerra uma Revisão Cívica na hora. Guarde esta carta.
+3748|Iniciativa verde
+3749|Entre no programa de telhados solares da cidade: pague por rua sua em troca de um Escudo de aluguel e um pequeno aumento, ou fique de fora.
+3750|Entrar · {#0}
+3751|Por {#0} rodadas: {#1} de aluguel nas suas ruas, e eventos de queda não podem reduzi-lo.
+3752|Você precisa de pelo menos uma rua.
+3753|Ficar de fora
+3754|Nada muda.
+3755|Título de infraestrutura
+3756|A cidade vende títulos de infraestrutura: pague agora e receba mais quando chegar à Partida de novo.
+3757|Comprar título · {#0}
+3758|Você já tem um título.
+3759|Receba {#0} na próxima vez que passar ou parar na Partida.
+3760|Não, obrigado
+3761|Fique com o seu dinheiro.
+3762|Iluminação pública
+3763|Conexão à rede inteligente
+3764|A nova rede inteligente chega aos seus prédios. Pague por nível de construção para subir o aluguel por {#0} rodadas nas ruas construídas, ou pule.
+3765|Conectar · {#0}
+3766|Sem construções
+3767|{#0} de aluguel nas suas ruas construídas por {#1} rodadas.
+3768|Você não tem construções para conectar.
+3769|Faixas de ônibus
+3770|{@0} pede aos donos de transporte que ajudem a pagar novas faixas de ônibus. Se participar, suas estações rendem mais por {#0} rodadas.
+3771|Cofinanciar · {#0}
+3772|{#0} de aluguel na sua {#1} estação por {#2} rodadas.
+3773|{#0} de aluguel nas suas {#1} estações por {#2} rodadas.
+3774|Você não tem estações.
+3775|Recusar · {#0}
+3776|Receba uma taxa de consulta.
+3777|Licença de obra verde
+3778|Há uma licença de prédio verde disponível: {#0} de desconto no próximo nível antes do fim da próxima rodada, ou um pequeno reembolso agora.
+3779|Aceitar a licença
+3780|{#0} de desconto na próxima obra (expira após a próxima rodada). Regras iguais.
+3781|Reembolso · {#0}
+3782|Receba agora.
+3783|Aviso de Revisão Cívica
+3784|Um vizinho é contra os seus planos. {@0} abre uma Revisão Cívica do seu processo.
+3785|Alta do mercado
+3786|Há fila para comprar terrenos. Venda à cidade uma rua sem construção nem hipoteca por {#0} do preço, ou segure.
+3787|Vender {@0} · {#0}
+3788|Volta ao banco, sem dono.
+3789|Segurar
+3790|Fique com as suas ruas.
+3791|Passe de transporte
+3792|Seu passe de transporte vale hoje: vá até uma estação sua ou receba o reembolso.
+3793|Reembolso · {#0}
+3794|Fique aqui.
+3795|aluguel {#0} em {#1} ruas
+3796|construir {#0} mais barato {@0}
+3797|{@0} começa na rodada {#0}: {#1}
+3798|auditoria de desenvolvimento
+3799|inspeção de planejamento
+3800|{@0}: Revisão Cívica aberta
+3801|{@0} está em Revisão Cívica. Sem aluguel hoje.
+3802|{@0}: Revisão Padrão, vez perdida
+3803|Mais um nível nesta vez aciona uma Revisão Cívica (auditoria de desenvolvimento)
+3804|Auditoria de desenvolvimento: uma Revisão Cívica abre no fim da sua vez
+3805|Revisão Cívica
+3806|Substitui a Cadeia. Aberta por uma carta de Bloqueio de planejamento, uma inspeção ou uma auditoria de desenvolvimento ({#0} ou mais níveis em uma vez). Durante a revisão você não recebe aluguel. Na próxima vez: pague uma Licença Expressa, use um Passe de Fiança ou aceite a Revisão Padrão (perde essa vez). Três dobles causam congestionamento: sua vez apenas termina.
+3807|Prédio baixo
+3808|Prédio médio
+3809|Prédio alto
+3810|Arranha-céu
+3811|Desenvolvimento Skyline
+3812|As ruas crescem: Terreno → Prédio baixo → médio → alto → Arranha-céu. Cada etapa custa mais ({#0}×, {#1}×, {#2}×, {#3}× o preço de construção). O aluguel do Prédio alto é {#4} acima do clássico de três casas, e Prédio alto e Arranha-céu ignoram eventos de queda. Só o Marco de um distrito pode virar Arranha-céu. A venda devolve metade do preço da etapa.
+3813|{@0} agora é um Marco
+3814|O aluguel não dobra sozinho com a cor completa. Ter {#0} ou mais ruas em um distrito dá a elas {#1} de aluguel. Com o distrito inteiro você nomeia um Marco (custa {#2} do preço): aluguel em dobro sem construção, {#3} de aluguel, e é a única rua que pode virar Arranha-céu. Vender ou trocar parte do distrito remove o Marco. Todas as mudanças de aluguel da cidade juntas têm limite de {#4}.
+3815|Você parou na Skyline HQ. Escolha um bônus da sede.
+3816|Pagamento extra · {#0}
+3817|Meio pagamento além do que você acabou de receber.
+3818|Verba de desenvolvimento ({#0})
+3819|{#0} de desconto no próximo nível, antes do fim da próxima rodada.
+3820|O balcão oferece uma Pré-aprovação: a próxima Revisão Cívica contra você é cancelada.
+3821|Pré-aprovação · {#0}
+3822|Um uso. Mantém seu aluguel entrando.
+3823|Só de visita
+3824|Pague a passagem para ir a qualquer estação. Lá vale o aluguel normal, ou você pode comprá-la. Passar pela Skyline HQ rende o seu pagamento.
+3825|Sua estação
+3826|Descanse aqui.
+3827|Investidores oferecem terrenos. Compre qualquer rua sem dono pelo preço dela {#0}, ou faça contatos por uma ajuda.
+3828|Comprar {@0} · {#0}
+3829|Fazer contatos · {#0}
+3830|Receba uma ajuda.
+3831|{@0}: Pré-aprovação usada
+3832|Cantos da cidade
+3833|Skyline HQ (ao parar: pagamento extra ou verba de {#0}) · Planning Office (a Pré-aprovação cancela sua próxima Revisão Cívica) · Transit Exchange (pague a passagem até qualquer estação) · Investment Forum (compre qualquer rua sem dono por {#1}, ou receba uma ajuda). Ninguém fica detido.
+3834|Evento de cidade:
+3835|Eventos de cidade:
+3836|{#0} Regras Living City
+3837|Regras Living City (esta partida)
+3838|Novas partidas offline: eventos de cidade estratégicos e as regras próprias do Skyline Estates. Desative para as regras clássicas. Jogos online sempre usam as clássicas.
+3839|Revisão Cívica: sem aluguel até resolver
+3840|Etapa
+3841|★ Arranha-céu: só na rua Marco. Prédio alto e Arranha-céu ignoram eventos de queda. A venda devolve metade do preço da etapa.
+3842|Construir {@0}
+3843|· Só Marco
+3844|{#0} · aluguel → {#1}
+3845|{#0}Marco de {@0}: {#1} de aluguel, Arranha-céu permitido
+3846|{@0} é o Marco deste distrito
+3847|{#0}Crescimento do distrito: tenha {#1} ou mais ruas aqui para {#2} de aluguel
+3848|(Dinheiro insuficiente.)
+3849|Use {#0} dos seus
+3850|Você não tem Passe de Fiança.
+3851|{@0}, seu processo está em revisão desde a rodada {#0} Enquanto estiver aberto você recebe
+3852|Licença Expressa · {#0}
+3853|Pague agora, a revisão fecha e você joga esta vez normalmente.{#0}
+3854|Revisão Padrão
+3855|Perca esta vez inteira (sem rolar, construir ou trocar). A revisão fecha no fim dela.
+3856|Expressa · {#0}
+3857|Escolha um Marco · {@0}
+3858|O distrito inteiro é seu. Uma rua pode virar o Marco: aluguel em dobro sem construção, {#0} de aluguel em cada etapa, e a única daqui que pode chegar a Arranha-céu. As outras mantêm o Crescimento do distrito ({#1}). Custa {#2} do preço da rua.
+3859|Pulso do Mercado + escolhas
+3860|Só partidas locais. Substitui os outros eventos de cidade. A partir da rodada {#0}, um distrito rotativo tem {#1} de aluguel, {#2} de desconto em obras ou {#3} de aluguel por duas rodadas, e depois uma rodada neutra. No início da vez, os donos afetados podem guardar o dinheiro ou pagar {#4} do dinheiro da partida por mais {#5} de desconto nesse distrito até o evento acabar (máximo {#6}).
+3861|Procura no distrito
+3862|Mais visitantes trazem um aumento pequeno e temporário do aluguel.
+3863|Janela de licenças
+3864|Um curto período de licenças reduz o custo das obras em um distrito.
+3865|Mercado calmo
+3866|A procura menor dá aos visitantes um alívio temporário no aluguel de um distrito.
+3867|{#0} Pulso do Mercado · {@0}
+3868|de aluguel em {#0}
+3869|construir em {#0} custa {#1} a menos
+3870|pagou {#0} do dinheiro da partida por uma licença de distrito ({#1} de desconto em {#2} até a rodada {#3})
+3871|guardou o dinheiro durante o Pulso do Mercado
+3872|Sugestão: guarde o dinheiro.
+3873|Você não pode construir em {#0} agora (precisa de todas as ruas de lá, sem hipoteca). A licença só compensa se você completar o distrito e construir {#1} casa antes do fim da rodada {#2}
+3874|Você não pode construir em {#0} agora (precisa de todas as ruas de lá, sem hipoteca). A licença só compensa se você completar o distrito e construir {#1} casas antes do fim da rodada {#2}
+3875|Compensa se você construir pelo menos {#0} casa em {#1} até o fim da rodada {#2}
+3876|Compensa se você construir pelo menos {#0} casas em {#1} até o fim da rodada {#2}
+3877|Você pode construir em {#0} rua agora, e cada casa economiza mais
+3878|Você pode construir em {#0} ruas agora, e cada casa economiza mais
+3879|com uma licença.
+3880|{@0} · Decisão do distrito
+3881|Guarde o dinheiro da partida ou compre uma licença de distrito por
+3882|{#0} a menos nas obras
+3883|Continuam valendo as regras normais de posse, construção uniforme, hipoteca e estoque do banco.
+3884|Dinheiro disponível na partida:
+3885|Guardar dinheiro
+3886|Licença · {#0}
+3887|📊 Pulso do Mercado
+3888|Mercado neutro · próximo na rodada {#0}
+3889|· sua licença: mais {#0} de desconto em obras
+3890|Sua licença soma {#0} de desconto em obras.
+3891|Sem desconto de licença para você.
+3892|Preços de construção de {@0}. {#0}
+3893|Mercado neutro: aluguéis e custos normais.
+3894|Só partidas locais. SC salvo e moedas não mudam. Partidas salvas antigas mantêm suas regras de eventos.
+3895|· inclui licença de distrito
+3896|{@0}: construir {#0} Preços de compra e revenda iguais.
+3897|Declarar falência?
+3898|sai deste jogo agora. Propriedades e construções voltam ao banco e podem ser compradas de novo. Isso não pode ser desfeito.
+3899|XP total da temporada:
+3900|Jade das monções
+3901|· 🌊 Levado {#0}
+3902|🌧️ Tempestade: lado {#0}
+3903|corrente {#0}
+3904|🌈 Fértil: lado {#0}, {#1} de aluguel
+3905|🌊 Levado pela corrente! {#0} casas
+3906|Espaço profundo
+3907|🌕 Lua cheia
+3908|🌙 Lua
+3909|Ruas sob ela pagam ×{#0} de aluguel
+3910|Lua cheia
+3911|· puxa {#0}
+3912|{#0} sobre {@0} → {@1}
+3913|🪐 Pare embaixo dela: puxado ±{#0}
+3914|🪐 Gravidade lunar
+3915|A lua puxa você. Para que lado?
+3916|⬆️ Avançar até {@0}
+3917|⬇️ Voltar até {@0}
+3918|🪐 Gravidade lunar: uma casa para a frente
+3919|🔦 Holofote! {#0} de aluguel
+3920|Partida encerrada: as propriedades não mudam mais.
+3921|Só leitura: as ações abrem na sua vez.
+3922|Não dá para construir agora.
+3923|O banco tem poucas casas para dividir esta torre.
+3924|Venda por igual: comece pela rua mais construída do distrito.
+3925|Venda as construções deste distrito antes de hipotecar.
+3926|Faltam {#0} de dinheiro da partida (você tem {#1}).
+3927|Partida encerrada
+3928|Só leitura
+3929|Dinheiro da partida
+3930|Conjuntos completos
+3931|Todas as propriedades
+3932|Conjuntos incompletos
+3933|Nada pode ser construído agora. Complete um distrito, quite as hipotecas e guarde dinheiro suficiente.
+3934|· Conjunto completo
+3935|Sem aluguel enquanto hipotecada
+3936|Aluguel {#0}–{#1}× dados
+3937|Vender
+3938|Localizar
+3939|no tabuleiro
+3940|Hipotecada · sem aluguel
+3941|Custo de resgate
+3942|Dinheiro da partida {#0}
+3943|Resgatar {@0} por {#0}
+3944|O resgate não está disponível.
+3945|Nenhum distrito começado. Compre uma rua para iniciar um conjunto.
+3946|{#0} / {#1} suas · faltam {#2}
+3947|Sem dono · preço
+3948|Treino assistido (bônus inicial de SC salvo): sem troféus, vitórias de Carreira ou progresso de Temporada. Comece sem o bônus para competir.
+3949|O resultado desta partida já foi registrado uma vez.
+3950|Partida só de IA: sem troféus.
+3951|Você não tinha lugar nesta partida online.
+3952|Passar e jogar: os troféus vão só para o lugar do dono do aparelho.
+3953|Este tipo de partida não dá troféus.
+3954|Ótimo resultado
+3955|Sem troféus nesta colocação: vença ou termine em {#0}º em um jogo com {#1} ou mais jogadores
+3956|{#0} 🏆 troféus
+3957|Sem troféus nesta partida
+3958|Pronta para resgatar
+3959|{#0} recompensa pronta para resgatar
+3960|{#0} recompensas prontas para resgatar
+3961|· próximo:
+3962|{#0} XP para o nível {#1}
+3963|Esta temporada
+3964|· {#0} XP da temporada
+3965|{@0}: todos os {#0} níveis
+3966|Um jogador
+3967|pagou uma Licença Expressa
+3968|receba um bônus por cada rua que você tem
+3969|Receba sua recompensa
+3970|Pague a taxa
+3971|Faça sua escolha.
+3972|Inglês do sistema (automático)
+3973|Pacote de voz
+3974|Velocidade da fala
+3975|Estilo
+3976|Inglês padrão
+3977|Verificar vozes
+3978|{#0} voz não funcionou neste aparelho e está oculta.
+3979|{#0} vozes não funcionaram neste aparelho e estão ocultas.
+3980|Uma voz natural gravada, incluída no app. Velocidade e pidgin nigeriano valem para as vozes do aparelho.
+3981|Só anúncios falados: nada aparece na tela. A música e os sons da cidade baixam enquanto o Coach fala.
+3982|Este aparelho ou navegador não tem voz integrada. Escolha a voz natural.
+3983|Voz
+3984|Voz natural · Feminina (recomendada)
+3985|Volume do Coach
+3986|Comentários
+3987|Eventos importantes
+3988|Minha vez + grandes eventos
+3989|▶ Ouvir a voz
+3990|A voz natural não tocou neste aparelho
+3991|“{#0}” não funcionou neste aparelho, então está oculta e a automática é usada.
+3992|Nenhuma voz em inglês encontrada neste aparelho.
+3993|Pacote de voz indisponível offline. Conecte-se à internet uma vez para usar a voz natural.
+3994|✓ Incluída no app · {#0} MB · funciona offline
+3995|· {@0}% salvo
+3996|Não foi possível salvar {#0} clipes. Verifique a conexão e tente de novo.
+3997|Nível grátis da Temporada
+3998|Os bônus solo precisam de um navegador com carteira segura. Seu SC está guardado.
+3999|Não foi possível ler a seleção de treino salva.
+4000|Treino · sem troféus ou vitórias de Carreira
+4001|Recompensas de SC salvo:
+4002|A classificação final mostra o patrimônio da partida, não um depósito na carteira.
+4003|Treino concluído: nenhum troféu, vitória de Carreira ou direito a melhorias foi dado. Jogue sem o bônus de treino para progredir.
+4004|Usar SC salvo no treino solo?
+4005|Até
+4006|, com limite de {#0} do dinheiro inicial normal, será gasto uma vez quando seu próximo jogo solo offline novo começar.
+4007|O treino assistido não dá vitórias de Carreira, melhorias de prédios, XP, troféus, progresso de Temporada, desafios ou SC salvo.
+4008|Jogos online, passar e jogar e retomados não podem usar este bônus. Você pode cancelar antes de começar.
+4009|Guardar meu SC
+4010|Começar treino sem progresso
+4011|Indisponível
+4012|Níveis grátis da Temporada {#0}…{#1}:
+4013|cada.
+4014|Desafio semanal concluído:
+4015|Missão diária válida:
+4016|Partida local válida:
+4017|, uma vez cada.
+4018|Reserva inicial:
+4019|Bônus de treino solo ativado. Você pode cancelar abaixo.
+4020|Cancelar bônus solo
+4021|Carteira de Skyline Cash:
+4022|Para resgatar
+4023|Nível grátis
+4024|Moedas · SC
+4025|Carteira de SC ganho:
+4026|Missões válidas concluídas também rendem SC
+4027|Marcos de SC salvo: SC da primeira torre
+4028|M · SC de três torres
+4029|M · SC de todos os prêmios da cidade
+4030|Reserva de SC transferida
+4031|Recompensa de Temporada já resgatada
+4032|Nível da Temporada
+4033|(retroativo)
+4034|Desafio semanal já concluído
+4035|Partida local iniciada
+4036|Partida concluída + vitória
+4037|Partida concluída
+4038|Bônus inicial do treino solo
+4039|Status da compra indisponível
+4040|{#0} está em {@0}. Só peões da mesma família podem se fundir.
+4041|{#0} já está em uma fusão. Desfaça primeiro.
+4042|{#0} precisa chegar a Caótico primeiro.
+4043|Você precisa de {#0} Núcleos de Forja (tem {#1}). Vença Skyline Duels ranqueados ou alcance níveis da Temporada para ganhá-los.
+4044|Você precisa de {#0} moedas.
+4045|Este peão não está em uma fusão.
+4046|As fusões ficam bloqueadas por {#0} dias após a primeira hora. Você pode desfazer a partir de {#1}
+4047|Reembolso ao desfazer
+4048|Fundir com
+4049|Histórico da forja: {#0}
+4050|⬢ {#0} Núcleo de Forja · {#1} moedas
+4051|⬢ {#0} Núcleos de Forja · {#1} moedas
+4052|{#0} é a base: mantém a forma e os poderes. Escolha um doador de {@0}: os poderes dele se juntam e a cor dele enfeita o novo peão. Os dois continuam na sua coleção.
+4053|Fundir {#0} {#1}?
+4054|{#0} orbita ao redor dele no tabuleiro.
+4055|Equipe {#0} para jogar como {@0}.{@1}
+4056|Bloqueado: você pode desfazer a partir de {#0} Uma fusão pode ser anulada em até uma hora e depois dura pelo menos {#1} dias.
+4057|{@0} some e {#0} e {#1} ficam livres de novo. Você recebe {#2} Núcleos de Forja e {#3} moedas (metade do custo).
+4058|Fusão desfeita · {#0} Núcleos de Forja · {#1} moedas
+4059|Fundido com
+4060|Fundido em
+4061|Fundido em {@0}
+4062|Funda com outro peão Caótico de {@0} para criar um peão Ascendente com os dois poderes. ⬢ {#0} Núcleo de Forja
+4063|Funda com outro peão Caótico de {@0} para criar um peão Ascendente com os dois poderes. ⬢ {#0} Núcleos de Forja
+4064|Chegue a Caótico para fundir este peão com outro peão Caótico de {@0}.
+4065|De bairro
+4066|Em alta
+4067|Animada
+4068|Elegante
+4069|Nobre
+4070|À venda · {#0}
+4071|Aluguel devido · {#0} a {@0}
+4072|a próxima parada
+4073|🚋 Parada de bonde
+4074|Ir até
+4075|Você desce em
+4076|Uma viagem por vez · a viagem não dá pagamento
+4077|🚋 Viajar · {#0}
+4078|Ficar aqui
+4079|🚋 {@0} pega o bonde
+4080|{#0} · Vez de {@0} · rodada {#1} · passo {#2}
+4081|Algo continua dando errado nesta partida. Envie o relatório de problema em Ajustes → Ajuda e dados.
+4082|⚙️ Uma vez travada foi pulada. A partida continua.
+4083|Erro na vez:
+4084|A vez do computador travou por {#0} s
+4085|Ruas
+4086|Sino final: as últimas {#0} rodadas
+4087|Baixo
+4088|Médio
+4089|Alto
+4090|Arr.
+4091|Só um Marco vira Arranha-céu
+4092|Pague, use um Passe de Fiança ou espere uma vez
+4093|Pague a fiança ou tire dobles
+4094|Troque, hipoteque ou venda
+4095|Como vencer
+4096|Jogar solo é um Campeonato de {#0} rodadas contra o computador. Quando a última rodada termina, vence a maior Pontuação de Campeonato: seu dinheiro mais tudo o que você tem e construiu. Leve todos à falência e vença antes.
+4097|Role, compre ou dê lance
+4098|Faça suas ruas crescerem
+4099|Tenha todas as ruas de uma cor e o aluguel dobra. Depois construa casas por igual e uma torre após quatro casas. Cada construção aumenta muito o aluguel. É assim que se vence.
+4100|Uma cidade viva
+4101|Cartas, Cadeia e dinheiro
+4102|A cidade muda enquanto você joga: festivais aumentam aluguéis e bons momentos barateiam obras. Não há prisão: uma Revisão Cívica pode pausar seu aluguel. Você recebe uma dica curta na primeira vez de cada coisa. Sem dinheiro? Troque, hipoteque ou venda construções.
+4103|As casas {@0} e {@1} dão uma carta. {@2} manda você para a Cadeia: pague a fiança ou tire dobles. Sem dinheiro? Troque, hipoteque uma rua por metade do preço ou venda construções.
+4104|Em
+4105|: você não recebe aluguel até acabar. Na próxima vez pague uma Licença Expressa, use um Passe de Fiança ou aceite a Revisão Padrão.
+4106|Você tem um distrito inteiro! Abra
+4107|para construir: Prédio baixo, médio e alto. Nomeie um Marco para chegar a Arranha-céu.
+4108|Comece aqui
+4109|Jogar solo inicia um Campeonato de {#0} rodadas contra o computador. Saia de uma partida e este botão vira Continuar partida.
+4110|Mais formas de jogar
+4111|Modos de jogo tem Passar e jogar em um celular, Jogar online com amigos, Jogo personalizado, Skyline Duel e Harbour Ring.
+4112|Metas semanais e sua cidade
+4113|O cartão mostra o City Spotlight da semana ou a temporada. A barra de baixo abre Portfólio, Coleção, Loja, Prêmios e Progresso.
+4114|Jogar solo, Passar e jogar e Personalizado · regras clássicas
+4115|Jogar solo é um Campeonato de {#0} rodadas: vence a maior Pontuação de Campeonato. Leve todos os outros à falência para vencer antes.
+4116|{@0} e {@1} dão cartas. {@2} manda você para a Cadeia: pague a fiança ou tire dobles.
+4117|Troque, hipoteque uma rua por metade do preço ou venda construções e receba metade.
+4118|Tabuleiro {#0} · Fácil · o tabuleiro International com regras Living City
+4119|O tabuleiro International clássico de {#0} casas. Vale tudo da partida padrão: distritos, de Prédio baixo a Arranha-céu, Eventos de cidade e o Sino final.
+4120|Rápida {#0} rodadas, Padrão {#1} Longa {#2} ou Ilimitada até restar um jogador. Vence a maior Pontuação de Campeonato.
+4121|Vitórias que contam
+4122|Uma vitória conta para a Carreira quando a partida dura pelo menos {#0} rodadas e {#1} minutos, você faz pelo menos {#2} compras, obras ou trocas, e o computador está no Normal ou Difícil.
+4123|Desbloqueie a seguir
+4124|Termine o tutorial Origins e consiga {#0} vitórias válidas no Origins para abrir City Ventures.
+4125|Tabuleiro {#0} · Normal · tabuleiro clássico com cores espalhadas e ⚡ correntes
+4126|Seja o mais rico após {#0} rodadas (Rápida: {#1}) ou o último de pé.
+4127|Cores espalhadas
+4128|É o tabuleiro clássico, mas as ruas de cada cor ficam em lados diferentes, com outras no meio. Você percorre o tabuleiro todo para fechar uma cor.
+4129|⚡ Corrente
+4130|Com duas ruas de uma cor, as duas ficam carregadas: soltam faíscas, rendem {#0} de aluguel e o rival que parar ali leva um choque. Com a cor inteira, aluguel em dobro e construção, como no tabuleiro clássico.
+4131|Role, mova, compre ou leiloe, pague aluguel, construa e troque como no tabuleiro clássico.
+4132|Uma vitória Padrão válida paga {#0}× as moedas e o SC normais.
+4133|{#0} vitórias válidas em City Ventures e {#1} desafios de distrito (ter uma cor inteira no fim) abrem Skyline After Hours.
+4134|Tabuleiro {#0} · Intermediário · tabuleiro clássico com Mercados Noturnos
+4135|Pares de mercado
+4136|Cada lado tem um par marcado de ruas vizinhas de duas cores diferentes (colchete dourado e emblema 🌙).
+4137|Mercado Noturno
+4138|Com as duas ruas de um par, um mercado abre atrás delas. Na primeira vez de cada rodada que um rival paga aluguel ali, a cidade paga a você {#0} desse aluguel. O rival paga o normal.
+4139|Compre, receba, construa e troque como no tabuleiro clássico. Uma cor inteira dobra o aluguel e permite construir.
+4140|{#0} vitórias válidas em After Hours e {#1} Mercados Noturnos no fim das partidas abrem Skyline Tramline.
+4141|Tabuleiro {#0} · Avançado · tabuleiro clássico com circuito de bonde
+4142|Paradas de bonde
+4143|As quatro casas de transporte são paradas de bonde. Pare em uma e pague {#0} para ir até a próxima.
+4144|Antes de embarcar
+4145|O jogo mostra a rua onde você vai descer, se está à venda e o aluguel devido. Uma viagem por vez, sem pagamento pela viagem.
+4146|Compre, receba, construa e troque como no tabuleiro clássico.
+4147|{#0} vitórias válidas em Tramline e uma troca fechada em uma partida que conta abrem Skyline Apex.
+4148|Tabuleiro {#0} · Especialista · construa o Grand Apex
+4149|Seja o mais rico após {#0} rodadas (Rápida: {#1}) ou o último de pé. Os pagamentos do Apex contam.
+4150|Obras Cívicas
+4151|As duas casas de imposto são Obras Cívicas. Parar ali abre um leilão fechado pela próxima etapa do Grand Apex: Pódio, Torre, {@0}.
+4152|Quem pode dar lance
+4153|Você precisa de ruas em pelo menos dois lados do tabuleiro e só pode ter uma etapa.
+4154|Pague seu lance agora. No fim, se ainda estiver solvente, recebe o lance de volta mais um bônus: Pódio {#0}, Torre {#1}, {@0} {#2}.
+4155|Bônus de {@0}
+4156|Quando {@0} é instalado, cada dono de etapa recebe {#0}. Depois a sombra do Apex percorre o tabuleiro a cada rodada: o aluguel pago em uma rua na sombra dá {#1} extra ao dono de {@1}.
+4157|{#0} vitórias válidas em Apex e uma etapa do Apex no fim de uma partida que conta abrem Skyline Aurora.
+4158|Tabuleiro {#0} · Mestre · siga a aurora
+4159|Prisma da Aurora
+4160|A cada rodada o prisma sobre o lago congelado ilumina uma cor. O aluguel em uma rua iluminada é ×{#0} e um raio de aurora cai quando é pago.
+4161|O indicador no topo mostra a cor iluminada e a próxima, para você planejar compras e obras.
+4162|Geada
+4163|O lado oposto à aurora congela. Suas ruas pagam meio aluguel naquela rodada.
+4164|Ganhe um fragmento ❄️ ao parar em uma rua iluminada sua, comprar uma, ou quando um rival paga aluguel nela. {#0} fragmentos dão um Desejo do Norte: uma casa grátis em uma cor completa sua, ou {#1}.
+4165|{#0} vitórias válidas em Aurora e um Desejo do Norte em uma partida que conta abrem Skyline Monsoon.
+4166|Tabuleiro {#0} · Mestre · Siga a corrente
+4167|Tempestade
+4168|A cada rodada uma tempestade fica sobre um lado. Pare ali (fora os cantos) e a corrente leva você {#0} casas à frente antes de pousar.
+4169|Lado fértil
+4170|O lado que a tempestade acabou de deixar é fértil: suas ruas rendem {#0} de aluguel naquela rodada.
+4171|Planeje com antecedência
+4172|O indicador mostra o lado da tempestade, o fértil e para onde ela vai depois.
+4173|{#0} vitórias válidas em Monsoon e um desafio de corrente em uma partida que conta abrem Skyline Ember Isle.
+4174|Tabuleiro {#0} · Mestre · Encare as erupções
+4175|A cada {#0} rodadas o vulcão entra em erupção sobre um lado, avisado no indicador. Cada rua construída ali perde uma casa (um hotel cai para {#1} casas).
+4176|Escudo de lava
+4177|Tenha a estação daquele lado e suas ruas ali ficam protegidas.
+4178|Gemas de brasa
+4179|Cada erupção deixa {#0} gemas naquele lado. Pare em uma para receber {#1}.
+4180|{#0} vitórias válidas em Ember Isle e um desafio de gemas em uma partida que conta abrem Skyline Orbit.
+4181|Tabuleiro {#0} · Mestre · Use a atração da lua
+4182|A lua
+4183|Uma lua paira sobre {#0} casas e avança a cada rodada. O indicador mostra onde ela está.
+4184|Gravidade
+4185|Pare embaixo dela e seja puxado uma casa para frente ou para trás. Você escolhe.
+4186|A cada terceira rodada, as ruas sob a lua cheia pagam aluguel em dobro.
+4187|{#0} vitórias válidas em Orbit e um desafio de órbita em uma partida que conta abrem Skyline {@0}.
+4188|Tabuleiro {#0} · Lenda · Conquiste o cofre de {@0}
+4189|Todo imposto e taxa pago ao banco vai para o cofre, que começa em {#0}.
+4190|Conquiste
+4191|No início da sua vez, ter cores inteiras em dois lados diferentes conquista o cofre (quando ele tem {#0} ou mais).
+4192|Cada rodada traz de volta um tabuleiro anterior: Aurora (uma cor ×{#0}), Monsoon (um lado {#1}) ou Ventures (um par de cor {#2}).
+4193|Desbloqueado.
+4194|Seu progresso:
+4195|As dicas estão ativas de novo
+4196|⚡ Choque! {#0} de aluguel
+4197|Todos os contratos semanais concluídos
+4198|Contratos semanais,
+4199|concluídos. Ver contratos
+4200|Meta alcançada
+4201|{#0} Vença a partida
+4202|{#0} {@0} até a rodada {#1}
+4203|Começar partida
+4204|M / {#0} de aluguel
+4205|/ {#0} (torre)
+4206|Rua conquistada · agora termine em primeiro
+4207|{#0} / {#1} suas
+4208|Meta de {@0}: {#0} Estrelas: meta, vencer a partida, meta até a rodada {#1}
+4209|Meta pronta! Agora termine em primeiro para vencer
+4210|★ Meta alcançada!
+4211|é vencida quando a partida terminar.
+4212|✓ Feito · vença a partida para ★★
+4213|· ★ antecipada perdida
+4214|· ★ até a rodada
+4215|Meta da cidade: {#0}
+4216|🪐 Gravidade lunar: uma casa para trás

@@ -1,0 +1,576 @@
+3641|{#0} in contanti
+3642|Solo la via
+3643|Con il quartiere
+3644|Fermati qui e ricevi {#0} Lo stipendio di {#1} arriva a ogni giro completo dalla tua partenza.
+3645|Una casa o torre gratis in un quartiere tuo.
+3646|Scambia una tua via con una del rivale pagando la differenza di prezzo più {#0} I quartieri completi sono protetti.
+3647|I tuoi affitti sono a {#0} fino al tuo prossimo turno.
+3648|Un evento di città a caso: soldi in entrata o in uscita.
+3649|Paga {#0} dei tuoi soldi.
+3650|Naviga verso un angolo qualsiasi e usalo.
+3651|· quartiere completo
+3652|(ora)
+3653|Protetta: niente acquisizione né Exchange finché {@0} è un quartiere completo.
+3654|Bloccata contro le acquisizioni fino al round {#0}
+3655|{#0}Prezzo {#1}
+3656|Ancora nessuna mossa.
+3657|Patrimonio netto {#0}
+3658|Soldi {#0}
+3659|Vie {#0} · torri {#1}
+3660|Completo: {@0}
+3661|Cronaca della partita
+3662|{#0} contro il computer · {#1} round · salvata mentre giochi · dà XP, monete, trofei e SC risparmiato
+3663|Riprendi
+3664|Timer del turno: {#0}
+3665|{#0} secondi, poi il computer gioca per te
+3666|Salva ed esci
+3667|Continua più tardi da Modalità di gioco
+3668|Abbandona partita
+3669|Scegli uno scambio
+3670|Hai vinto!
+3671|Punteggio {#0}
+3672|Soldi {#0} · vie {#1} · torri {#2}
+3673|L’SC risparmiato viene pagato per un massimo di {#0} partite valide al giorno.
+3674|SC risparmiato
+3675|Tempo scaduto: il computer ha scelto per te
+3676|Tocca a te, restano {#0} secondi
+3677|Continua · round {#0} di {#1}
+3678|{#0} di {#1} {@0} raccolti
+3679|· Fissato
+3680|{#0} vittoria
+3681|{#0} vittorie
+3682|Campione della città
+3683|Piedistallo di pietra
+3684|Piedistallo solare
+3685|Piedistallo con piscina
+3686|Piedistallo {@0}
+3687|Piedistallo
+3688|Un piedistallo per la tua vetrina dei Monumenti.
+3689|{#0} Set di monumenti di {@0} completo! {#1} monete
+3690|Set di monumenti di {@0} completo! {#0} monete
+3691|Nuovo monumento di {@0}: {@1}
+3692|Nuova Meraviglia sbloccata
+3693|Sblocca prima {@0} in Cambia città
+3694|{@0} selezionata. Tocca Gioca da solo
+3695|Gioca a {#0}
+3696|Paese
+3697|Tutti (
+3698|Bloccati (
+3699|Qui non c’è ancora nulla.
+3700|Set completo ✓ Ricompensa ritirata.
+3701|Ottieni tutti i monumenti di Bronzo di {@0} ({#0} vittoria in ogni città)
+3702|Ottieni il monumento di Bronzo ({#0} vittoria sul tabellone International)
+3703|Set completo!
+3704|: affitto
+3705|🥇 Maestria di {@0} {#0}
+3706|Bonus del gruppo
+3707|Casa {#0}
+3708|{#0} indietro
+3709|· prova
+3710|Skyline Duel · {#0} contro {#1} round
+3711|{#0} · {#1} · {#2} vittorie
+3712|Regole Living City
+3713|Questa partita usa le regole Living City di Skyline Estates. Le partite classiche salvate e quelle online mantengono le regole classiche.
+3714|il festival cittadino
+3715|Corridoio dei trasporti
+3716|Apre un nuovo corridoio di trasporto rapido. Vai fino a {@0}, oppure resta e prendi il rimborso del pendolare.
+3717|Vai a {@0}
+3718|Senza proprietario: puoi comprarla.
+3719|Paga l’affitto normale
+3720|La tua stazione.
+3721|Incassa la paga al Via.
+3722|Resta · {#0}
+3723|Prendi il rimborso del pendolare e resta qui.
+3724|Sponsorizza {#0}
+3725|{#0} cerca sponsor. Sostienilo per un breve aumento degli affitti nel tuo quartiere più forte, o fai volontariato per un piccolo compenso.
+3726|Sponsorizza · {#0}
+3727|Le tue vie a {@0} rendono {#0} di affitto per {#1} round (le variazioni di affitto della città hanno un tetto di {#2}).
+3728|Ti serve una via senza ipoteca.
+3729|Volontariato · {#0}
+3730|Prendi un compenso da volontario.
+3731|Contributo allo sviluppo
+3732|{@0} offre un contributo allo sviluppo: {#0} di sconto sul prossimo livello di costruzione (regole normali) entro la fine del prossimo round, oppure prendi i soldi.
+3733|Prendi il contributo
+3734|La tua prossima costruzione costa {#0} in meno. Scade dopo il prossimo round. Regole di costruzione invariate.
+3735|Incassa subito.
+3736|Previsione di mercato
+3737|Un analista offre una previsione sul prossimo evento di città. Paga per vedere quale quartiere colpisce e come, o prendi un piccolo dividendo.
+3738|Gli eventi di città sono disattivati in questa partita. Prendi un piccolo dividendo di mercato.
+3739|Compra previsione · {#0}
+3740|Vedi subito il prossimo evento (round
+3741|Dividendo · {#0}
+3742|Prendi un piccolo dividendo.
+3743|Incassa {#0}
+3744|Previsione
+3745|Blocco urbanistico
+3746|Il Planning Office ha dubbi sui tuoi documenti. La tua pratica passa alla Revisione civica.
+3747|Lasciapassare: chiude subito una Revisione civica. Tieni questa carta.
+3748|Iniziativa verde
+3749|Aderisci al programma di tetti solari della città: paga per ogni tua via in cambio di uno Scudo affitto e un piccolo aumento, oppure restane fuori.
+3750|Aderisci · {#0}
+3751|Per {#0} round: {#1} di affitto sulle tue vie, e gli eventi al ribasso non possono ridurlo.
+3752|Ti serve almeno una via.
+3753|Restane fuori
+3754|Non cambia nulla.
+3755|Obbligazione cittadina
+3756|La città vende obbligazioni per le infrastrutture: paga ora e incassa di più quando torni al Via.
+3757|Compra obbligazione · {#0}
+3758|Hai già un’obbligazione.
+3759|Incassa {#0} la prossima volta che passi o ti fermi al Via.
+3760|No, grazie
+3761|Tieni i tuoi soldi.
+3762|Lampioni
+3763|Allaccio alla rete intelligente
+3764|La nuova rete intelligente raggiunge i tuoi edifici. Paga per livello di costruzione per alzare l’affitto delle vie edificate per {#0} round, o rinuncia.
+3765|Allaccia · {#0}
+3766|Nessun edificio
+3767|{#0} di affitto sulle tue vie edificate per {#1} round.
+3768|Non hai edifici da allacciare.
+3769|Corsie dei bus
+3770|{@0} chiede ai proprietari dei trasporti di cofinanziare nuove corsie per i bus. Se partecipi, le tue stazioni rendono di più per {#0} round.
+3771|Cofinanzia · {#0}
+3772|{#0} di affitto sulla tua {#1} stazione per {#2} round.
+3773|{#0} di affitto sulle tue {#1} stazioni per {#2} round.
+3774|Non hai stazioni.
+3775|Rifiuta · {#0}
+3776|Incassa una parcella di consulenza.
+3777|Permesso edilizio verde
+3778|È disponibile un permesso per edifici verdi: {#0} di sconto sul prossimo livello entro la fine del prossimo round, o un piccolo rimborso subito.
+3779|Prendi il permesso
+3780|{#0} di sconto sulla prossima costruzione (scade dopo il prossimo round). Regole invariate.
+3781|Rimborso · {#0}
+3782|Incassa ora.
+3783|Avviso di Revisione civica
+3784|Un vicino è contrario ai tuoi piani. {@0} apre una Revisione civica della tua pratica.
+3785|Boom del mercato
+3786|C’è la fila per comprare terreni. Rivendi alla città una via senza edifici né ipoteca per {#0} del prezzo, o tieni duro.
+3787|Vendi {@0} · {#0}
+3788|Torna alla banca, senza proprietario.
+3789|Tieni duro
+3790|Tieni le tue vie.
+3791|Abbonamento ai trasporti
+3792|Oggi il tuo abbonamento è valido: vai a una tua stazione o prendi il rimborso.
+3793|Rimborso · {#0}
+3794|Resta qui.
+3795|affitto {#0} su {#1} vie
+3796|costruire {#0} in meno {@0}
+3797|{@0} inizia al round {#0}: {#1}
+3798|verifica edilizia
+3799|ispezione urbanistica
+3800|{@0}: Revisione civica aperta
+3801|{@0} è in Revisione civica. Oggi niente affitto.
+3802|{@0}: Revisione standard, turno saltato
+3803|Un altro livello in questo turno fa scattare una Revisione civica (verifica edilizia)
+3804|Verifica edilizia: a fine turno si apre una Revisione civica
+3805|Revisione civica
+3806|Sostituisce la Cella. La apre una carta Blocco urbanistico, un’ispezione o una verifica edilizia ({#0} o più livelli in un turno). Finché dura non incassi affitti. Al prossimo turno: paga un Permesso rapido, usa un Lasciapassare o accetta una Revisione standard (salti quel turno). Tre doppi creano un ingorgo: il turno finisce e basta.
+3807|Edificio basso
+3808|Edificio medio
+3809|Edificio alto
+3810|Grattacielo
+3811|Sviluppo Skyline
+3812|Le vie crescono: Lotto → Edificio basso → medio → alto → Grattacielo. Ogni fase costa di più ({#0}×, {#1}×, {#2}×, {#3}× il prezzo di costruzione). L’affitto dell’Edificio alto è {#4} sopra quello classico con tre case, ed Edificio alto e Grattacielo ignorano gli eventi al ribasso. Solo il Monumento di un quartiere può diventare Grattacielo. Vendendo recuperi metà del prezzo della fase.
+3813|{@0} ora è un Monumento
+3814|L’affitto non raddoppia da solo con il colore completo. Con {#0} o più vie in un quartiere hanno {#1} di affitto. Con tutto il quartiere nomini un Monumento (costa {#2} del suo prezzo): affitto doppio senza edifici, {#3} di affitto, ed è l’unica via che può diventare Grattacielo. Vendere o scambiare parte del quartiere toglie il Monumento. Tutte le variazioni di affitto della città insieme hanno un tetto di {#4}.
+3815|Ti sei fermato a Skyline HQ. Scegli un bonus della sede.
+3816|Paga extra · {#0}
+3817|Mezza paga in più oltre a quella appena incassata.
+3818|Contributo allo sviluppo ({#0})
+3819|{#0} di sconto sul prossimo livello, entro la fine del prossimo round.
+3820|Lo sportello offre una Preapprovazione: la prossima Revisione civica contro di te è annullata.
+3821|Preapprovazione · {#0}
+3822|Un solo uso. I tuoi affitti continuano ad arrivare.
+3823|Solo in visita
+3824|Paga un biglietto per andare a qualsiasi stazione. Lì vale l’affitto normale, oppure puoi comprarla. Passando da Skyline HQ incassi la paga.
+3825|La tua stazione
+3826|Riposati qui.
+3827|Gli investitori propongono terreni. Compra una via qualsiasi senza proprietario al suo prezzo {#0}, o crea contatti per un compenso.
+3828|Compra {@0} · {#0}
+3829|Crea contatti · {#0}
+3830|Prendi un compenso.
+3831|{@0}: Preapprovazione usata
+3832|Angoli della città
+3833|Skyline HQ (arrivo: paga extra o contributo di {#0}) · Planning Office (la Preapprovazione annulla la prossima Revisione civica) · Transit Exchange (biglietto per qualsiasi stazione) · Investment Forum (compra una via qualsiasi senza proprietario a {#1}, o un compenso). Nessuno viene trattenuto.
+3834|Evento di città:
+3835|Eventi di città:
+3836|{#0} Regole Living City
+3837|Regole Living City (questa partita)
+3838|Nuove partite offline: eventi di città strategici e le regole proprie di Skyline Estates. Disattiva per le regole classiche. Le partite online usano sempre quelle classiche.
+3839|Revisione civica: niente affitto finché non si chiude
+3840|Fase
+3841|★ Grattacielo: solo sulla via Monumento. Edificio alto e Grattacielo ignorano gli eventi al ribasso. Vendendo recuperi metà del prezzo della fase.
+3842|Costruisci {@0}
+3843|· Solo Monumento
+3844|{#0} · affitto → {#1}
+3845|{#0}Monumento di {@0}: {#1} di affitto, Grattacielo consentito
+3846|{@0} è il Monumento di questo quartiere
+3847|{#0}Crescita del quartiere: possiedi {#1} o più vie qui per {#2} di affitto
+3848|(Soldi insufficienti.)
+3849|Usa {#0} dei tuoi
+3850|Non hai Lasciapassare.
+3851|{@0}, la tua pratica è in revisione dal round {#0} Finché è aperta incassi
+3852|Permesso rapido · {#0}
+3853|Paga ora, la revisione si chiude e giochi questo turno normalmente.{#0}
+3854|Revisione standard
+3855|Salta tutto questo turno (niente tiro, costruzioni o scambi). La revisione si chiude alla fine.
+3856|Rapido · {#0}
+3857|Scegli un Monumento · {@0}
+3858|Tutto il quartiere è tuo. Una via può diventare il suo Monumento: affitto doppio senza edifici, {#0} di affitto a ogni fase, e l’unica qui che può arrivare a Grattacielo. Le altre mantengono la Crescita del quartiere ({#1}). Costa {#2} del prezzo della via.
+3859|Polso del mercato + scelte
+3860|Solo partite locali. Sostituisce gli altri eventi di città. Dal round {#0} un quartiere a rotazione ha {#1} di affitto, {#2} di sconto sulle costruzioni o {#3} di affitto per due round, poi un round neutro. A inizio turno i proprietari interessati possono tenere i soldi o pagare {#4} dei soldi di partita per {#5} di sconto extra in quel quartiere fino alla fine dell’evento (massimo {#6}).
+3861|Quartiere richiesto
+3862|Più visitatori fanno salire un po’ gli affitti per qualche tempo.
+3863|Finestra dei permessi
+3864|Un breve periodo di permessi riduce i costi di costruzione in un quartiere.
+3865|Mercato tranquillo
+3866|La domanda più bassa alleggerisce per un po’ gli affitti dei visitatori in un quartiere.
+3867|{#0} Polso del mercato · {@0}
+3868|di affitto a {#0}
+3869|costruire a {#0} costa {#1} in meno
+3870|ha pagato {#0} dei soldi di partita per un permesso di quartiere ({#1} di sconto a {#2} fino al round {#3})
+3871|ha tenuto i soldi durante il Polso del mercato
+3872|Consiglio: tieni i soldi.
+3873|Ora non puoi costruire a {#0} (ti servono tutte le sue vie, senza ipoteca). Il permesso conviene solo se completi il quartiere e costruisci {#1} casa entro la fine del round {#2}
+3874|Ora non puoi costruire a {#0} (ti servono tutte le sue vie, senza ipoteca). Il permesso conviene solo se completi il quartiere e costruisci {#1} case entro la fine del round {#2}
+3875|Conviene se costruisci almeno {#0} casa a {#1} entro la fine del round {#2}
+3876|Conviene se costruisci almeno {#0} case a {#1} entro la fine del round {#2}
+3877|Ora puoi costruire su {#0} via, e ogni casa fa risparmiare altri
+3878|Ora puoi costruire su {#0} vie, e ogni casa fa risparmiare altri
+3879|con un permesso.
+3880|{@0} · Decisione di quartiere
+3881|Tieni i soldi di partita o compra un permesso di quartiere per
+3882|{#0} in meno sulle costruzioni
+3883|Valgono sempre le regole normali su proprietà, costruzione uniforme, ipoteche e scorte della banca.
+3884|Soldi di partita disponibili:
+3885|Tieni i soldi
+3886|Permesso · {#0}
+3887|📊 Polso del mercato
+3888|Mercato neutro · prossimo al round {#0}
+3889|· il tuo permesso: altri {#0} di sconto sulle costruzioni
+3890|Il tuo permesso aggiunge {#0} di sconto sulle costruzioni.
+3891|Nessuno sconto da permesso per te.
+3892|Prezzi di costruzione per {@0}. {#0}
+3893|Mercato neutro: affitti e costi normali.
+3894|Solo partite locali. SC risparmiato e monete non cambiano. Le vecchie partite salvate mantengono le loro regole degli eventi.
+3895|· permesso di quartiere incluso
+3896|{@0}: costruire {#0} Prezzi di acquisto e rivendita invariati.
+3897|Dichiarare bancarotta?
+3898|lascia ora questa partita. Proprietà ed edifici tornano alla banca e si possono ricomprare. Non si può annullare.
+3899|XP totali della stagione:
+3900|Giada dei monsoni
+3901|· 🌊 Trascinato {#0}
+3902|🌧️ Tempesta: lato {#0}
+3903|corrente {#0}
+3904|🌈 Fertile: lato {#0}, {#1} di affitto
+3905|🌊 Trascinato dalla corrente! {#0} caselle
+3906|Spazio profondo
+3907|🌕 Luna piena
+3908|🌙 Luna
+3909|Le vie sotto di lei pagano ×{#0} di affitto
+3910|Luna piena
+3911|· attira di {#0}
+3912|{#0} sopra {@0} → {@1}
+3913|🪐 Se ti fermi sotto: attirato di ±{#0}
+3914|🪐 Gravità lunare
+3915|La luna ti attira. Da che parte?
+3916|⬆️ Avanti fino a {@0}
+3917|⬇️ Indietro fino a {@0}
+3918|🪐 Gravità lunare: una casella avanti
+3919|🔦 Riflettore! {#0} di affitto
+3920|Partita finita: le proprietà non si possono più cambiare.
+3921|Sola visione: le azioni si aprono nel tuo turno.
+3922|Ora non si può costruire.
+3923|La banca ha troppe poche case per dividere questa torre.
+3924|Vendi in modo uniforme: inizia dalla via più edificata del quartiere.
+3925|Vendi gli edifici di questo quartiere prima di ipotecare.
+3926|Mancano {#0} di soldi di partita (hai {#1}).
+3927|Partita finita
+3928|Sola visione
+3929|Soldi di partita
+3930|Gruppi completi
+3931|Tutte le proprietà
+3932|Gruppi incompleti
+3933|Ora non si può costruire nulla. Completa un quartiere, riscatta le ipoteche e tieni abbastanza soldi.
+3934|· Gruppo completo
+3935|Niente affitto finché è ipotecata
+3936|Affitto {#0}–{#1}× dadi
+3937|Vendi
+3938|Trova
+3939|sul tabellone
+3940|Ipotecata · niente affitto
+3941|Costo di riscatto
+3942|Soldi di partita {#0}
+3943|Riscatta {@0} per {#0}
+3944|Il riscatto non è disponibile.
+3945|Nessun quartiere iniziato. Compra una via per iniziare un gruppo.
+3946|{#0} / {#1} tue · {#2} mancanti
+3947|Senza proprietario · prezzo
+3948|Allenamento assistito (bonus iniziale di SC risparmiato): niente trofei, vittorie di Carriera o progressi di Stagione. Inizia senza bonus per competere.
+3949|I risultati di questa partita sono già stati registrati.
+3950|Partita solo tra IA: niente trofei.
+3951|Non avevi un posto in questa partita online.
+3952|Passa e gioca: i trofei vanno solo al posto del proprietario del dispositivo.
+3953|Questo tipo di partita non dà trofei.
+3954|Ottimo finale
+3955|Niente trofei per questa posizione: vinci, o arriva {#0}° in una partita con {#1} o più giocatori
+3956|{#0} 🏆 trofei
+3957|Niente trofei per questa partita
+3958|Da ritirare
+3959|{#0} ricompensa da ritirare
+3960|{#0} ricompense da ritirare
+3961|· prossimo:
+3962|{#0} XP al livello {#1}
+3963|Questa stagione
+3964|· {#0} XP stagionali
+3965|{@0}: tutti i {#0} livelli
+3966|Un giocatore
+3967|ha pagato un Permesso rapido
+3968|incassa un bonus per ogni tua via
+3969|Ritira la tua ricompensa
+3970|Paga la tassa
+3971|Fai la tua scelta.
+3972|Inglese di sistema (automatico)
+3973|Pacchetto voce
+3974|Velocità della voce
+3975|Stile
+3976|Inglese standard
+3977|Controlla le voci
+3978|{#0} voce non ha funzionato su questo dispositivo ed è nascosta.
+3979|{#0} voci non hanno funzionato su questo dispositivo e sono nascoste.
+3980|Una voce naturale registrata, inclusa nell’app. Velocità e pidgin nigeriano valgono per le voci del dispositivo.
+3981|Solo annunci vocali: sullo schermo non appare nulla. Musica e suoni della città si abbassano mentre parla il Coach.
+3982|Questo dispositivo o browser non ha una voce integrata. Scegli la voce naturale.
+3983|Voce
+3984|Voce naturale · Femminile (consigliata)
+3985|Volume del Coach
+3986|Commento
+3987|Eventi importanti
+3988|Il mio turno + grandi eventi
+3989|▶ Ascolta la voce
+3990|La voce naturale non è partita su questo dispositivo
+3991|“{#0}” non ha funzionato su questo dispositivo, quindi è nascosta e si usa l’automatica.
+3992|Nessuna voce inglese trovata su questo dispositivo.
+3993|Pacchetto voce non disponibile offline. Connettiti a internet una volta per usare la voce naturale.
+3994|✓ Inclusa nell’app · {#0} MB · funziona offline
+3995|· {@0}% salvato
+3996|Non è stato possibile salvare {#0} clip. Controlla la connessione e riprova.
+3997|Livello gratis di Stagione
+3998|I bonus in solitaria richiedono un browser con portafoglio sicuro. Il tuo SC è conservato.
+3999|Impossibile leggere la scelta di allenamento salvata.
+4000|Allenamento · niente trofei o vittorie di Carriera
+4001|Ricompense di SC risparmiato:
+4002|La classifica finale mostra il patrimonio della partita, non un versamento nel portafoglio.
+4003|Allenamento completato: nessun trofeo, vittoria di Carriera o diritto a migliorie. Gioca senza il bonus di allenamento per progredire.
+4004|Usare SC risparmiato per l’allenamento in solitaria?
+4005|Fino a
+4006|, con un tetto di {#0} dei soldi iniziali normali, sarà speso una volta quando inizia la tua prossima nuova partita offline in solitaria.
+4007|L’allenamento assistito non dà vittorie di Carriera, migliorie degli edifici, XP, trofei, progressi di Stagione, sfide o SC risparmiato.
+4008|Le partite online, passa e gioca e riprese non possono usare questo bonus. Puoi annullare prima di iniziare.
+4009|Tieni il mio SC
+4010|Inizia allenamento senza progressi
+4011|Non disponibile
+4012|Livelli gratis di Stagione {#0}…{#1}:
+4013|ciascuno.
+4014|Sfida settimanale completata:
+4015|Missione giornaliera valida:
+4016|Partita locale valida:
+4017|, una volta ciascuno.
+4018|Riserva iniziale:
+4019|Bonus di allenamento in solitaria attivo. Puoi annullarlo qui sotto.
+4020|Annulla bonus in solitaria
+4021|Portafoglio Skyline Cash:
+4022|Da ritirare
+4023|Livello gratis
+4024|Monete · SC
+4025|Portafoglio di SC guadagnato:
+4026|Anche le missioni valide completate danno SC
+4027|Traguardi di SC risparmiato: SC per la prima torre
+4028|M · SC per tre torri
+4029|M · SC per tutti i premi della città
+4030|Riserva di SC riportata
+4031|Ricompensa di Stagione già ritirata
+4032|Livello di Stagione
+4033|(retroattivo)
+4034|Sfida settimanale già completata
+4035|Partita locale iniziata
+4036|Partita completata + vittoria
+4037|Partita completata
+4038|Bonus iniziale dell’allenamento in solitaria
+4039|Stato dell’acquisto non disponibile
+4040|{#0} è in {@0}. Si possono fondere solo pedine della stessa famiglia.
+4041|{#0} è già in una fusione. Annullala prima.
+4042|{#0} deve prima raggiungere Caotica.
+4043|Ti servono {#0} Nuclei della forgia (ne hai {#1}). Vinci Skyline Duel classificati o raggiungi livelli di Stagione per ottenerli.
+4044|Ti servono {#0} monete.
+4045|Questa pedina non è in una fusione.
+4046|Le fusioni restano bloccate per {#0} giorni dopo la prima ora. Puoi separarle dal {#1}
+4047|Rimborso per la separazione
+4048|Fondi con
+4049|Cronologia della forgia: {#0}
+4050|⬢ {#0} Nucleo della forgia · {#1} monete
+4051|⬢ {#0} Nuclei della forgia · {#1} monete
+4052|{#0} è la base: mantiene forma e poteri. Scegli un donatore da {@0}: i suoi poteri si uniscono e il suo colore decora la nuova pedina. Entrambe restano nella tua collezione.
+4053|Fondere {#0} {#1}?
+4054|{#0} le orbita intorno sul tabellone.
+4055|Equipaggia {#0} per giocare come {@0}.{@1}
+4056|Bloccata: puoi separarla dal {#0} Una fusione si può annullare entro un’ora, poi dura almeno {#1} giorni.
+4057|{@0} sparisce e {#0} e {#1} tornano libere. Riottieni {#2} Nuclei della forgia e {#3} monete (metà del costo).
+4058|Separate · {#0} Nuclei della forgia · {#1} monete
+4059|Fusa con
+4060|Fusa in
+4061|Fusa in {@0}
+4062|Fondila con un’altra pedina Caotica di {@0} per creare una pedina Ascesa con entrambi i poteri. ⬢ {#0} Nucleo della forgia
+4063|Fondila con un’altra pedina Caotica di {@0} per creare una pedina Ascesa con entrambi i poteri. ⬢ {#0} Nuclei della forgia
+4064|Raggiungi Caotica per fondere questa pedina con un’altra pedina Caotica di {@0}.
+4065|Di quartiere
+4066|In crescita
+4067|Vivace
+4068|Elegante
+4069|Di pregio
+4070|In vendita · {#0}
+4071|Affitto dovuto · {#0} a {@0}
+4072|la prossima fermata
+4073|🚋 Fermata del tram
+4074|Vai a
+4075|Scendi a
+4076|Una corsa per turno · niente paga per la corsa
+4077|🚋 Sali · {#0}
+4078|Resta qui
+4079|🚋 {@0} prende il tram
+4080|{#0} · Turno di {@0} · round {#1} · passo {#2}
+4081|Qualcosa continua ad andare storto in questa partita. Invia la segnalazione da Impostazioni → Aiuto e dati.
+4082|⚙️ Un turno bloccato è stato saltato. La partita continua.
+4083|Errore di turno:
+4084|Il turno del computer si è bloccato per {#0} s
+4085|Vie
+4086|Campana finale: gli ultimi {#0} round
+4087|Basso
+4088|Medio
+4089|Alto
+4090|Gratt.
+4091|Solo un Monumento diventa Grattacielo
+4092|Paga, usa un Lasciapassare o aspetta un turno
+4093|Paga la cauzione o fai un doppio
+4094|Scambia, ipoteca o vendi
+4095|Come si vince
+4096|Gioca da solo è un Campionato di {#0} round contro il computer. Alla fine dell’ultimo round vince il Punteggio campionato più alto: i tuoi soldi più tutto ciò che possiedi e hai costruito. Manda tutti gli altri in bancarotta e vinci prima.
+4097|Tira, compra o fai un’offerta
+4098|Fai crescere le tue vie
+4099|Possiedi tutte le vie di un colore e l’affitto raddoppia. Poi costruisci case in modo uniforme e una torre dopo quattro case. Ogni edificio alza molto l’affitto. È così che si vince.
+4100|Una città viva
+4101|Carte, Cella e soldi
+4102|La città cambia mentre giochi: i festival alzano gli affitti e i boom rendono le costruzioni più economiche. Non c’è prigione: una Revisione civica può sospendere i tuoi affitti. La prima volta ricevi un breve consiglio. A corto di soldi? Scambia, ipoteca o vendi edifici.
+4103|Le caselle {@0} e {@1} fanno pescare una carta. {@2} ti manda in Cella: paga la cauzione o fai un doppio. A corto di soldi? Scambia, ipoteca una via a metà prezzo o vendi edifici.
+4104|In
+4105|: non incassi affitti finché non finisce. Al prossimo turno paga un Permesso rapido, usa un Lasciapassare o accetta una Revisione standard.
+4106|Un intero quartiere è tuo! Apri
+4107|per costruire: Edificio basso, medio e alto. Nomina un Monumento per arrivare al Grattacielo.
+4108|Inizia da qui
+4109|Gioca da solo avvia un Campionato di {#0} round contro il computer. Se lasci una partita, questo pulsante diventa Continua partita.
+4110|Altri modi di giocare
+4111|In Modalità di gioco trovi Passa e gioca su un telefono, Gioca online con gli amici, Partita personalizzata, Skyline Duel e Harbour Ring.
+4112|Obiettivi settimanali e la tua città
+4113|La scheda mostra il City Spotlight della settimana o la stagione. La barra in basso apre Portafoglio, Collezione, Negozio, Premi e Progressi.
+4114|Gioca da solo, Passa e gioca e Personalizzata · regole classiche
+4115|Gioca da solo è un Campionato di {#0} round: vince il Punteggio campionato più alto. Manda tutti gli altri in bancarotta per vincere prima.
+4116|{@0} e {@1} fanno pescare carte. {@2} ti manda in Cella: paga la cauzione o fai un doppio.
+4117|Scambia, ipoteca una via a metà prezzo, o vendi edifici recuperando la metà.
+4118|Tabellone {#0} · Facile · il tabellone International con regole Living City
+4119|Il classico tabellone International da {#0} caselle. Vale tutto ciò che c’è nella partita standard: quartieri, da Edificio basso a Grattacielo, Eventi di città e Campana finale.
+4120|Rapida {#0} round, Standard {#1} Lunga {#2} o Illimitata finché resta un giocatore. Vince il Punteggio campionato più alto.
+4121|Vittorie che contano
+4122|Una vittoria conta per la Carriera se la partita dura almeno {#0} round e {#1} minuti, fai almeno {#2} acquisti, costruzioni o scambi, e il computer è su Normale o Difficile.
+4123|Sblocca il prossimo
+4124|Finisci il tutorial Origins e ottieni {#0} vittorie valide su Origins per aprire City Ventures.
+4125|Tabellone {#0} · Normale · tabellone classico con colori sparsi e ⚡ catene
+4126|Sii il più ricco dopo {#0} round (Rapida: {#1}), o l’ultimo rimasto.
+4127|Colori sparsi
+4128|È il tabellone classico, ma le vie di ogni colore sono divise su lati diversi, con altre in mezzo. Percorri tutto il tabellone per finire un colore.
+4129|⚡ Catena
+4130|Con due vie di un colore entrambe si caricano: crepitano di fulmini, prendono {#0} di affitto e il rivale che ci si ferma prende la scossa. Con tutto il colore hai affitto doppio e puoi costruire, come sul tabellone classico.
+4131|Tira, muovi, compra o metti all’asta, paga, costruisci e scambia come sul tabellone classico.
+4132|Una vittoria Standard valida paga {#0}× le monete e l’SC normali.
+4133|{#0} vittorie valide su City Ventures e {#1} sfide di quartiere (possedere un colore intero alla fine) aprono Skyline After Hours.
+4134|Tabellone {#0} · Intermedio · tabellone classico con Mercati notturni
+4135|Coppie di mercato
+4136|Ogni lato ha una coppia segnata di vie vicine di due colori diversi (parentesi dorata e distintivo 🌙).
+4137|Mercato notturno
+4138|Con entrambe le vie di una coppia si apre un mercato alle spalle. La prima volta di ogni round che un rivale paga lì l’affitto, la città ti dà {#0} di quell’affitto. Il rivale paga il normale.
+4139|Compra, affitta, costruisci e scambia come sul tabellone classico. Un colore intero raddoppia l’affitto e permette di costruire.
+4140|{#0} vittorie valide su After Hours e {#1} Mercati notturni a fine partita aprono Skyline Tramline.
+4141|Tabellone {#0} · Avanzato · tabellone classico con linea del tram
+4142|Fermate del tram
+4143|Le quattro caselle dei trasporti sono fermate del tram. Fermati su una e paga {#0} per andare alla successiva.
+4144|Prima di salire
+4145|Il gioco mostra la via dove scenderai, se è in vendita e l’affitto dovuto. Una corsa per turno, senza paga per la corsa.
+4146|Compra, affitta, costruisci e scambia come sul tabellone classico.
+4147|{#0} vittorie valide su Tramline e uno scambio concluso in una partita valida aprono Skyline Apex.
+4148|Tabellone {#0} · Esperto · costruisci il Grand Apex
+4149|Sii il più ricco dopo {#0} round (Rapida: {#1}), o l’ultimo rimasto. I pagamenti dell’Apex contano.
+4150|Opere civiche
+4151|Le due caselle delle tasse sono Opere civiche. Fermarsi lì apre un’asta segreta per la prossima fase del Grand Apex: Podio, Torre, {@0}.
+4152|Chi può fare offerte
+4153|Ti servono vie su almeno due lati del tabellone e puoi avere una sola fase.
+4154|Paga ora la tua offerta. Alla fine, se sei ancora solvente, la riottieni con un bonus: Podio {#0}, Torre {#1}, {@0} {#2}.
+4155|Bonus di {@0}
+4156|Quando {@0} è al suo posto, ogni proprietario di una fase riceve {#0}. Poi l’ombra dell’Apex gira intorno al tabellone a ogni round: l’affitto pagato su una via in ombra dà {#1} extra al proprietario di {@1}.
+4157|{#0} vittorie valide su Apex e una fase dell’Apex alla fine di una partita valida aprono Skyline Aurora.
+4158|Tabellone {#0} · Maestro · segui l’aurora
+4159|Prisma dell’aurora
+4160|A ogni round il prisma sopra il lago ghiacciato illumina un colore. L’affitto su una via illuminata è ×{#0} e un fulmine d’aurora colpisce quando viene pagato.
+4161|L’indicatore in alto mostra il colore illuminato e il prossimo, così puoi pianificare acquisti e costruzioni.
+4162|Gelo
+4163|Il lato opposto all’aurora gela. Le sue vie pagano metà affitto in quel round.
+4164|Raccogli un frammento ❄️ quando ti fermi su una tua via illuminata, ne compri una, o un rivale ti paga lì l’affitto. {#0} frammenti danno un Desiderio del Nord: una casa gratis su un tuo colore completo, o {#1}.
+4165|{#0} vittorie valide su Aurora e un Desiderio del Nord in una partita valida aprono Skyline Monsoon.
+4166|Tabellone {#0} · Maestro · Cavalca la corrente
+4167|Tempesta
+4168|A ogni round una tempesta sta sopra un lato. Fermati lì (tranne gli angoli) e la corrente ti porta avanti di {#0} caselle prima dell’arrivo.
+4169|Lato fertile
+4170|Il lato appena lasciato dalla tempesta è fertile: le sue vie prendono {#0} di affitto in quel round.
+4171|Pianifica in anticipo
+4172|L’indicatore mostra il lato della tempesta, quello fertile e dove andrà dopo.
+4173|{#0} vittorie valide su Monsoon e una sfida della corrente in una partita valida aprono Skyline Ember Isle.
+4174|Tabellone {#0} · Maestro · Sfida le eruzioni
+4175|Ogni {#0} round il vulcano erutta su un lato, annunciato in anticipo dall’indicatore. Ogni via edificata lì perde una casa (un hotel scende a {#1} case).
+4176|Scudo di lava
+4177|Possiedi la stazione di quel lato e le tue vie lì sono protette.
+4178|Gemme di brace
+4179|Ogni eruzione lascia {#0} gemme su quel lato. Fermati su una per incassare {#1}.
+4180|{#0} vittorie valide su Ember Isle e una sfida delle gemme in una partita valida aprono Skyline Orbit.
+4181|Tabellone {#0} · Maestro · Usa l’attrazione della luna
+4182|La luna
+4183|Una luna fluttua sopra {#0} caselle e avanza a ogni round. L’indicatore mostra dov’è.
+4184|Gravità
+4185|Fermati sotto e vieni attirato di una casella avanti o indietro. Scegli tu.
+4186|Ogni terzo round le vie sotto la luna piena pagano affitto doppio.
+4187|{#0} vittorie valide su Orbit e una sfida dell’orbita in una partita valida aprono Skyline {@0}.
+4188|Tabellone {#0} · Leggenda · Conquista il caveau di {@0}
+4189|Ogni tassa e tariffa pagata alla banca va nel caveau, che parte da {#0}.
+4190|Conquistalo
+4191|A inizio turno, possedere colori interi su due lati diversi ti dà il caveau (se contiene {#0} o più).
+4192|Ogni round riporta un tabellone precedente: Aurora (un colore ×{#0}), Monsoon (un lato {#1}) o Ventures (una coppia di colore {#2}).
+4193|Sbloccato.
+4194|I tuoi progressi:
+4195|I consigli sono di nuovo attivi
+4196|⚡ Scossa! {#0} di affitto
+4197|Tutti i contratti settimanali completati
+4198|Contratti settimanali,
+4199|completati. Vedi i contratti
+4200|Obiettivo raggiunto
+4201|{#0} Vinci la partita
+4202|{#0} {@0} entro il round {#1}
+4203|Inizia partita
+4204|M / {#0} di affitto
+4205|/ {#0} (torre)
+4206|Via conquistata · ora arriva primo
+4207|{#0} / {#1} tue
+4208|Obiettivo di {@0}: {#0} Stelle: obiettivo, vincere la partita, obiettivo entro il round {#1}
+4209|Obiettivo pronto! Ora arriva primo per superare
+4210|★ Obiettivo raggiunto!
+4211|sarà superata a fine partita.
+4212|✓ Fatto · vinci la partita per ★★
+4213|· ★ anticipata mancata
+4214|· ★ entro il round
+4215|Obiettivo della città: {#0}
+4216|🪐 Gravità lunare: una casella indietro

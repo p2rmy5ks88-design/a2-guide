@@ -1,0 +1,201 @@
+4217|Mulai ronde {#0}, setiap {#1} ronde, satu acara kota mengubah satu distrik: sewa festival, bangunan lebih murah, atau ledakan pembangunan. Satu acara setiap kali; ketuk penanda untuk melihat jalan dan ronde akhirnya.
+4218|tanpa sewa
+4219|. Pilih satu:
+4220|semua jalan
+4221|{@0} memakai hibah pembangunan: diskon {#0}
+4222|{@0} mensponsori {@1}: sewa {#0} di {@2} sampai ronde {#1}
+4223|{@0} punya hibah pembangunan {#0} sampai ronde {#1}
+4224|{@0} membeli perkiraan pasar
+4225|{@0} ikut program atap surya sampai ronde {#0}
+4226|{@0} membeli obligasi kota
+4227|{@0} tersambung ke jaringan pintar sampai ronde {#0}
+4228|{@0} ikut mendanai jalur bus sampai ronde {#0}
+4229|{@0} menjual {@1} ke kota
+4230|Obligasi kota {@0} membayar {#0}
+4231|{@0} mengambil {@1} dan memilih: {@2}
+4232|penahanan izin
+4233|{@0} dalam Tinjauan Kota ({@1}). Tidak ada sewa sampai selesai.
+4234|{@0} terjebak macet setelah tiga kali kembar. Giliran selesai.
+4235|Macet! Giliranmu berakhir
+4236|{@0} tidak perlu bayar sewa: {@1} dalam Tinjauan Kota
+4237|{@0} menutup tinjauan dengan Bebas Lewat
+4238|{@0} menyelesaikan Tinjauan Standar dan melewati giliran ini
+4239|{@0} bukan Landmark lagi: kepemilikan distrik berubah
+4240|{@0} menjadikan {@1} Landmark {@2} ({#0})
+4241|Pertumbuhan Distrik & Landmark
+4242|{@0} mengambil hibah pembangunan dari kantor pusat
+4243|{@0} punya Pra-persetujuan
+4244|Pra-persetujuan {@0} membatalkan Tinjauan Kota
+4245|🛡️ Perisai {@0} menahan {@2} dari {@1}.
+4246|⚡ {@0} menyambar {@1}: bangunan {@2} turun satu tingkat (separuh biaya kembali).
+4247|🔎 {@0} mengirim Inspektur ke {@1}: tidak ada sewa sampai akhir ronde berikutnya.
+4248|Kru ini sudah punya {#0} anggota.
+4249|Ruang itu sudah dimulai.
+4250|Permainan itu sudah dimulai.
+4251|Permainan sudah berlanjut. Memperbarui…
+4252|belum ada
+4253|Permintaan
+4254|Teman
+4255|Memeriksa…
+4256|⬇ Unduh
+4257|✓ Terunduh · {#0} MB · bisa offline
+4258|Mengunduh… {#0}
+4259|Duel dimenangkan! Permainan hebat.
+4260|Duel kalah. Kali ini rivalmu menang.
+4261|dijual
+4262|Sewa {#0}
+4263|Bermain…
+4264|Statistik
+4265|Trofi
+4266|Acara kota
+4267|Satu distrik berubah setiap {#0} ronde
+4268|Bonus, hibah, dan jalan pintas
+4269|Kartu
+4270|Pembayaran
+4271|Serpihan
+4272|Letusan
+4273|Kembar!
+4274|Emas
+4275|Detail
+4276|✓ Diambil
+4277|Diambil
+4278|Pertandingan tercatat
+4279|Biaya
+4280|di setiap pertandingan berikutnya. Koin tidak dipakai.
+4281|di setiap pertandingan berikutnya, dan memilikinya membuka ekstra Mitos serta pilihan keuntungan Mitosmu. Koin tidak dipakai.
+4282|Gerakan mati. Nyalakan gerakan dan reaksi
+4283|Gerakan dan reaksi aktif
+4284|Gerakan dan reaksi mati
+4285|🌙 Bonus Pasar Malam: kota membayar {@0} {#0}
+4286|🚋 {@0} naik trem ke {@1} dan turun di {@2}
+4287|Karya Kota: tidak ada penawar yang memenuhi syarat untuk {@0}
+4288|Karya Kota: tidak ada yang menawar {@0}
+4289|🏗️ {@0} memenangkan {@1} seharga {#0} (pembayaran di akhir: {#1})
+4290|🌗 Bayangan Apex: {@0} membayar {@1} tambahan {#0}
+4291|🏗️ Pembayaran Grand Apex: {@0} menerima {#0}
+4292|❄️ Serpihan {#0}/{#1}
+4293|🌌 Sewa aurora ×{#0}: {@0} membayar {#1}
+4294|🌌 Harapan Utara: {@0} mendapat rumah gratis di {@1}
+4295|🌌 Harapan Utara: {@0} menerima {#0}
+4296|❄️ {@0} mengambil serpihan aurora: {@1} ({#0}/{#1})
+4297|Badai berikutnya: sisi {@0}
+4298|💎 {@0} mengambil permata bara: {#0}
+4299|ronde berikutnya
+4300|🪐 Gravitasi bulan menarik {@0} maju satu petak
+4301|🪐 Gravitasi bulan menarik {@0} mundur satu petak
+4302|👑 {@0} membuka Brankas Crown: {#0}
+4303|Ventures: pasangan warna {#0}
+4304|Warna penuh di {#0} sisi untuk merebut
+4305|Semua hadiah dibuka
+4306|Setiap pertandingan selesai: {#0} {@0}, {#1} lagi jika menang.
+4307|Sudah jadi milikmu.
+4308|hadiah siap
+4309|Semua hadiah sudah diambil. Target mingguanmu masih memberi XP, koin, dan SC.
+4310|Tingkat baru, hadiah baru
+4311|Pemain terkaya setelah {#0} ronde (Cepat: {#1}).
+4312|Pemain terkaya setelah {#0} ronde (Cepat: {#1}), termasuk pembayaran Apex.
+4313|berlangsung kurang dari {#0} menit
+4314|kurang dari {#0} pembelian, pembangunan, atau pertukaran
+4315|Pertandingan dihitung, kemenangan tidak dihitung
+4316|{#0} ronde · dihitung untuk membuka
+4317|Pertandingan penuh · dihitung untuk membuka
+4318|Pertandingan lebih lama · dihitung untuk membuka
+4319|{#0}× hadiah kemenangan biasa
+4320|Lawan
+4321|papan terbuka
+4322|Kode promo itu sudah kedaluwarsa.
+4323|Tersinkron.
+4324|Dipulihkan
+4325|Pembelian
+4326|{@0} dikirim ke Sel
+4327|Memiliki kedua utilitas melipatgandakan bayaran pengunjung.
+4328|{@0} memenangkan lelang {@1} seharga {#0}
+4329|Tidak ada tawaran untuk {@0}
+4330|{@0} menolak tawaran dari {@1}
+4331|{@0} mengajukan tawaran balik ke {@1}
+4332|{@0} dan {@1} mencapai kesepakatan
+4333|{@0} membayar jaminan
+4334|{@0} memakai Bebas Lewat
+4335|Kembar! Keluar dari Sel
+4336|lempar lagi
+4337|giliranmu
+4338|Gadai
+4339|Digadaikan
+4340|Tidak ada properti yang digadaikan.
+4341|Utilitas
+4342|Melengkapi
+4343|menawar balik dengan
+4344|menawarkan
+4345|Bangun di set warna lengkap
+4346|Set warna
+4347|Menghubungkan…
+4348|Data permainan tampaknya rusak.
+4349|Lelang
+4350|Menebus berbiaya nilai gadai plus {#0}.
+4351|Gajian di Start tiga kali lipat
+4352|Token liburan: didapat dari acara liburan
+4353|Selesaikan {#0} pertandingan Denyut Pasar yang sah
+4354|Naik liga
+4355|{@0} menerima bantuan modal {#0}
+4356|{@0} memenangkan undian {#0}
+4357|{@0} menyabet jackpot {#0}!
+4358|{@0} memakai Lucky Pass dan terhindar dari Sel
+4359|Lonjakan Kaos {@0}: gajian tiga kali lipat!
+4360|{@0} melempar ulang
+4361|Sorotan
+4362|Perisai Sewa {@0} memotong tagihan jadi {#0}
+4363|Opsi
+4364|Ronde
+4365|Dihitung saat permainan berakhir.
+4366|Musim
+4367|Bawaan
+4368|Kemajuan dan koin tersimpan di perangkat ini.
+4369|Kamu sudah menukarkan kode ini.
+4370|Kode ini sudah kedaluwarsa.
+4371|Semua tingkat tercapai
+4372|Ambil semua ({#0})
+4373|🤖 {@0} keluar, jadi AI bermain menggantikannya
+4374|{@0} keluar dari permainan
+4375|✓ Diberi hadiah
+4376|Keuntungan
+4377|Peringkat butuh koneksi internet.
+4378|(kekalahan tidak pernah dilipatgandakan).
+4379|hanya tampilan
+4380|Kartu biasa dan kartu pemain lain muncul sebagai pemberitahuan singkat, bukan jendela.
+4381|Label, kontrol, dan deskripsi lebih besar.
+4382|Aturan, petak, bangunan, dan pertukaran.
+4383|Rumah / menara
+4384|Kartu dan pajak
+4385|rumah dan menara di {@0} lebih murah {#0}
+4386|ronde terakhir
+4387|Sudah dimiliki · dapat {#0} koin
+4388|Atap
+4389|{#0} dari {#1}
+4390|. Kamu punya {#0} detik.
+4391|. Ketuk untuk mematikan radio
+4392|. Pemain terakhir yang tidak bangkrut menang.
+4393|. Lihat pendapatan, riwayat, dan kegunaan.
+4394|. Kamu bisa masuk lagi dari Main Online.
+4395|. Rival membayar sewa normal. Satu bonus per pemilik per ronde.
+4396|. Izin memberi
+4397|. Setiap Brankas Crown yang direbut dihitung sebagai tantangan mahkota.
+4398|. Setiap Harapan Utara dihitung sebagai tantangan harapan.
+4399|. Setiap permata bara yang diambil dihitung sebagai tantangan permata.
+4400|. Setiap tarikan bulan dihitung sebagai tantangan orbit.
+4401|. Setiap terseret arus dihitung sebagai tantangan arus.
+4402|. Sewa di jalan yang terang
+4403|Skyline Crown membayar
+4404|City Ventures membayar
+4405|After Hours membayar
+4406|membawa kembali papan sebelumnya:
+4407|(satu warna sewa ×{#0}),
+4408|⚡ Tersengat!
+4409|Laporan masalah
+4410|Jika ada yang tidak berfungsi, laporan ini membantu memperbaikinya. Laporan tetap di perangkat ini. Tidak ada yang dikirim kecuali kamu mengetuk Email atau Salin.
+4411|Kirim lewat email
+4412|Salin laporan
+4413|Hapus
+4414|Tidak ada masalah tercatat di perangkat ini.
+4415|Tersalin. Tempelkan ke pesan untuk dukungan.
+4416|Setiap dua ronde acara kota mengubah keadaan selama satu ronde: listrik padam, akhir pekan pesta, kelangkaan bahan bakar, bebas pajak, bonus City Hall, badai, ledakan pembangunan, bantuan modal, undian, hari libur, kemacetan, dan hari pasar. Tiap kota juga punya festival sendiri.
+4417|Kuis tentang negara tempatmu bermain, papannya, dan dunia di petak Lucky Break dan City Hall, serta Tangkap Uang dalam mata uang setempat saat mendarat di Start atau Tempat Istirahat.

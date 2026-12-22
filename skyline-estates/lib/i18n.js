@@ -31,13 +31,29 @@
   function mask(s){const vals={n:[],a:[]};let k=s;if(nameRe)k=k.replace(nameRe,m=>{vals.a.push(m);return'{@'+(vals.a.length-1)+'}'});
     k=k.replace(NUM,m=>{if(!/\d/.test(m))return m;const t=m.trim(),lead=m.slice(0,m.indexOf(t)),tail=m.slice(m.indexOf(t)+t.length);vals.n.push(t);return lead+'{#'+(vals.n.length-1)+'}'+tail});return{key:k,vals}}
   // A number can carry the sentence's own full stop or comma ("floor 68."); don't double it when the translation has one too.
-  const unmask=(t,v)=>t.replace(/\{#(\d+)\}([.,]?)/g,(_,i,p)=>{const x=v.n[+i]??'';return p&&x.endsWith(p)?x:x+p}).replace(/\{@(\d+)\}/g,(_,i)=>v.a[+i]??'');
+  const unmask=(t,v)=>t.replace(/\{#(\d+)\}([.,]?)/g,(_,i,p,at,all)=>{const x=v.n[+i]??'',next=all.slice(at+_.length);
+    // Mid-sentence in the translation ("round 4." -> "Runde 4 in"): leave the English full stop out. It stays before a new sentence.
+    return p?(x.endsWith(p)?x:x+p):next&&!/^\s+\p{Lu}/u.test(next)?x.replace(/[.,]$/,''):x}).replace(/\{@(\d+)\}/g,(_,i)=>v.a[+i]??'');
   const keyOf=s=>{refreshNames();return mask(String(s).replace(/\s+/g,' ').trim()).key};
   let dict=null,lang='en';const cache=new Map();
-  function tr(raw){if(!dict||typeof raw!=='string')return raw;const s=raw.replace(/\s+/g,' ').trim();if(!s||!/[A-Za-z]/.test(s))return raw;
+  function tr(raw,deep){if(!dict||typeof raw!=='string')return raw;const s=raw.replace(/\s+/g,' ').trim();if(!s||!/[A-Za-z]/.test(s))return raw;
     if(cache.has(s))return pad(raw,cache.get(s));let out=dict[s];
-    if(out==null){refreshNames();const m=mask(s);const t=dict[m.key];out=t!=null?unmask(t,m.vals):s}
+    if(out==null){refreshNames();const m=mask(s);const t=dict[m.key];out=t!=null?unmask(t,m.vals):byCanon(m)||(deep?null:byShape(s))||s}
     if(cache.size>5000)cache.clear();cache.set(s,out);return pad(raw,out)}
+  // Some keys mark a word (a token, a district, "forward") as a number or the other way round. First look the sentence up
+  // ignoring the placeholder type, then by its fixed words alone; the inserted part is translated on its own when it can be.
+  const PH=/\{[#@]\d+\}/g;let shapes=null,shapesFor=null;
+  function index(){if(shapesFor===dict)return;shapesFor=dict;shapes={canon:new Map(),list:[]};
+    for(const k in dict){const ph=k.match(PH);if(!ph)continue;const c=k.replace(PH,'\u0001');if(!shapes.canon.has(c))shapes.canon.set(c,{ph,t:dict[k]});
+      const lit=c.split('\u0001'),n=(lit.join('').match(/[A-Za-z]/g)||[]).length;if(n>=7)shapes.list.push({ph,t:dict[k],lit,n,re:null})}
+    shapes.list.sort((a,b)=>b.n-a.n)}
+  const fill=(h,vals)=>h.t.replace(/(\{[#@]\d+\})([.,]?)/g,(_,p,e)=>{const x=vals[h.ph.indexOf(p)]??'';return e&&x.endsWith(e)?x:x+e}).replace(/\s+/g,' ').trim();
+  function byCanon(m){index();const ph=m.key.match(PH);if(!ph)return null;const h=shapes.canon.get(m.key.replace(PH,'\u0001'));
+    return h?fill(h,ph.map(p=>(p[1]==='#'?m.vals.n:m.vals.a)[+p.slice(2,-1)]??'')):null}
+  function byShape(s){index();if(s.length>600)return null;for(const h of shapes.list){const L=h.lit;if(h.n>s.length||!s.startsWith(L[0])||!s.endsWith(L[L.length-1]))continue;
+      h.re=h.re||new RegExp('^'+L.map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('(.{0,44}?)')+'$');const m=h.re.exec(s);if(!m)continue;
+      const v=m.slice(1);if(v.some(x=>/[.!?:]\s/.test(x)||/\w\w.*\s·\s/.test(x)||x.trim().split(' ').length>6))continue;return fill(h,v.map(x=>tr(x,true)))}
+    return null}
   const pad=(raw,t)=>{const a=raw.match(/^\s*/)[0],b=raw.match(/\s*$/)[0];return a+t+b};
   const ATTR=['placeholder','aria-label','title','alt'];const SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','INPUT','CODE','PRE']);
   const seen=new WeakMap();

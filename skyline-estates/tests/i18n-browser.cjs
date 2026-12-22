@@ -44,6 +44,15 @@ const CODES=['es','pt-BR','fr','de','it','tr','id','ja','ko','zh-Hans','sv'];
   const g=await bodyText(p);
   check('in-game text is translated with numbers kept',/Runde \d+/.test(g));
   check('street names stay in English',/Kenyatta Avenue|Fifth Avenue|Park Avenue/.test(await p.evaluate(()=>document.body.textContent)));
+  const w=await p.evaluate(()=>({fest:SkylineI18n.tr('Sponsor Eko Lights'),dir:SkylineI18n.tr('🪐 Moon gravity: back one space'),
+   core:SkylineI18n.tr('Lunar Fox needs to reach Chaotic first.'),pulse:SkylineI18n.tr('street rent in Lagos Island'),review:SkylineI18n.tr('Ava, your file is under review since round 4. While it is open you collect'),lock:SkylineI18n.tr('Net worth SC 1.2M'),num:SkylineI18n.tr('Your next build costs 50% less. Expires after next round. Building rules unchanged.'),
+   free:SkylineI18n.tr('Hello there, a chat line nobody translated')
+   ,ms:(()=>{const t=performance.now();for(let i=0;i<400;i++)SkylineI18n.tr('An unknown line '+String.fromCharCode(97+i%26,97+(i/26|0))+' for timing');return(performance.now()-t)/400})()}));
+  console.log(JSON.stringify(w));
+  check('looking up an unknown line stays fast',w.ms<3);
+  check('words inside a sentence do not stop its translation',/Eko Lights sponsern/.test(w.fest)&&/ein Feld zurück/.test(w.dir)&&/^Lunar Fox muss zuerst Chaotisch/.test(w.core)&&/Lagos Island/.test(w.pulse)&&!/street rent/.test(w.pulse)&&/50%/.test(w.num)&&/weniger/.test(w.num));
+  check('an English full stop is not left in the middle of a sentence',/seit Runde 4 in Prüfung/.test(w.review));
+  check('unknown text is left as written',w.free==='Hello there, a chat line nobody translated');
   check('no page errors in German',!errors.length);await ctx.close()}
 
  // 4. "System" follows the device language, and falls back to English for languages we do not ship.

@@ -1,0 +1,576 @@
+3641|Uang {#0}
+3642|Jalan saja
+3643|Dengan distrik
+3644|Mendarat di sini untuk {#0} Gaji {#1} dibayar setiap satu putaran penuh dari garis awalmu.
+3645|Satu rumah atau menara gratis di distrik milikmu.
+3646|Tukar salah satu jalanmu dengan jalan rival, bayar selisih harga plus {#0} Distrik lengkap dilindungi.
+3647|Sewamu {#0} sampai giliranmu berikutnya.
+3648|Acara kota acak: uang masuk atau keluar.
+3649|Bayar {#0} dari uangmu.
+3650|Berlayar ke sudut mana pun dan gunakan.
+3651|· distrik lengkap
+3652|(sekarang)
+3653|Dilindungi: tidak bisa diambil alih atau Exchange selama {@0} adalah distrik lengkap.
+3654|Terkunci dari pengambilalihan sampai ronde {#0}
+3655|{#0}Harga {#1}
+3656|Belum ada langkah.
+3657|Kekayaan bersih {#0}
+3658|Uang {#0}
+3659|Jalan {#0} · menara {#1}
+3660|Lengkap: {@0}
+3661|Catatan pertandingan
+3662|{#0} lawan komputer · {#1} ronde · tersimpan saat bermain · memberi XP, koin, trofi, dan SC tersimpan
+3663|Lanjutkan
+3664|Pengatur waktu giliran: {#0}
+3665|{#0} detik, lalu komputer bergerak untukmu
+3666|Simpan & keluar
+3667|Lanjutkan nanti dari Mode Permainan
+3668|Tinggalkan pertandingan
+3669|Pilih pertukaran
+3670|Kamu menang!
+3671|Skor {#0}
+3672|Uang {#0} · jalan {#1} · menara {#2}
+3673|SC tersimpan dibayar untuk maksimal {#0} pertandingan sah per hari.
+3674|SC tersimpan
+3675|Waktu habis: komputer memilih untukmu
+3676|Giliranmu, sisa {#0} detik
+3677|Lanjut · ronde {#0} dari {#1}
+3678|{#0} dari {#1} {@0} terkumpul
+3679|· Disematkan
+3680|{#0} kemenangan
+3681|{#0} kemenangan
+3682|Juara Kota
+3683|Alas batu
+3684|Alas surya
+3685|Alas kolam
+3686|Alas {@0}
+3687|Alas
+3688|Alas pajangan untuk etalase Landmark-mu.
+3689|{#0} Set landmark {@0} lengkap! {#1} koin
+3690|Set landmark {@0} lengkap! {#0} koin
+3691|Landmark baru di {@0}: {@1}
+3692|Landmark Keajaiban baru terbuka
+3693|Buka {@0} dulu di Ganti Kota
+3694|{@0} dipilih. Ketuk Main Sendiri
+3695|Main di {#0}
+3696|Negara
+3697|Semua (
+3698|Terkunci (
+3699|Belum ada apa-apa di sini.
+3700|Set lengkap ✓ Hadiah diambil.
+3701|Dapatkan semua landmark Perunggu di {@0} ({#0} kemenangan di tiap kota)
+3702|Dapatkan landmark Perunggu ({#0} kemenangan di papan International)
+3703|Set lengkap!
+3704|: sewa
+3705|🥇 Penguasaan {@0} {#0}
+3706|Bonus set
+3707|Rumah {#0}
+3708|{#0} kembali
+3709|· uji
+3710|Skyline Duel · {#0} lawan {#1} ronde
+3711|{#0} · {#1} · {#2} kemenangan
+3712|Aturan Living City
+3713|Pertandingan ini memakai aturan Living City dari Skyline Estates. Pertandingan klasik tersimpan dan permainan online tetap memakai aturan klasik.
+3714|festival kota
+3715|Koridor transit
+3716|Koridor transit cepat baru dibuka. Naik ke {@0}, atau tetap di sini dan ambil potongan komuter.
+3717|Naik ke {@0}
+3718|Tanpa pemilik: kamu boleh membelinya.
+3719|Bayar sewa normal
+3720|Stasiunmu sendiri.
+3721|Ambil gajian di Start.
+3722|Tetap · {#0}
+3723|Ambil potongan komuter dan tetap di sini.
+3724|Sponsori {#0}
+3725|{#0} mencari sponsor. Dukung untuk kenaikan sewa singkat di distrik terkuatmu, atau jadi sukarelawan dengan upah kecil.
+3726|Sponsori · {#0}
+3727|Jalanmu di {@0} menghasilkan sewa {#0} selama {#1} ronde (perubahan sewa kota dibatasi {#2}).
+3728|Kamu butuh jalan yang tidak digadaikan.
+3729|Sukarelawan · {#0}
+3730|Ambil upah sukarelawan.
+3731|Hibah pembangunan
+3732|{@0} menawarkan hibah pembangunan: diskon {#0} untuk tingkat bangunan berikutnya (aturan normal) sebelum ronde depan berakhir, atau ambil uangnya.
+3733|Ambil hibah
+3734|Bangunan berikutnya lebih murah {#0}. Berakhir setelah ronde depan. Aturan bangun tetap.
+3735|Ambil uangnya sekarang.
+3736|Perkiraan pasar
+3737|Seorang analis menawarkan perkiraan acara kota berikutnya. Bayar untuk melihat distrik yang terkena dan dampaknya, atau ambil dividen kecil.
+3738|Acara kota dimatikan di pertandingan ini. Ambil dividen pasar kecil.
+3739|Beli perkiraan · {#0}
+3740|Lihat acara berikutnya sekarang (ronde
+3741|Dividen · {#0}
+3742|Ambil dividen kecil.
+3743|Ambil {#0}
+3744|Perkiraan
+3745|Penahanan izin
+3746|Planning Office mempertanyakan berkasmu. Berkasmu masuk Tinjauan Kota.
+3747|Bebas Lewat: langsung menutup satu Tinjauan Kota. Simpan kartu ini.
+3748|Prakarsa hijau
+3749|Ikuti program atap surya kota: bayar per jalan milikmu untuk Perisai Sewa dan sedikit kenaikan sewa, atau tidak ikut.
+3750|Ikut · {#0}
+3751|Selama {#0} ronde: sewa {#1} di jalanmu, dan acara penurun sewa tidak bisa menguranginya.
+3752|Kamu butuh setidaknya satu jalan.
+3753|Tidak ikut
+3754|Tidak ada yang berubah.
+3755|Obligasi infrastruktur kota
+3756|Kota menjual obligasi infrastruktur: bayar sekarang dan terima lebih banyak saat kamu mencapai Start lagi.
+3757|Beli obligasi · {#0}
+3758|Kamu sudah punya obligasi.
+3759|Terima {#0} saat berikutnya kamu melewati atau mendarat di Start.
+3760|Tidak, terima kasih
+3761|Simpan uangmu.
+3762|Lampu jalan
+3763|Sambungan jaringan pintar
+3764|Jaringan listrik pintar mencapai bangunanmu. Bayar per tingkat bangunan untuk kenaikan sewa {#0} ronde di jalan yang sudah dibangun, atau lewati.
+3765|Sambungkan · {#0}
+3766|Tidak ada bangunan
+3767|Sewa {#0} di jalanmu yang sudah dibangun selama {#1} ronde.
+3768|Kamu tidak punya bangunan untuk disambungkan.
+3769|Jalur bus
+3770|{@0} meminta pemilik transit ikut mendanai jalur bus baru. Jika ikut, stasiunmu menghasilkan lebih selama {#0} ronde.
+3771|Ikut mendanai · {#0}
+3772|Sewa {#0} di {#1} stasiunmu selama {#2} ronde.
+3773|Sewa {#0} di {#1} stasiunmu selama {#2} ronde.
+3774|Kamu tidak punya stasiun.
+3775|Tolak · {#0}
+3776|Ambil biaya konsultasi.
+3777|Izin bangunan hijau
+3778|Izin bangunan hijau tersedia: diskon {#0} untuk tingkat bangunan berikutnya sebelum ronde depan berakhir, atau potongan kecil sekarang.
+3779|Ambil izin
+3780|Diskon {#0} untuk bangunan berikutnya (berakhir setelah ronde depan). Aturan tetap.
+3781|Potongan · {#0}
+3782|Ambil sekarang.
+3783|Pemberitahuan Tinjauan Kota
+3784|Seorang tetangga menolak rencanamu. {@0} membuka Tinjauan Kota atas berkasmu.
+3785|Lonjakan pasar
+3786|Pembeli antre untuk tanah. Jual satu jalan kosong yang tidak digadaikan ke kota seharga {#0} dari harganya, atau tahan.
+3787|Jual {@0} · {#0}
+3788|Kembali ke bank, tanpa pemilik.
+3789|Tahan
+3790|Simpan jalanmu.
+3791|Kartu transit kota
+3792|Kartu transitmu berlaku hari ini: naik ke stasiun milikmu, atau ambil pengembalian ongkos.
+3793|Pengembalian · {#0}
+3794|Tetap di sini.
+3795|sewa {#0} di {#1} jalan
+3796|bangunan {#0} lebih murah {@0}
+3797|{@0} mulai di ronde {#0}: {#1}
+3798|audit pembangunan
+3799|pemeriksaan tata kota
+3800|{@0}: Tinjauan Kota dibuka
+3801|{@0} sedang dalam Tinjauan Kota. Tidak ada sewa hari ini.
+3802|{@0}: Tinjauan Standar, giliran dilewati
+3803|Satu tingkat lagi di giliran ini memicu Tinjauan Kota (audit pembangunan)
+3804|Audit pembangunan: Tinjauan Kota dibuka di akhir giliranmu
+3805|Tinjauan Kota
+3806|Pengganti Sel. Dibuka oleh kartu Penahanan izin, pemeriksaan tata kota, atau audit pembangunan ({#0} tingkat atau lebih dalam satu giliran). Selama ditinjau kamu tidak memungut sewa. Di giliran berikutnya: bayar Izin Kilat, pakai Bebas Lewat, atau ambil Tinjauan Standar (lewati giliran itu). Tiga kali kembar membuat macet: giliranmu langsung berakhir.
+3807|Gedung rendah
+3808|Gedung sedang
+3809|Gedung tinggi
+3810|Pencakar langit
+3811|Pembangunan Skyline
+3812|Jalan tumbuh: Kavling → Gedung rendah → Gedung sedang → Gedung tinggi → Pencakar langit. Tiap tahap makin mahal ({#0}×, {#1}×, {#2}×, {#3}× harga bangun). Sewa Gedung tinggi {#4} di atas sewa klasik tiga rumah, dan Gedung tinggi serta Pencakar langit kebal terhadap acara penurun sewa. Hanya Landmark distrik yang bisa jadi Pencakar langit. Penjualan mengembalikan separuh harga tahap.
+3813|{@0} kini menjadi Landmark
+3814|Set warna lengkap tidak otomatis menggandakan sewa. Punya {#0} jalan atau lebih di satu distrik memberi sewa {#1}. Miliki seluruh distrik untuk menunjuk satu Landmark (biaya {#2} dari harganya): sewa ganda saat kosong, sewa {#3}, dan satu-satunya jalan yang bisa jadi Pencakar langit. Menjual atau menukar sebagian distrik menghapus Landmark. Semua perubahan sewa kota digabung dibatasi {#4}.
+3815|Kamu berhenti di Skyline HQ. Pilih bonus kantor pusat.
+3816|Gajian bonus · {#0}
+3817|Setengah gajian tambahan di atas gajian yang baru kamu terima.
+3818|Hibah pembangunan ({#0})
+3819|Diskon {#0} untuk tingkat bangunan berikutnya, sebelum ronde depan berakhir.
+3820|Loket izin menawarkan Pra-persetujuan: Tinjauan Kota berikutnya terhadapmu dibatalkan.
+3821|Pra-persetujuan · {#0}
+3822|Sekali pakai. Sewamu tetap mengalir.
+3823|Hanya berkunjung
+3824|Bayar ongkos untuk naik ke stasiun mana pun. Sewa normal berlaku di sana, atau kamu boleh membelinya. Melewati Skyline HQ memberimu gajian.
+3825|Stasiunmu
+3826|Istirahat di sini.
+3827|Investor menawarkan tanah kota. Beli satu jalan tanpa pemilik di mana pun seharga {#0}, atau jalin relasi untuk upah.
+3828|Beli {@0} · {#0}
+3829|Jalin relasi · {#0}
+3830|Ambil upah.
+3831|{@0}: Pra-persetujuan dipakai
+3832|Sudut kota
+3833|Skyline HQ (mendarat: gajian bonus atau hibah {#0}) · Planning Office (Pra-persetujuan membatalkan Tinjauan Kota berikutnya) · Transit Exchange (bayar ongkos ke stasiun mana pun) · Investment Forum (beli jalan tanpa pemilik mana pun seharga {#1}, atau upah). Tidak ada yang ditahan.
+3834|Acara kota:
+3835|Acara kota:
+3836|{#0} Aturan Living City
+3837|Aturan Living City (pertandingan ini)
+3838|Pertandingan offline baru: acara kota strategis dan aturan kota khas Skyline Estates. Matikan untuk aturan klasik. Permainan online selalu memakai aturan klasik.
+3839|Tinjauan Kota: tidak ada sewa sampai selesai
+3840|Tahap
+3841|★ Pencakar langit: hanya jalan Landmark. Gedung tinggi dan Pencakar langit kebal terhadap acara penurun sewa. Penjualan mengembalikan separuh harga tahap.
+3842|Bangun {@0}
+3843|· Khusus Landmark
+3844|{#0} · sewa → {#1}
+3845|{#0}Landmark {@0}: sewa {#1}, boleh jadi Pencakar langit
+3846|{@0} adalah Landmark distrik ini
+3847|{#0}Pertumbuhan Distrik: miliki {#1} jalan atau lebih di sini untuk sewa {#2}
+3848|(Uang tidak cukup.)
+3849|Pakai {#0} dari
+3850|Kamu tidak punya Bebas Lewat.
+3851|{@0}, berkasmu ditinjau sejak ronde {#0} Selama masih terbuka kamu memungut
+3852|Izin Kilat · {#0}
+3853|Bayar sekarang, tinjauan ditutup, giliran ini dimainkan seperti biasa.{#0}
+3854|Tinjauan Standar
+3855|Lewati seluruh giliran ini (tanpa dadu, bangun, atau tukar). Tinjauan ditutup di akhir giliran.
+3856|Kilat · {#0}
+3857|Pilih Landmark · {@0}
+3858|Seluruh distrik milikmu. Satu jalan bisa jadi Landmark: sewa ganda saat kosong, sewa {#0} di setiap tahap, dan satu-satunya di sini yang bisa jadi Pencakar langit. Jalan lain tetap mendapat Pertumbuhan Distrik ({#1}). Biaya: {#2} dari harga jalan.
+3859|Denyut Pasar + pilihan
+3860|Hanya permainan lokal. Menggantikan acara kota lain. Mulai ronde {#0} satu distrik bergiliran mendapat sewa {#1}, bangunan lebih murah {#2}, atau sewa {#3} selama dua ronde, lalu satu ronde netral. Di awal giliran, pemilik yang terkena bisa menyimpan uang atau membayar {#4} uang pertandingan untuk tambahan diskon bangun {#5} di distrik itu sampai acara berakhir (maksimal {#6}).
+3861|Permintaan Distrik
+3862|Lebih banyak pengunjung menaikkan sewa jalan sedikit untuk sementara.
+3863|Masa Izin
+3864|Masa izin singkat menurunkan biaya bangun di satu distrik.
+3865|Pasar Sepi
+3866|Permintaan rendah memberi pengunjung keringanan sewa sementara di satu distrik.
+3867|{#0} Denyut Pasar · {@0}
+3868|sewa jalan di {#0}
+3869|membangun di {#0} lebih murah {#1}
+3870|membayar {#0} uang pertandingan untuk izin distrik (diskon bangun {#1} di {#2} sampai ronde {#3})
+3871|menyimpan uangnya selama Denyut Pasar
+3872|Saran: simpan uang.
+3873|Kamu belum bisa membangun di {#0} sekarang (butuh semua jalan di sana, tidak digadaikan). Izin hanya untung jika kamu melengkapi distrik dan membangun {#1} rumah sebelum akhir ronde {#2}
+3874|Kamu belum bisa membangun di {#0} sekarang (butuh semua jalan di sana, tidak digadaikan). Izin hanya untung jika kamu melengkapi distrik dan membangun {#1} rumah sebelum akhir ronde {#2}
+3875|Untung jika membangun minimal {#0} rumah di {#1} sebelum akhir ronde {#2}
+3876|Untung jika membangun minimal {#0} rumah di {#1} sebelum akhir ronde {#2}
+3877|Kamu bisa membangun di {#0} jalan sekarang, dan tiap rumah menghemat tambahan
+3878|Kamu bisa membangun di {#0} jalan sekarang, dan tiap rumah menghemat tambahan
+3879|dengan izin.
+3880|{@0} · Keputusan distrik
+3881|Simpan uang pertandinganmu, atau beli izin distrik seharga
+3882|diskon bangun {#0}
+3883|Aturan normal kepemilikan, pembangunan merata, gadai, dan stok bank tetap berlaku.
+3884|Uang pertandingan tersedia:
+3885|Simpan uang
+3886|Izin · {#0}
+3887|📊 Denyut Pasar
+3888|Pasar netral · berikutnya di ronde {#0}
+3889|· izinmu: tambahan diskon bangun {#0}
+3890|Izinmu menambah diskon bangun {#0}.
+3891|Tidak ada diskon izin untukmu.
+3892|Harga bangun untuk {@0}. {#0}
+3893|Pasar netral: sewa dan biaya bangun normal.
+3894|Hanya pertandingan lokal. SC tersimpan dan koin tidak berubah. Pertandingan lama yang tersimpan tetap memakai aturan acaranya.
+3895|· termasuk izin distrik
+3896|{@0}: bangunan {#0} Harga beli dan jual kembali tetap.
+3897|Nyatakan bangkrut?
+3898|keluar dari permainan ini sekarang. Properti dan bangunan kembali ke bank dan bisa dibeli lagi. Ini tidak bisa dibatalkan.
+3899|Total XP musim:
+3900|Giok Muson
+3901|· 🌊 Terseret {#0}
+3902|🌧️ Badai: sisi {#0}
+3903|arus {#0}
+3904|🌈 Subur: sisi {#0}, sewa {#1}
+3905|🌊 Terseret arus! {#0} petak
+3906|Angkasa Luar
+3907|🌕 Bulan purnama
+3908|🌙 Bulan
+3909|Jalan di bawahnya membayar sewa ×{#0}
+3910|Bulan purnama
+3911|· menarik {#0}
+3912|{#0} di atas {@0} → {@1}
+3913|🪐 Mendarat di bawahnya: tertarik ±{#0}
+3914|🪐 Gravitasi bulan
+3915|Bulan menarikmu. Ke arah mana?
+3916|⬆️ Maju ke {@0}
+3917|⬇️ Mundur ke {@0}
+3918|🪐 Gravitasi bulan: maju satu petak
+3919|🔦 Sorotan! Sewa {#0}
+3920|Pertandingan selesai: properti tidak bisa diubah lagi.
+3921|Hanya lihat: tindakan terbuka di giliranmu.
+3922|Tidak bisa membangun sekarang.
+3923|Bank kekurangan rumah untuk memecah menara ini.
+3924|Jual merata: mulai dari jalan paling berkembang di distrik.
+3925|Jual bangunan distrik ini sebelum menggadaikan.
+3926|Butuh {#0} uang pertandingan lagi (kamu punya {#1}).
+3927|Pertandingan selesai
+3928|Hanya lihat
+3929|Uang pertandingan
+3930|Set lengkap
+3931|Semua properti
+3932|Set belum lengkap
+3933|Tidak ada yang bisa dibangun sekarang. Lengkapi distrik, tebus gadainya, dan siapkan cukup uang.
+3934|· Set lengkap
+3935|Tidak ada sewa selama digadaikan
+3936|Sewa {#0}–{#1}× dadu
+3937|Jual
+3938|Temukan
+3939|di papan
+3940|Digadaikan · tanpa sewa
+3941|Biaya tebus
+3942|Uang pertandingan {#0}
+3943|Tebus {@0} seharga {#0}
+3944|Penebusan tidak tersedia.
+3945|Belum ada distrik yang dimulai. Beli jalan untuk memulai set.
+3946|{#0} / {#1} milikmu · kurang {#2}
+3947|Tanpa pemilik · harga
+3948|Latihan berbantuan (bonus awal SC tersimpan): tanpa trofi, kemenangan Karier, atau kemajuan Musim. Mulai tanpa bonus latihan untuk bersaing.
+3949|Hasil pertandingan ini sudah pernah dicatat.
+3950|Pertandingan khusus AI: tanpa trofi.
+3951|Kamu tidak punya kursi di pertandingan online ini.
+3952|Main bergantian: trofi hanya untuk kursi pemilik perangkat.
+3953|Jenis pertandingan ini tidak memberi trofi.
+3954|Akhir yang kuat
+3955|Tidak ada trofi untuk posisi ini: menang, atau finis ke-{#0} di permainan {#1} pemain atau lebih
+3956|{#0} 🏆 trofi
+3957|Tidak ada trofi untuk pertandingan ini
+3958|Siap diambil
+3959|{#0} hadiah siap diambil
+3960|{#0} hadiah siap diambil
+3961|· berikutnya:
+3962|{#0} XP ke Tingkat {#1}
+3963|Musim ini
+3964|· {#0} XP musim
+3965|{@0}: semua {#0} tingkat
+3966|Seorang pemain
+3967|membayar Izin Kilat
+3968|ambil bonus untuk setiap jalan milikmu
+3969|Ambil hadiahmu
+3970|Bayar biayanya
+3971|Tentukan pilihanmu.
+3972|Bahasa Inggris sistem (otomatis)
+3973|Paket suara
+3974|Kecepatan bicara
+3975|Gaya
+3976|Inggris standar
+3977|Periksa suara
+3978|{#0} suara tidak berfungsi di perangkat ini dan disembunyikan.
+3979|{#0} suara tidak berfungsi di perangkat ini dan disembunyikan.
+3980|Suara alami rekaman yang sudah ada di aplikasi. Kecepatan dan Pidgin Nigeria berlaku untuk suara perangkat.
+3981|Hanya pengumuman lisan, tidak ada yang muncul di layar. Musik dan suara kota mengecil saat Coach berbicara.
+3982|Perangkat atau peramban ini tidak punya suara bawaan. Pilih suara Alami.
+3983|Suara
+3984|Suara alami · Perempuan (disarankan)
+3985|Volume Coach
+3986|Komentar
+3987|Acara penting
+3988|Giliranku + acara besar
+3989|▶ Dengar suara
+3990|Suara alami tidak bisa diputar di perangkat ini
+3991|“{#0}” tidak berfungsi di perangkat ini, jadi disembunyikan dan Otomatis dipakai.
+3992|Tidak ada suara bahasa Inggris di perangkat ini.
+3993|Paket suara tidak tersedia offline. Sambungkan ke internet sekali untuk memakai suara alami.
+3994|✓ Termasuk dalam aplikasi · {#0} MB · bisa offline
+3995|· {@0}% tersimpan
+3996|{#0} klip tidak bisa disimpan. Periksa koneksimu dan coba lagi.
+3997|Tingkat Musim gratis
+3998|Bonus solo butuh peramban dengan dompet aman. SC-mu tetap tersimpan.
+3999|Pilihan latihan tersimpan tidak bisa dibaca.
+4000|Latihan · tanpa trofi atau kemenangan Karier
+4001|Hadiah SC tersimpan:
+4002|Klasemen akhir menampilkan kekayaan bersih pertandingan, bukan setoran dompet.
+4003|Latihan selesai: tidak ada trofi, kemenangan Karier, atau hak peningkatan bangunan. Main tanpa bonus latihan untuk maju.
+4004|Pakai SC tersimpan untuk latihan solo?
+4005|Hingga
+4006|, dibatasi {#0} dari uang awal normal, dipakai sekali saat permainan solo offline barumu berikutnya dimulai.
+4007|Latihan berbantuan tidak memberi kemenangan Karier, hak peningkatan bangunan, XP, trofi, kemajuan Musim, tantangan, atau SC tersimpan.
+4008|Permainan online, bergantian, dan yang dilanjutkan tidak bisa memakai bonus ini. Kamu bisa membatalkan sebelum mulai.
+4009|Simpan SC-ku
+4010|Mulai latihan tanpa kemajuan
+4011|Tidak tersedia
+4012|Tingkat Musim gratis {#0}…{#1}:
+4013|masing-masing.
+4014|Tantangan mingguan selesai:
+4015|Misi harian yang sah:
+4016|Pertandingan lokal yang sah:
+4017|, masing-masing sekali.
+4018|Cadangan awal:
+4019|Bonus latihan solo aktif. Kamu bisa membatalkannya di bawah.
+4020|Batalkan bonus solo
+4021|Dompet Skyline Cash:
+4022|Bisa diambil
+4023|Tingkat gratis
+4024|Koin · SC
+4025|Dompet SC hasil main:
+4026|Misi sah yang selesai juga memberi SC
+4027|Tonggak SC tersimpan: SC menara pertama
+4028|M · SC tiga menara
+4029|M · SC semua Penghargaan Kota
+4030|Cadangan SC terbawa
+4031|Hadiah Musim yang sudah diambil
+4032|Tingkat Musim
+4033|(berlaku surut)
+4034|Tantangan mingguan yang sudah selesai
+4035|Pertandingan lokal dimulai
+4036|Pertandingan selesai + menang
+4037|Pertandingan selesai
+4038|Bonus awal latihan solo
+4039|Status pembelian tidak tersedia
+4040|{#0} ada di {@0}. Hanya token dari keluarga yang sama yang bisa digabung.
+4041|{#0} sudah dalam gabungan. Pisahkan dulu.
+4042|{#0} harus mencapai Kaotis dulu.
+4043|Kamu butuh {#0} Inti Tempa (punya {#1}). Menangkan Skyline Duel peringkat atau capai tingkat Musim untuk mendapatkannya.
+4044|Kamu butuh {#0} koin.
+4045|Token ini tidak dalam gabungan.
+4046|Gabungan terkunci selama {#0} hari setelah jam pertama. Kamu bisa memisahkan mulai {#1}
+4047|Pengembalian pemisahan
+4048|Gabungkan dengan
+4049|Riwayat tempa: {#0}
+4050|⬢ {#0} Inti Tempa · {#1} koin
+4051|⬢ {#0} Inti Tempa · {#1} koin
+4052|{#0} adalah dasar: bentuk dan kekuatannya tetap. Pilih donor dari {@0}: kekuatannya ikut bergabung dan warnanya menghiasi token baru. Kedua token tetap di koleksimu.
+4053|Gabungkan {#0} {#1}?
+4054|{#0} mengorbitnya di papan.
+4055|Pasang {#0} untuk bermain sebagai {@0}.{@1}
+4056|Terkunci: kamu bisa memisahkan mulai {#0} Gabungan bisa dibatalkan dalam satu jam, lalu bertahan minimal {#1} hari.
+4057|{@0} hilang dan {#0} serta {#1} bebas lagi. Kamu mendapat kembali {#2} Inti Tempa dan {#3} koin (separuh biaya).
+4058|Dipisahkan · {#0} Inti Tempa · {#1} koin
+4059|Digabung dengan
+4060|Digabung menjadi
+4061|Digabung menjadi {@0}
+4062|Gabungkan dengan token Kaotis {@0} lain untuk membuat token Ascendant dengan kedua kekuatan. ⬢ {#0} Inti Tempa
+4063|Gabungkan dengan token Kaotis {@0} lain untuk membuat token Ascendant dengan kedua kekuatan. ⬢ {#0} Inti Tempa
+4064|Capai Kaotis untuk menggabungkan token ini dengan token Kaotis {@0} lain.
+4065|Lokal
+4066|Berkembang
+4067|Ramai
+4068|Apik
+4069|Utama
+4070|Dijual · {#0}
+4071|Sewa terutang · {#0} ke {@0}
+4072|halte berikutnya
+4073|🚋 Halte trem
+4074|Naik ke
+4075|Kamu turun di
+4076|Satu perjalanan per giliran · tanpa gajian untuk perjalanan
+4077|🚋 Naik · {#0}
+4078|Tetap di sini
+4079|🚋 {@0} naik trem
+4080|{#0} · giliran {@0} · ronde {#1} · langkah {#2}
+4081|Ada yang terus bermasalah di pertandingan ini. Kirim laporan masalah dari Pengaturan → Bantuan & data.
+4082|⚙️ Giliran yang macet dilewati. Pertandingan berlanjut.
+4083|Kesalahan giliran:
+4084|Giliran komputer macet selama {#0} dtk
+4085|Jalan
+4086|Lonceng Akhir: {#0} ronde terakhir
+4087|Rendah
+4088|Sedang
+4089|Tinggi
+4090|Langit
+4091|Hanya Landmark yang jadi Pencakar langit
+4092|Bayar, pakai Bebas Lewat, atau tunggu satu giliran
+4093|Bayar jaminan atau dapatkan dadu kembar
+4094|Tukar, gadai, atau jual
+4095|Cara menang
+4096|Main Sendiri adalah Kejuaraan {#0} ronde lawan komputer. Saat ronde terakhir selesai, Skor Kejuaraan tertinggi menang: uangmu plus semua yang kamu miliki dan bangun. Buat semua lawan bangkrut untuk menang lebih cepat.
+4097|Lempar, beli, atau tawar
+4098|Kembangkan jalanmu
+4099|Miliki semua jalan satu warna dan sewanya berlipat ganda. Lalu bangun rumah secara merata, dan menara setelah empat rumah. Setiap bangunan menaikkan sewa banyak. Begitulah cara menang.
+4100|Kota yang hidup
+4101|Kartu, Sel, dan uang
+4102|Kota berubah saat kamu bermain: festival menaikkan sewa dan masa ramai membuat bangunan lebih murah. Tidak ada penjara: Tinjauan Kota bisa menghentikan sewamu sementara. Kamu mendapat tips singkat saat pertama kali terjadi. Kekurangan uang? Tukar, gadai, atau jual bangunan.
+4103|Petak {@0} dan {@1} memberi kartu. {@2} mengirimmu ke Sel: bayar jaminan atau dapatkan dadu kembar. Kekurangan uang? Tukar, gadaikan jalan separuh harga, atau jual bangunan.
+4104|Dalam
+4105|: kamu tidak memungut sewa sampai selesai. Di giliran berikutnya bayar Izin Kilat, pakai Bebas Lewat, atau ambil Tinjauan Standar.
+4106|Satu distrik penuh milikmu! Buka
+4107|untuk membangun: Gedung rendah, sedang, tinggi. Tunjuk Landmark untuk mencapai Pencakar langit.
+4108|Mulai di sini
+4109|Main Sendiri memulai Kejuaraan {#0} ronde lawan komputer. Jika kamu keluar, tombol ini menjadi Lanjutkan Pertandingan.
+4110|Cara main lainnya
+4111|Mode Permainan berisi Main Bergantian di satu ponsel, Main Online dengan teman, Permainan Khusus, Skyline Duel, dan Harbour Ring.
+4112|Target mingguan dan kotamu
+4113|Kartu menampilkan City Spotlight pekan ini atau musim. Bilah bawah membuka Portofolio, Koleksi, Toko, Penghargaan, dan Kemajuan.
+4114|Main Sendiri, Bergantian, dan Khusus · aturan klasik
+4115|Main Sendiri adalah Kejuaraan {#0} ronde: Skor Kejuaraan tertinggi menang. Buat semua lawan bangkrut untuk menang lebih cepat.
+4116|{@0} dan {@1} memberi kartu. {@2} mengirimmu ke Sel: bayar jaminan atau dapatkan dadu kembar.
+4117|Tukar, gadaikan jalan separuh harga, atau jual bangunan untuk separuh harganya.
+4118|Papan {#0} · Mudah · papan International dengan aturan Living City
+4119|Papan International klasik {#0} petak. Semua di pertandingan Standar berlaku: distrik, Gedung rendah hingga Pencakar langit, Acara Kota, dan Lonceng Akhir.
+4120|Cepat {#0} ronde, Standar {#1} Panjang {#2} atau Tanpa Batas sampai tersisa satu pemain. Skor Kejuaraan tertinggi menang.
+4121|Kemenangan yang dihitung
+4122|Kemenangan dihitung untuk Karier jika pertandingan berlangsung minimal {#0} ronde dan {#1} menit, kamu melakukan minimal {#2} pembelian, pembangunan, atau pertukaran, dan komputer di Normal atau Sulit.
+4123|Buka berikutnya
+4124|Selesaikan tutorial Origins dan raih {#0} kemenangan Origins yang sah untuk membuka City Ventures.
+4125|Papan {#0} · Normal · papan klasik dengan warna tersebar dan ⚡ rantai
+4126|Jadilah pemain terkaya setelah {#0} ronde (Cepat: {#1}), atau yang terakhir bertahan.
+4127|Warna tersebar
+4128|Ini papan klasik, tetapi jalan tiap warna tersebar di sisi berbeda dengan jalan lain di antaranya. Kamu mengelilingi seluruh papan untuk melengkapi satu warna.
+4129|⚡ Rantai
+4130|Punya dua jalan satu warna membuat keduanya bermuatan: petir berkeretak, sewanya {#0}, dan rival yang mendarat tersengat. Miliki seluruh warna untuk sewa ganda dan membangun, seperti di papan klasik.
+4131|Lempar, bergerak, beli atau lelang, bayar sewa, bangun, dan tukar seperti di papan klasik.
+4132|Kemenangan Standar yang sah membayar {#0}× koin dan SC biasa.
+4133|{#0} kemenangan City Ventures yang sah dan {#1} tantangan distrik (miliki satu warna penuh di akhir) membuka Skyline After Hours.
+4134|Papan {#0} · Menengah · papan klasik dengan Pasar Malam
+4135|Pasangan pasar
+4136|Tiap sisi punya satu pasangan jalan bertetangga bertanda dengan dua warna berbeda (kurung emas dan lencana 🌙).
+4137|Pasar Malam
+4138|Miliki kedua jalan dalam pasangan dan pasar terbuka di belakangnya. Pertama kali tiap ronde rival membayar sewa di sana, kota membayarmu {#0} dari sewa itu. Rival membayar sewa normal.
+4139|Beli, sewa, bangun, dan tukar seperti di papan klasik. Satu warna penuh menggandakan sewa dan membuatmu bisa membangun.
+4140|{#0} kemenangan After Hours yang sah dan {#1} Pasar Malam di akhir pertandingan membuka Skyline Tramline.
+4141|Papan {#0} · Lanjutan · papan klasik dengan jalur trem
+4142|Halte trem
+4143|Empat petak transit adalah halte trem. Mendarat di salah satunya dan bayar {#0} untuk naik ke halte berikutnya.
+4144|Sebelum naik
+4145|Permainan menunjukkan jalan tempat kamu turun, apakah dijual, dan sewa yang harus dibayar. Satu perjalanan per giliran, tanpa gajian.
+4146|Beli, sewa, bangun, dan tukar seperti di papan klasik.
+4147|{#0} kemenangan Tramline yang sah dan satu pertukaran selesai di pertandingan yang dihitung membuka Skyline Apex.
+4148|Papan {#0} · Ahli · bangun Grand Apex
+4149|Jadilah pemain terkaya setelah {#0} ronde (Cepat: {#1}), atau yang terakhir bertahan. Pembayaran Apex dihitung.
+4150|Karya Kota
+4151|Dua petak pajak adalah Karya Kota. Mendarat di sana membuka lelang tertutup untuk tahap Grand Apex berikutnya: Podium, Menara, {@0}.
+4152|Siapa yang boleh menawar
+4153|Kamu butuh jalan di minimal dua sisi papan, dan hanya boleh memegang satu tahap.
+4154|Bayar tawaranmu sekarang. Di akhir, jika masih mampu, tawaranmu kembali plus bonus: Podium {#0}, Menara {#1}, {@0} {#2}.
+4155|Bonus {@0}
+4156|Saat {@0} terpasang, tiap pemegang tahap mendapat {#0}. Lalu bayangan Apex bergerak mengelilingi papan tiap ronde: sewa di jalan yang terbayang memberi pemegang {@1} tambahan {#1}.
+4157|{#0} kemenangan Apex yang sah dan satu tahap Apex di akhir pertandingan yang dihitung membuka Skyline Aurora.
+4158|Papan {#0} · Master · ikuti aurora
+4159|Prisma Aurora
+4160|Tiap ronde prisma di atas danau beku menerangi satu warna. Sewa di jalan yang terang ×{#0} dan petir aurora menyambar saat dibayar.
+4161|Penanda di atas menunjukkan warna yang terang dan berikutnya, jadi kamu bisa merencanakan pembelian dan bangunan.
+4162|Embun beku
+4163|Sisi papan di seberang aurora membeku. Jalannya membayar setengah sewa di ronde itu.
+4164|Ambil serpihan ❄️ saat mendarat di jalan terang milikmu, membeli jalan terang, atau rival membayar sewa di sana. {#0} serpihan menjadi Harapan Utara: rumah gratis di warna yang kamu miliki penuh, atau {#1}.
+4165|{#0} kemenangan Aurora yang sah dan satu Harapan Utara di pertandingan yang dihitung membuka Skyline Monsoon.
+4166|Papan {#0} · Master · Ikuti arus
+4167|Badai
+4168|Tiap ronde badai berada di atas satu sisi. Mendarat di sana (kecuali sudut) dan arus menyeretmu {#0} petak ke depan sebelum mendarat.
+4169|Sisi subur
+4170|Sisi yang baru ditinggalkan badai menjadi subur: jalannya memungut sewa {#0} di ronde itu.
+4171|Rencanakan lebih awal
+4172|Penanda menunjukkan sisi badai, sisi subur, dan tujuan badai berikutnya.
+4173|{#0} kemenangan Monsoon yang sah dan satu tantangan arus di pertandingan yang dihitung membuka Skyline Ember Isle.
+4174|Papan {#0} · Master · Hadapi letusan
+4175|Setiap {#0} ronde gunung api meletus ke satu sisi, ditunjukkan lebih dulu di penanda. Tiap jalan yang dibangun di sana kehilangan satu rumah (hotel turun menjadi {#1} rumah).
+4176|Perisai lava
+4177|Miliki stasiun di sisi itu dan jalanmu di sana terlindungi.
+4178|Permata bara
+4179|Setiap letusan meninggalkan {#0} permata di sisi itu. Mendarat di salah satunya untuk mendapat {#1}.
+4180|{#0} kemenangan Ember Isle yang sah dan satu tantangan permata di pertandingan yang dihitung membuka Skyline Orbit.
+4181|Papan {#0} · Master · Manfaatkan tarikan bulan
+4182|Bulan
+4183|Sebuah bulan melayang di atas {#0} petak dan berpindah tiap ronde. Penanda menunjukkan letaknya.
+4184|Gravitasi
+4185|Mendarat di bawahnya dan kamu tertarik satu petak maju atau mundur. Kamu yang memilih.
+4186|Setiap ronde ketiga, jalan di bawah bulan purnama membayar sewa ganda.
+4187|{#0} kemenangan Orbit yang sah dan satu tantangan orbit di pertandingan yang dihitung membuka Skyline {@0}.
+4188|Papan {#0} · Legenda · Rebut Brankas {@0}
+4189|Setiap pajak dan biaya ke bank masuk ke brankas, yang mulai dari {#0}.
+4190|Rebut
+4191|Di awal giliranmu, memiliki warna penuh di dua sisi berbeda merebut brankas (jika isinya {#0} atau lebih).
+4192|Tiap ronde membawa kembali papan sebelumnya: Aurora (satu warna ×{#0}), Monsoon (satu sisi {#1}), atau Ventures (sepasang warna {#2}).
+4193|Terbuka.
+4194|Kemajuanmu:
+4195|Tips aktif lagi
+4196|⚡ Tersengat! Sewa {#0}
+4197|Semua kontrak mingguan selesai
+4198|Kontrak mingguan,
+4199|selesai. Lihat kontrak
+4200|Target tercapai
+4201|{#0} Menangkan pertandingan
+4202|{#0} {@0} sebelum ronde {#1}
+4203|Mulai pertandingan
+4204|M / sewa {#0}
+4205|/ {#0} (menara)
+4206|Jalan sudah milikmu · sekarang finis pertama
+4207|{#0} / {#1} milikmu
+4208|Target {@0}: {#0} Bintang: target, menangkan pertandingan, target sebelum ronde {#1}
+4209|Target siap! Sekarang finis pertama untuk menuntaskan
+4210|★ Target tercapai!
+4211|tuntas saat pertandingan berakhir.
+4212|✓ Selesai · menangkan pertandingan untuk ★★
+4213|· ★ awal terlewat
+4214|· ★ sebelum ronde
+4215|Target kota: {#0}
+4216|🪐 Gravitasi bulan: mundur satu petak

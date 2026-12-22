@@ -1,0 +1,201 @@
+4217|Dal round {#0}, ogni {#1} round, un evento di città cambia un quartiere: affitti da festival, costruzioni più economiche o un boom edilizio. Un evento alla volta; tocca l’indicatore per vedere le vie e il round finale.
+4218|nessun affitto
+4219|. Scegli un’opzione:
+4220|tutte le vie
+4221|{@0} usa un contributo allo sviluppo: {#0} di sconto
+4222|{@0} sponsorizza {@1}: {#0} di affitto a {@2} fino al round {#1}
+4223|{@0} ha un contributo allo sviluppo del {#0} fino al round {#1}
+4224|{@0} compra una previsione di mercato
+4225|{@0} aderisce al programma dei tetti solari fino al round {#0}
+4226|{@0} compra un’obbligazione cittadina
+4227|{@0} si allaccia alla rete intelligente fino al round {#0}
+4228|{@0} cofinanzia le corsie dei bus fino al round {#0}
+4229|{@0} vende {@1} alla città
+4230|L’obbligazione di {@0} paga {#0}
+4231|{@0} pesca {@1} e sceglie: {@2}
+4232|blocco urbanistico
+4233|{@0} è in Revisione civica ({@1}). Niente affitto finché non si chiude.
+4234|{@0} resta nel traffico dopo tre doppi. Turno finito.
+4235|Traffico bloccato! Il tuo turno finisce
+4236|{@0} non deve affitto: {@1} è in Revisione civica
+4237|{@0} chiude la revisione con un Lasciapassare
+4238|{@0} completa una Revisione standard e salta il turno
+4239|{@0} non è più un Monumento: il quartiere ha cambiato proprietà
+4240|{@0} nomina {@1} Monumento di {@2} ({#0})
+4241|Crescita del quartiere e Monumenti
+4242|{@0} prende un contributo della sede
+4243|{@0} ha una Preapprovazione
+4244|La Preapprovazione di {@0} annulla la Revisione civica
+4245|🛡️ Lo scudo di {@0} blocca {@2} di {@1}.
+4246|⚡ {@0} colpisce {@1}: l’edificio di {@2} perde un livello (metà del costo rimborsata).
+4247|🔎 {@0} manda l’ispettore a {@1}: niente affitto fino alla fine del prossimo round.
+4248|Questa squadra ha già {#0} membri.
+4249|Quella stanza è già iniziata.
+4250|Quella partita è già iniziata.
+4251|La partita è andata avanti. Aggiornamento…
+4252|ancora nessuno
+4253|Richieste
+4254|Amici
+4255|Controllo…
+4256|⬇ Scarica
+4257|✓ Scaricato · {#0} MB · funziona offline
+4258|Download… {#0}
+4259|Duello vinto! Ottima partita.
+4260|Duello perso. Stavolta vince il rivale.
+4261|in vendita
+4262|Affitti {#0}
+4263|In gioco…
+4264|Statistiche
+4265|Trofei
+4266|Eventi di città
+4267|Un quartiere cambia ogni {#0} round
+4268|Bonus, contributi e scorciatoie
+4269|Carte
+4270|Pagamento
+4271|Frammenti
+4272|Eruzioni
+4273|Doppio!
+4274|Oro
+4275|Dettagli
+4276|✓ Ritirato
+4277|Ritirato
+4278|Partite registrate
+4279|Costa
+4280|in ogni partita futura. Le monete non vengono usate.
+4281|in ogni partita futura, e possederla sblocca gli extra Mitici e la scelta del vantaggio Mitico. Le monete non vengono usate.
+4282|Gesti disattivati. Attiva gesti e reazioni
+4283|Gesti e reazioni attivi
+4284|Gesti e reazioni disattivati
+4285|🌙 Bonus del Mercato notturno: la città paga {#0} a {@0}
+4286|🚋 {@0} ha preso il tram per {@1} ed è sceso a {@2}
+4287|Opere civiche: nessun offerente idoneo per {@0}
+4288|Opere civiche: nessuna offerta per {@0}
+4289|🏗️ {@0} vince {@1} per {#0} (pagamento alla fine: {#1})
+4290|🌗 Ombra dell’Apex: {@0} paga {#0} extra a {@1}
+4291|🏗️ Pagamento Grand Apex: {@0} riceve {#0}
+4292|❄️ Frammenti {#0}/{#1}
+4293|🌌 Affitto aurora ×{#0}: {@0} paga {#1}
+4294|🌌 Desiderio del Nord: {@0} riceve una casa gratis su {@1}
+4295|🌌 Desiderio del Nord: {@0} riceve {#0}
+4296|❄️ {@0} raccoglie un frammento d’aurora: {@1} ({#0}/{#1})
+4297|Prossima tempesta: lato {@0}
+4298|💎 {@0} raccoglie una gemma di brace: {#0}
+4299|prossimo round
+4300|🪐 La gravità lunare attira {@0} una casella avanti
+4301|🪐 La gravità lunare attira {@0} una casella indietro
+4302|👑 {@0} apre il caveau di Crown: {#0}
+4303|Ventures: coppie di un colore {#0}
+4304|Colori interi su {#0} lati per ottenerlo
+4305|Tutti i regali aperti
+4306|Ogni partita finita: {#0} {@0}, {#1} in più se vinci.
+4307|È tuo.
+4308|ricompense pronte
+4309|Hai ritirato tutte le ricompense. Gli obiettivi settimanali danno ancora XP, monete e SC.
+4310|Nuovi livelli, nuove ricompense
+4311|Il più ricco dopo {#0} round (Rapida: {#1}).
+4312|Il più ricco dopo {#0} round (Rapida: {#1}), pagamenti Apex inclusi.
+4313|è durata meno di {#0} minuti
+4314|meno di {#0} acquisti, costruzioni o scambi
+4315|Partita contata, vittoria non contata
+4316|{#0} round · vale per gli sblocchi
+4317|Partita intera · vale per gli sblocchi
+4318|Partita più lunga · vale per gli sblocchi
+4319|{#0}× le normali ricompense di vittoria
+4320|Avversari
+4321|tabelloni sbloccati
+4322|Quel codice promozionale è scaduto.
+4323|Sincronizzato.
+4324|Ripristinato
+4325|Acquisti
+4326|{@0} finisce in Cella
+4327|Possedere entrambi i servizi moltiplica ciò che pagano i visitatori.
+4328|{@0} vince {@1} all’asta per {#0}
+4329|Nessuna offerta per {@0}
+4330|{@0} rifiuta un accordo di {@1}
+4331|{@0} fa una controfferta a {@1}
+4332|{@0} e {@1} chiudono un accordo
+4333|{@0} paga la cauzione
+4334|{@0} usa un Lasciapassare
+4335|Doppio! Fuori dalla Cella
+4336|tira ancora
+4337|tocca a te
+4338|Ipoteche
+4339|Ipotecate
+4340|Nessuna proprietà ipotecata.
+4341|Servizi
+4342|Completa
+4343|rilancia con
+4344|ti offre
+4345|Costruire sui gruppi completi
+4346|Gruppi di colore
+4347|Connessione…
+4348|I dati della partita sembrano danneggiati.
+4349|Aste
+4350|Il riscatto costa l’ipoteca più {#0}.
+4351|Paghe al Via triplicate
+4352|Pedina delle feste: si ottiene negli eventi festivi
+4353|Finisci {#0} partite valide con Polso del mercato
+4354|Promosso
+4355|{@0} riceve il contributo iniziale di {#0}
+4356|{@0} vince l’estrazione da {#0}
+4357|{@0} si prende il jackpot da {#0}!
+4358|{@0} usa un Pass fortunato ed evita la Cella
+4359|Ondata di Caos di {@0}: paga tripla!
+4360|{@0} ritira i dadi
+4361|Momenti salienti
+4362|Lo Scudo affitto di {@0} dimezza il conto a {#0}
+4363|Opzioni
+4364|Round
+4365|Conta a fine partita.
+4366|Stagioni
+4367|Predefiniti
+4368|Progressi e monete sono salvati su questo dispositivo.
+4369|Hai già riscattato questo codice.
+4370|Questo codice è scaduto.
+4371|Tutti i livelli raggiunti
+4372|Ritira tutto ({#0})
+4373|🤖 {@0} ha lasciato la partita: gioca l’IA
+4374|{@0} ha lasciato la partita
+4375|✓ Ricompensato
+4376|Vantaggi
+4377|Le classifiche richiedono una connessione a internet.
+4378|(le sconfitte non vengono mai moltiplicate).
+4379|solo estetico
+4380|Le carte comuni e quelle degli altri giocatori appaiono come brevi avvisi, non come finestre.
+4381|Etichette, comandi e descrizioni più grandi.
+4382|Regole, caselle, costruzione e scambi.
+4383|Case / torri
+4384|Carte e tasse
+4385|case e torri a {@0} costano il {#0} in meno
+4386|ultimo round
+4387|Già tuo · ricevi {#0} monete
+4388|Tetti
+4389|{#0} di {#1}
+4390|. Hai {#0} secondi.
+4391|. Tocca per spegnere la radio
+4392|. Vince l’ultimo giocatore non in bancarotta.
+4393|. Vedi guadagni, cronologia e utilizzi.
+4394|. Puoi rientrare da Gioca online.
+4395|. Il rivale paga l’affitto normale. Un bonus per proprietario a round.
+4396|. Aggiunge
+4397|. Ogni caveau di Crown ottenuto vale come sfida della corona.
+4398|. Ogni Desiderio del Nord vale come sfida dei desideri.
+4399|. Ogni gemma di brace raccolta vale come sfida delle gemme.
+4400|. Ogni attrazione della luna vale come sfida dell’orbita.
+4401|. Ogni trascinamento vale come sfida della corrente.
+4402|. L’affitto su una via illuminata è
+4403|Skyline Crown paga
+4404|City Ventures paga
+4405|After Hours paga
+4406|riporta un tabellone precedente:
+4407|(un colore con affitto ×{#0}),
+4408|⚡ Scossa!
+4409|Segnalazione problemi
+4410|Se qualcosa non funziona, questa segnalazione aiuta a risolverlo. Resta su questo dispositivo. Nulla viene inviato se non tocchi Email o Copia.
+4411|Invia per email
+4412|Copia segnalazione
+4413|Cancella
+4414|Nessun problema registrato su questo dispositivo.
+4415|Copiato. Incollalo in un messaggio all’assistenza.
+4416|Ogni due round un evento di città cambia le cose per un round: blackout, weekend di festa, carenza di carburante, esenzioni fiscali, bonus di City Hall, tempeste, boom edilizi, contributi iniziali, estrazioni, giorni festivi, ingorghi e giorni di mercato. Ogni città ha anche il suo festival.
+4417|Un quiz sul Paese in cui giochi, il suo tabellone e il mondo sulle caselle Lucky Break e City Hall, e Prendi i soldi nella valuta locale quando ti fermi al Via o all’Area di sosta.

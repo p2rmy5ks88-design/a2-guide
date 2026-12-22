@@ -1,0 +1,201 @@
+4217|{#0} turundan başlayarak her {#1} turda bir şehir etkinliği bir semti değiştirir: festival kirası, daha ucuz inşaat veya kalkınma patlaması. Aynı anda tek etkinlik olur; sokakları ve bitiş turunu görmek için göstergeye dokun.
+4218|kira yok
+4219|. Birini seç:
+4220|tüm sokaklar
+4221|{@0} kalkınma desteği kullandı: {#0} indirim
+4222|{@0}, {@1} sponsoru oldu: {@2} semtinde {#1} turuna kadar {#0} kira
+4223|{@0}, {#1} turuna kadar {#0} kalkınma desteğine sahip
+4224|{@0} piyasa tahmini satın aldı
+4225|{@0}, {#0} turuna kadar güneş çatısı programına katıldı
+4226|{@0} şehir tahvili aldı
+4227|{@0}, {#0} turuna kadar akıllı şebekeye bağlandı
+4228|{@0}, {#0} turuna kadar otobüs şeritlerine ortak
+4229|{@0}, {@1} sokağını şehre sattı
+4230|{@0} şehir tahvilinden {#0} aldı
+4231|{@0}, {@1} çekti ve seçti: {@2}
+4232|planlama durdurması
+4233|{@0} Belediye İncelemesi altında ({@1}). Çözülene kadar kira yok.
+4234|{@0} üç çift atıştan sonra trafiğe takıldı. Sıra bitti.
+4235|Trafik kilitlendi! Sıran bitti
+4236|{@0} kira ödemiyor: {@1} Belediye İncelemesi altında
+4237|{@0} incelemeyi Serbest Geçiş ile kapattı
+4238|{@0} Standart İnceleme’yi tamamladı ve bu sırayı atladı
+4239|{@0} artık Simge yapı değil: semtin sahipliği değişti
+4240|{@0}, {@1} sokağını {@2} Simge yapısı yaptı ({#0})
+4241|Semt Büyümesi ve Simge yapılar
+4242|{@0} merkezden kalkınma desteği aldı
+4243|{@0} Ön Onay sahibi
+4244|{@0} Ön Onay ile Belediye İncelemesi’ni iptal etti
+4245|🛡️ {@0} kalkanıyla {@1} oyuncusunun {@2} hamlesini engelledi.
+4246|⚡ {@0}, {@1} sokağını vurdu: {@2} binası bir seviye düştü (inşaat bedelinin yarısı iade).
+4247|🔎 {@0}, {@1} sokağına müfettiş gönderdi: sonraki turun sonuna kadar kira yok.
+4248|Bu ekipte zaten {#0} üye var.
+4249|O oda zaten başladı.
+4250|O oyun zaten başladı.
+4251|Oyun ilerledi. Güncelleniyor…
+4252|henüz yok
+4253|İstekler
+4254|Arkadaşlar
+4255|Denetleniyor…
+4256|⬇ İndir
+4257|✓ İndirildi · {#0} MB · çevrim dışı çalışır
+4258|İndiriliyor… {#0}
+4259|Düello kazanıldı! Harika oynadın.
+4260|Düello kaybedildi. Bu kez rakibin kazandı.
+4261|satılık
+4262|Kiralar {#0}
+4263|Oynuyor…
+4264|İstatistikler
+4265|Kupalar
+4266|Şehir etkinlikleri
+4267|Her {#0} turda bir semt değişir
+4268|Bonuslar, destekler ve kestirmeler
+4269|Kartlar
+4270|Ödeme
+4271|Parçalar
+4272|Patlamalar
+4273|Çift!
+4274|Altın
+4275|Ayrıntılar
+4276|✓ Alındı
+4277|Alındı
+4278|Kaydedilen maçlar
+4279|Bedel:
+4280|sonraki tüm maçlarda. Jeton kullanılmaz.
+4281|sonraki tüm maçlarda; ona sahip olmak Mitik ekstraları ve Mitik avantaj seçimini açar. Jeton kullanılmaz.
+4282|Hareketler kapalı. Hareketleri ve tepkileri aç
+4283|Hareketler ve tepkiler açık
+4284|Hareketler ve tepkiler kapalı
+4285|🌙 Gece Pazarı bonusu: şehir ödedi: {@0} {#0}
+4286|🚋 {@0} tramvayla {@1} durağına gitti ve {@2} sokağında indi
+4287|Kent Yapıları: {@0} için uygun teklif veren yok
+4288|Kent Yapıları: {@0} için teklif veren olmadı
+4289|🏗️ {@0}, {@1} aşamasını {#0} ile kazandı (sonda ödeme: {#1})
+4290|🌗 Apex gölgesi: {@0}, ek ödeme yapıyor: {@1} {#0}
+4291|🏗️ Grand Apex ödemesi: {@0} {#0} alıyor
+4292|❄️ Parçalar {#0}/{#1}
+4293|🌌 Aurora kirası ×{#0}: {@0} {#1} ödüyor
+4294|🌌 Kuzey Dileği: {@0}, {@1} sokağında bedava ev kazandı
+4295|🌌 Kuzey Dileği: {@0} {#0} alıyor
+4296|❄️ {@0} aurora parçası aldı: {@1} ({#0}/{#1})
+4297|Sıradaki fırtına: {@0} kenarı
+4298|💎 {@0} kor taşı aldı: {#0}
+4299|sonraki tur
+4300|🪐 Ay çekimi {@0} oyuncusunu bir kare ileri çekti
+4301|🪐 Ay çekimi {@0} oyuncusunu bir kare geri çekti
+4302|👑 {@0} Crown Kasası’nı açtı: {#0}
+4303|Ventures: renk çiftleri {#0}
+4304|Almak için {#0} kenarda tam renk
+4305|Tüm hediyeler açıldı
+4306|Biten her maç: {#0} {@0}, galibiyette {#1} daha.
+4307|Senin.
+4308|ödül hazır
+4309|Tüm ödüller alındı. Haftalık hedeflerin hâlâ XP, jeton ve SC kazandırır.
+4310|Yeni seviyeler, yeni ödüller
+4311|{#0} tur sonunda en zengin oyuncu (Hızlı: {#1}).
+4312|{#0} tur sonunda en zengin oyuncu (Hızlı: {#1}), Apex ödemeleri dahil.
+4313|{#0} dakikadan kısa sürdü
+4314|{#0} alım, inşaat veya takastan az yapıldı
+4315|Maç sayıldı, galibiyet sayılmadı
+4316|{#0} tur · kilit açmaya sayılır
+4317|Tam maç · kilit açmaya sayılır
+4318|Daha uzun maç · kilit açmaya sayılır
+4319|normal galibiyet ödüllerinin {#0}× katı
+4320|Rakipler
+4321|tahta açıldı
+4322|Bu promosyon kodunun süresi doldu.
+4323|Eşitlendi.
+4324|Geri yüklendi
+4325|Satın alımlar
+4326|{@0} Hücre’ye gönderildi
+4327|İki hizmete de sahip olmak ziyaretçilerin ödediğini katlar.
+4328|{@0}, {@1} sokağını açık artırmada {#0} ile aldı
+4329|{@0} için teklif yok
+4330|{@0}, teklifi reddetti: {@1}
+4331|{@0} karşı teklif verdi: {@1}
+4332|{@0} ve {@1} anlaştı
+4333|{@0} kefalet ödedi
+4334|{@0} Serbest Geçiş kullandı
+4335|Çift! Hücre’den çıktın
+4336|tekrar at
+4337|sıra sende
+4338|İpotekler
+4339|İpotekli
+4340|İpotekli mülk yok.
+4341|Hizmetler
+4342|Tamamlar:
+4343|karşı teklifi:
+4344|sana teklif ediyor:
+4345|Tam renk setlerinde inşa et
+4346|Renk setleri
+4347|Bağlanıyor…
+4348|Oyun verileri bozuk görünüyor.
+4349|Açık artırmalar
+4350|İpoteği kaldırmak ipotek bedeli artı {#0} tutar.
+4351|Başlangıç maaşları üç katı
+4352|Bayram piyonu: tatil etkinliklerinde kazanılır
+4353|{#0} geçerli Piyasa Nabzı maçı bitir
+4354|Yükseldin
+4355|{@0} başlangıç desteğini aldı: {#0}
+4356|{@0} çekilişi kazandı: {#0}
+4357|{@0} büyük ikramiyeyi kaptı: {#0}!
+4358|{@0} Şans Geçişi kullandı ve Hücre’den kurtuldu
+4359|{@0} Kaos Dalgası: üç kat maaş!
+4360|{@0} yeniden attı
+4361|Öne çıkanlar
+4362|{@0} Kira Kalkanı ile yarısını ödüyor: {#0}
+4363|Seçenekler
+4364|Turlar
+4365|Oyun bitince sayılır.
+4366|Sezonlar
+4367|Varsayılanlar
+4368|İlerleme ve jetonlar bu cihaza kaydedilir.
+4369|Bu kodu zaten kullandın.
+4370|Bu kodun süresi doldu.
+4371|Tüm seviyelere ulaşıldı
+4372|Tümünü al ({#0})
+4373|🤖 {@0} oyundan ayrıldı, yerine yapay zekâ oynuyor
+4374|{@0} oyundan ayrıldı
+4375|✓ Ödüllendirildi
+4376|Avantajlar
+4377|Sıralamalar için internet bağlantısı gerekir.
+4378|(mağlubiyetler asla katlanmaz).
+4379|yalnızca görsel
+4380|Sıradan kartlar ve diğer oyuncuların kartları pencere yerine kısa bildirim olarak gösterilir.
+4381|Daha büyük etiketler, düğmeler ve açıklamalar.
+4382|Kurallar, kareler, inşaat ve takas.
+4383|Evler / kuleler
+4384|Kartlar ve vergiler
+4385|{@0} içinde evler ve kuleler {#0} daha ucuz
+4386|son tur
+4387|Zaten sende · {#0} jeton alırsın
+4388|Çatılar
+4389|{#0} / {#1}
+4390|. {#0} saniyen var.
+4391|. Radyoyu kapatmak için dokun
+4392|. İflas etmeyen son oyuncu kazanır.
+4393|. Kazançları, geçmişi ve kullanımları gör.
+4394|. Çevrim içi oyna bölümünden geri dönebilirsin.
+4395|. Rakip normal kira öder. Her tur sahip başına bir bonus.
+4396|. Sağladığı:
+4397|. Alınan her Crown Kasası bir taç görevi sayılır.
+4398|. Her Kuzey Dileği bir dilek görevi sayılır.
+4399|. Toplanan her kor taşı bir taş görevi sayılır.
+4400|. Her ay çekimi bir yörünge görevi sayılır.
+4401|. Akıntıya her kapılış bir akıntı görevi sayılır.
+4402|. Aydınlık sokakta kira
+4403|Skyline Crown öder:
+4404|City Ventures öder:
+4405|After Hours öder:
+4406|önceki bir tahtayı geri getirir:
+4407|(bir renk ×{#0} kira),
+4408|⚡ Çarpıldı!
+4409|Sorun raporu
+4410|Bir şey çalışmıyorsa bu rapor düzeltmeye yardımcı olur. Bu cihazda kalır. E-posta veya Kopyala’ya dokunmadıkça hiçbir şey gönderilmez.
+4411|Raporu e-postala
+4412|Raporu kopyala
+4413|Temizle
+4414|Bu cihazda kayıtlı sorun yok.
+4415|Kopyalandı. Desteğe göndereceğin mesaja yapıştır.
+4416|Her iki turda bir şehir etkinliği bir tur boyunca oyunu değiştirir: elektrik kesintileri, parti hafta sonları, yakıt sıkıntısı, vergi tatilleri, City Hall bonusları, fırtınalar, inşaat patlamaları, başlangıç destekleri, çekilişler, resmî tatiller, trafik sıkışıklığı ve pazar günleri. Her şehrin kendi festivali de vardır.
+4417|Lucky Break ve City Hall karelerinde oynadığın ülke, tahtası ve dünya hakkında bilgi yarışması; Başlangıç’a veya Mola Yeri’ne gelince yerel parayla Parayı Yakala.

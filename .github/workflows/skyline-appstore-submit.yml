@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'App Store version string (e.g. 1.0.3)'
+        description: 'App Store version string (e.g. 1.0.4)'
         type: string
-        default: '1.0.3'
+        default: '1.0.4'
       after:
         description: 'Only use a build uploaded after this ISO time (waits up to 2 h for it to finish processing)'
         type: string

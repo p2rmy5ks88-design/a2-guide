@@ -1,0 +1,576 @@
+3641|{#0} Geld
+3642|Nur Straße
+3643|Mit dem Viertel
+3644|Lande hier und erhalte {#0} Das Gehalt von {#1} gibt es für jede volle Runde ab deinem eigenen Start.
+3645|Ein Gratis-Haus oder -Turm in einem Viertel, das dir gehört.
+3646|Tausche eine deiner Straßen gegen eine deines Rivalen und zahle die Preisdifferenz plus {#0} Komplette Viertel sind geschützt.
+3647|Deine Mieten liegen bis zu deinem nächsten Zug bei {#0}.
+3648|Ein zufälliges Stadtereignis: Geld rein oder raus.
+3649|Zahle {#0} deines Geldes.
+3650|Segle zu einer beliebigen Ecke und nutze sie.
+3651|· Viertel komplett
+3652|(jetzt)
+3653|Geschützt: keine Übernahme und kein Exchange, solange {@0} ein komplettes Viertel ist.
+3654|Gegen Übernahmen gesperrt bis Runde {#0}
+3655|{#0}Preis {#1}
+3656|Noch keine Züge.
+3657|Nettovermögen {#0}
+3658|Geld {#0}
+3659|Straßen {#0} · Türme {#1}
+3660|Komplett: {@0}
+3661|Partieverlauf
+3662|{#0} gegen den Computer · {#1} Runden · wird beim Spielen gespeichert · bringt XP, Münzen, Trophäen und gespartes SC
+3663|Fortsetzen
+3664|Zugtimer: {#0}
+3665|{#0} Sekunden, dann zieht der Computer für dich
+3666|Speichern und verlassen
+3667|Später über Spielmodi weiterspielen
+3668|Partie aufgeben
+3669|Wähle einen Tausch
+3670|Du gewinnst!
+3671|Punktzahl {#0}
+3672|Geld {#0} · Straßen {#1} · Türme {#2}
+3673|Gespartes SC gibt es für bis zu {#0} gültige Partien am Tag.
+3674|Gespartes SC
+3675|Zeit abgelaufen: Der Computer hat für dich gewählt
+3676|Dein Zug, noch {#0} Sekunden
+3677|Weiter · Runde {#0} von {#1}
+3678|{#0} von {#1} {@0} gesammelt
+3679|· Angeheftet
+3680|{#0} Sieg
+3681|{#0} Siege
+3682|Stadtmeister
+3683|Steinsockel
+3684|Solarsockel
+3685|Poolsockel
+3686|{@0}-Sockel
+3687|Sockel
+3688|Ein Sockel für deine Wahrzeichen-Vitrine.
+3689|{#0} Wahrzeichen-Set {@0} komplett! {#1} Münzen
+3690|Wahrzeichen-Set {@0} komplett! {#0} Münzen
+3691|Neues Wahrzeichen in {@0}: {@1}
+3692|Neues Weltwunder freigeschaltet
+3693|Schalte {@0} zuerst unter Stadt wechseln frei
+3694|{@0} ausgewählt. Tippe auf Solo spielen
+3695|In {#0} spielen
+3696|Land
+3697|Alle (
+3698|Gesperrt (
+3699|Hier ist noch nichts.
+3700|Set komplett ✓ Belohnung abgeholt.
+3701|Hole alle Bronze-Wahrzeichen in {@0} ({#0} Sieg in jeder Stadt)
+3702|Hole das Bronze-Wahrzeichen ({#0} Sieg auf dem International-Brett)
+3703|Komplettes Set!
+3704|: Miete
+3705|🥇 {@0}-Meisterschaft {#0}
+3706|Set-Bonus
+3707|Haus {#0}
+3708|{#0} zurück
+3709|· Test
+3710|Skyline Duel · {#0} gegen {#1} Runden
+3711|{#0} · {#1} · {#2} Siege
+3712|Living-City-Regeln
+3713|Diese Partie nutzt die Living-City-Regeln von Skyline Estates. Gespeicherte klassische Partien und Onlinespiele behalten die klassischen Regeln.
+3714|das Stadtfest
+3715|Verkehrskorridor
+3716|Eine neue Schnellbahnstrecke öffnet. Fahre nach {@0} oder bleibe und nimm den Pendlerrabatt.
+3717|Nach {@0} fahren
+3718|Ohne Besitzer: Du darfst kaufen.
+3719|Normale Miete zahlen
+3720|Deine eigene Station.
+3721|Hol dir den Zahltag auf Los.
+3722|Bleiben · {#0}
+3723|Nimm den Pendlerrabatt und bleibe hier.
+3724|{#0} sponsern
+3725|{#0} sucht Sponsoren. Unterstütze es für einen kurzen Mietschub in deinem stärksten Viertel oder hilf freiwillig gegen eine kleine Vergütung.
+3726|Sponsern · {#0}
+3727|Deine Straßen in {@0} bringen {#1} Runden lang {#0} Miete (Mietänderungen der Stadt sind auf {#2} begrenzt).
+3728|Du brauchst eine Straße ohne Hypothek.
+3729|Freiwillig helfen · {#0}
+3730|Erhalte eine Vergütung.
+3731|Bauzuschuss
+3732|{@0} bietet einen Bauzuschuss: {#0} Rabatt auf deine nächste Baustufe (normale Bauregeln) bis zum Ende der nächsten Runde, oder nimm das Geld.
+3733|Zuschuss nehmen
+3734|Dein nächster Bau kostet {#0} weniger. Verfällt nach der nächsten Runde. Bauregeln unverändert.
+3735|Nimm das Geld jetzt.
+3736|Marktprognose
+3737|Ein Analyst bietet eine Prognose zum nächsten Stadtereignis. Zahle, um Viertel und Wirkung zu sehen, oder nimm eine kleine Dividende.
+3738|Stadtereignisse sind in dieser Partie aus. Nimm eine kleine Marktdividende.
+3739|Prognose kaufen · {#0}
+3740|Nächstes Ereignis jetzt ansehen (Runde
+3741|Dividende · {#0}
+3742|Nimm eine kleine Dividende.
+3743|{#0} kassieren
+3744|Prognose
+3745|Planungsstopp
+3746|Das Planning Office hat Fragen zu deinen Unterlagen. Deine Akte geht in die Bürgerprüfung.
+3747|Kautionsschein: beendet eine Bürgerprüfung sofort. Behalte diese Karte.
+3748|Grüne Initiative
+3749|Mach beim Solardach-Programm der Stadt mit: Zahle pro eigener Straße für einen Mietschutz und etwas mehr Miete, oder bleib draußen.
+3750|Mitmachen · {#0}
+3751|{#0} Runden lang: {#1} Miete auf deinen Straßen, und Mietsenkungen können sie nicht drücken.
+3752|Du brauchst mindestens eine Straße.
+3753|Draußen bleiben
+3754|Nichts ändert sich.
+3755|Städtische Anleihe
+3756|Die Stadt verkauft Infrastruktur-Anleihen: Zahle jetzt und kassiere mehr, wenn du wieder auf Los kommst.
+3757|Anleihe kaufen · {#0}
+3758|Du hast schon eine Anleihe.
+3759|Kassiere {#0}, wenn du das nächste Mal über Los gehst oder dort landest.
+3760|Nein danke
+3761|Behalte dein Geld.
+3762|Straßenlaternen
+3763|Anschluss ans Smart Grid
+3764|Das neue Smart Grid erreicht deine Gebäude. Zahle pro Baustufe für {#0} Runden mehr Miete auf bebauten Straßen, oder lass es.
+3765|Anschließen · {#0}
+3766|Keine Gebäude
+3767|{#0} Miete auf deinen bebauten Straßen für {#1} Runden.
+3768|Du hast keine Gebäude zum Anschließen.
+3769|Busspuren
+3770|{@0} bittet Verkehrsbesitzer, neue Busspuren mitzufinanzieren. Machst du mit, bringen deine Stationen {#0} Runden lang mehr.
+3771|Mitfinanzieren · {#0}
+3772|{#0} Miete auf deiner {#1} Station für {#2} Runden.
+3773|{#0} Miete auf deinen {#1} Stationen für {#2} Runden.
+3774|Du hast keine Stationen.
+3775|Ablehnen · {#0}
+3776|Erhalte ein Beratungshonorar.
+3777|Grüne Baugenehmigung
+3778|Eine Genehmigung für grünes Bauen ist zu haben: {#0} Rabatt auf deine nächste Baustufe bis zum Ende der nächsten Runde, oder jetzt eine kleine Erstattung.
+3779|Genehmigung nehmen
+3780|{#0} Rabatt auf deinen nächsten Bau (verfällt nach der nächsten Runde). Regeln unverändert.
+3781|Erstattung · {#0}
+3782|Jetzt kassieren.
+3783|Bescheid zur Bürgerprüfung
+3784|Ein Nachbar ist gegen deine Pläne. {@0} eröffnet eine Bürgerprüfung deiner Akte.
+3785|Marktboom
+3786|Käufer stehen Schlange. Verkaufe der Stadt eine unbebaute Straße ohne Hypothek für {#0} ihres Preises, oder warte ab.
+3787|{@0} verkaufen · {#0}
+3788|Zurück an die Bank, ohne Besitzer.
+3789|Abwarten
+3790|Behalte deine Straßen.
+3791|Stadtticket
+3792|Dein Stadtticket gilt heute: Fahre zu einer eigenen Station oder nimm die Erstattung.
+3793|Erstattung · {#0}
+3794|Hier bleiben.
+3795|{#0} Miete auf {#1} Straßen
+3796|Bauen {#0} günstiger {@0}
+3797|{@0} startet in Runde {#0}: {#1}
+3798|Bauaudit
+3799|Planungsinspektion
+3800|{@0}: Bürgerprüfung eröffnet
+3801|{@0} ist in der Bürgerprüfung. Heute keine Miete.
+3802|{@0}: Standardprüfung, Zug ausgesetzt
+3803|Eine weitere Baustufe in diesem Zug löst eine Bürgerprüfung aus (Bauaudit)
+3804|Bauaudit: Am Ende deines Zuges beginnt eine Bürgerprüfung
+3805|Bürgerprüfung
+3806|Ersetzt den Arrest. Ausgelöst durch eine Planungsstopp-Karte, eine Inspektion oder ein Bauaudit ({#0} oder mehr Baustufen in einem Zug). Solange sie läuft, bekommst du keine Miete. In deinem nächsten Zug: Zahle eine Eilgenehmigung, nutze einen Kautionsschein oder nimm die Standardprüfung (Zug aussetzen). Drei Pasche sorgen für Stau: Dein Zug endet einfach.
+3807|Flachbau
+3808|Mittelbau
+3809|Hochhaus
+3810|Wolkenkratzer
+3811|Skyline-Ausbau
+3812|Straßen wachsen: Grundstück → Flachbau → Mittelbau → Hochhaus → Wolkenkratzer. Jede Stufe kostet mehr ({#0}×, {#1}×, {#2}×, {#3}× der Baupreis). Die Hochhaus-Miete liegt {#4} über der klassischen Miete mit drei Häusern, und Hochhaus und Wolkenkratzer ignorieren Mietsenkungen. Nur das Wahrzeichen eines Viertels kann Wolkenkratzer werden. Beim Verkauf gibt es den halben Stufenpreis zurück.
+3813|{@0} ist jetzt ein Wahrzeichen
+3814|Keine automatische Doppelmiete für eine volle Farbe. Ab {#0} eigenen Straßen in einem Viertel gibt es dort {#1} Miete. Gehört dir das ganze Viertel, ernennst du ein Wahrzeichen (Gebühr {#2} des Preises): doppelte Miete ohne Bau, {#3} Miete, und nur diese Straße kann Wolkenkratzer werden. Verkaufst oder tauschst du einen Teil des Viertels, fällt das Wahrzeichen weg. Alle Mietänderungen der Stadt zusammen sind auf {#4} begrenzt.
+3815|Du hältst bei Skyline HQ. Wähle einen Bonus der Zentrale.
+3816|Extra-Zahltag · {#0}
+3817|Ein halber Zahltag zusätzlich zu dem, den du gerade bekommen hast.
+3818|Bauzuschuss ({#0})
+3819|{#0} Rabatt auf deine nächste Baustufe, bis zum Ende der nächsten Runde.
+3820|Der Schalter bietet eine Vorabgenehmigung: Die nächste Bürgerprüfung gegen dich entfällt.
+3821|Vorabgenehmigung · {#0}
+3822|Einmal nutzbar. Deine Miete fließt weiter.
+3823|Nur zu Besuch
+3824|Zahle ein Ticket und fahre zu einer beliebigen Station. Dort gilt die normale Miete, oder du darfst sie kaufen. Fährst du an Skyline HQ vorbei, gibt es deinen Zahltag.
+3825|Deine Station
+3826|Ruh dich hier aus.
+3827|Investoren bieten Bauland an. Kaufe eine beliebige freie Straße zu ihrem Preis {#0}, oder knüpfe Kontakte gegen eine Vergütung.
+3828|{@0} kaufen · {#0}
+3829|Kontakte knüpfen · {#0}
+3830|Erhalte eine Vergütung.
+3831|{@0}: Vorabgenehmigung genutzt
+3832|Stadtecken
+3833|Skyline HQ (Landung: Extra-Zahltag oder {#0} Zuschuss) · Planning Office (Vorabgenehmigung hebt deine nächste Bürgerprüfung auf) · Transit Exchange (Ticket zu jeder Station) · Investment Forum (jede freie Straße zu {#1} kaufen, oder eine Vergütung). Niemand wird festgehalten.
+3834|Stadtereignis:
+3835|Stadtereignisse:
+3836|{#0} Living-City-Regeln
+3837|Living-City-Regeln (diese Partie)
+3838|Neue Offline-Partien: strategische Stadtereignisse und die eigenen Stadtregeln von Skyline Estates. Für klassische Regeln ausschalten. Onlinespiele nutzen immer klassische Regeln.
+3839|Bürgerprüfung: keine Miete bis zur Klärung
+3840|Stufe
+3841|★ Wolkenkratzer: nur auf der Wahrzeichen-Straße. Hochhaus und Wolkenkratzer ignorieren Mietsenkungen. Beim Verkauf gibt es den halben Stufenpreis zurück.
+3842|{@0} bauen
+3843|· nur Wahrzeichen
+3844|{#0} · Miete → {#1}
+3845|{#0}Wahrzeichen von {@0}: {#1} Miete, Wolkenkratzer erlaubt
+3846|{@0} ist das Wahrzeichen dieses Viertels
+3847|{#0}Viertelwachstum: Besitze hier mindestens {#1} Straßen für {#2} Miete
+3848|(Nicht genug Geld.)
+3849|Nutze {#0} deiner
+3850|Du hast keinen Kautionsschein.
+3851|{@0}, deine Akte ist seit Runde {#0} in Prüfung. Solange sie offen ist, bekommst du
+3852|Eilgenehmigung · {#0}
+3853|Jetzt zahlen, die Prüfung endet, und du spielst diesen Zug normal.{#0}
+3854|Standardprüfung
+3855|Setze diesen ganzen Zug aus (kein Wurf, kein Bau, kein Tausch). Am Ende ist die Prüfung vorbei.
+3856|Eilig · {#0}
+3857|Wähle ein Wahrzeichen · {@0}
+3858|Dir gehört das ganze Viertel. Eine Straße kann sein Wahrzeichen werden: doppelte Miete ohne Bau, {#0} Miete auf jeder Stufe, und nur sie kann hier Wolkenkratzer werden. Die anderen behalten das Viertelwachstum ({#1}). Gebühr: {#2} des Straßenpreises.
+3859|Marktpuls + Entscheidungen
+3860|Nur lokale Partien. Ersetzt andere Stadtereignisse. Ab Runde {#0} hat ein wechselndes Viertel zwei Runden lang {#1} Miete, {#2} günstigeres Bauen oder {#3} Miete, dann folgt eine neutrale Runde. Zu Zugbeginn können betroffene Besitzer ihr Geld behalten oder {#4} des Spielgelds für {#5} zusätzlichen Baurabatt in diesem Viertel zahlen, bis das Ereignis endet (höchstens {#6}).
+3861|Gefragtes Viertel
+3862|Mehr Besucher heben die Straßenmiete eine Zeit lang leicht an.
+3863|Genehmigungsfenster
+3864|Ein kurzes Genehmigungsfenster senkt die Baukosten in einem Viertel.
+3865|Ruhiger Markt
+3866|Weniger Nachfrage senkt für Besucher eine Zeit lang die Miete in einem Viertel.
+3867|{#0} Marktpuls · {@0}
+3868|Straßenmiete in {#0}
+3869|Bauen in {#0} kostet {#1} weniger
+3870|zahlte {#0} des Spielgelds für eine Viertelgenehmigung ({#1} Baurabatt in {#2} bis Runde {#3})
+3871|behielt beim Marktpuls sein Geld
+3872|Vorschlag: Geld behalten.
+3873|In {#0} kannst du gerade nicht bauen (du brauchst dort jede Straße ohne Hypothek). Eine Genehmigung lohnt sich nur, wenn du das Viertel komplettierst und bis Ende von Runde {#2} {#1} Haus baust
+3874|In {#0} kannst du gerade nicht bauen (du brauchst dort jede Straße ohne Hypothek). Eine Genehmigung lohnt sich nur, wenn du das Viertel komplettierst und bis Ende von Runde {#2} {#1} Häuser baust
+3875|Lohnt sich ab {#0} Haus in {#1} bis Ende von Runde {#2}
+3876|Lohnt sich ab {#0} Häusern in {#1} bis Ende von Runde {#2}
+3877|Du kannst jetzt auf {#0} Straße bauen, und jedes Haus spart zusätzlich
+3878|Du kannst jetzt auf {#0} Straßen bauen, und jedes Haus spart zusätzlich
+3879|mit einer Genehmigung.
+3880|{@0} · Viertelentscheidung
+3881|Behalte dein Spielgeld oder kaufe eine Viertelgenehmigung für
+3882|{#0} Baurabatt
+3883|Die normalen Regeln für Besitz, gleichmäßiges Bauen, Hypotheken und Bankvorrat gelten weiter.
+3884|Verfügbares Spielgeld:
+3885|Geld behalten
+3886|Genehmigung · {#0}
+3887|📊 Marktpuls
+3888|Neutraler Markt · nächster in Runde {#0}
+3889|· deine Genehmigung: {#0} zusätzlicher Baurabatt
+3890|Deine Genehmigung bringt {#0} zusätzlichen Baurabatt.
+3891|Kein Genehmigungsrabatt für dich.
+3892|Baupreise für {@0}. {#0}
+3893|Neutraler Markt: normale Mieten und Baukosten.
+3894|Nur lokale Partien. Gespartes SC und Münzen bleiben gleich. Ältere gespeicherte Partien behalten ihre Ereignisregeln.
+3895|· inklusive Viertelgenehmigung
+3896|{@0}: Bauen {#0} Kauf- und Verkaufspreise unverändert.
+3897|Bankrott erklären?
+3898|verlässt jetzt dieses Spiel. Grundstücke und Gebäude gehen an die Bank zurück und können neu gekauft werden. Das lässt sich nicht rückgängig machen.
+3899|Saison-XP gesamt:
+3900|Monsunjade
+3901|· 🌊 Mitgerissen {#0}
+3902|🌧️ Sturm: Seite {#0}
+3903|Strömung {#0}
+3904|🌈 Fruchtbar: Seite {#0}, {#1} Miete
+3905|🌊 Von der Strömung mitgerissen! {#0} Felder
+3906|Weltraum
+3907|🌕 Vollmond
+3908|🌙 Mond
+3909|Straßen darunter zahlen ×{#0} Miete
+3910|Vollmond
+3911|· zieht {#0}
+3912|{#0} über {@0} → {@1}
+3913|🪐 Landung darunter: gezogen um ±{#0}
+3914|🪐 Mondanziehung
+3915|Der Mond zieht dich an. In welche Richtung?
+3916|⬆️ Vor auf {@0}
+3917|⬇️ Zurück auf {@0}
+3918|🪐 Mondanziehung: ein Feld vor
+3919|🔦 Rampenlicht! {#0} Miete
+3920|Partie beendet: Grundstücke lassen sich nicht mehr ändern.
+3921|Nur Ansicht: Aktionen gibt es in deinem eigenen Zug.
+3922|Bauen ist gerade nicht möglich.
+3923|Die Bank hat zu wenige Häuser, um diesen Turm aufzuteilen.
+3924|Verkaufe gleichmäßig: Beginne mit der am stärksten bebauten Straße im Viertel.
+3925|Verkaufe die Gebäude dieses Viertels, bevor du eine Hypothek aufnimmst.
+3926|Es fehlen {#0} Spielgeld (du hast {#1}).
+3927|Partie beendet
+3928|Nur Ansicht
+3929|Spielgeld
+3930|Komplette Sets
+3931|Alle Grundstücke
+3932|Unvollständige Sets
+3933|Gerade kann nichts gebaut werden. Komplettiere ein Viertel, löse seine Hypotheken ab und behalte genug Spielgeld.
+3934|· Set komplett
+3935|Keine Miete bei Hypothek
+3936|Miete {#0}–{#1}× Würfel
+3937|Verkaufen
+3938|Zeigen
+3939|auf dem Brett
+3940|Hypothek · keine Miete
+3941|Ablösekosten
+3942|Spielgeld {#0}
+3943|{@0} für {#0} ablösen
+3944|Ablösen ist nicht möglich.
+3945|Keine angefangenen Viertel. Kaufe eine Straße, um ein Set zu beginnen.
+3946|{#0} / {#1} deine · {#2} fehlen
+3947|Ohne Besitzer · Preis
+3948|Übung mit Hilfe (Startbonus aus gespartem SC): keine Trophäen, Karrieresiege oder Saisonfortschritte. Starte ohne Bonus, um zu werten.
+3949|Die Ergebnisse dieser Partie wurden schon einmal erfasst.
+3950|Reine KI-Partie: keine Trophäen.
+3951|Du hattest in dieser Online-Partie keinen Platz.
+3952|Weitergeben und spielen: Trophäen gehen nur an den Platz des Gerätebesitzers.
+3953|Diese Art Partie gibt keine Trophäen.
+3954|Starker Abschluss
+3955|Keine Trophäen für diesen Platz: Gewinne oder werde {#0}. in einem Spiel ab {#1} Spielern
+3956|{#0} 🏆 Trophäen
+3957|Keine Trophäen für diese Partie
+3958|Bereit zum Abholen
+3959|{#0} Belohnung abholbereit
+3960|{#0} Belohnungen abholbereit
+3961|· als Nächstes:
+3962|{#0} XP bis Stufe {#1}
+3963|Diese Saison
+3964|· {#0} Saison-XP
+3965|{@0}: alle {#0} Stufen
+3966|Ein Spieler
+3967|zahlte eine Eilgenehmigung
+3968|kassiere einen Bonus für jede deiner Straßen
+3969|Hol dir deine Belohnung
+3970|Zahle die Gebühr
+3971|Triff deine Wahl.
+3972|System-Englisch (automatisch)
+3973|Stimmpaket
+3974|Sprechtempo
+3975|Stil
+3976|Standard-Englisch
+3977|Stimmen prüfen
+3978|{#0} Stimme funktionierte auf diesem Gerät nicht und ist ausgeblendet.
+3979|{#0} Stimmen funktionierten auf diesem Gerät nicht und sind ausgeblendet.
+3980|Eine aufgenommene natürliche Stimme, in der App enthalten. Tempo und Naija-Pidgin gelten für Gerätestimmen.
+3981|Nur gesprochene Ansagen, nichts erscheint auf dem Bildschirm. Musik und Stadtgeräusche werden leiser, während der Coach spricht.
+3982|Dieses Gerät oder dieser Browser hat keine eigene Stimme. Wähle die natürliche Stimme.
+3983|Stimme
+3984|Natürliche Stimme · weiblich (empfohlen)
+3985|Coach-Lautstärke
+3986|Kommentare
+3987|Wichtige Ereignisse
+3988|Mein Zug + große Ereignisse
+3989|▶ Stimme anhören
+3990|Die natürliche Stimme konnte auf diesem Gerät nicht abgespielt werden
+3991|„{#0}“ funktionierte auf diesem Gerät nicht. Sie ist ausgeblendet, stattdessen gilt Automatisch.
+3992|Auf diesem Gerät wurden keine englischen Stimmen gefunden.
+3993|Stimmpaket offline nicht verfügbar. Verbinde dich einmal mit dem Internet, um die natürliche Stimme zu nutzen.
+3994|✓ In der App enthalten · {#0} MB · funktioniert offline
+3995|· {@0}% gespeichert
+3996|{#0} Clips konnten nicht gespeichert werden. Prüfe die Verbindung und versuche es erneut.
+3997|Gratis-Saisonstufe
+3998|Solo-Boni brauchen einen Browser mit sicherer Geldbörse. Dein SC bleibt erhalten.
+3999|Die gespeicherte Übungsauswahl konnte nicht gelesen werden.
+4000|Übung · keine Trophäen oder Karrieresiege
+4001|Belohnungen in gespartem SC:
+4002|Die Schlusswertung zeigt das Nettovermögen der Partie, keine Einzahlung in die Geldbörse.
+4003|Übung beendet: keine Trophäen, Karrieresiege oder Gebäude-Upgrades. Spiele ohne Übungsbonus, um voranzukommen.
+4004|Gespartes SC für die Solo-Übung nutzen?
+4005|Bis zu
+4006|, höchstens {#0} des normalen Startgelds, wird einmal ausgegeben, wenn dein nächstes neues Offline-Solospiel beginnt.
+4007|Übung mit Hilfe bringt keine Karrieresiege, Gebäude-Upgrades, XP, Trophäen, Saisonfortschritte, Herausforderungen oder gespartes SC.
+4008|Online-, Weitergeben- und fortgesetzte Spiele können diesen Bonus nicht nutzen. Du kannst vor dem Start abbrechen.
+4009|Mein SC behalten
+4010|Übung ohne Fortschritt starten
+4011|Nicht verfügbar
+4012|Gratis-Saisonstufen {#0}…{#1}:
+4013|jeweils.
+4014|Abgeschlossene Wochenherausforderung:
+4015|Gültige Tagesmission:
+4016|Gültige lokale Partie:
+4017|, je einmal.
+4018|Startreserve:
+4019|Solo-Übungsbonus aktiv. Du kannst ihn unten abbrechen.
+4020|Solo-Bonus abbrechen
+4021|Skyline-Cash-Geldbörse:
+4022|Abholbereit
+4023|Gratis-Stufe
+4024|Münzen · SC
+4025|Geldbörse für verdientes SC:
+4026|Gültige abgeschlossene Missionen bringen auch SC
+4027|Meilensteine für gespartes SC: SC für den ersten Turm
+4028|M · SC für drei Türme
+4029|M · SC für alle Stadt-Auszeichnungen
+4030|Übertragene SC-Reserve
+4031|Schon abgeholte Saisonbelohnung
+4032|Saisonstufe
+4033|(rückwirkend)
+4034|Schon abgeschlossene Wochenherausforderung
+4035|Lokale Partie gestartet
+4036|Beendete Partie + Sieg
+4037|Beendete Partie
+4038|Startbonus der Solo-Übung
+4039|Kaufstatus nicht verfügbar
+4040|{#0} gehört zu {@0}. Nur Figuren derselben Familie können verschmelzen.
+4041|{#0} ist schon verschmolzen. Löse das zuerst.
+4042|{#0} muss zuerst Chaotisch erreichen.
+4043|Du brauchst {#0} Schmiedekerne (du hast {#1}). Gewinne Ranglisten-Skyline-Duels oder erreiche Saisonstufen, um welche zu verdienen.
+4044|Du brauchst {#0} Münzen.
+4045|Diese Figur ist nicht verschmolzen.
+4046|Verschmelzungen sind nach der ersten Stunde {#0} Tage gesperrt. Lösen kannst du ab dem {#1}
+4047|Erstattung fürs Lösen
+4048|Verschmelzen mit
+4049|Schmiedeverlauf: {#0}
+4050|⬢ {#0} Schmiedekern · {#1} Münzen
+4051|⬢ {#0} Schmiedekerne · {#1} Münzen
+4052|{#0} ist die Basis: Form und Kräfte bleiben. Wähle einen Spender aus {@0}: Seine Kräfte kommen dazu und seine Farbe ziert die neue Figur. Beide Figuren bleiben in deiner Sammlung.
+4053|{#0} {#1} verschmelzen?
+4054|{#0} umkreist sie auf dem Brett.
+4055|Rüste {#0} aus, um als {@0} zu spielen.{@1}
+4056|Gesperrt: Lösen kannst du ab dem {#0} Eine Verschmelzung lässt sich eine Stunde lang rückgängig machen und bleibt dann mindestens {#1} Tage.
+4057|{@0} verschwindet, und {#0} und {#1} sind wieder frei. Du bekommst {#2} Schmiedekerne und {#3} Münzen zurück (die halben Kosten).
+4058|Gelöst · {#0} Schmiedekerne · {#1} Münzen
+4059|Verschmolzen mit
+4060|Verschmolzen zu
+4061|Verschmolzen zu {@0}
+4062|Verschmelze sie mit einer anderen Chaotischen Figur aus {@0} zu einer Aufgestiegenen Figur mit beiden Kräften. ⬢ {#0} Schmiedekern
+4063|Verschmelze sie mit einer anderen Chaotischen Figur aus {@0} zu einer Aufgestiegenen Figur mit beiden Kräften. ⬢ {#0} Schmiedekerne
+4064|Erreiche Chaotisch, um diese Figur mit einer anderen Chaotischen Figur aus {@0} zu verschmelzen.
+4065|Lokal
+4066|Aufstrebend
+4067|Lebhaft
+4068|Schick
+4069|Toplage
+4070|Zu verkaufen · {#0}
+4071|Miete fällig · {#0} an {@0}
+4072|die nächste Haltestelle
+4073|🚋 Tramhaltestelle
+4074|Fahre nach
+4075|Du steigst aus bei
+4076|Eine Fahrt pro Zug · kein Zahltag für die Fahrt
+4077|🚋 Fahren · {#0}
+4078|Hier bleiben
+4079|🚋 {@0} nimmt die Tram
+4080|{#0} · {@0} am Zug · Runde {#1} · Schritt {#2}
+4081|In dieser Partie geht immer wieder etwas schief. Bitte sende den Problembericht unter Einstellungen → Hilfe und Daten.
+4082|⚙️ Ein hängender Zug wurde übersprungen. Die Partie geht weiter.
+4083|Zugfehler:
+4084|Der Computerzug hing {#0} s
+4085|Straßen
+4086|Schlussglocke: die letzten {#0} Runden
+4087|Flach
+4088|Mittel
+4089|Hoch
+4090|Wolke
+4091|Nur ein Wahrzeichen wird Wolkenkratzer
+4092|Zahle, nutze einen Kautionsschein oder warte einen Zug
+4093|Zahle Kaution oder würfle einen Pasch
+4094|Tauschen, beleihen oder verkaufen
+4095|So gewinnst du
+4096|Solo spielen ist eine Meisterschaft über {#0} Runden gegen den Computer. Nach der letzten Runde gewinnt die höchste Meisterschaftswertung: dein Geld plus alles, was du besitzt und gebaut hast. Treibst du alle anderen in den Bankrott, gewinnst du früher.
+4097|Würfeln, kaufen oder bieten
+4098|Lass deine Straßen wachsen
+4099|Besitze alle Straßen einer Farbe, und die Miete verdoppelt sich. Baue dann gleichmäßig Häuser und nach vier Häusern einen Turm. Jedes Gebäude hebt die Miete stark. So gewinnt man.
+4100|Eine lebendige Stadt
+4101|Karten, Arrest und Geld
+4102|Die Stadt verändert sich beim Spielen: Feste heben Mieten, Booms machen das Bauen billiger. Es gibt kein Gefängnis: Eine Bürgerprüfung kann stattdessen deine Miete aussetzen. Beim ersten Mal gibt es jeweils einen kurzen Tipp. Knapp bei Kasse? Tausche, beleihe oder verkaufe Gebäude.
+4103|Auf {@0}- und {@1}-Feldern ziehst du eine Karte. {@2} schickt dich in den Arrest: Zahle Kaution oder würfle einen Pasch. Knapp bei Kasse? Tausche, beleihe eine Straße zum halben Preis oder verkaufe Gebäude.
+4104|In der
+4105|: Du bekommst keine Miete, bis sie endet. Zahle in deinem nächsten Zug eine Eilgenehmigung, nutze einen Kautionsschein oder nimm die Standardprüfung.
+4106|Dir gehört ein ganzes Viertel! Öffne
+4107|zum Bauen: Flachbau, Mittelbau, Hochhaus. Ernenne ein Wahrzeichen, um Wolkenkratzer zu erreichen.
+4108|Hier geht’s los
+4109|Solo spielen startet eine Meisterschaft über {#0} Runden gegen den Computer. Verlässt du eine Partie, wird daraus Partie fortsetzen.
+4110|Weitere Spielarten
+4111|Unter Spielmodi findest du Weitergeben und spielen auf einem Handy, Online spielen mit Freunden, Eigenes Spiel, Skyline Duel und Harbour Ring.
+4112|Wochenziele und deine Stadt
+4113|Die Karte zeigt den City Spotlight der Woche oder die Saison. Die Leiste unten öffnet Portfolio, Sammlung, Shop, Auszeichnungen und Fortschritt.
+4114|Solo spielen, Weitergeben und Eigenes Spiel · klassische Regeln
+4115|Solo spielen ist eine Meisterschaft über {#0} Runden: Die höchste Meisterschaftswertung gewinnt. Treibe alle anderen in den Bankrott, um früher zu gewinnen.
+4116|{@0} und {@1} lassen dich Karten ziehen. {@2} schickt dich in den Arrest: Zahle Kaution oder würfle einen Pasch.
+4117|Tausche, beleihe eine Straße zum halben Preis oder verkaufe Gebäude zum halben Preis zurück.
+4118|Brett {#0} · Leicht · das International-Brett mit Living-City-Regeln
+4119|Das klassische International-Brett mit {#0} Feldern. Alles aus der Standardpartie gilt: Viertel, Flachbau bis Wolkenkratzer, Stadtereignisse und die Schlussglocke.
+4120|Schnell {#0} Runden, Standard {#1} Lang {#2} oder Unbegrenzt, bis ein Spieler übrig ist. Die höchste Meisterschaftswertung gewinnt.
+4121|Siege, die zählen
+4122|Ein Sieg zählt für die Karriere, wenn die Partie mindestens {#0} Runden und {#1} Minuten dauert, du mindestens {#2} Käufe, Bauten oder Tausche machst und der Computer auf Normal oder Schwer steht.
+4123|Als Nächstes freischalten
+4124|Beende das Origins-Tutorial und hole {#0} gültige Origins-Siege, um City Ventures zu öffnen.
+4125|Brett {#0} · Normal · klassisches Brett mit verstreuten Farben und ⚡ Ketten
+4126|Sei nach {#0} Runden (Schnell: {#1}) am reichsten oder als Letzter übrig.
+4127|Verstreute Farben
+4128|Das ist das klassische Brett, aber die Straßen jeder Farbe liegen auf verschiedenen Seiten, mit anderen dazwischen. Du reist über das ganze Brett, um eine Farbe zu vollenden.
+4129|⚡ Kette
+4130|Besitzt du zwei Straßen einer Farbe, laden sich beide auf: Blitze knistern, sie nehmen {#0} Miete, und wer dort landet, bekommt einen Schlag. Mit der ganzen Farbe gibt es doppelte Miete und du darfst bauen, wie auf dem klassischen Brett.
+4131|Würfle, ziehe, kaufe oder versteigere, zahle Miete, baue und tausche wie auf dem klassischen Brett.
+4132|Ein gültiger Standardsieg bringt das {#0}-Fache der üblichen Münzen und SC.
+4133|{#0} gültige City-Ventures-Siege und {#1} Viertel-Herausforderungen (am Ende eine ganze Farbe besitzen) öffnen Skyline After Hours.
+4134|Brett {#0} · Mittel · klassisches Brett mit Nachtmärkten
+4135|Marktpaare
+4136|Jede Seite hat ein markiertes Paar benachbarter Straßen in zwei verschiedenen Farben (goldene Klammer und 🌙-Abzeichen).
+4137|Nachtmarkt
+4138|Besitzt du beide Straßen eines Paars, öffnet dahinter ein Markt. Zahlt dort ein Rivale zum ersten Mal in der Runde Miete, gibt dir die Stadt {#0} davon. Der Rivale zahlt die normale Miete.
+4139|Kaufe, vermiete, baue und tausche wie auf dem klassischen Brett. Eine ganze Farbe verdoppelt die Miete und erlaubt das Bauen.
+4140|{#0} gültige After-Hours-Siege und {#1} Nachtmärkte am Partieende öffnen Skyline Tramline.
+4141|Brett {#0} · Fortgeschritten · klassisches Brett mit Tramlinie
+4142|Tramhaltestellen
+4143|Die vier Verkehrsfelder sind Tramhaltestellen. Lande auf einer und fahre für {#0} zur nächsten.
+4144|Vor der Fahrt
+4145|Das Spiel zeigt die Straße, an der du aussteigst, ob sie zu kaufen ist und welche Miete fällig wird. Eine Fahrt pro Zug, kein Zahltag dafür.
+4146|Kaufe, vermiete, baue und tausche wie auf dem klassischen Brett.
+4147|{#0} gültige Tramline-Siege und ein abgeschlossener Tausch in einer gewerteten Partie öffnen Skyline Apex.
+4148|Brett {#0} · Experte · baue den Grand Apex
+4149|Sei nach {#0} Runden (Schnell: {#1}) am reichsten oder als Letzter übrig. Apex-Auszahlungen zählen.
+4150|Stadtbauten
+4151|Die zwei Steuerfelder sind Stadtbauten. Wer dort landet, eröffnet eine verdeckte Auktion für die nächste Stufe des Grand Apex: Podium, Turm, {@0}.
+4152|Wer bieten darf
+4153|Du brauchst Straßen auf mindestens zwei Seiten des Bretts und kannst nur eine Stufe besitzen.
+4154|Zahle dein Gebot jetzt. Bist du am Ende noch zahlungsfähig, bekommst du es mit Bonus zurück: Podium {#0}, Turm {#1}, {@0} {#2}.
+4155|{@0}-Boni
+4156|Sobald {@0} sitzt, bekommt jeder Stufenbesitzer {#0}. Danach wandert der Apex-Schatten jede Runde ums Brett: Miete auf einer Straße im Schatten bringt dem Besitzer von {@1} zusätzlich {#1}.
+4157|{#0} gültige Apex-Siege und eine Apex-Stufe am Ende einer gewerteten Partie öffnen Skyline Aurora.
+4158|Brett {#0} · Meister · folge dem Polarlicht
+4159|Aurora-Prisma
+4160|Jede Runde beleuchtet das Prisma über dem gefrorenen See eine Farbe. Miete auf einer beleuchteten Straße ist ×{#0}, und beim Zahlen schlägt ein Polarlichtblitz ein.
+4161|Die Anzeige oben zeigt die beleuchtete und die nächste Farbe, damit du Käufe und Bauten planen kannst.
+4162|Frost
+4163|Die Seite gegenüber dem Polarlicht friert ein. Ihre Straßen bringen in dieser Runde halbe Miete.
+4164|Sammle einen ❄️-Splitter, wenn du auf einer eigenen beleuchteten Straße landest, eine kaufst oder ein Rivale dort Miete zahlt. {#0} Splitter ergeben einen Nordwunsch: ein Gratis-Haus auf einer kompletten eigenen Farbe, oder {#1}.
+4165|{#0} gültige Aurora-Siege und ein Nordwunsch in einer gewerteten Partie öffnen Skyline Monsoon.
+4166|Brett {#0} · Meister · Reite die Strömung
+4167|Sturm
+4168|Jede Runde liegt ein Sturm über einer Seite. Landest du dort (außer auf Ecken), reißt dich die Strömung {#0} Felder weiter, bevor du ankommst.
+4169|Fruchtbare Seite
+4170|Die Seite, die der Sturm gerade verlassen hat, ist fruchtbar: Ihre Straßen nehmen in dieser Runde {#0} Miete.
+4171|Plane voraus
+4172|Die Anzeige zeigt die Sturmseite, die fruchtbare Seite und wohin der Sturm als Nächstes zieht.
+4173|{#0} gültige Monsoon-Siege und eine Strömungs-Herausforderung in einer gewerteten Partie öffnen Skyline Ember Isle.
+4174|Brett {#0} · Meister · Trotze den Ausbrüchen
+4175|Alle {#0} Runden bricht der Vulkan über einer Seite aus, vorher in der Anzeige angekündigt. Jede bebaute Straße dort verliert ein Haus (ein Hotel fällt auf {#1} Häuser).
+4176|Lavaschild
+4177|Besitze den Bahnhof auf dieser Seite, und deine Straßen dort sind geschützt.
+4178|Glutsteine
+4179|Jeder Ausbruch hinterlässt {#0} Edelsteine auf dieser Seite. Lande auf einem und kassiere {#1}.
+4180|{#0} gültige Ember-Isle-Siege und eine Edelstein-Herausforderung in einer gewerteten Partie öffnen Skyline Orbit.
+4181|Brett {#0} · Meister · Nutze die Kraft des Mondes
+4182|Der Mond
+4183|Ein Mond schwebt über {#0} Feldern und wandert jede Runde weiter. Die Anzeige zeigt, wo er steht.
+4184|Schwerkraft
+4185|Landest du darunter, wirst du ein Feld vor oder zurück gezogen. Du entscheidest.
+4186|In jeder dritten Runde zahlen Straßen unter dem Vollmond doppelte Miete.
+4187|{#0} gültige Orbit-Siege und eine Orbit-Herausforderung in einer gewerteten Partie öffnen Skyline {@0}.
+4188|Brett {#0} · Legende · Hol dir den Tresor von {@0}
+4189|Jede Steuer und Gebühr an die Bank wandert in den Tresor, der mit {#0} beginnt.
+4190|Hol ihn dir
+4191|Besitzt du zu Beginn deines Zuges ganze Farben auf zwei verschiedenen Seiten, gehört der Tresor dir (wenn mindestens {#0} darin sind).
+4192|Jede Runde bringt ein früheres Brett zurück: Aurora (eine Farbe ×{#0}), Monsoon (eine Seite {#1}) oder Ventures (ein Farbpaar {#2}).
+4193|Freigeschaltet.
+4194|Dein Fortschritt:
+4195|Tipps sind wieder an
+4196|⚡ Geschockt! {#0} Miete
+4197|Alle Wochenaufträge erledigt
+4198|Wochenaufträge,
+4199|erledigt. Aufträge ansehen
+4200|Ziel erreicht
+4201|{#0} Gewinne die Partie
+4202|{#0} {@0} bis Runde {#1}
+4203|Partie starten
+4204|M / {#0} Miete
+4205|/ {#0} (Turm)
+4206|Straße gehört dir · werde jetzt Erster
+4207|{#0} / {#1} deine
+4208|{@0}-Ziel: {#0} Sterne: Ziel, Partie gewinnen, Ziel bis Runde {#1}
+4209|Ziel vorbereitet! Werde jetzt Erster und schaffe
+4210|★ Ziel erreicht!
+4211|ist geschafft, wenn die Partie endet.
+4212|✓ Fertig · gewinne die Partie für ★★
+4213|· früher ★ verpasst
+4214|· ★ bis Runde
+4215|Stadtziel: {#0}
+4216|🪐 Mondanziehung: ein Feld zurück
