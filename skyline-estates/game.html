@@ -1946,6 +1946,10 @@ img.mdl.ipic{display:block;object-fit:cover;border-radius:14px;aspect-ratio:1/1;
 /* Holiday Lights frame (holiday events): string-light red, pine green, gold and snow white */
 .avf.fr-holiday::before{background:conic-gradient(#ff4a5e,#ffd36b,#2fbf71,#ffffff,#ff4a5e,#ffd36b,#2fbf71,#ffffff,#ff4a5e);animation-duration:4s}
 .avf.fr-holiday{filter:drop-shadow(0 0 7px rgba(255,211,107,.65))}
+.avf.fr-platinum::before{background:conic-gradient(#ffffff,#9fd3ea,#5f8ba6,#e9f7ff,#8fb7cc,#ffffff);animation-duration:4.5s}
+.avf.fr-platinum{filter:drop-shadow(0 0 8px rgba(176,226,247,.75))}
+.avcrest{position:absolute;right:-3px;bottom:-3px;width:38%;min-width:14px;max-width:30px;aspect-ratio:5/6;z-index:2;clip-path:polygon(0 0,100% 0,100% 58%,50% 100%,0 58%);background:linear-gradient(135deg,#fff 12%,#a9d8ec 45%,#5f8ba6 52%,#e9f7ff 88%)}
+.avcrest::after{content:'';position:absolute;inset:16%;clip-path:polygon(0 100%,0 45%,24% 45%,24% 20%,42% 20%,42% 0,60% 0,60% 30%,78% 30%,78% 55%,100% 55%,100% 100%);background:#16324a;transform:translateY(-10%)}
 .iart.gala{display:grid;place-items:center;width:100%;height:100%}
 .iart.gala .pav{width:56px;height:56px}
 /* score box dice follow the equipped dice set */
@@ -5187,16 +5191,18 @@ function tr(s){return s}
 
 /* ================= HOME (TABBED) ================= */
 /* ---- navigation: five sections, settings behind a gear ---- */
-const ICO={portfolio:'M3 21h18M5 21V13h4v8M11 21V6h4v15M17 21V3h4v18',play:'M7 4l13 8-13 8z',world:'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18',collection:'M4 7h16v13H4zM8 7V4h8v3M4 12h16',progress:'M4 20V10M10 20V4M16 20v-7M22 20H2',shop:'M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2',
+const ICO={vault:'M4 4h16v15H4zM7 19v2M17 19v2M12 8.5a3 3 0 1 0 0 6a3 3 0 1 0 0-6M12 6.5v2M12 14.5v2M7 11.5h2M15 11.5h2',portfolio:'M3 21h18M5 21V13h4v8M11 21V6h4v15M17 21V3h4v18',play:'M7 4l13 8-13 8z',world:'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18',collection:'M4 7h16v13H4zM8 7V4h8v3M4 12h16',progress:'M4 20V10M10 20V4M16 20v-7M22 20H2',shop:'M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2',
   gear:'M12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z',
   bot:'M12 8V4M8 4h8M5 10h14v9H5zM9 14h.01M15 14h.01',people:'M9 11a3 3 0 1 0 0-6a3 3 0 1 0 0 6M3 20a6 6 0 0 1 12 0M17 11a3 3 0 1 0 0-6M21 20a6 6 0 0 0-4-5.6',globe:'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M3 12h18',sliders:'M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M14 4v4M8 10v4M16 16v4',resume:'M6 4v16M10 4l10 8-10 8z',trophy:'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3',plus:'M12 5v14M5 12h14',back:'M15 18l-6-6 6-6',city:'M3 21h18M5 21V10h4v11M10 21V4h5v17M16 21v-8h3v8'};
 const svgI=(k,s=20)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${ICO[k]}"/></svg>`;
 const SECTIONS=[['play','Play'],['collection','Collection'],['portfolio','Portfolio'],['shop','Shop'],['progress','Progress']];
-const SUBS={collection:[['cast','Characters'],['tokens','Tokens']],progress:[['season','Season'],['leagues','Leagues'],['ach','Awards'],['daily','Daily']],settings:[['settings','Settings'],['learn','How to play']],play:[['play','Play'],['custom','Custom game']]};
-const SEC_OF={portfolio:'portfolio',play:'play',custom:'play',cast:'collection',tokens:'collection',season:'progress',leagues:'progress',ach:'progress',daily:'progress',objectives:'progress',shop:'shop',settings:'settings',learn:'settings',collection:'collection',progress:'progress'};
+const SUBS={collection:[['cast','Characters'],['tokens','Tokens'],['vault','Vault']],progress:[['season','Season'],['leagues','Leagues'],['ach','Awards'],['daily','Daily']],settings:[['settings','Settings'],['learn','How to play']],play:[['play','Play'],['custom','Custom game']]};
+const SEC_OF={portfolio:'portfolio',play:'play',custom:'play',cast:'collection',tokens:'collection',vault:'collection',season:'progress',leagues:'progress',ach:'progress',daily:'progress',objectives:'progress',shop:'shop',settings:'settings',learn:'settings',collection:'collection',progress:'progress'};
 function panePortfolio(T){T.textContent="Loading portfolio…"}
+/* Collection › Vault: lib/vault.js draws it. */
+function paneVault(T){}
 function paneObjectives(T){T.textContent='Objectives are unavailable on this build.'}
-const PANES=()=>({portfolio:panePortfolio,play:paneP,custom:paneCustom,cast:paneCast,tokens:paneTokens,season:paneSeason,leagues:paneLeagues,ach:paneAch,daily:paneDaily,objectives:paneObjectives,spotlight:paneSpotlight,shop:paneShop,learn:paneLearn,settings:paneSettings});
+const PANES=()=>({portfolio:panePortfolio,play:paneP,custom:paneCustom,cast:paneCast,tokens:paneTokens,vault:T=>paneVault(T),season:paneSeason,leagues:paneLeagues,ach:paneAch,daily:paneDaily,objectives:paneObjectives,spotlight:paneSpotlight,shop:paneShop,learn:paneLearn,settings:paneSettings});
 const PCOIN=()=>`<span class="coinpill" role="status"><i aria-hidden="true"></i><b>${Math.round(PREF.coins).toLocaleString('en-US')}</b></span>`;
 function showTitle(){
   setup.cityInit=1;setup.city=ONE_CITY;
@@ -5366,7 +5372,7 @@ function paneCast(T){let sel=setup.castSel||myChar();const tok=setup.slots[0].to
    A code can grant coins, xp, sc (earned-SC ledger units, as SkylineCurrency formats them) and cores (Forge Cores).
    Add a code: sha256('skyline:'+CODE in capitals, letters and digits only), then add the same hash with its coins and xp
    to PROMOS in security/service/profile.cjs so the cloud profile accepts the coins. ---- */
-const PROMOS=[{h:'3eb64b641a84925181c72446845c5e300a9e2d75cb27bd64276c2b74fe286ba5',coins:20000,until:Date.UTC(2026,9,27,20,13),label:'20,000 coins'},{h:'a1e5403bee438785a3c349ed76b096e3bf93bcbab1f76bc93ad4b7c73872a80d',coins:500000,xp:100000,until:Date.UTC(2026,10,4,11,15),label:'500,000 coins and 100,000 XP'},{h:'380742f9e4f5d16b8b2915a5d58640fbc57da83e35fd4b5f82b52e2a8906c019',coins:1000000,xp:500000,until:Date.UTC(2026,10,7,11,15),label:'1,000,000 coins and 500,000 XP'}];
+const PROMOS=[{h:'3eb64b641a84925181c72446845c5e300a9e2d75cb27bd64276c2b74fe286ba5',coins:20000,until:Date.UTC(2026,9,27,20,13),label:'20,000 coins'},{h:'a1e5403bee438785a3c349ed76b096e3bf93bcbab1f76bc93ad4b7c73872a80d',coins:500000,xp:100000,until:Date.UTC(2026,10,4,11,15),label:'500,000 coins and 100,000 XP'},{h:'380742f9e4f5d16b8b2915a5d58640fbc57da83e35fd4b5f82b52e2a8906c019',coins:1000000,xp:500000,until:Date.UTC(2026,10,7,11,15),label:'1,000,000 coins and 500,000 XP'},{h:'16f5891f8eea2c54d0e8156b6838c45d2fdad9248c5fcd56e61780f7f06b9feb',coins:100000,sc:5000,cores:6,until:Date.UTC(2027,0,31,23),label:'6 Forge Cores, SC 5B and 100,000 coins'}];
 function sha256hex(str){const K=[],H=[];let p=2;for(let n=0;n<64;p++){let ok=true;for(let d=2;d*d<=p;d++)if(p%d===0){ok=false;break}if(ok){if(n<8)H[n]=(Math.pow(p,1/2)%1)*4294967296|0;K[n++]=(Math.pow(p,1/3)%1)*4294967296|0}}
   const b=unescape(encodeURIComponent(str)),w=[],l=b.length*8;for(let i=0;i<b.length;i++)w[i>>2]|=b.charCodeAt(i)<<(24-(i%4)*8);w[l>>5]|=0x80<<(24-l%32);w[((l+64>>9)<<4)+15]=l;
   const r=(x,n)=>x>>>n|x<<(32-n);for(let j=0;j<w.length;j+=16){const W=Array.from({length:16},(_,k)=>w[j+k]|0);let[a,bb,c,d,e,f,g,h]=H;for(let i=0;i<64;i++){if(i>15){const x=W[i-15],y=W[i-2];W[i]=(W[i-16]+(r(x,7)^r(x,18)^x>>>3)+W[i-7]+(r(y,17)^r(y,19)^y>>>10))|0}
@@ -5597,11 +5603,12 @@ const champCount=()=>Object.keys(PREF.champ).length;
 function frameDef(id){if(!id)return null;
   if(id==='gala'){const own=!!(PREF.inv.frame&&PREF.inv.frame.gala),t=typeof seasonTierNow==='function'&&season().prem?seasonTierNow():0;return{id,name:'Skyline Gala',cls:'fr-gala',how:'Premium Season pass, tier 40',own,coins:0,prog:[own?40:Math.min(40,t),40]}}
   if(id==='holiday')return{id,name:'Holiday Lights',cls:'fr-holiday',how:'Holiday event track, tier 5',own:!!(PREF.inv.frame&&PREF.inv.frame.holiday),coins:0,prog:[PREF.inv.frame&&PREF.inv.frame.holiday?1:0,1]};
+  if(id==='platinum'){const own=!!(PREF.inv.frame&&PREF.inv.frame.platinum);return{id,name:'Platinum Crest',cls:'fr-platinum',how:'Gold landmark and 25 wins',own,coins:0,prog:[own?25:Math.min(25,cstat(PLAY_CITIES[0]).wins||0),25]}}
   if(id==='crown')return{id,name:'Skyline Crown',cls:'fr-crown',how:`Become Champion of Skyline International`,own:champCount()>=PLAY_CITIES.length,coins:CROWN_COINS,prog:[champCount(),CITY_ORDER.length]};
   const c=id.slice(2);if(!CITY_DATA[c])return null;const cols=countryOf(c).cols||['#E2B54A','#FFFFFF'];
   return{id,city:c,name:`${CITY_DATA[c].name} Champion`,cls:'fr-city',st:`--a:${cols[0]};--b:${cols[1]||'#FFFFFF'};--c:${cols[2]||'#E2B54A'}`,how:`Earn all ${CT.length} awards in ${CITY_DATA[c].name}`,own:cityDone(c)>=CT.length,coins:CHAMP_COINS,xp:CHAMP_XP,prog:[cityDone(c),CT.length]}}
 const myFrame=()=>{const f=frameDef(PREF.eq.frame);return f&&f.own?f:null};
-function framed(inner,f){if(f===undefined)f=myFrame();if(!f)return inner;return `<span class="avf ${f.cls}" style="${f.st||''}">${inner}${f.id==='crown'?'<i class="avcrown" aria-hidden="true"></i>':''}</span>`}
+function framed(inner,f){if(f===undefined)f=myFrame();if(!f)return inner;return `<span class="avf ${f.cls}" style="${f.st||''}">${inner}${f.id==='crown'?'<i class="avcrown" aria-hidden="true"></i>':f.id==='platinum'?'<i class="avcrest" aria-hidden="true"></i>':''}</span>`}
 /* pay Champion rewards (also for cities finished before this update) and queue the frame reveals */
 function champCheck(live){let any=false;
   CITY_ORDER.forEach(c=>{if(cityDone(c)>=CT.length&&!PREF.champ[c]){PREF.champ[c]=Date.now();const nm=CITY_DATA[c].name;addCoins(CHAMP_COINS,`${nm} Champion`);addXP(CHAMP_XP,`${nm} Champion`);PREF.frameNew.push('c:'+c);any=true;
@@ -5621,7 +5628,7 @@ function framePicker(){const ids=frameIds(),defs=ids.map(frameDef).filter(Boolea
   const next=defs.filter(f=>!f.own).sort((a,b)=>(b.prog[0]/b.prog[1])-(a.prog[0]/a.prog[1])).slice(0,Math.max(2,5-own.length));
   const chip=(f,lock)=>`<button class="frchip${lock?' lock':''}${(PREF.eq.frame||'')===(f?f.id:'')?' on':''}" data-f="${f?f.id:''}"${lock?' aria-disabled="true"':''} title="${esc(f?(lock?f.how:f.name):'No frame')}">${framed(`<span class="pav sm">${charSVG(myChar(),44)}</span>`,f||null)}<b>${esc(f?f.name.replace(' Champion',''):'None')}</b><small>${f?(lock?`${f.prog[0]}/${f.prog[1]}`:(PREF.eq.frame===f.id?'Wearing':'Owned')):(PREF.eq.frame?'':'Wearing')}</small></button>`;
   return `<div class="card frcard"><div class="ch">Avatar frame <small>Become a City Champion (all ${CT.length} awards in a city) to earn its frame</small></div><div class="frrow">${chip(null)}${own.map(f=>chip(f)).join('')}${next.map(f=>chip(f,true)).join('')}</div></div>`}
-const frameIds=()=>['gala','crown'].concat(PREF.inv.frame&&PREF.inv.frame.holiday?['holiday']:[],CITY_ORDER.map(c=>'c:'+c));
+const frameIds=()=>['gala','crown'].concat(PREF.inv.frame&&PREF.inv.frame.holiday?['holiday']:[],['platinum'],CITY_ORDER.map(c=>'c:'+c));
 {const _pc=paneCast;paneCast=function(T){_pc(T);const pv=T.querySelector('.profcard .pav');if(pv&&myFrame())pv.outerHTML=framed(pv.outerHTML);const pc=T.querySelector('.profcard');if(!pc)return;
   pc.insertAdjacentHTML('afterend',framePicker());T.querySelectorAll('.frchip').forEach(b=>b.onclick=()=>{if(b.classList.contains('lock')){toast(b.title);return}PREF.eq.frame=b.dataset.f;savePref();railProfile();homeTab('cast')})}}
 /* the peek: every city's award page shows the Champion frame it pays out */
@@ -7378,7 +7385,7 @@ setTimeout(()=>{try{const c=(new URLSearchParams(location.search).get('join')||'
 <script src="./lib/tour-skins.js"></script><script src="./lib/classic-fx.js"></script><script src="./lib/hub-design.js"></script>
 <script src="./lib/collection-ladder.js"></script>
 <script src="./lib/season-live.js"></script><script src="./lib/inbox.js"></script><script src="./lib/i18n.js"></script><script src="./lib/season-design.js"></script>
-<script src="./lib/power-ups.js"></script><script src="./lib/career.js"></script><script src="./lib/landmarks.js"></script><script src="./lib/collection-tokens.js"></script><script src="./lib/token-forge.js"></script>
+<script src="./lib/power-ups.js"></script><script src="./lib/career.js"></script><script src="./lib/landmarks.js"></script><script src="./lib/collection-tokens.js"></script><script src="./lib/token-forge.js"></script><script src="./lib/vault.js"></script>
 <script src="./lib/cloud-config.js"></script>
 <script src="./lib/account-controller.js"></script>
 <script src="./lib/account-firebase.js"></script>

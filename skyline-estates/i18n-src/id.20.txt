@@ -1,0 +1,33 @@
+4418|Brankas
+4419|Brankas Skyline
+4420|Sumber daya
+4421|Sumber daya
+4422|Penguat
+4423|Tampilan dadu
+4424|XP ganda
+4425|{#0} Inti Tempa · {#1} XP ganda
+4426|Inti Tempa
+4427|Untuk menggabungkan token
+4428|Menggandakan XP pertandingan berikutnya
+4429|Milikmu selamanya
+4430|Dimiliki: {#0}
+4431|Siap digabungkan
+4432|{#0} dari {#1} untuk satu gabungan
+4433|Menangkan Skyline Duel peringkat
+4434|{#0}/{#1} hari ini
+4435|Tingkat Musim
+4436|Hadiah acara
+4437|Gabungan butuh dua token Kaotis dari keluarga yang sama.
+4438|Lihat token
+4439|Buka Musim
+4440|Satu dipakai otomatis tiap pertandingan selesai.
+4441|Dadu standar.
+4442|Tampilan untuk dadumu. Tidak mengubah hasil lemparan.
+4443|Belum dimiliki
+4444|Di Toko
+4445|Hadiah Musim Premium
+4446|Capai liga {@0}
+4447|Belum ada penguat
+4448|XP ganda didapat dari Musim, Putaran, dan Toko.
+4449|Belum ada apa pun di sini.
+4450|{#0} Inti Tempa · {#1} XP ganda

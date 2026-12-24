@@ -1,0 +1,31 @@
+4451|Rekabetler
+4452|Arkadaşlarına karşı özel Skyline Duel’ler. Skoru yalnızca ikiniz görürsünüz.
+4453|Öndesin
+4454|Rakibin önde
+4455|Berabere
+4456|{#0} düello
+4457|{#0} düello
+4458|{#0} düello · {#1} beraberlik
+4459|{#0} düello · {#1} beraberlik
+4460|Son düello
+4461|Rekabeti başlatmak için bu arkadaşınla düello yap.
+4462|Rekabet başlatmak için bir arkadaşınla düello yap.
+4463|Rövanş
+4464|Meydan oku
+4465|Rekabetler henüz kullanılamıyor. Daha sonra tekrar dene.
+4466|Kayıt başladığından beri sayılır. Dereceli maçlar ve diğer modlar dahil değildir.
+4467|Davet gönderildi. 10 dakika geçerli.
+4468|Çevrim içi
+4469|Çevrim dışı
+4470|Platin Arma
+4471|Altın ve 25 galibiyet
+4472|Altın simge yapı ve 25 galibiyet
+4473|Önce Altın’ı kazan
+4474|Armayı tak
+4475|Platin simge yapı kazanıldı! Platin Arma senin.
+4476|Yenilgi
+4477|Beraberlik
+4478|{#0} galibiyet, {#1} yenilgi, {#2} beraberlik
+4479|Arkadaşların, ekibin, rekabetlerin, dereceli düelloların ve Weekend Cup kayıtların da silinir. Rakiplerin kendi sonuçları, adın olmadan kalır.
+4480|Çevrim içi kayıtların silinemedi, bu yüzden hesabın silinmedi. Lütfen tekrar dene.
+4481|Eski oyuncu

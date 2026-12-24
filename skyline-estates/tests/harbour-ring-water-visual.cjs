@@ -9,7 +9,7 @@ assert.doesNotMatch(source,/@keyframes\s+hrWater\b/,'obsolete water-band animati
 assert.match(source,/html\.light\s+\.hr-sky:before\{content:none\}/,'light mode cannot restore the overlay');
 assert.match(source,/url\(art\/ring-golden\.jpg\)/,'original golden-hour photograph remains');
 assert.match(source,/art\/ring-day\.jpg/,'daylight photograph remains available');
-assert.match(source,/\.hr-boat\{animation:hrSail/,'boat animation remains intact');
+assert.doesNotMatch(source,/hr-boat|hrSail/,'the drawn boats are gone; the painted harbour has its own');
 assert.match(source,/prefers-reduced-motion:reduce/,'reduced-motion accessibility remains');
 assert.match(source,/\.hr-b\{[^}]*min-height:44px/,'primary action buttons retain touch target size');
 assert.match(source,/\.hr-ib\{[^}]*width:44px;height:44px/,'icon actions retain touch target size');

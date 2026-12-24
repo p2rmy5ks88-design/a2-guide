@@ -46,7 +46,9 @@
  const perkList=R=>R?String(R.txt||'').split(' · ').slice(1).join(' · '):'';
  const art=(a,b)=>{const A=typeof ascArt==='function'?ascArt(a,b):null;return A?{...A,src:'items/forge/asc-'+A.slug+'.webp'}:null};
  const title=(a,b)=>typeof ascName==='function'?ascName(a,b):'Ascendant '+nm(a);
- const img=t=>{const c=document.querySelector(`.rf-token-card[data-token="${CSS.escape(t)}"] img`);return c&&c.src?`<img src="${esc(c.src)}" alt="">`:`<span class="tf-emo">${esc(t)}</span>`};
+ // Opened from the Vault there are no token cards on screen, so use the token's own picture file.
+ const pic=t=>{const s=typeof TOK_SLUG!=='undefined'&&TOK_SLUG[t],e=s&&typeof ITEM_PICS!=='undefined'&&ITEM_PICS['tok-'+s];return e?`<img src="items/tok-${s}.${e}" alt="">`:`<span class="tf-emo">${esc(t)}</span>`};
+ const img=t=>{const c=document.querySelector(`.rf-token-card[data-token="${CSS.escape(t)}"] img`);return c&&c.src?`<img src="${esc(c.src)}" alt="">`:pic(t)};
 
  /* ---- Forge flow ---- */
  async function open(base){if(typeof modal!=='function')return;const F=fam(base);

@@ -1,0 +1,31 @@
+4451|Rivalità
+4452|I tuoi Skyline Duel privati contro amici. Solo voi due vedete il punteggio.
+4453|Sei in vantaggio
+4454|Il rivale è in vantaggio
+4455|In parità
+4456|{#0} duello
+4457|{#0} duelli
+4458|{#0} duelli · {#1} pareggio
+4459|{#0} duelli · {#1} pareggi
+4460|Ultimo duello
+4461|Gioca un duello con questo amico per iniziare la rivalità.
+4462|Gioca un duello con un amico per iniziare una rivalità.
+4463|Rivincita
+4464|Sfida
+4465|Le rivalità non sono ancora disponibili. Riprova più tardi.
+4466|Conteggiato dall’inizio della registrazione. Partite classificate e altre modalità escluse.
+4467|Invito inviato. Vale 10 minuti.
+4468|Online
+4469|Offline
+4470|Stemma di Platino
+4471|Oro e 25 vittorie
+4472|Monumento d’Oro e 25 vittorie
+4473|Ottieni prima l’Oro
+4474|Indossa stemma
+4475|Monumento di Platino ottenuto! Lo Stemma di Platino è tuo.
+4476|Sconfitta
+4477|Pareggio
+4478|{#0} vittorie, {#1} sconfitte, {#2} pareggi
+4479|Vengono eliminati anche amici, squadra, rivalità, duelli classificati e Weekend Cup. Gli avversari mantengono i propri risultati, senza il tuo nome.
+4480|Non è stato possibile rimuovere i tuoi dati online, quindi l’account non è stato eliminato. Riprova.
+4481|Ex giocatore

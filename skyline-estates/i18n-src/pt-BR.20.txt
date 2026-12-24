@@ -1,0 +1,33 @@
+4418|Cofre
+4419|Cofre Skyline
+4420|Recursos
+4421|Recurso
+4422|Impulso
+4423|Visual de dados
+4424|XP em dobro
+4425|{#0} Núcleos de Forja · {#1} XP em dobro
+4426|Núcleo de Forja
+4427|Para fusões na Forja
+4428|Dobra a XP da próxima partida
+4429|Seu para sempre
+4430|Você tem: {#0}
+4431|Pronto para uma fusão
+4432|{#0} de {#1} para uma fusão
+4433|Vença Skyline Duels ranqueados
+4434|{#0}/{#1} hoje
+4435|Níveis da Temporada
+4436|Presentes de eventos
+4437|As fusões precisam de dois peões Caóticos da mesma família.
+4438|Ver peões
+4439|Abrir Temporada
+4440|Um é usado automaticamente ao terminar cada partida.
+4441|Os dados padrão.
+4442|Um visual para seus dados. Não muda suas jogadas.
+4443|Ainda não são seus
+4444|Na Loja
+4445|Recompensa da Temporada Premium
+4446|Chegue à liga {@0}
+4447|Nenhum impulso guardado
+4448|A XP em dobro vem da Temporada, da Roleta e da Loja.
+4449|Nada guardado aqui ainda.
+4450|{#0} Núcleo de Forja · {#1} XP em dobro
