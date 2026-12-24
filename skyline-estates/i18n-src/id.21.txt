@@ -1,0 +1,28 @@
+4451|Rivalitas
+4452|Skyline Duel pribadimu melawan teman. Hanya kalian berdua yang melihat skornya.
+4453|Kamu unggul
+4454|Rivalmu unggul
+4455|Seri
+4456|{#0} duel
+4457|{#0} duel
+4458|{#0} duel · {#1} seri
+4459|{#0} duel · {#1} seri
+4460|Duel terakhir
+4461|Mainkan duel dengan teman ini untuk memulai rivalitas.
+4462|Mainkan duel dengan teman untuk memulai rivalitas.
+4463|Tanding ulang
+4464|Tantang
+4465|Rivalitas belum tersedia. Coba lagi nanti.
+4466|Dihitung sejak pencatatan dimulai. Pertandingan peringkat dan mode lain tidak termasuk.
+4467|Undangan terkirim. Berlaku 10 menit.
+4468|Online
+4469|Offline
+4470|Lambang Platinum
+4471|Emas dan 25 kemenangan
+4472|Landmark Emas dan 25 kemenangan
+4473|Raih Emas dulu
+4474|Pakai lambang
+4475|Landmark Platinum diraih! Lambang Platinum milikmu.
+4476|Kalah
+4477|Seri
+4478|{#0} menang, {#1} kalah, {#2} seri

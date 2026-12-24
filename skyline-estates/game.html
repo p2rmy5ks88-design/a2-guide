@@ -1946,6 +1946,10 @@ img.mdl.ipic{display:block;object-fit:cover;border-radius:14px;aspect-ratio:1/1;
 /* Holiday Lights frame (holiday events): string-light red, pine green, gold and snow white */
 .avf.fr-holiday::before{background:conic-gradient(#ff4a5e,#ffd36b,#2fbf71,#ffffff,#ff4a5e,#ffd36b,#2fbf71,#ffffff,#ff4a5e);animation-duration:4s}
 .avf.fr-holiday{filter:drop-shadow(0 0 7px rgba(255,211,107,.65))}
+.avf.fr-platinum::before{background:conic-gradient(#ffffff,#9fd3ea,#5f8ba6,#e9f7ff,#8fb7cc,#ffffff);animation-duration:4.5s}
+.avf.fr-platinum{filter:drop-shadow(0 0 8px rgba(176,226,247,.75))}
+.avcrest{position:absolute;right:-3px;bottom:-3px;width:38%;min-width:14px;max-width:30px;aspect-ratio:5/6;z-index:2;clip-path:polygon(0 0,100% 0,100% 58%,50% 100%,0 58%);background:linear-gradient(135deg,#fff 12%,#a9d8ec 45%,#5f8ba6 52%,#e9f7ff 88%)}
+.avcrest::after{content:'';position:absolute;inset:16%;clip-path:polygon(0 100%,0 45%,24% 45%,24% 20%,42% 20%,42% 0,60% 0,60% 30%,78% 30%,78% 55%,100% 55%,100% 100%);background:#16324a;transform:translateY(-10%)}
 .iart.gala{display:grid;place-items:center;width:100%;height:100%}
 .iart.gala .pav{width:56px;height:56px}
 /* score box dice follow the equipped dice set */
@@ -5599,11 +5603,12 @@ const champCount=()=>Object.keys(PREF.champ).length;
 function frameDef(id){if(!id)return null;
   if(id==='gala'){const own=!!(PREF.inv.frame&&PREF.inv.frame.gala),t=typeof seasonTierNow==='function'&&season().prem?seasonTierNow():0;return{id,name:'Skyline Gala',cls:'fr-gala',how:'Premium Season pass, tier 40',own,coins:0,prog:[own?40:Math.min(40,t),40]}}
   if(id==='holiday')return{id,name:'Holiday Lights',cls:'fr-holiday',how:'Holiday event track, tier 5',own:!!(PREF.inv.frame&&PREF.inv.frame.holiday),coins:0,prog:[PREF.inv.frame&&PREF.inv.frame.holiday?1:0,1]};
+  if(id==='platinum'){const own=!!(PREF.inv.frame&&PREF.inv.frame.platinum);return{id,name:'Platinum Crest',cls:'fr-platinum',how:'Gold landmark and 25 wins',own,coins:0,prog:[own?25:Math.min(25,cstat(PLAY_CITIES[0]).wins||0),25]}}
   if(id==='crown')return{id,name:'Skyline Crown',cls:'fr-crown',how:`Become Champion of Skyline International`,own:champCount()>=PLAY_CITIES.length,coins:CROWN_COINS,prog:[champCount(),CITY_ORDER.length]};
   const c=id.slice(2);if(!CITY_DATA[c])return null;const cols=countryOf(c).cols||['#E2B54A','#FFFFFF'];
   return{id,city:c,name:`${CITY_DATA[c].name} Champion`,cls:'fr-city',st:`--a:${cols[0]};--b:${cols[1]||'#FFFFFF'};--c:${cols[2]||'#E2B54A'}`,how:`Earn all ${CT.length} awards in ${CITY_DATA[c].name}`,own:cityDone(c)>=CT.length,coins:CHAMP_COINS,xp:CHAMP_XP,prog:[cityDone(c),CT.length]}}
 const myFrame=()=>{const f=frameDef(PREF.eq.frame);return f&&f.own?f:null};
-function framed(inner,f){if(f===undefined)f=myFrame();if(!f)return inner;return `<span class="avf ${f.cls}" style="${f.st||''}">${inner}${f.id==='crown'?'<i class="avcrown" aria-hidden="true"></i>':''}</span>`}
+function framed(inner,f){if(f===undefined)f=myFrame();if(!f)return inner;return `<span class="avf ${f.cls}" style="${f.st||''}">${inner}${f.id==='crown'?'<i class="avcrown" aria-hidden="true"></i>':f.id==='platinum'?'<i class="avcrest" aria-hidden="true"></i>':''}</span>`}
 /* pay Champion rewards (also for cities finished before this update) and queue the frame reveals */
 function champCheck(live){let any=false;
   CITY_ORDER.forEach(c=>{if(cityDone(c)>=CT.length&&!PREF.champ[c]){PREF.champ[c]=Date.now();const nm=CITY_DATA[c].name;addCoins(CHAMP_COINS,`${nm} Champion`);addXP(CHAMP_XP,`${nm} Champion`);PREF.frameNew.push('c:'+c);any=true;
@@ -5623,7 +5628,7 @@ function framePicker(){const ids=frameIds(),defs=ids.map(frameDef).filter(Boolea
   const next=defs.filter(f=>!f.own).sort((a,b)=>(b.prog[0]/b.prog[1])-(a.prog[0]/a.prog[1])).slice(0,Math.max(2,5-own.length));
   const chip=(f,lock)=>`<button class="frchip${lock?' lock':''}${(PREF.eq.frame||'')===(f?f.id:'')?' on':''}" data-f="${f?f.id:''}"${lock?' aria-disabled="true"':''} title="${esc(f?(lock?f.how:f.name):'No frame')}">${framed(`<span class="pav sm">${charSVG(myChar(),44)}</span>`,f||null)}<b>${esc(f?f.name.replace(' Champion',''):'None')}</b><small>${f?(lock?`${f.prog[0]}/${f.prog[1]}`:(PREF.eq.frame===f.id?'Wearing':'Owned')):(PREF.eq.frame?'':'Wearing')}</small></button>`;
   return `<div class="card frcard"><div class="ch">Avatar frame <small>Become a City Champion (all ${CT.length} awards in a city) to earn its frame</small></div><div class="frrow">${chip(null)}${own.map(f=>chip(f)).join('')}${next.map(f=>chip(f,true)).join('')}</div></div>`}
-const frameIds=()=>['gala','crown'].concat(PREF.inv.frame&&PREF.inv.frame.holiday?['holiday']:[],CITY_ORDER.map(c=>'c:'+c));
+const frameIds=()=>['gala','crown'].concat(PREF.inv.frame&&PREF.inv.frame.holiday?['holiday']:[],['platinum'],CITY_ORDER.map(c=>'c:'+c));
 {const _pc=paneCast;paneCast=function(T){_pc(T);const pv=T.querySelector('.profcard .pav');if(pv&&myFrame())pv.outerHTML=framed(pv.outerHTML);const pc=T.querySelector('.profcard');if(!pc)return;
   pc.insertAdjacentHTML('afterend',framePicker());T.querySelectorAll('.frchip').forEach(b=>b.onclick=()=>{if(b.classList.contains('lock')){toast(b.title);return}PREF.eq.frame=b.dataset.f;savePref();railProfile();homeTab('cast')})}}
 /* the peek: every city's award page shows the Champion frame it pays out */

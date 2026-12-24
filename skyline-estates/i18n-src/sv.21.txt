@@ -1,0 +1,28 @@
+4451|Rivaliteter
+4452|Dina privata Skyline Duels mot vänner. Bara ni två ser ställningen.
+4453|Du leder
+4454|Din rival leder
+4455|Lika
+4456|{#0} duell
+4457|{#0} dueller
+4458|{#0} dueller · {#1} oavgjord
+4459|{#0} dueller · {#1} oavgjorda
+4460|Senaste duellen
+4461|Spela en duell mot vännen för att starta er rivalitet.
+4462|Spela en duell mot en vän för att starta en rivalitet.
+4463|Revansch
+4464|Utmana
+4465|Rivaliteter är inte tillgängliga än. Försök igen senare.
+4466|Räknat sedan registreringen började. Rankade matcher och andra lägen ingår inte.
+4467|Inbjudan skickad. Den gäller i 10 minuter.
+4468|Online
+4469|Offline
+4470|Platinavapen
+4471|Guld och 25 vinster
+4472|Guldlandmärke och 25 vinster
+4473|Ta Guld först
+4474|Bär vapnet
+4475|Platinalandmärke vunnet! Platinavapnet är ditt.
+4476|Förlust
+4477|Oavgjort
+4478|{#0} vinster, {#1} förluster, {#2} oavgjorda

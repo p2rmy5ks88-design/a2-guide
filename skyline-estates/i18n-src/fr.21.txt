@@ -1,0 +1,28 @@
+4451|Rivalités
+4452|Tes Skyline Duels privés entre amis. Vous seuls voyez le score.
+4453|Tu mènes
+4454|Ton rival mène
+4455|Égalité
+4456|{#0} duel
+4457|{#0} duels
+4458|{#0} duels · {#1} nul
+4459|{#0} duels · {#1} nuls
+4460|Dernier duel
+4461|Joue un duel avec cet ami pour lancer votre rivalité.
+4462|Joue un duel avec un ami pour lancer une rivalité.
+4463|Revanche
+4464|Défier
+4465|Les rivalités ne sont pas encore disponibles. Réessaie plus tard.
+4466|Compté depuis le début du suivi. Parties classées et autres modes non inclus.
+4467|Invitation envoyée. Valable 10 minutes.
+4468|En ligne
+4469|Hors ligne
+4470|Blason de Platine
+4471|Or et 25 victoires
+4472|Monument d’Or et 25 victoires
+4473|Obtiens d’abord l’Or
+4474|Porter le blason
+4475|Monument de Platine obtenu ! Le Blason de Platine est à toi.
+4476|Défaite
+4477|Match nul
+4478|{#0} victoires, {#1} défaites, {#2} nuls

@@ -1,0 +1,28 @@
+4451|Rivalidades
+4452|Tus Skyline Duels privados contra amigos. Solo vosotros dos veis el marcador.
+4453|Vas ganando
+4454|Tu rival va ganando
+4455|Empatados
+4456|{#0} duelo
+4457|{#0} duelos
+4458|{#0} duelos · {#1} empate
+4459|{#0} duelos · {#1} empates
+4460|Último duelo
+4461|Juega un duelo con este amigo para empezar la rivalidad.
+4462|Juega un duelo con un amigo para empezar una rivalidad.
+4463|Revancha
+4464|Desafiar
+4465|Las rivalidades aún no están disponibles. Inténtalo más tarde.
+4466|Contado desde que empezó el registro. No incluye partidas clasificatorias ni otros modos.
+4467|Invitación enviada. Vale 10 minutos.
+4468|En línea
+4469|Desconectado
+4470|Emblema de Platino
+4471|Oro y 25 victorias
+4472|Monumento de Oro y 25 victorias
+4473|Consigue primero el Oro
+4474|Llevar emblema
+4475|¡Monumento de Platino conseguido! El Emblema de Platino es tuyo.
+4476|Derrota
+4477|Empate
+4478|{#0} victorias, {#1} derrotas, {#2} empates

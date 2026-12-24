@@ -14,6 +14,7 @@ const SC=require('./season-content.cjs');
 const INBOX=require('./inbox.cjs');
 const {look:tokenLook}=require('./token-look.cjs');
 const {createRankedDuel}=require('./ranked-duel.cjs');
+const Rivals=require('./rivalries.cjs');
 const fail=(s,c)=>{throw new ServiceError(s,c)};
 const CODE=/^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{5}$/,LC_CLIENT_MIN=1,MAX_SEATS=4;
 const plain=x=>x&&typeof x==='object'&&!Array.isArray(x);
@@ -46,6 +47,9 @@ function createLivingCityService({db,verifyIdToken,root=path.resolve(__dirname,'
   const today=()=>new Date(clock()).toISOString().slice(0,10);
   const ranked=createRankedDuel({db,clock,engine:eng,code5,admit,identity,cleanName,requireClient,fail,turnMs:DUEL_TURN_MS});
   const settleDuel=(room,st)=>ranked.settle(room,st);
+  const rivals=Rivals.createRivalries({db,clock,engine:eng,fail});
+  // A finished match is saved with whatever it counts towards, in one write: the ranked ladder, a friends' rivalry, or nothing.
+  const finish=(next,st,rev)=>next.queued?ranked.commitFinished(next,st,rev):Rivals.eligible(next)?rivals.commitFinished(next,st,rev):commit(next.code,rev,next);
   return{
     // Owner-edited Season content (skylineV2/seasons/s<N>), checked and cached for a minute. Never blocks the app.
     async seasonContent(){if(clock()-seasonCache.at<60000)return seasonCache.v;let all=null;try{all=await read('skylineV2/seasons')}catch{}
@@ -70,15 +74,16 @@ function createLivingCityService({db,verifyIdToken,root=path.resolve(__dirname,'
       const ai=Number.isInteger(b.ai)?b.ai:0;if(ai<0||r.seats.length+ai>MAX_SEATS||r.seats.length+ai<2)fail(400,'invalid-seat-count');
       const seats=r.seats.map(s=>({uid:s.uid,name:s.name,...(s.look?{look:tokenLook(s.look)}:{})})).concat([...Array(ai)].map((_,k)=>({ai:true,name:['Kofi','Mei','Lucas'][k]})));
       const duel=b.mode==='duel';if(duel&&(r.seats.length!==2||ai!==0))fail(400,'duel-needs-two-players');
+      const friendDuel=duel&&!r.test&&(await read('skylineV2/flags/social'))===true&&Rivals.mutual(await read('skylineV2/social/profiles'),r.seats[0].uid,r.seats[1].uid);
       let st;try{const timed=duel?{mode:'timed',rounds:15,duel:1}:{...(b.mode==='timed'&&[10,20,30].includes(b.rounds)?{mode:'timed',rounds:b.rounds}:{mode:'classic'}),perks:true};
       st=await eng().create({seats,set:{city:r.city,...timed},seed:crypto.randomBytes(12).toString('hex'),scenario:r.test&&b.scenario==='lc-test'?'lc-test':null})}catch(e){if(e instanceof EngineError)fail(e.status,e.code);throw e}
-      const next={...r,status:'playing',match:JSON.stringify(st),revision:r.revision+1,...(duel?{duel:true,deadline:clock()+DUEL_TURN_MS}:{})};await commit(r.code,r.revision,next);return{...lobbyView(next,uid),game:eng().view(st,uid)}},
+      const next={...r,status:'playing',match:JSON.stringify(st),revision:r.revision+1,...(duel?{duel:true,deadline:clock()+DUEL_TURN_MS,...(friendDuel?{friendDuel:true}:{})}:{})};await commit(r.code,r.revision,next);return{...lobbyView(next,uid),game:eng().view(st,uid)}},
     async act(token,b){const uid=await identity(token);const r=await member(b&&b.code,uid);if(r.status!=='playing')fail(409,'not-playing');
       if(!plain(b.answer)||!Number.isSafeInteger(b.revision))fail(400,'invalid-action');let st;
       const prev=JSON.parse(r.match);
       try{st=await eng().act(prev,uid,{revision:b.revision,answer:b.answer})}catch(e){if(e instanceof EngineError){if(r.test)await bump(r.code,'rejected',e.code);fail(e.status,e.code)}throw e}
       const audit=r.test?tally(r.audit,'answered',prev.boundary&&prev.boundary.type,b.answer.assets):r.audit;
-      const next={...r,match:JSON.stringify(st),status:st.over?'finished':'playing',...(st.over?{finishedAt:clock()}:{}),revision:r.revision+1,...(audit?{audit}:{}),...(r.duel?{deadline:clock()+DUEL_TURN_MS}:{})};if(st.over&&next.queued)await ranked.commitFinished(next,st,r.revision);else await commit(r.code,r.revision,next);return{game:eng().view(st,uid)}},
+      const next={...r,match:JSON.stringify(st),status:st.over?'finished':'playing',...(st.over?{finishedAt:clock()}:{}),revision:r.revision+1,...(audit?{audit}:{}),...(r.duel?{deadline:clock()+DUEL_TURN_MS}:{})};if(st.over)await finish(next,st,r.revision);else await commit(r.code,r.revision,next);return{game:eng().view(st,uid)}},
     // Skyline Duel matchmaking (Stage 4, first come first served; ratings come in Stage 5). One waiting slot per pool
     // (test or live). Calling again refreshes your place and returns your match once paired. Entries expire after 60 s.
     async queue(token,b){return ranked.queue(token,b)},
@@ -100,6 +105,6 @@ function createLivingCityService({db,verifyIdToken,root=path.resolve(__dirname,'
     async timeout(token,b){const uid=await identity(token);const r=await member(b&&b.code,uid);if(!r.duel)fail(400,'not-a-duel');if(r.status!=='playing')fail(409,'not-playing');
       if(!Number.isSafeInteger(b.revision))fail(400,'invalid-action');const prev=JSON.parse(r.match);if(b.revision!==prev.revision)fail(409,'stale-revision');
       if(clock()<r.deadline)fail(409,'not-yet');let st;try{st=await eng().timeout(prev)}catch(e){if(e instanceof EngineError)fail(e.status,e.code);throw e}
-      const next={...r,match:JSON.stringify(st),status:st.over?'finished':'playing',revision:r.revision+1,deadline:clock()+DUEL_TURN_MS};if(st.over&&next.queued)await ranked.commitFinished(next,st,r.revision);else await commit(r.code,r.revision,next);return{game:eng().view(st,uid),forfeit:st.forfeit??null}},
+      const next={...r,match:JSON.stringify(st),status:st.over?'finished':'playing',revision:r.revision+1,deadline:clock()+DUEL_TURN_MS};if(st.over)await finish(next,st,r.revision);else await commit(r.code,r.revision,next);return{game:eng().view(st,uid),forfeit:st.forfeit??null}},
     async state(token,b){const uid=await identity(token);const r=await member(b&&b.code,uid);if(r.status==='finished')await settleDuel(r,JSON.parse(r.match));return{...lobbyView(r,uid),game:r.match?eng().view(JSON.parse(r.match),uid):null,...(r.duel&&r.status==='playing'?{duel:true,turnMsLeft:Math.max(0,r.deadline-clock())}:{})}}}}
 module.exports={createLivingCityService,LC_CLIENT_MIN,DUEL_TURN_MS};
