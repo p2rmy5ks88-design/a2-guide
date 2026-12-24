@@ -26,3 +26,6 @@
 4476|Sconfitta
 4477|Pareggio
 4478|{#0} vittorie, {#1} sconfitte, {#2} pareggi
+4479|Vengono eliminati anche amici, squadra, rivalità, duelli classificati e Weekend Cup. Gli avversari mantengono i propri risultati, senza il tuo nome.
+4480|Non è stato possibile rimuovere i tuoi dati online, quindi l’account non è stato eliminato. Riprova.
+4481|Ex giocatore

@@ -188,7 +188,13 @@ window.SkylineCloud={
   finally{done()}
   return true;
  },
- async deletePlayer(token){const api=http();const r=await api.request('DELETE','/v1/account',null,token);const owner=PREF.cloudOwner;if(owner)engine.detach(owner);try{await store?.stop()}catch(e){}return r},
+ async deletePlayer(token){const api=http();
+  // Online records first (friends, crews, Rivalries, ranked Duels, matches): once the account is gone nobody can ask for it.
+  // Only a server that does not have this route yet (404) is skipped; any other failure stops here so nothing is half removed.
+  const online=(window.SKYLINE_COMPETITION&&window.SKYLINE_COMPETITION.service)||'https://europe-west1-eko-estates.cloudfunctions.net/skylineCompetition';
+  let er;try{er=await fetch(online+'/v3/account/erase',{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+token},body:'{}'})}catch(e){throw Object.assign(Error('Online records could not be removed'),{code:'account/online-removal-failed'})}
+  if(!er.ok&&er.status!==404)throw Object.assign(Error('Online records could not be removed'),{code:er.status===401?'auth/requires-recent-login':'account/online-removal-failed'});
+  const r=await api.request('DELETE','/v1/account',null,token);const owner=PREF.cloudOwner;if(owner)engine.detach(owner);try{await store?.stop()}catch(e){}return r},
  deviceSection(body,{el,button}){const box=el('div',null,{className:'sky-cloud'});box.append(el('h3','This device’s save'),el('p','Keep your own copy of this device’s progress (coins, collection and settings) before testing.'));button(box,'Save a copy of my progress',exportSave);body.prepend(box)},
  accountSection(body,user,{el,button,act}){
   const s=engine.status(),box=el('div',null,{className:'sky-cloud'});

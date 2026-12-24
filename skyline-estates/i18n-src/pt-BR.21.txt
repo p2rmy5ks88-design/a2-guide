@@ -26,3 +26,6 @@
 4476|Derrota
 4477|Empate
 4478|{#0} vitórias, {#1} derrotas, {#2} empates
+4479|Seus amigos, equipe, rivalidades, duelos ranqueados e a Weekend Cup também são excluídos. Os adversários mantêm os próprios resultados, sem o seu nome.
+4480|Não foi possível remover seus registros online, então sua conta não foi excluída. Tente novamente.
+4481|Ex-jogador

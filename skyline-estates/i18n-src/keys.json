@@ -4477,5 +4477,8 @@
 "Platinum landmark earned! The Platinum Crest is yours.",
 "Loss",
 "Draw",
-"{#0} wins, {#1} losses, {#2} draws"
+"{#0} wins, {#1} losses, {#2} draws",
+"Your friends, crew, Rivalries, ranked Duel and Weekend Cup records are deleted too. Opponents keep their own results, with your name removed.",
+"Your online records could not be removed, so your account was not deleted. Please try again.",
+"Former player"
 ]

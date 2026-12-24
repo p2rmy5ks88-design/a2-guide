@@ -26,3 +26,6 @@
 4476|Derrota
 4477|Empate
 4478|{#0} victorias, {#1} derrotas, {#2} empates
+4479|También se borran tus amigos, equipo, rivalidades, duelos clasificatorios y la Weekend Cup. Tus rivales conservan sus resultados, sin tu nombre.
+4480|No se pudieron borrar tus datos en línea, así que tu cuenta no se ha eliminado. Inténtalo de nuevo.
+4481|Exjugador

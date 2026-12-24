@@ -26,3 +26,6 @@
 4476|Kalah
 4477|Seri
 4478|{#0} menang, {#1} kalah, {#2} seri
+4479|Teman, kru, rivalitas, duel peringkat, dan catatan Weekend Cup kamu juga dihapus. Lawan tetap menyimpan hasilnya sendiri, tanpa namamu.
+4480|Catatan online-mu tidak dapat dihapus, jadi akunmu belum dihapus. Coba lagi.
+4481|Mantan pemain

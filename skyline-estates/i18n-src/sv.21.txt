@@ -26,3 +26,6 @@
 4476|Förlust
 4477|Oavgjort
 4478|{#0} vinster, {#1} förluster, {#2} oavgjorda
+4479|Även dina vänner, ditt crew, rivaliteter, rankade dueller och Weekend Cup-resultat raderas. Motståndare behåller sina egna resultat, utan ditt namn.
+4480|Dina onlineuppgifter kunde inte tas bort, så ditt konto raderades inte. Försök igen.
+4481|Tidigare spelare

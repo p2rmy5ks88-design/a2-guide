@@ -26,3 +26,6 @@
 4476|Niederlage
 4477|Unentschieden
 4478|{#0} Siege, {#1} Niederlagen, {#2} Unentschieden
+4479|Auch deine Freunde, deine Crew, Rivalitäten, Ranglisten-Duelle und Weekend-Cup-Einträge werden gelöscht. Gegner behalten ihre Ergebnisse, ohne deinen Namen.
+4480|Deine Online-Daten konnten nicht entfernt werden, daher wurde dein Konto nicht gelöscht. Versuche es erneut.
+4481|Ehemaliger Spieler

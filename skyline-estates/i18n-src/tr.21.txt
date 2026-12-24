@@ -26,3 +26,6 @@
 4476|Yenilgi
 4477|Beraberlik
 4478|{#0} galibiyet, {#1} yenilgi, {#2} beraberlik
+4479|Arkadaşların, ekibin, rekabetlerin, dereceli düelloların ve Weekend Cup kayıtların da silinir. Rakiplerin kendi sonuçları, adın olmadan kalır.
+4480|Çevrim içi kayıtların silinemedi, bu yüzden hesabın silinmedi. Lütfen tekrar dene.
+4481|Eski oyuncu

@@ -26,3 +26,6 @@
 4476|Défaite
 4477|Match nul
 4478|{#0} victoires, {#1} défaites, {#2} nuls
+4479|Tes amis, ton équipe, tes rivalités, tes duels classés et la Weekend Cup sont aussi supprimés. Tes adversaires gardent leurs résultats, sans ton nom.
+4480|Tes données en ligne n’ont pas pu être supprimées, ton compte n’a donc pas été supprimé. Réessaie.
+4481|Ancien joueur
