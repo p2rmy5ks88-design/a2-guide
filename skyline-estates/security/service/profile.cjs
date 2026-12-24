@@ -18,7 +18,8 @@ const ID=/^[a-z0-9_-]{1,40}$/i,KEY=/^[a-z0-9_.:-]{1,64}$/i,REQ=/^[A-Za-z0-9_-]{1
 // Promo table is server-owned (hashes of 'skyline:'+normalized code). Plaintext never stored.
 const PROMOS=Object.freeze({
  '3eb64b641a84925181c72446845c5e300a9e2d75cb27bd64276c2b74fe286ba5':{coins:20000,xp:0,until:Date.UTC(2026,9,27,20,13)},
- 'a1e5403bee438785a3c349ed76b096e3bf93bcbab1f76bc93ad4b7c73872a80d':{coins:500000,xp:100000,until:Date.UTC(2026,10,4,11,15)}
+ 'a1e5403bee438785a3c349ed76b096e3bf93bcbab1f76bc93ad4b7c73872a80d':{coins:500000,xp:100000,until:Date.UTC(2026,10,4,11,15)},
+ '16f5891f8eea2c54d0e8156b6838c45d2fdad9248c5fcd56e61780f7f06b9feb':{coins:100000,xp:0,until:Date.UTC(2027,0,15,23)}
 });
 const promoHash=code=>hash('skyline:'+String(code||'').toUpperCase().replace(/[^A-Z0-9]/g,''));
 const utcDay=at=>new Date(at).toISOString().slice(0,10);

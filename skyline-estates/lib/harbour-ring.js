@@ -54,6 +54,8 @@ const css=`
 .hr-t:not(.c):not(.s) b{font:800 clamp(9.5px,2.8vh,11.5px)/1.12 var(--display,'Outfit',system-ui,sans-serif);color:#fff;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:break-word;hyphens:manual;-webkit-hyphens:manual;padding-right:2px}
 .hr-t:not(.c):not(.s) b.lg{font-size:clamp(8.5px,2.4vh,10px)}
 .hr-t .ct{font:700 clamp(8px,2.2vh,9.5px)/1.1 var(--body,'Manrope',system-ui,sans-serif);color:#b8c3da;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:2px}
+.hr-t .pr{font:800 clamp(8px,2.3vh,10px)/1.1 var(--body,'Manrope',system-ui,sans-serif);color:#f6d98f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hr-t.r .pr{color:#ffc2c4}html.light .hr-t .pr{color:#7a5200}html.light .hr-t.r .pr{color:#b3263a}
+@media(max-height:400px){.hr-t:not(.c):not(.s){padding-top:7px;gap:0}.hr-t:not(.c):not(.s) b{font-size:9.5px;line-height:1.05}.hr-t:not(.c):not(.s) b.lg{font-size:8.5px}}.hr-t .ct,.hr-t .pr,.hr-t:not(.c):not(.s) b{flex:none}
 .hr-t .ct .own{position:static;display:inline-block;width:8px;height:8px;margin-right:3px;vertical-align:-1px}
 .hr-t .ct .lvp{display:inline-flex;gap:1px;margin-left:3px;vertical-align:-1px;align-items:flex-end}.hr-t .ct .lvp span{width:3px;height:7px;border-radius:1px 1px 0 0}.hr-t .ct .lvp span.tw{width:4px;height:9px}
 .hr-t.y .lvp span{background:#ffe39b}.hr-t.r .lvp span{background:#ffb3b5}html.light .hr-t.y .lvp span{background:#b9832b}html.light .hr-t.r .lvp span{background:#c22d3d}
@@ -86,10 +88,7 @@ html.light .hr-t:not(.c):not(.s) b{color:#13284a}html.light .hr-t .ct{color:#4b5
 .hr-title b{font:700 18px/1 'Cinzel',Georgia,serif;letter-spacing:.06em}.hr-title small{font:700 8.5px/1 var(--body,'Manrope',sans-serif);letter-spacing:.3em;color:#f6e2a8}
 .hr-sky{position:absolute;left:0;right:0;bottom:58px;height:clamp(86px,32vh,160px);pointer-events:none;isolation:isolate}
 .hr-sky:before{content:none}/* Do not paint an opaque horizontal water band over the harbour photo. */
-.hr-boat{animation:hrSail 22s linear infinite;opacity:.8;transform:translate(-32px,81px)}
-.hr-boat-2{animation-duration:30s;opacity:.55}
-@keyframes hrSail{from{transform:translate(-32px,81px)}to{transform:translate(590px,81px)}}
-@media(prefers-reduced-motion:reduce){.hr-sky:before,.hr-boat,.hr-bld.rise,.hr-plot.changed{animation:none}.hr-boat{opacity:0}}
+@media(prefers-reduced-motion:reduce){.hr-sky:before,.hr-bld.rise,.hr-plot.changed{animation:none}}
 
 .hr-sky svg{position:absolute;left:0;bottom:0;width:100%;height:100%;overflow:visible}
 .hr-sky svg.hr-pl{left:auto;width:auto;height:100%;aspect-ratio:60/140;transform:translateX(-50%)}
@@ -113,6 +112,7 @@ html.light .hr-timer.low{background:radial-gradient(circle,#fff 0 15px,transpare
 .hr-b{flex:1 1 0;min-width:0;min-height:44px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4px 6px;border-radius:12px;border:1.5px solid rgba(255,255,255,.28);background:rgba(8,14,34,.92)}
 .hr-b b{font:800 13px/1 var(--display,'Outfit',sans-serif)}
 .hr-b small{font:600 10px/1.15 var(--body,'Manrope',sans-serif);color:#cfd7e8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.hr-b .nm{font-weight:800;color:#fff}.hr-b.g .nm{color:#241703}
 .hr-b.g{border-color:#fff1b8;background:linear-gradient(180deg,#ffe7a3,#d9a23a);color:#241703}.hr-b.g small{color:#4a3208}
 .hr-b.bad{border-color:#ff5a5f}.hr-b.bad b{color:#ffc2c4}
 .hr-b[disabled]{opacity:.45;cursor:default}
@@ -176,7 +176,7 @@ html.light .hr-t.y .own{background:#b9832b}html.light .hr-t.r .own{background:#c
 html.light .hr-t.s{background:rgba(240,246,255,.95)}html.light .hr-t.s svg{color:#2f6fd0}
 html.light .hr-t.c{border-color:#d9a23a;background:linear-gradient(180deg,#fff3cf,#f6dc93)}html.light .hr-t.c svg{color:#7a4f0a}html.light .hr-t.c b{color:#3a2504}
 html.light .hr-t.tg{box-shadow:0 0 0 2.5px #13284a,0 0 14px rgba(19,40,74,.45)}html.light .hr-t .n{background:#13284a;color:#fff}
-html.light .hr-b small{color:#3d4d6b}html.light .hr-b.g{color:#241703}html.light .hr-b.bad b{color:#b3263a}
+html.light .hr-b small{color:#3d4d6b}html.light .hr-b .nm{color:#13284a}html.light .hr-b.g{color:#241703}html.light .hr-b.bad b{color:#b3263a}
 html.light .hr-score b.a{color:#8a5a10}html.light .hr-score b.b{color:#b3263a}
 @media (max-height:360px){.hr-t em{font-size:11px}.hr-title{display:none}}
 @media (prefers-reduced-motion:reduce){.hr-score span i,.hr-tok{transition:none}.hr-bld.rise{animation:none}}
@@ -225,12 +225,14 @@ function tileHTML(t){const [r,c]=POS(t.i),tg=view.targets&&view.targets[t.i];let
     // Top line: owner mark, square number, building level, city. Street name below, up to two lines.
     const pips=t.lv?`<span class="lvp" aria-hidden="true">${t.lv===4?'<span class="tw"></span>':'<span></span>'.repeat(t.lv)}</span>`:'';
     inner=`<i class="st" style="background:${Dd.color}"></i><small class="ct">${t.o>=0?'<i class="own" aria-hidden="true"></i>':''}<em>${t.i}</em>${pips} · ${E(Dd.name)}</small><b${t.n.split(/\s+/).some(w=>w.length>7)?' class="lg"':''}>${softBreak(t.n)}</b>`;
+    // For sale: the price. Owned: what a visit is worth right now, + for your streets and − for the rival's.
+    inner+=`<small class="pr">${t.o<0?'':t.o===me?'+':'−'}${fmt(t.o<0?t.p:HR.rent(s,t))}</small>`;
     if(t.lock>s.round)inner+=`<span class="lk">${ICON.lock}</span>`}
   else{cls+=t.k==='corner'?' c':' s';inner=`<em>${t.i}</em>${ICON[t.id]||''}<b>${E(t.n)}</b>`}
   if(tg){cls+=' tg';inner+=`<span class="n">${tg}</span>`}
   const pos=view.tok||s.players.map(p=>p.pos);
   pos.forEach((q,p)=>{if(q===t.i)inner+=`<img class="hr-tok ${p===me?'a':'b'}${view.hop===p?' hop':''}" src="${E(s.players[p].avatar)}" alt="">`});
-  const label=t.k==='prop'?`${t.i}, ${t.n}, ${districtOf(t).name}, ${t.o===me?'yours':t.o===ai?name(ai)+"'s":'for sale '+fmt(t.p)}`:`${t.i}, ${t.n}`;
+  const label=t.k==='prop'?`${t.i}, ${t.n}, ${districtOf(t).name}, ${t.o===me?'yours, rent '+fmt(HR.rent(s,t)):t.o===ai?name(ai)+"'s, rent "+fmt(HR.rent(s,t)):'for sale '+fmt(t.p)}`:`${t.i}, ${t.n}`;
   return `<button class="${cls}" data-i="${t.i}" style="grid-row:${r};grid-column:${c}" aria-label="${E(label)}">${inner}</button>`}
 
 function outcome(p,target,passes){const t=s.tiles[target],P=s.players[p];let txt='';
@@ -246,7 +248,7 @@ function actHTML(){const d=D();if(!d)return '';
   if(view.auto)return `<p>Playing…</p>`;
   const P=s.players[me];
   switch(d.type){
-    case 'move':return die(s.dice[0])+die(s.dice[1])+s.options.map(o=>{const passes=(P.pos-P.home+24)%24+o.steps>=24;return `<button class="hr-b ${moveKind(me,o.target)}" data-move="${o.steps}"><b>Move ${o.steps}</b><small>${E(outcome(me,o.target,passes))}</small></button>`}).join('');
+    case 'move':return die(s.dice[0])+die(s.dice[1])+s.options.map(o=>{const passes=(P.pos-P.home+24)%24+o.steps>=24;return `<button class="hr-b ${moveKind(me,o.target)}" data-move="${o.steps}"><b>Move ${o.steps}</b>${s.tiles[o.target].k==='prop'||s.tiles[o.target].k==='corner'?`<small class="nm">${E(s.tiles[o.target].n)}</small>`:''}<small>${E(outcome(me,o.target,passes))}</small></button>`}).join('');
     case 'buy':{const t=s.tiles[d.tile];return `<p>Buy <b>${E(t.n)}</b> (${E(districtOf(t).name)}) for <b>${fmt(t.p)}</b>?</p><button class="hr-b g" data-a="buy"><b>Buy</b><small>${fmt(t.p)}</small></button><button class="hr-b" data-a="pass"><b>Pass</b><small>Sealed bid</small></button>`}
     case 'bid':{const t=s.tiles[d.tile];view.bid=view.bid==null?Math.min(P.cash,t.p):Math.min(view.bid,P.cash);
       return `<p>Secret bid for <b>${E(t.n)}</b> · list ${fmt(t.p)}</p><span class="hr-bid"><button class="hr-b" data-bid="-10" aria-label="Lower bid"><b>−</b></button><output aria-live="polite">${fmt(view.bid)}</output><button class="hr-b" data-bid="10" aria-label="Raise bid"><b>+</b></button></span><button class="hr-b g" data-a="bid" style="flex:none;width:96px"><b>Bid</b></button><button class="hr-b" data-a="nobid" style="flex:none;width:72px"><b>Skip</b></button>`}
@@ -289,13 +291,15 @@ function towersHTML(){
     const [pr,pc]=POS(t.i),back=pr===1||(pc===1&&pr===2)||(pc===9&&pr===3);
     // Horizontal position as a share of the centre width (the centre spans board columns 2–8).
     // The back row sits high enough that its number clears the front-row pad below it.
-    const xp=pc===1?2.2:pc===9?97.8:((pc-2)+.5)/7*100, y=back?51:78;
+    // Side columns sit just inside the edge, and the seven columns between them close up a little so no two plots touch.
+    const xp=pc===1?3.2:pc===9?96.8:11.5+(pc-2)/6*77, y=back?51:78;
     const p=t.o,lv=t.lv||0, key=t.i+':'+lv+':'+p;
     const side=p===me?'a':p===ai?'b':null;
     if(side)now.add(key);
     nextOwners.set(t.i,side||'neutral');
     const changed=plotOwners.has(t.i)&&plotOwners.get(t.i)!==(side||'neutral');
     if(changed)plotClaims.set(t.i,clock);
+    if(!side)return; // an unsold street has no plot yet: the harbour stays clear until someone buys
     const claimAge=clock-(plotClaims.get(t.i)||0),claimActive=claimAge>=0&&claimAge<650;
     const fill=side==='a'?'#e5b74f':side==='b'?'#e66a72':'#7993a1';
     const pad='<path d="M-15 78 L0 71.5 L15 78 L0 84.5Z" fill="'+fill+'" fill-opacity="'+(side?'.7':'.25')+'" stroke="'+fill+'" stroke-opacity=".85"/><text x="0" y="95" text-anchor="middle" class="hr-pn">'+t.i+'</text>';
@@ -314,16 +318,11 @@ function towersHTML(){
   built=now;plotOwners=nextOwners;
   for(const [id,at] of plotClaims)if(clock-at>=650)plotClaims.delete(id);
   for(const [id,at] of buildingRises)if(clock-at>=700)buildingRises.delete(id);
-  const boatPhase=(Date.now()%22000)/1000,boatPhase2=(Date.now()%30000)/1000;
   return '<svg viewBox="0 -26 560 118" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><defs>'+
     '<linearGradient id="hr-a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe7a3"/><stop offset="1" stop-color="#a8721f"/></linearGradient>'+
     '<linearGradient id="hr-b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb3b5"/><stop offset="1" stop-color="#8f1d2f"/></linearGradient>'+
     '<filter id="hr-glow-a" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#f2c457" flood-opacity=".55"/></filter>'+
-    '<filter id="hr-glow-b" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#ff5a5f" flood-opacity=".55"/></filter></defs>'+
-    '<path d="M0 66 Q140 52 280 66 T560 66 L560 92 H0Z" fill="#0c3650" opacity=".14"/>'+
-    '<path d="M0 83 Q140 76 280 83 T560 83" fill="none" stroke="#a3d7df" stroke-opacity=".22"/>'+
-    '<g class="hr-boat" style="animation-delay:-'+boatPhase+'s"><path d="M0 0h26l-5 6H6Z" fill="#e5ebec"/><path d="M13 -15v15h11Z" fill="#f5e7c3"/></g>'+
-    '<g class="hr-boat hr-boat-2" style="animation-delay:-'+boatPhase2+'s"><path d="M0 0h19l-4 5H3Z" fill="#f0f5f6"/></g></svg>'+plotsBack.join('')+plots.join('');
+    '<filter id="hr-glow-b" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#ff5a5f" flood-opacity=".55"/></filter></defs></svg>'+plotsBack.join('')+plots.join('');
 }
 
 function timerHTML(turnP){const left=view.deadline?Math.max(0,Math.ceil((view.deadline-Date.now())/1000)):0;
@@ -343,7 +342,7 @@ function render(){if(!root||!s)return;const d=D(),P=s.players;
     <button class="hr-card r${turnP===ai?' turn':''}" data-a="stats" aria-label="${E(name(ai))} stats"><img src="${E(P[ai].avatar)}" alt=""><span><b>${E(P[ai].name)}</b><small>${fmt(P[ai].cash)} cash</small></span></button>
   </header>
   <div class="hr-board">${s.tiles.map(tileHTML).join('')}
-    <div class="hr-centre"><div class="hr-title"><b>HARBOUR RING</b><small>${s.districts.length} CITIES THIS MATCH</small></div><div class="hr-sky" aria-hidden="true">${towersHTML()}</div><div class="hr-act" aria-live="polite">${actHTML()}</div></div>
+    <div class="hr-centre"><div class="hr-title"${s.tiles.some(t=>t.lv>0)?' style="visibility:hidden"':''}><b>HARBOUR RING</b><small>${s.districts.length} CITIES THIS MATCH</small></div><div class="hr-sky" aria-hidden="true">${towersHTML()}</div><div class="hr-act" aria-live="polite">${actHTML()}</div></div>
   </div>
   <footer class="hr-bot">
     <button class="hr-ib" data-a="menu" aria-label="Match menu">${ICON.menu}</button>
