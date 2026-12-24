@@ -1,0 +1,33 @@
+4418|Coffre
+4419|Coffre Skyline
+4420|Ressources
+4421|Ressource
+4422|Boost
+4423|Style de dés
+4424|XP doublée
+4425|{#0} Noyaux de forge · {#1} XP doublée
+4426|Noyau de forge
+4427|Pour les fusions à la Forge
+4428|Double l’XP de ta prochaine partie
+4429|À toi pour toujours
+4430|Possédés : {#0}
+4431|Prêt pour une fusion
+4432|{#0} sur {#1} pour une fusion
+4433|Gagne des Skyline Duels classés
+4434|{#0}/{#1} aujourd’hui
+4435|Paliers de la Saison
+4436|Cadeaux d’événements
+4437|Une fusion demande deux pions Chaotiques de la même famille.
+4438|Voir les pions
+4439|Ouvrir la Saison
+4440|Un exemplaire est utilisé automatiquement à la fin de chaque partie.
+4441|Les dés standard.
+4442|Un style pour tes dés. Il ne change pas tes lancers.
+4443|Pas encore obtenus
+4444|Dans la Boutique
+4445|Récompense de Saison Premium
+4446|Atteins la ligue {@0}
+4447|Aucun boost en réserve
+4448|L’XP doublée vient de la Saison, de la Roue et de la Boutique.
+4449|Rien ici pour l’instant.
+4450|{#0} Noyau de forge · {#1} XP doublée

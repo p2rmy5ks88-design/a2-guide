@@ -91,6 +91,7 @@ jobs:
           t 'node skyline-estates/tests/season-content.cjs'
           t 'node skyline-estates/tests/verified-leagues-browser.cjs'
           t 'node skyline-estates/tests/token-forge-browser.cjs'
+          t 'node skyline-estates/tests/skyline-vault-browser.cjs'
           t 'node skyline-estates/tests/token-forge-engine.cjs'
           t 'node skyline-estates/tests/i18n-browser.cjs'
           t 'node skyline-estates/tests/boards-7-10-browser.cjs'

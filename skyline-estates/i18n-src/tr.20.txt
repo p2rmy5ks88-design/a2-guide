@@ -1,0 +1,33 @@
+4418|Kasa
+4419|Skyline Kasası
+4420|Kaynaklar
+4421|Kaynak
+4422|Güçlendirme
+4423|Zar görünümü
+4424|Çift XP
+4425|{#0} Ocak Çekirdeği · {#1} Çift XP
+4426|Ocak Çekirdeği
+4427|Piyon birleştirmek için
+4428|Sonraki maçın XP’sini ikiye katlar
+4429|Kalıcı olarak senin
+4430|Sahip olunan: {#0}
+4431|Birleştirmeye hazır
+4432|Birleştirme için {#0} / {#1}
+4433|Dereceli Skyline Duel kazan
+4434|bugün {#0}/{#1}
+4435|Sezon seviyeleri
+4436|Etkinlik hediyeleri
+4437|Birleştirmek için aynı aileden iki Kaotik piyon gerekir.
+4438|Piyonları gör
+4439|Sezonu aç
+4440|Her maç bitince biri otomatik kullanılır.
+4441|Standart zarlar.
+4442|Zarların için bir görünüm. Atışlarını değiştirmez.
+4443|Henüz sende yok
+4444|Mağazada
+4445|Premium Sezon ödülü
+4446|{@0} ligine ulaş
+4447|Kayıtlı güçlendirme yok
+4448|Çift XP; Sezon, Şans Çarkı ve Mağaza’dan gelir.
+4449|Burada henüz bir şey yok.
+4450|{#0} Ocak Çekirdeği · {#1} Çift XP

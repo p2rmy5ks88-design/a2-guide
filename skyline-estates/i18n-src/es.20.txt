@@ -1,0 +1,33 @@
+4418|Bóveda
+4419|Bóveda Skyline
+4420|Recursos
+4421|Recurso
+4422|Potenciador
+4423|Diseño de dados
+4424|XP doble
+4425|{#0} Núcleos de forja · {#1} XP doble
+4426|Núcleo de forja
+4427|Para fusiones en la Forja
+4428|Duplica la XP de tu próxima partida
+4429|Tuyo para siempre
+4430|Tienes: {#0}
+4431|Listo para una fusión
+4432|{#0} de {#1} para una fusión
+4433|Gana Skyline Duels clasificatorios
+4434|{#0}/{#1} hoy
+4435|Niveles de la Temporada
+4436|Regalos de eventos
+4437|Las fusiones necesitan dos fichas Caóticas de la misma familia.
+4438|Ver fichas
+4439|Abrir Temporada
+4440|Se usa uno automáticamente al terminar cada partida.
+4441|Los dados estándar.
+4442|Un aspecto para tus dados. No cambia tus tiradas.
+4443|Aún no los tienes
+4444|En la Tienda
+4445|Recompensa de Temporada Premium
+4446|Llega a la liga {@0}
+4447|No tienes potenciadores
+4448|La XP doble sale de la Temporada, el Giro de la suerte y la Tienda.
+4449|Aún no hay nada aquí.
+4450|{#0} Núcleo de forja · {#1} XP doble

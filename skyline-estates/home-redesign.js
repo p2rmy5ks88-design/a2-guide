@@ -479,7 +479,7 @@ const originalTab=homeTab;
 let navigationOpen=false;
 function collectionNavigation(){
  const home=document.querySelector('#title .home');if(!home)return;
- const active=['cast','tokens','frames','buildings'].includes(setup.tab);
+ const active=['cast','tokens','vault','frames','buildings'].includes(setup.tab);
  // Collection keeps the normal bottom dock like every other tab (24 Nov 2026): the old floating "Menu" handle covered cards.
  navigationOpen=true;home.classList.toggle('collection-mode',active);home.classList.toggle('collection-nav-open',active&&navigationOpen);
  const rail=home.querySelector(':scope>.rail');if(!rail)return;rail.id='collection-main-navigation';rail.hidden=active&&!navigationOpen;rail.inert=active&&!navigationOpen;
@@ -488,9 +488,9 @@ function collectionNavigation(){
  home.classList.remove('peek-r','peek-t');
  if(!handle){handle=document.createElement('button');handle.type='button';handle.className='collection-nav-handle';handle.setAttribute('aria-controls',rail.id);home.append(handle);handle.onclick=()=>{navigationOpen=!navigationOpen;collectionNavigation();handle.focus()}}
  handle.hidden=true;handle.textContent=navigationOpen?'⌄ Hide navigation':'⌃ Menu';handle.setAttribute('aria-expanded',String(navigationOpen));
- const nav=home.querySelector('#pane>.subtabs');if(nav){nav.setAttribute('aria-label','Collection categories');nav.querySelectorAll('[data-s]').forEach(b=>{if(b.dataset.s==='cast'){b.remove();return}const labels={cast:['people','Characters'],tokens:['collection','Tokens'],frames:['collectionFrame','Frames'],buildings:['city','Buildings']},x=labels[b.dataset.s];if(x)b.innerHTML=svgI(x[0],20)+'<span>'+x[1]+'</span>'})}
+ const nav=home.querySelector('#pane>.subtabs');if(nav){nav.setAttribute('aria-label','Collection categories');nav.querySelectorAll('[data-s]').forEach(b=>{if(b.dataset.s==='cast'){b.remove();return}const labels={cast:['people','Characters'],tokens:['collection','Tokens'],frames:['collectionFrame','Frames'],buildings:['city','Buildings'],vault:['vault','Vault']},x=labels[b.dataset.s];if(x)b.innerHTML=svgI(x[0],20)+'<span>'+x[1]+'</span>'})}
 }
-homeTab=function(k){const prev=setup.tab;const r=originalTab.call(this,k==='collection'?'tokens':k);if(!['cast','tokens','frames','buildings'].includes(prev))navigationOpen=false;collectionNavigation();return r};
+homeTab=function(k){const prev=setup.tab;const r=originalTab.call(this,k==='collection'?'tokens':k);if(!['cast','tokens','vault','frames','buildings'].includes(prev))navigationOpen=false;collectionNavigation();return r};
 addEventListener('keydown',e=>{if(e.key==='Escape'&&document.querySelector('.collection-mode.collection-nav-open')){navigationOpen=false;collectionNavigation();document.querySelector('.collection-nav-handle')?.focus()}});
 function filterRows(rows,s){return rows.filter(r=>s.filter==='all'||(s.filter==='own')===r.owned).sort((a,b)=>s.sort==='ownership'?Number(b.owned)-Number(a.owned):s.sort==='progression'?b.progress-a.progress:s.sort==='level'?b.level-a.level:a.name.localeCompare(b.name))}
 function catalog(T,kind,rows,detail){
