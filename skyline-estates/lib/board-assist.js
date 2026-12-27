@@ -34,7 +34,7 @@ function setMode(m){mode=m;try{localStorage.setItem(KEY,m)}catch(e){}if(m!=='aut
 function active(){if(!board||!board.myTurn())return false;return mode==='auto'||once!==null&&once===board.turnKey()}
 function refresh(){if(!board)return;const e=ensure(),mine=board.myTurn(),on=active(),over=board.over&&board.over();
  e.style.display=over?'none':'';const go=e.querySelector('.sa-go'),md=e.querySelector('.sa-mode'),hint=e.querySelector('.sa-hint');
- const compact=!!board.compact||(e.classList.contains('inline')&&innerWidth<1000);e.classList.toggle('compact',compact);go.textContent=compact?(on?'■':'✦'):on?'■ Stop assist':'✦ Assist';go.setAttribute('aria-label',on?'Stop assist':'Assist this turn');go.classList.toggle('on',on);go.disabled=!on&&!mine;go.title=on?'Take back control':'Let the AI play this turn for you';
+ const compact=!!board.compact||(e.classList.contains('inline')&&innerWidth<1000)||e.classList.contains('tight');e.classList.toggle('compact',compact);go.textContent=compact?(on?'■':'✦'):on?'■ Stop assist':'✦ Assist';go.setAttribute('aria-label',on?'Stop assist':'Assist this turn');go.classList.toggle('on',on);go.disabled=!on&&!mine;go.title=on?'Take back control':'Let the AI play this turn for you';
  md.textContent=compact?{off:'○',hints:'💡',auto:'⟳'}[mode]:{off:'Hints off',hints:'Hints',auto:'Auto ⟳'}[mode];md.setAttribute('aria-label','Auto-assist mode: '+{off:'hints off',hints:'hints',auto:'plays every turn'}[mode]);md.classList.toggle('on',mode==='auto');md.title='Tap to switch: Hints → Auto (plays every turn) → Off';
  let h='';if(mine&&!on&&mode==='hints'&&board.hint){try{h=board.hint()||''}catch(err){}}hint.hidden=!h;if(h)hint.textContent='💡 '+h}
 window.SkylineAssist=Object.freeze({

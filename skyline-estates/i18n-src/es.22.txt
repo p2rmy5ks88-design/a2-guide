@@ -50,3 +50,4 @@
 4531|Mejores trofeos
 4532|Partidas
 4533|Victorias
+4534|Ronda {#0} de {#1}

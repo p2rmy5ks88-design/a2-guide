@@ -50,3 +50,4 @@
 4531|Trofi terbaik
 4532|Partai
 4533|Menang
+4534|Ronde {#0} dari {#1}

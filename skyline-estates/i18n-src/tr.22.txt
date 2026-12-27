@@ -50,3 +50,4 @@
 4531|En iyi kupalar
 4532|Oyunlar
 4533|Galibiyetler
+4534|Tur {#0}/{#1}

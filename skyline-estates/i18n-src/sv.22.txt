@@ -50,3 +50,4 @@
 4531|Bästa troféer
 4532|Partier
 4533|Vinster
+4534|Runda {#0} av {#1}

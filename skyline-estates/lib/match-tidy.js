@@ -9,32 +9,90 @@ const $id=i=>document.getElementById(i),style=document.createElement('style');
 window.achHold=()=>{const m=$id('modals');return !!(m&&m.querySelector('.ov'))};
 style.textContent=`
 #round .rst{white-space:nowrap}
-@media (orientation:landscape) and (max-height:500px){
- #ui #roster{max-width:206px}
- #ui #roster .pcard:not(.cur){max-width:138px;padding-right:9px}
- #ui #roster .pcard:not(.cur) .pg,#ui #roster .pcard:not(.cur) .tag:not(.jail):not(.you){display:none}
- #ui #roster .pcard:not(.cur) .pn{max-width:88px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
- #ui #roster .pcard.cur .pn{max-width:150px;flex-wrap:nowrap}#ui #roster .pcard.cur .pg{max-width:150px}
- #ui #roster .tag{flex:none;white-space:nowrap}
- #ui #tools{gap:4px;flex-wrap:wrap-reverse;align-content:flex-start;max-height:calc(100% - 158px - env(safe-area-inset-bottom,0px))}
- #ui #round{font-size:12px;padding:5px 12px}#ui #round .rst{display:block}#ui #round .rsep{display:none}
- #ui #roster .pcard.cur{margin-top:5px;padding-top:7px}#ui #roster .nowtag{top:-8px}
- #ui #log{transition:opacity .3s}
- #ui #log.calm-log{left:auto;right:auto;width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;color:transparent!important;overflow:hidden;font-size:0;transform:none;left:var(--logx,50%)}
- #ui #log.calm-log::before{content:'';position:absolute;inset:12px;background:linear-gradient(#f4d28b,#f4d28b) 0 1px/100% 2.5px no-repeat,linear-gradient(#f4d28b,#f4d28b) 0 50%/100% 2.5px no-repeat,linear-gradient(#f4d28b,#f4d28b) 0 calc(100% - 1px)/65% 2.5px no-repeat}
- body:has(#ui:not([hidden])) .achpop{top:auto;bottom:max(10px,env(safe-area-inset-bottom,0px));padding:6px 14px 6px 8px;gap:9px;border-radius:14px;animation-name:achup;max-width:min(320px,calc(100% - 420px))}
- body:has(#ui:not([hidden])) .achpop.bye{animation-name:achdown}
- body:has(#ui:not([hidden])) .achpop .trophy{font-size:25px}body:has(#ui:not([hidden])) .achpop b{font-size:15px}body:has(#ui:not([hidden])) .achpop small{font-size:9.5px}body:has(#ui:not([hidden])) .achpop em{font-size:11px}
- body:has(.achpop) #ui #log{visibility:hidden}
-}
-@keyframes achup{from{transform:translate(-50%,130%)}}@keyframes achdown{to{transform:translate(-50%,140%);opacity:0}}`;
+html.mt #ui #roster{max-width:206px}
+html.mt #ui #roster .pcard:not(.cur){max-width:138px;padding-right:9px}
+html.mt #ui #roster .pcard:not(.cur) .pg,html.mt #ui #roster .pcard:not(.cur) .tag:not(.jail):not(.you){display:none}
+html.mt #ui #roster .pcard:not(.cur) .pn{max-width:88px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html.mt #ui #roster .pcard.cur .pn{max-width:150px;flex-wrap:nowrap}html.mt #ui #roster .pcard.cur .pg{max-width:150px}
+html.mt #ui #roster .tag{flex:none;white-space:nowrap}
+html.mt #ui #tools{gap:4px;flex-wrap:wrap-reverse;align-content:flex-start;max-height:calc(100% - 158px - env(safe-area-inset-bottom,0px))}
+html.mt #ui #round{font-size:12px;padding:5px 12px}html.mt #ui #round .rst{display:block}html.mt #ui #round .rsep{display:none}
+html.mt #ui #roster .pcard.cur{margin-top:5px;padding-top:7px}html.mt #ui #roster .nowtag{top:-8px}
+html.mt #ui #log{transition:opacity .3s}
+html.mt #ui #log.calm-log{width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;color:transparent!important;overflow:hidden;font-size:0;transform:none}
+html.mt #ui #log.calm-log::before{content:'';position:absolute;inset:12px;background:linear-gradient(#f4d28b,#f4d28b) 0 1px/100% 2.5px no-repeat,linear-gradient(#f4d28b,#f4d28b) 0 50%/100% 2.5px no-repeat,linear-gradient(#f4d28b,#f4d28b) 0 calc(100% - 1px)/65% 2.5px no-repeat}
+html.mt body:has(#ui:not([hidden])) .achpop{top:auto;bottom:max(10px,env(safe-area-inset-bottom,0px));padding:8px 14px 8px 8px;gap:9px;border-radius:14px;animation-name:achup;max-width:min(320px,calc(100% - 420px))}
+html.mt body:has(#ui:not([hidden])) .achpop.bye{animation-name:achdown}
+html.mt body:has(#ui:not([hidden])) .achpop .trophy{font-size:25px}html.mt body:has(#ui:not([hidden])) .achpop b{font-size:15px}html.mt body:has(#ui:not([hidden])) .achpop small{font-size:9.5px}html.mt body:has(#ui:not([hidden])) .achpop em{font-size:11px}
+html.mt body:has(.achpop) #ui #log{visibility:hidden}
+html.mt #ui #roster{gap:3px;padding-top:10px;z-index:1}html.mt #ui #roster .pcard{min-height:44px;flex:none}
+html.mt #ui #prompt .ptx{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}html.mt #ui #prompt .sub{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html.mt #ui #radio{width:44px;height:44px;padding:0;justify-content:center;border-radius:50%;box-sizing:border-box}html.mt #ui #radio .rl{display:none}
+html.mt #ui #log:not(.calm-log){box-sizing:border-box}html.mt #skyAssist .sa-hint{box-sizing:border-box;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html.mt #boardKitChip,html.mt #auroraChip,html.mt .achpop{box-sizing:border-box;min-width:0!important}html.mt .achpop>*{min-width:0}
+@keyframes achup{from{opacity:0}}@keyframes achdown{to{opacity:0}}`;
 document.head.append(style);
 const round=()=>{const R=$id('round');if(!R||R.querySelector('.rst'))return;const n=R.firstChild;if(!n||n.nodeType!==3)return;const parts=n.data.split(' · ');if(parts.length<3)return;const lead=parts[1].startsWith('🔔')?2:1;if(parts.length<=lead)return; // the countdown stays beside the round
  
  const s=document.createElement('span');s.className='rst';s.textContent=parts.slice(lead).join(' · ');n.data=parts.slice(0,lead).join(' · ');const d=document.createElement('span');d.className='rsep';d.textContent=' · ';n.after(d,s)};
 {const _r=renderRoster;renderRoster=function(){const x=_r.apply(this,arguments);try{if(!FAST)round()}catch(e){}return x}}
 const L=$id('log');let t=0,last='';
-const place=()=>{const R=$id('round'),r=R&&R.getBoundingClientRect(),u=$id('ui').getBoundingClientRect();if(r&&r.width&&!document.documentElement.classList.contains('rot'))L.style.setProperty('--logx',Math.round(r.right-u.left+8)+'px')};
-const speak=()=>{if(L.textContent===last)return;last=L.textContent;L.classList.remove('calm-log');L.removeAttribute('title');clearTimeout(t);t=setTimeout(()=>{if(!L.textContent)return;place();L.title=L.textContent;L.classList.add('calm-log')},4200)};
+const speak=()=>{if(L.textContent===last)return;last=L.textContent;L.classList.remove('calm-log');L.removeAttribute('title');clearTimeout(t);t=setTimeout(()=>{if(!L.textContent)return;L.title=L.textContent;L.classList.add('calm-log');soon()},4200)};
 if(L)new MutationObserver(speak).observe(L,{childList:true,characterData:true,subtree:true});
+
+/* ---------- every item gets its own space ----------
+   Measures the match screen's items and shares out the room, so nothing covers anything else on a small phone, in any
+   language and with any buttons showing. Works in the page's own frame, also when the page is turned (html.rot). */
+const root=document.documentElement,U=$id('ui'),GAP=6;let tightKey='',queued=0;
+const rot=()=>root.classList.contains('rot');
+const set=(e,o)=>{for(const k in o)if(o[k]===''){if(e.style.getPropertyValue(k))e.style.removeProperty(k)}else{const v=typeof o[k]==='number'?Math.round(o[k])+'px':o[k];if(e.style.getPropertyValue(k)!==v||e.style.getPropertyPriority(k)!=='important')e.style.setProperty(k,v,'important')}};
+const box=e=>{const r=e.getBoundingClientRect(),u=U.getBoundingClientRect();return rot()?{l:r.top-u.top,t:u.right-r.right,r:r.bottom-u.top,b:u.right-r.left,w:r.height,h:r.width}:{l:r.left-u.left,t:r.top-u.top,r:r.right-u.left,b:r.bottom-u.top,w:r.width,h:r.height}};
+const on=e=>{if(!e||e.hidden)return false;const c=getComputedStyle(e);return c.display!=='none'&&c.visibility!=='hidden'&&e.getClientRects().length>0};
+const zoom=e=>+getComputedStyle(e).zoom||1;
+const PLACED={prompt:['max-width'],roster:['top','max-height'],tools:['top','max-height'],round:['max-width'],radio:['left','bottom'],log:['left','max-width','transform'],toast:['top','left','max-width'],skyAssist:['left','transform'],boardKitChip:['right','max-width','font-size'],auroraChip:['right','max-width','font-size'],timer:['right','top'],duelTimer:['right','top']};
+const clear=()=>{for(const id in PLACED){const e=$id(id);if(e)set(e,Object.fromEntries(PLACED[id].map(k=>[k,''])))}const h=document.querySelector('#skyAssist .sa-hint');if(h)set(h,{left:'',top:'',transform:'','max-width':''});const a=$id('skyAssist');if(a&&a.classList.contains('tight')){a.classList.remove('tight');SkylineAssist.refresh()}};
+function tidy(){
+ const iw=innerWidth,ih=innerHeight,W0=rot()?ih:iw,H0=rot()?iw:ih,phone=W0>H0&&H0<=500;
+ if(root.classList.contains('mt')!==phone){root.classList.toggle('mt',phone);if(!phone)clear()}
+ if(!phone||U.hidden||typeof G==='undefined'||!G||!U.offsetWidth)return;
+ const ub=box(U),W=ub.w,H=ub.h,P=$id('prompt'),R=$id('roster'),T=$id('tools'),A=$id('acts'),N=$id('round'),as=$id('skyAssist'),chip=[$id('boardKitChip'),$id('auroraChip')].find(on);
+ const acts=on(A)&&A.children.length?box(A):null;set(T,{top:'','max-height':'none'});let tb=box(T);const sr=W-tb.r,sl=box(N).l;
+ // right column: tools stop above the action buttons (and leave their usual room free between turns)
+ // they start a little higher when that keeps them in one column
+ {const end=Math.min(acts?acts.t:H,H-88)-GAP,need=tb.h,up=end-need;if(up<tb.t&&up>=6)set(T,{top:up});tb=box(T);set(T,{'max-height':Math.max(44,end-tb.t)});tb=box(T)}
+ const tools=[...T.children].filter(on).map(box),toolTop=Math.min(...tools.map(b=>b.t)),leftOf=(y0,y1)=>Math.min(W-sr,...tools.filter(b=>b.t<y1+GAP&&b.b>y0-GAP).map(b=>b.l));
+ // top row: turn line · assist · the board's rules
+ const pl=box(P).l;let cb=null;
+ const row=()=>{let end=W-sr;if(chip){const z=zoom(chip),room=Math.max(150,Math.min(250,(W-sr-pl)*.36));set(chip,{'font-size':'',right:sr/z,'max-width':room/z});cb=box(chip);
+   if(cb.b>toolTop-GAP){set(chip,{'font-size':'10.5px'});cb=box(chip)}if(cb.b>toolTop-GAP){set(chip,{right:(W-leftOf(cb.t,cb.b)+GAP)/z});cb=box(chip)}end=cb.l-GAP-2}
+  if(!on(as))return{ok:true,x:end};const w=box(as.querySelector('.sa-row')).w,want=Math.min(on(P)?250:0,W*.36);const x=Math.max(pl+want+GAP+2,Math.min((W-w)/2,end-w));return{ok:x+w<=end+1,x:Math.min(x,end-w),w}};
+ if(as&&as.classList.contains('top')){const key=W+'|'+root.lang+'|'+!!chip+'|'+(G.set&&G.set.layout);if(key!==tightKey){tightKey=key;if(as.classList.contains('tight')){as.classList.remove('tight');SkylineAssist.refresh()}}}
+ let r=row();if(!r.ok&&as&&!as.classList.contains('tight')){as.classList.add('tight');SkylineAssist.refresh();r=row()}
+ if(on(as)&&as.classList.contains('top'))set(as,{left:r.x,transform:'none'});
+ set(P,{'max-width':Math.max(90,r.x-pl-GAP-2)/zoom(P)});
+ // left column: the player list between the turn line and the round box; it scrolls to the active player if it is long
+ set(N,{'max-width':Math.max(96,(acts?acts.l:W-sr)-sl-44-(on($id('radio'))?50:0)-3*GAP)/zoom(N)});
+ const pb=on(P)?box(P):null,rb=on(N)?box(N):null,radio=$id('radio'),ab=on(as)&&as.classList.contains('top')?box(as.querySelector('.sa-row')):null,top=Math.max(pb?pb.b:8,ab&&ab.l<sl+150?ab.b:0)+4,floor=(rb?rb.t:H)-GAP;
+ set(R,{top,'max-height':Math.max(48,floor-top)});
+ const cur=R.querySelector('.pcard.cur');if(cur&&R.scrollHeight>R.clientHeight+1){const y=cur.offsetTop-10,m=y+cur.offsetHeight+12-R.clientHeight;if(R.scrollTop>y)R.scrollTop=Math.max(0,y);else if(R.scrollTop<m)R.scrollTop=m}
+ const cards=[...R.children].map(box),listR=cards.length?Math.max(...cards.map(b=>b.r)):sl;
+ // timers sit left of the tools, under the rules box
+ let clockL=W;for(const id of['timer','duelTimer']){const c=$id(id);if(!on(c))continue;const ct=Math.max(tb.t,cb?cb.b+GAP:0),h=box(c).h;set(c,{top:ct,right:W-Math.min(clockL,leftOf(ct,ct+h))+GAP});clockL=box(c).l}
+ // the hint and short notices, under the top row
+ const hint=as&&as.querySelector('.sa-hint'),x0=listR+GAP+2;let y=Math.max(pb?pb.b:0,on(as)?box(as.querySelector('.sa-row')).b:0)+GAP;
+ const band=h=>{let x1=Math.min(clockL,leftOf(y,y+h))-GAP;if(cb&&cb.b>y-2){if(cb.l-GAP-x0>=190)x1=Math.min(x1,cb.l-GAP);else y=cb.b+GAP}return x1-x0};
+ if(on(hint)){const w=band(32),base=box(as);set(hint,{'max-width':w,transform:'none',top:y});const hw=Math.min(w,box(hint).w);set(hint,{left:x0+Math.max(0,Math.min(w-hw,(W-hw)/2-x0))});y=box(hint).b+GAP}
+ const note=$id('toast');if(note){const w=band(40);set(note,{top:y,left:x0+w/2,'max-width':w})}
+ // bottom row: round box · radio · log or trophy · action buttons
+ if(on(radio))set(radio,{left:(rb?rb.r+GAP+2:sl),bottom:H-(rb?rb.b:H-12)});
+ const b0=(on(radio)?box(radio).r:rb?rb.r:sl)+GAP+2,b1=(acts?acts.l:W-sr)-GAP-2,bw=b1-b0;
+ if(on(L)){if(L.classList.contains('calm-log'))set(L,{left:b0,transform:'none','max-width':''});else{set(L,{'max-width':Math.max(44,bw),transform:'none'});const lw=Math.min(bw,box(L).w);set(L,{left:b0+Math.max(0,Math.min(bw-lw,(W-lw)/2-b0))})}}
+ for(const a of document.querySelectorAll('.achpop')){if(bw>=210)set(a,{left:b0+bw/2,'max-width':bw,bottom:''});else{const lift=H-Math.min(rb?rb.t:H,acts?acts.t:H)+GAP,l=listR+GAP+2,m=leftOf(H-lift-60,H-lift)-GAP;set(a,{left:(l+m)/2,'max-width':m-l,bottom:lift})}}
+}
+function soon(){if(queued)return;queued=1;requestAnimationFrame(()=>{queued=0;try{if(typeof FAST==='undefined'||!FAST)tidy()}catch(e){console.warn('Match layout',e)}})}
+const watch=new MutationObserver(soon),seen=new WeakSet(),opts={childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden']};
+const follow=()=>{for(const id of['ui','skyAssist','boardKitChip','auroraChip','duelTimer']){const e=$id(id);if(e&&!seen.has(e)){seen.add(e);watch.observe(e,opts)}}};
+new MutationObserver(()=>{follow();soon()}).observe(document.body,{childList:true});follow();
+for(const e of['resize','eko-rot','orientationchange'])addEventListener(e,()=>{soon();setTimeout(soon,350)});if(document.fonts&&document.fonts.ready)document.fonts.ready.then(soon);
+window.SkylineMatchTidy={tidy};soon();
 })();

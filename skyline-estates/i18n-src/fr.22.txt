@@ -50,3 +50,4 @@
 4531|Meilleurs trophées
 4532|Parties
 4533|Victoires
+4534|Tour {#0} sur {#1}
