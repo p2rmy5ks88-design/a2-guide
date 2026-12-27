@@ -118,7 +118,7 @@
 
  const st=document.createElement('style');st.id='skyline-rankings';st.textContent=`
 #title .hd-stage.v2 .hd-actions.has-ranks #hdCareer,#title .hd-stage.v2 .hd-actions.has-ranks #hdRanks{grid-column:auto;justify-self:stretch;width:100%!important;min-width:0;padding-inline:8px;gap:6px;font-size:clamp(13px,1.6vw,18px)}
-#title #hdRanks small[hidden]{display:none}html.light #title #hdRanks small{color:#7a5410!important;opacity:1!important}
+#title #hdRanks small[hidden]{display:none}#title .has-ranks #hdRanks svg,#title .has-ranks #hdCareer svg{flex:none}html.light #title #hdRanks small{color:#7a5410!important;opacity:1!important}
 .rk-modal{width:min(820px,96vw)!important;max-width:none!important}.rk-modal .mp,.rk-modal.mp{max-width:none}
 .rk-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.rk-head small{font-size:12px;opacity:.85}
 .rk-tabs{display:flex;gap:6px}.rk-tabs button{min-height:44px;padding:0 14px;border-radius:12px;border:1px solid #2f5166;background:transparent;color:inherit;font:700 13px var(--body,system-ui);cursor:pointer}.rk-tabs .on{background:#e2b13c;border-color:#f4d28b;color:#1b1303}
