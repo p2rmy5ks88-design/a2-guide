@@ -118,3 +118,5 @@ html.light .pfm .pfm-pips i.on{background:#2fa35a}html.light .pfm .pfm-pips i.to
 html.light .pfm .pfm-set{background:color-mix(in srgb,var(--pc) 10%,#fff);border-color:color-mix(in srgb,var(--pc) 45%,#d3dbe4)}html.light .pfm .pfm-set.full{border-color:#c9a85a}
 html.light .pfm .pfm-chip{color:#13284a}html.light .pfm .pfm-chip small,html.light .pfm .pfm-gone>small{color:#526781}html.light .pfm .pfm-chip.deal small{color:#8a5a00}html.light .pfm .pfm-pic{background:#eef2f6}html.light .pfm .pfm-row{border-top-color:var(--pc)}html.light .pfm .pfm-tabs button.none:not(.on){color:#5f7186}
 .pfm .pfm-row{grid-template-rows:auto auto 1fr}.pfm .pfm-info small span{color:inherit;font:inherit}
+
+.pfm-nb{white-space:nowrap}

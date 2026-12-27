@@ -60,7 +60,7 @@
     b.onclick=()=>{if(!deal)return goTo(j);close('done');setTimeout(()=>{try{openTrade(p)}catch{toast('Trading isn’t available right now')}},250)};return b}
    function propRow(i){
     const s=SQ[i],o=G.own[i],isP=s.t==='prop',why=reasons(p,i,ro),r=el('div','pfm-row'+(o.m?' is-mort':''));r.dataset.square=String(i);r.style.setProperty('--pc',groupColour(i));
-    const rent=o.m?'No rent while mortgaged':isP||s.t==='rail'?`${bit('Rent')} ${fmt(rentFor(i,7))}`:'Rent 4–10× dice';
+    const rent=o.m?'No rent while mortgaged':isP||s.t==='rail'?`<span class="pfm-nb">${bit('Rent')} ${fmt(rentFor(i,7))}</span>`:'Rent 4–10× dice';
     r.innerHTML=`${picture(i,isP?o.h:0)}<span class="pfm-info"><b>${esc(s.n)}</b><small>${o.m?'<em class="bad">Mortgaged</em>':bit(isP?level(o):'Owned')} · ${rent}</small>${isP?`<span class="pfm-pips" aria-label="${level(o)}">${[1,2,3,4].map(k=>`<i class="${o.h===5||o.h>=k?'on':''}"></i>`).join('')}<i class="tower ${o.h===5?'on':''}"></i></span>`:''}</span><small class="pfm-why"></small><span class="pfm-acts"></span>`;
     r.querySelector('.pfm-info').after(locate(i));const full=isP&&GROUPS[s.g].every(j=>G.own[j].o===p.id);
     const A=r.querySelector('.pfm-acts'),W=r.querySelector('.pfm-why'),notes=[];
