@@ -28,3 +28,25 @@
 4509|Peringkat tidak tersedia untuk akun ini.
 4510|Peringkat sedang dimatikan.
 4511|Peringkat belum tersedia. Coba lagi nanti.
+4512|Permintaan pertemanan
+4513|Terima
+4514|Belum ada teman. Ketuk pemain di Peringkat untuk menambahkannya.
+4515|Profilmu
+4516|Temanmu bisa melihat token, trofi, dan koleksimu.
+4517|Lihat profilku
+4518|Berhenti berbagi
+4519|Bagikan profilmu?
+4520|Hanya temanmu yang melihat token, trofi, kemenangan, dan koleksimu. Kamu bisa berhenti kapan saja.
+4521|Hanya temanmu yang melihat token, trofi, kemenangan, dan koleksimu.
+4522|Bagikan ke teman
+4523|Bagikan profilku ke teman
+4524|Kamu perlu akun gratis untuk berbagi profil.
+4525|Kode teman & kru
+4526|Teman ini belum membagikan profil.
+4527|Hapus teman
+4528|Ketuk lagi
+4529|Kartu pemain
+4530|Kru
+4531|Trofi terbaik
+4532|Partai
+4533|Menang

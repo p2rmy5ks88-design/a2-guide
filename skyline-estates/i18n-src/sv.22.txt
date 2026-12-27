@@ -28,3 +28,25 @@
 4509|Topplistan är inte tillgänglig för det här kontot.
 4510|Topplistan är avstängd just nu.
 4511|Topplistan är inte tillgänglig än. Försök igen senare.
+4512|Vänförfrågan
+4513|Godkänn
+4514|Inga vänner än. Tryck på en spelare i topplistan för att lägga till.
+4515|Din profil
+4516|Dina vänner ser din pjäs, dina troféer och din samling.
+4517|Se min profil
+4518|Sluta dela
+4519|Dela din profil?
+4520|Bara dina vänner ser din pjäs, dina troféer, vinster och samling. Du kan sluta när du vill.
+4521|Bara dina vänner ser din pjäs, dina troféer, vinster och samling.
+4522|Dela med vänner
+4523|Dela min profil med vänner
+4524|Du behöver ett gratiskonto för att dela din profil.
+4525|Vänkod och crew
+4526|Den här vännen har inte delat sin profil än.
+4527|Ta bort vän
+4528|Tryck igen
+4529|Spelarkort
+4530|Crew
+4531|Bästa troféer
+4532|Partier
+4533|Vinster

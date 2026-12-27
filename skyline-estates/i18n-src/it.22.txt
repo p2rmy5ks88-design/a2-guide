@@ -28,3 +28,25 @@
 4509|La classifica non è disponibile per questo account.
 4510|La classifica è disattivata al momento.
 4511|La classifica non è ancora disponibile. Riprova più tardi.
+4512|Richiesta di amicizia
+4513|Accetta
+4514|Ancora nessun amico. Tocca un giocatore in classifica per aggiungerlo.
+4515|Il tuo profilo
+4516|I tuoi amici possono vedere pedina, trofei e collezione.
+4517|Vedi il mio profilo
+4518|Smetti di condividere
+4519|Condividere il profilo?
+4520|Solo i tuoi amici vedranno pedina, trofei, vittorie e collezione. Puoi smettere quando vuoi.
+4521|Solo i tuoi amici vedranno pedina, trofei, vittorie e collezione.
+4522|Condividi con gli amici
+4523|Condividi il mio profilo con gli amici
+4524|Ti serve un account gratuito per condividere il profilo.
+4525|Codice e squadre
+4526|Questo amico non ha ancora condiviso il profilo.
+4527|Rimuovi amico
+4528|Tocca di nuovo
+4529|Scheda giocatore
+4530|Squadra
+4531|Trofei migliori
+4532|Partite
+4533|Vittorie

@@ -37,6 +37,9 @@ function createSocialService({db,verifyIdToken,clock=Date.now,randomBytes=crypto
    if(p.blocked[u]||other.blocked[uid])fail(404,'player-unavailable');if(mutual(s,uid,u))return{state:'friends'};if(Object.keys(p.friends).length>=100||Object.keys(other.requests).length>=20)fail(409,'friends-full');
    if(p.requests[u]){if(Object.keys(other.friends).length>=100)fail(409,'friends-full');p.friends[u]=other.friends[uid]=true;delete p.requests[u];delete other.requests[uid];return{state:'friends'}}
    other.requests[uid]=other.requests[uid]||clock();return{state:'sent'}})},
+  // For the friends page: who is a mutual friend and who is asking. Reads only, and never creates a social profile.
+  async friends(uid){let out={friends:[],requests:[]};await db.ref('skylineV2').transaction(root=>{out={friends:[],requests:[]};if(root?.flags?.social!==true)fail(403,'social-disabled');const s=root.social,p=s?.profiles?.[uid];
+   if(p)out={friends:Object.keys(p.friends||{}).filter(u=>mutual(s,uid,u)).map(u=>({uid:u,...clean(s.profiles[u]),crew:s.crews?.[s.profiles[u].crew]?.name||null})),requests:Object.keys(p.requests||{}).filter(u=>s.profiles[u]&&!p.blocked?.[u]&&!s.profiles[u].blocked?.[uid]).map(u=>({code:s.profiles[u].code,name:s.profiles[u].name}))};return undefined});return out},
   async unblock(uid,list){return tx(uid,(_root,s)=>{for(const u of list)if(s.profiles[uid]?.blocked)delete s.profiles[uid].blocked[u]})},
   async view(token,b={}){const uid=await identity(token);fields(b,['name']);return tx(uid,(_root,s)=>{const p=profile(s,uid,b.name);rate(p);p.seen=clock();return view(s,uid)})},
   async act(token,b){const uid=await identity(token);fields(b,['action','code','room']);if(typeof b.action!=='string')fail(400,'invalid-action');

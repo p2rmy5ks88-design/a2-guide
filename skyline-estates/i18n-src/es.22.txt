@@ -28,3 +28,25 @@
 4509|La clasificación no está disponible para esta cuenta.
 4510|La clasificación está desactivada ahora mismo.
 4511|La clasificación aún no está disponible. Inténtalo más tarde.
+4512|Solicitud de amistad
+4513|Aceptar
+4514|Aún no tienes amigos. Toca a un jugador de la clasificación para añadirlo.
+4515|Tu perfil
+4516|Tus amigos pueden ver tu ficha, trofeos y colección.
+4517|Ver mi perfil
+4518|Dejar de compartir
+4519|¿Compartir tu perfil?
+4520|Solo tus amigos verán tu ficha, trofeos, victorias y colección. Puedes dejarlo cuando quieras.
+4521|Solo tus amigos verán tu ficha, trofeos, victorias y colección.
+4522|Compartir con amigos
+4523|Compartir mi perfil con amigos
+4524|Necesitas una cuenta gratuita para compartir tu perfil.
+4525|Código y equipos
+4526|Este amigo aún no ha compartido su perfil.
+4527|Eliminar amigo
+4528|Toca otra vez
+4529|Ficha de jugador
+4530|Equipo
+4531|Mejores trofeos
+4532|Partidas
+4533|Victorias

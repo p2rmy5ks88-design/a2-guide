@@ -28,3 +28,25 @@
 4509|Le classement n’est pas disponible pour ce compte.
 4510|Le classement est désactivé pour le moment.
 4511|Le classement n’est pas encore disponible. Réessaie plus tard.
+4512|Demande d’ami
+4513|Accepter
+4514|Pas encore d’amis. Touche un joueur du classement pour l’ajouter.
+4515|Ton profil
+4516|Tes amis peuvent voir ton pion, tes trophées et ta collection.
+4517|Voir mon profil
+4518|Ne plus partager
+4519|Partager ton profil ?
+4520|Seuls tes amis verront ton pion, tes trophées, tes victoires et ta collection. Tu peux arrêter à tout moment.
+4521|Seuls tes amis verront ton pion, tes trophées, tes victoires et ta collection.
+4522|Partager avec mes amis
+4523|Partager mon profil avec mes amis
+4524|Il te faut un compte gratuit pour partager ton profil.
+4525|Code ami et équipes
+4526|Cet ami n’a pas encore partagé son profil.
+4527|Retirer cet ami
+4528|Touche encore
+4529|Fiche joueur
+4530|Équipe
+4531|Meilleurs trophées
+4532|Parties
+4533|Victoires

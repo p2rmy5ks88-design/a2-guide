@@ -28,3 +28,25 @@
 4509|O ranking não está disponível para esta conta.
 4510|O ranking está desligado no momento.
 4511|O ranking ainda não está disponível. Tente mais tarde.
+4512|Pedido de amizade
+4513|Aceitar
+4514|Você ainda não tem amigos. Toque em um jogador do ranking para adicionar.
+4515|Seu perfil
+4516|Seus amigos podem ver seu peão, troféus e coleção.
+4517|Ver meu perfil
+4518|Parar de compartilhar
+4519|Compartilhar seu perfil?
+4520|Só seus amigos verão seu peão, troféus, vitórias e coleção. Você pode parar quando quiser.
+4521|Só seus amigos verão seu peão, troféus, vitórias e coleção.
+4522|Compartilhar com amigos
+4523|Compartilhar meu perfil com amigos
+4524|Você precisa de uma conta grátis para compartilhar seu perfil.
+4525|Código e equipes
+4526|Este amigo ainda não compartilhou o perfil.
+4527|Remover amigo
+4528|Toque de novo
+4529|Cartão do jogador
+4530|Equipe
+4531|Melhores troféus
+4532|Partidas
+4533|Vitórias

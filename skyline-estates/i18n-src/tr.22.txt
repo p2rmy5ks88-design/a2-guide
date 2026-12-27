@@ -28,3 +28,25 @@
 4509|Sıralama bu hesap için kullanılamıyor.
 4510|Sıralama şu anda kapalı.
 4511|Sıralama henüz kullanılamıyor. Daha sonra tekrar dene.
+4512|Arkadaşlık isteği
+4513|Kabul et
+4514|Henüz arkadaşın yok. Eklemek için sıralamada bir oyuncuya dokun.
+4515|Profilin
+4516|Arkadaşların piyonunu, kupalarını ve koleksiyonunu görebilir.
+4517|Profilimi gör
+4518|Paylaşmayı bırak
+4519|Profilini paylaş?
+4520|Piyonunu, kupalarını, galibiyetlerini ve koleksiyonunu yalnızca arkadaşların görür. İstediğin zaman bırakabilirsin.
+4521|Piyonunu, kupalarını, galibiyetlerini ve koleksiyonunu yalnızca arkadaşların görür.
+4522|Arkadaşlarla paylaş
+4523|Profilimi arkadaşlarımla paylaş
+4524|Profilini paylaşmak için ücretsiz bir hesap gerekir.
+4525|Arkadaş kodu ve ekipler
+4526|Bu arkadaşın henüz profil paylaşmadı.
+4527|Arkadaşı sil
+4528|Tekrar dokun
+4529|Oyuncu kartı
+4530|Ekip
+4531|En iyi kupalar
+4532|Oyunlar
+4533|Galibiyetler

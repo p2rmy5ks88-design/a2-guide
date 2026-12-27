@@ -3,6 +3,7 @@
 // For fun only: the level comes from the player's own game, so nothing here pays a reward or touches Leagues.
 // Own database root, so opening the list or saying "I played today" never rewrites the live games in skylineV2.
 //   m/<uid>  {id,name,xp,tok,tl,ch,seen,since}   people who joined (removed when they leave or delete the account)
+//   c/<uid>  a player's own profile card (token, trophies, collection), only ever shown to their mutual friends
 //   b/<uid>/<other>  blocks      r/<target>/<reporter>  {why,name,at}      ban/<uid> true (owner, by hand)
 //   off true (owner, by hand) switches the feature off
 const crypto=require('node:crypto');
@@ -14,8 +15,17 @@ const ID=/^[a-f0-9]{12}$/,CH=/^avatar_(0[1-9]|1\d|2[0-5])$/,TOK=/^[\p{Extended_P
 const fail=(s,c)=>{throw new ServiceError(s,c)},level=xp=>Math.floor((1+Math.sqrt(1+xp/37.5))/2);
 function fields(b,allowed){if(!b||typeof b!=='object'||Array.isArray(b)||Object.keys(b).some(k=>!allowed.includes(k)))fail(400,'invalid-fields')}
 function card(b){const {xp,tok,tl,ch}=b;if(!Number.isSafeInteger(xp)||xp<0||typeof tok!=='string'||!TOK.test(tok)||!Number.isInteger(tl)||tl<1||tl>6||!CH.test(ch||''))fail(400,'invalid-card');return{name:nickname(b.name),xp:Math.min(xp,MAX_XP),tok,tl,ch}}
+// The profile a player shares with friends. Counts and known item ids only, each within the game's own limits.
+const COUNTS={wins:1e6,games:1e6,p:200,g:200,s:200,b:200,aw:200,dice:60,fin:60,surr:60,lands:40},SLUG=/^[a-z0-9_-]{1,40}$/i,FRAME=/^(c:)?[a-z0-9_-]{1,40}$/;
+function profile(b){const out=card(b);if(b.fx!=null){if(typeof b.fx!=='string'||!TOK.test(b.fx))fail(400,'invalid-card');out.fx=b.fx}
+ if(b.fr!=null){if(typeof b.fr!=='string'||!FRAME.test(b.fr))fail(400,'invalid-card');out.fr=b.fr}
+ for(const [k,max] of Object.entries(COUNTS)){if(!Number.isSafeInteger(b[k])||b[k]<0||b[k]>max)fail(400,'invalid-card');out[k]=b[k]}
+ if(!Array.isArray(b.toks)||b.toks.length>40||!Array.isArray(b.best)||b.best.length>6)fail(400,'invalid-card');
+ out.toks=b.toks.map(t=>{if(!Array.isArray(t)||t.length!==2||typeof t[0]!=='string'||!TOK.test(t[0])||!Number.isInteger(t[1])||t[1]<1||t[1]>6)fail(400,'invalid-card');return[t[0],t[1]]});
+ out.best=b.best.map(x=>{if(typeof x!=='string'||!SLUG.test(x))fail(400,'invalid-card');return x});return out}
+const PROFILE_KEYS=['name','xp','tok','tl','ch','fx','fr','toks','best',...Object.keys(COUNTS)];
 // Everything about one person, for account removal: their entry, their blocks and reports, and those that name them.
-function forget(root,uid){if(!root)return root;for(const k of ['m','b','r','ban'])if(root[k])delete root[k][uid];for(const k of ['b','r'])for(const list of Object.values(root[k]||{}))if(list&&typeof list==='object')delete list[uid];return root}
+function forget(root,uid){if(!root)return root;for(const k of ['m','c','b','r','ban'])if(root[k])delete root[k][uid];for(const k of ['b','r'])for(const list of Object.values(root[k]||{}))if(list&&typeof list==='object')delete list[uid];return root}
 function createRankingsService({db,verifyIdToken,social,clock=Date.now,randomBytes=crypto.randomBytes}){
  const hits=new Map();
  async function who(token,{account=true}={}){if(typeof token!=='string'||!token||token.length>8192)fail(401,'unauthenticated');let c;try{c=await verifyIdToken(token,true)}catch{fail(401,'unauthenticated')}
@@ -41,6 +51,10 @@ function createRankingsService({db,verifyIdToken,social,clock=Date.now,randomByt
   async ping(token,b){const uid=await who(token);fields(b,['name','xp','tok','tl','ch']);const c=card(b);return tx((root,write)=>{const old=root.m?.[uid];if(old&&(clock()-old.seen>=36e5||Object.keys(c).some(k=>c[k]!==old[k]))){root.m[uid]={...old,...c,seen:clock()};write()}return mine(root,uid)})},
   async leave(token,b={}){const uid=await who(token);fields(b,[]);return tx((root,write)=>{if(root.m?.[uid]){delete root.m[uid];write()}return mine(root,uid)})},
   async friend(token,b){const uid=await who(token);fields(b,['id','name']);const name=nickname(b.name);const [other,p]=await tx(root=>{const e=byId(root,b.id);if(e[0]===uid||blocked(root,uid,e[0]))fail(404,'player-unavailable');return e});return social.link(uid,'request',other,name,p.name)},
+  // Friends: your list, their shared cards, and open requests. A card appears only while you are mutual friends.
+  async friends(token,b={}){const uid=await who(token,{account:false});fields(b,[]);const s=await social.friends(uid);return tx(root=>({sharing:!!root.c?.[uid],requests:s.requests,friends:s.friends.map(({uid:u,...f})=>{const c=root.c?.[u];if(!c||blocked(root,uid,u))return{...f,card:null};const {xp,at,...rest}=c;return{...f,card:{...rest,level:level(xp)}}})}))},
+  async share(token,b){const uid=await who(token);fields(b,PROFILE_KEYS);const c=profile(b);return tx((root,write)=>{(root.c??={})[uid]={...c,at:clock()};write();return{sharing:true}})},
+  async unshare(token,b={}){const uid=await who(token);fields(b,[]);return tx((root,write)=>{if(root.c?.[uid]){delete root.c[uid];write()}return{sharing:false}})},
   async block(token,b){const uid=await who(token);fields(b,['id','name']);const name=nickname(b.name);const e=await tx((root,write)=>{const e=byId(root,b.id);if(e[0]===uid)fail(404,'player-unavailable');const list=(root.b??={})[uid]??={};if(!list[e[0]]&&Object.keys(list).length>=MAX_LINKS)fail(409,'list-full');list[e[0]]=true;write();return e});
    try{await social.link(uid,'block',e[0],name,e[1].name)}catch(x){if(!(x instanceof ServiceError)||x.code!=='social-disabled')throw x}return{blocked:true}},
   async unblock(token,b={}){const uid=await who(token);fields(b,[]);const list=await tx((root,write)=>{const l=Object.keys(root.b?.[uid]||{});if(l.length){delete root.b[uid];write()}return l});if(list.length)try{await social.unblock(uid,list)}catch(x){if(!(x instanceof ServiceError)||x.code!=='social-disabled')throw x}return{blocked:0}},

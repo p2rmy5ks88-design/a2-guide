@@ -28,3 +28,25 @@
 4509|Die Rangliste ist für dieses Konto nicht verfügbar.
 4510|Die Rangliste ist gerade ausgeschaltet.
 4511|Die Rangliste ist noch nicht verfügbar. Versuche es später erneut.
+4512|Freundschaftsanfrage
+4513|Annehmen
+4514|Noch keine Freunde. Tippe in der Rangliste auf einen Spieler, um ihn hinzuzufügen.
+4515|Dein Profil
+4516|Deine Freunde sehen deine Figur, Trophäen und Sammlung.
+4517|Mein Profil ansehen
+4518|Nicht mehr teilen
+4519|Profil teilen?
+4520|Nur deine Freunde sehen deine Figur, Trophäen, Siege und Sammlung. Du kannst das jederzeit beenden.
+4521|Nur deine Freunde sehen deine Figur, Trophäen, Siege und Sammlung.
+4522|Mit Freunden teilen
+4523|Mein Profil mit Freunden teilen
+4524|Zum Teilen brauchst du ein kostenloses Konto.
+4525|Freundescode & Crews
+4526|Dieser Freund hat noch kein Profil geteilt.
+4527|Freund entfernen
+4528|Nochmal tippen
+4529|Spielerkarte
+4530|Crew
+4531|Beste Trophäen
+4532|Partien
+4533|Siege
