@@ -35,7 +35,7 @@
   acts.querySelector('#hdCareer').after(b);acts.classList.add('has-ranks');paintButton();fit();if(watch){watch.disconnect();acts.querySelectorAll('#hdCareer span,#hdRanks span').forEach(x=>watch.observe(x));watch.observe(acts)}}
  // Longer languages: both buttons shrink their text together until it fits; the "Join" hint is dropped before anything is cut.
  function fit(){const bs=['#hdCareer','#hdRanks'].map(s=>document.querySelector(s)).filter(Boolean);if(bs.length<2||!bs[0].offsetWidth)return;const over=()=>bs.some(b=>{const r=b.getBoundingClientRect();return[...b.children].some(x=>{const c=x.getBoundingClientRect();return c.width&&(c.left<r.left+5||c.right>r.right-5)})});
-  const hint=bs[1].querySelector('small');hint.hidden=false;bs.forEach(b=>b.style.fontSize='');let f=parseFloat(getComputedStyle(bs[0]).fontSize);while(over()&&f>13){f-=.5;bs.forEach(b=>b.style.setProperty('font-size',f+'px','important'))}if(over()&&!read().joined)hint.hidden=true}
+  const hint=bs[1].querySelector('small');hint.hidden=false;bs.forEach(b=>b.style.fontSize='');let f=parseFloat(getComputedStyle(bs[0]).fontSize);const shrink=min=>{while(over()&&f>min){f-=.5;bs.forEach(b=>b.style.setProperty('font-size',f+'px','important'))}};shrink(13);if(over()&&!read().joined)hint.hidden=true;shrink(11)}
  const watch=typeof ResizeObserver==='function'?new ResizeObserver(()=>requestAnimationFrame(fit)):null;
  let asked=false,busyPing=false;
  async function refresh(){const s=read();if(busyPing||document.hidden||Date.now()-(s.at||0)<FRESH||!s.joined&&asked)return;busyPing=true;asked=true;
