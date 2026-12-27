@@ -797,6 +797,8 @@ const SOURCES = {
   ytxmas:["YouTube — New Anniversary and Christmas Event News (Grinnn, Dec 2025)","https://www.youtube.com/watch?v=XDldCNBCLhM"],
   appvh:["App Store — Version history (v1.1.9, 17 Sep 2026)","https://apps.apple.com/ky/app/archero-2/id6502820653"],
   dc120:["Official Discord #game-updates — v1.2.0 patch notes (8 Dec 2026)",""],
+  ingrush:["In-game Treasure Rush rules, chest and Exchange Shop pages (27 Dec 2026)",""],
+  gprush:["Google Play event — Treasure Rush","https://play.google.com/store/apps/eventdetails/4831402272733299123"],
   dcit:["Official Discord #game-updates — Island Treasure Hunt optimization (from 2 Jan 2027)",""],
   plyr:["Player loadout from in-game screenshots (Dec 2026)",""],
   mtpd:["mTurboGamer — Magic Plant Defense Best Build (Nov 2026)","https://mturbogamer.com/2026/11/archero-2-magic-plant-defense-best-build/"],
@@ -1049,9 +1051,10 @@ const CHECKED = {
   "mode:normal":"2026-10-17","mode:hard":"2026-10-17","mode:invasion":"2026-10-17","mode:tower":"2026-10-17","mode:seal":"2026-10-17",
   "mode:plant":"2026-10-17","mode:arena":"2026-10-17","mode:peak":"2026-10-17","mode:jungle":"2026-10-17","mode:tide":"2026-10-17",
   "event:Angler's Bounty (Fishing)":"2026-10-18","event:All-Star Cup":"2026-10-18","event:Island Treasure (Dice)":"2026-10-17",
-  "runes":"2026-12-08","mode:plant":"2026-12-11","event:2nd Anniversary: Two Years Together":"2026-12-08","event:Island Treasure (Dice)":"2026-12-08","event:Rumble Ladder":"2026-12-08","event:All-Star Cup":"2026-12-08","heroes":"2026-11-09","event:Halloween: Ghostly Path":"2026-11-09","event:Airship Trade":"2026-10-20","chapters":"2026-10-17"
+  "runes":"2026-12-08","mode:plant":"2026-12-11","event:2nd Anniversary: Two Years Together":"2026-12-08","event:Island Treasure (Dice)":"2026-12-08","event:Rumble Ladder":"2026-12-08","event:All-Star Cup":"2026-12-08","heroes":"2026-11-09","event:Halloween: Ghostly Path":"2026-11-09","event:Airship Trade":"2026-10-20","event:Treasure Rush":"2026-12-27","chapters":"2026-10-17"
 };
 const CHANGELOG = [
+  ["2026-12-27","Treasure Rush",["New event card from the in-game rules: shared chests, Final Prize, Priority Draw and the Exchange Shop","Chest calculator: tickets, gems and when Priority Draw starts","How to reach the 10 shards that unlock a Mythic artifact","Player result added: about 26,000 points from roughly one full chest"]],
   ["2026-12-12","Modes",["Best chapters to farm: Hard 5 for runes and gear, timed and bridge chapters, plus where scrolls, shovels and gold come from"]],
   ["2026-12-12","Mixed Build details",["Confirmed from the full video: Griffin Amulet for PvP, why each piece is used, the Wukong skin requirement and the fastest way to build it"]],
   ["2026-12-12","Gear sets",["Mixed Build (Dragoon + Oracle hybrid) for PvE and PvP, with and without Wukong","Dragoon + Oracle/Griffin mix in the build checker updated to match"]],
@@ -1215,7 +1218,30 @@ const EVENTS = [
          ["Gifts are no longer posted to guild chat in v1.2.0; use Gift List and My Gifts (Normal gifts now have Claim All and Send All).",1]],
    setup:[["Duration","12 Dec 2026 – 8 Jan 2027 (UTC)"],["All event long","Anniversary Login, Celebration Pass, Wish Chest, Aurocite Rebate, Celebration Shop, Gems Shop first-purchase double reset"],["Also new","Improved Alliance Treasure maps; 2nd-Anniversary Camp, Arena and Peak Arena scenes; limited avatars, frames, emotes and the [Thank You] title"]],
    buy:[["Worth it","Gems Shop double first-purchase (reset for the event)"],["Decide first","Celestial Dominion Summon: only if Gilgamesh fits your plans"]],
-   spend:"Save summon currency for week 1 and Treasure Rush tokens for week 2.",f2p:"Login rewards, the Celebration Shop, the survey, the Thank-You Letter and the 7-day Privilege Trial Card are all free."},
+   spend:"Save summon currency for week 1 and Treasure Rush tickets for week 2.",f2p:"Login rewards, the Celebration Shop, the survey, the Thank-You Letter and the 7-day Privilege Trial Card are all free."},
+  {name:"Treasure Rush",cyc:"limited",label:"Anniversary week 2 · 26 Dec 2026 – 2 Jan 2027 (UTC)",src:["ingrush","gprush"],visual:"rush",
+   what:"You and 199 other players draw from the same shop of prize chests. Every draw removes one reward for everyone, and whoever takes the last reward also gets the chest's Final Prize. Many chests hold shards for one Mythic artifact, so picking the right chest matters more than how many tickets you have.",
+   tips:[["Use the arrows to look through the chests before drawing. The best one has few rewards left while Prize A and the Final Prize both still show 1/1.",0],
+         ["An 80-reward artifact chest holds 8 Mythic shards: 4 in Prize A and 4 in the Final Prize. A new Mythic artifact needs 10, so the last shards have to come from the Exchange Shop.",1],
+         ["The Limited Mythic Artifact Shard Choice Chest costs 12,000 points and gives 2 chests per purchase. You can buy it twice: 4 chests for 24,000 points. Tap it first to check that your artifact is on the list.",1],
+         ["A player who drew about one full chest and converted the spare prizes ended with roughly 26,000 points. That covers both purchases, so one full chest plus converting should be enough to unlock a Mythic.",0],
+         ["Unwanted Prizes B–G can be turned into points when you receive them. Prize A and the Final Prize can't.",1],
+         ["Priority Draw: in an 80-reward chest it starts once you have drawn 20 times from it and 20 or fewer rewards remain (30 and 30 in a 120-reward chest).",1],
+         ["Priority Draw lasts 1 minute and every draw resets the timer. If you leave the chest and come back, draw once more to start it again.",1],
+         ["Have all your tickets ready before you start. Until Priority Draw starts, another player can take the last reward.",0],
+         ["Chests are restocked every 3 hours, so check again later if nothing good is open.",1],
+         ["Don't leave a chest half finished: the shop shows a Group Refresh Timer, and the rules don't say what happens to your progress when it runs out.",0],
+         ["Use every ticket and point in time. All event items are removed at the end, and the last 10 minutes are locked.",1]],
+   setup:[["Shop","29 chest types, 30 of each at the start, shared by a group of 200 players"],
+          ["Artifact chest","80 rewards at 3 tickets a draw. Prize A ×1, B ×2, C ×3, D ×5, E ×9, F ×20, G ×40, plus the Final Prize"],
+          ["Ticket price","280 gems each, so a full 240-ticket chest is 67,200 gems without free tickets"],
+          ["Ticket rewards","Bonus items for tickets used: Ruin Shovels at 15, Promised Ruin Shovels at 30, Chromatic Keys at 45, and more after that"]],
+   buy:[["1st: finish a Mythic","Limited Mythic Artifact Shard Choice Chest: 12,000 points for 2 chests (max 2 purchases, 4 chests)"],
+        ["Weapon and hero skins","Razor Starcore or Tidal Starcore: 3,000 points each (max 8 of each)"],
+        ["Upgrades","Twinborn Core 3,200 (max 4) · Godforge Core 4,000 (max 4) · Advanced Enchantium 12,000 (max 4)"],
+        ["Leftover points","40% off bundles of 5: Chromatic Keys or Wish Coins 1,200, Ruin Shovels 600, Promised Ruin Shovels 900"]],
+   spend:"Buy tickets only to finish a chest that is already partly empty, and only when you can see how you will reach 10 shards.",
+   f2p:"Check Tasks for tickets, save them, and use them all on one nearly empty chest. 75 tickets clear a chest with 25 rewards left."},
   {name:"Airship Trade",cyc:"weekly",label:"Weekly · Personal Trade, Guild & Express Airships · map rotates every Monday",src:["ingame","appst","ytair"],visual:"airship",
    what:"Send airships across a weekly trade map for gems, gold, scrolls and rare items. There are four parts: your own Personal Airships, the guild's shared Guild Airship, a paid Express Airship, and Others' Trades, where you plunder other players' ships (and they can plunder yours).",
    tips:[["Refresh before you send. The first refresh of every run is free, so always use it: it alone lifts Legendary odds from 1% to 3% and removes half the Common results.",1],
@@ -1977,6 +2003,41 @@ function annivBlock(){
     <ol class="tl">${ANNIV.map(([d,t,items],i)=>`<li class="${i===cur?"now":i<cur?"past":""}"><div class="tl-d"><b>${d}</b><span>${t}${i===cur?" · now":""}</span></div><ul>${items.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></li>`).join("")}</ol>
     <p class="src" style="margin:0">From the official v1.2.0 patch notes. Ends 8 Jan 2027.</p></div>`;
 }
+/* Treasure Rush chest calculator — numbers from the in-game rules and shop */
+const RUSH_GEM = 280, RUSH_LOCK = {80:20,120:30};
+let rush = Object.assign({left:40,have:0,cost:3,size:80}, ls.get("a2-rush",{}));
+function rushResult(){
+  const left=Math.min(rush.left,rush.size), need=left*rush.cost, buy=Math.max(0,need-rush.have), T=RUSH_LOCK[rush.size], at=Math.max(T,left-T);
+  const canDraw=Math.floor(rush.have/rush.cost), n=x=>x.toLocaleString("en-US");
+  if(!left) return `<p style="margin:0">Enter how many rewards are left in the chest.</p>`;
+  const verdict = !buy ? `<b style="color:var(--good)">You can clear it now.</b> No gems needed.`
+    : `<b style="color:var(--warn)">You are ${n(buy)} tickets short.</b> Your tickets cover ${n(Math.min(canDraw,left))} of ${n(left)} draws.`;
+  const lock = left<=T ? `This chest is too empty for Priority Draw to protect you, so draw fast.`
+    : `Priority Draw starts after your draw ${at}, with ${left-at} rewards left. Until then anyone can overtake you.`;
+  return `<div class="grid3" style="text-align:left">
+      <div class="stat"><span class="label">Tickets needed</span><b>${n(need)}</b></div>
+      <div class="stat"><span class="label">Tickets to buy</span><b>${n(buy)}</b></div>
+      <div class="stat"><span class="label">Gems</span><b>${n(buy*RUSH_GEM)}</b></div></div>
+    <p style="margin:0">${verdict}</p><p style="margin:0">${lock}</p>`;
+}
+function rushBlock(){
+  const seg=(key,label,opts)=>`<div style="display:grid;gap:6px"><span class="label">${label}</span><div class="setpick" role="group" aria-label="${label}">${opts.map(([v,t])=>`<button type="button" data-rush="${key}" data-v="${v}" aria-pressed="${rush[key]===v}">${t}</button>`).join("")}</div></div>`;
+  return `<div class="card" style="gap:12px;background:var(--raised)">
+    <h3>What will this chest cost?</h3>
+    <div class="grid2">
+      <div class="field"><label class="label" for="rushLeft">Rewards left in chest</label><input class="in" id="rushLeft" type="number" inputmode="numeric" min="0" max="120" value="${rush.left}"></div>
+      <div class="field"><label class="label" for="rushHave">Tickets I have</label><input class="in" id="rushHave" type="number" inputmode="numeric" min="0" value="${rush.have||""}" placeholder="e.g. 60"></div>
+    </div>
+    ${seg("size","Chest size",[[80,"80 rewards"],[120,"120 rewards"]])}
+    ${seg("cost","Tickets per draw",[[3,"3 tickets"],[2,"2 tickets"]])}
+    <div id="rushOut" aria-live="polite" style="display:grid;gap:10px">${rushResult()}</div>
+    <p class="src" style="margin:0">Clearing every reward also gives you the Final Prize. Assumes nobody else draws from the chest while you do. Tickets cost 280 gems each in the in-game shop.</p>
+  </div>`;
+}
+$("#eventList").addEventListener("input", e=>{ const k={rushLeft:"left",rushHave:"have"}[e.target.id]; if(!k) return;
+  rush[k]=Math.max(0,parseInt(e.target.value,10)||0); ls.set("a2-rush",rush); $("#rushOut").innerHTML=rushResult(); });
+$("#eventList").addEventListener("click", e=>{ const b=e.target.closest("[data-rush]"); if(!b) return; rush[b.dataset.rush]=+b.dataset.v; ls.set("a2-rush",rush);
+  $$(`[data-rush="${b.dataset.rush}"]`).forEach(x=>x.setAttribute("aria-pressed",String(x===b))); $("#rushOut").innerHTML=rushResult(); });
 function diceBlock(){
   const have = ls.get("a2-dice",0);
   return `<div class="card" style="gap:12px;background:var(--raised)">
@@ -2017,7 +2078,7 @@ function renderEvents(){
     <summary><div><h3>${esc(e.name)}${e.early?` <span class="tag t-inf">Early info</span>`:""}</h3><div class="sub">${esc(e.label)}</div></div><span class="cyc">${esc(e.cyc)}</span></summary>
     <div class="body">
       <p style="margin:0">${esc(e.what)}</p>
-      ${e.visual==="fish"?fishVisual()+coreBlock():e.visual==="dice"?diceBlock():e.visual==="airship"?airshipBlock():e.visual==="anniv"?annivBlock():""}
+      ${e.visual==="fish"?fishVisual()+coreBlock():e.visual==="dice"?diceBlock():e.visual==="airship"?airshipBlock():e.visual==="anniv"?annivBlock():e.visual==="rush"?rushBlock():""}
       ${e.tips.length?`<div style="display:grid;gap:6px"><span class="label">Tips</span><ul class="reasons">${e.tips.map(([t,s])=>`<li style="grid-template-columns:1fr"><span><span class="tag ${s?"t-src":"t-inf"}">${s?"Sourced":"Inferred"}</span> ${esc(t)}</span></li>`).join("")}</ul></div>`:""}
       ${e.setup?`<div style="display:grid;gap:6px"><span class="label">Recommended setup</span><dl class="kv">${e.setup.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl></div>`:""}
       ${e.buy.length?`<div style="display:grid;gap:6px"><span class="label">What to buy</span><dl class="kv">${e.buy.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl></div>`:""}
