@@ -9,28 +9,32 @@
  if(window.SkylineSeasonDesign)return;
  const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
  const n=v=>Number(v).toLocaleString('en-US');
+ // Built from the reward itself, not from the text on the card, so it reads the same in every language.
  function cell(c){
   const sm=c.querySelector('small');if(!sm)return;
-  if(!sm.dataset.sdRaw){const keep=sm.querySelector('.sc-reward');sm.dataset.sdKeep=keep?keep.outerHTML:'';sm.dataset.sdRest=keep?sm.textContent.replace(keep.textContent,'').trim():''}
-  const raw=sm.dataset.sdRaw||sm.textContent.trim();sm.dataset.sdRaw=raw;
+  const tier=+c.dataset.tier||0,prem=c.classList.contains('prem');if(!tier)return;
+  if(c.dataset.sdSc==null)c.dataset.sdSc=sm.querySelector('.sc-reward')?.textContent||'';
+  const r=tierReward(tier,prem),sc=c.dataset.sdSc,raw=rewardLabel(r)+(sc?' '+sc:'');
   const st=c.classList.contains('done')?'claimed':c.classList.contains('can')?'claimable':'locked',key=raw+'|'+st;
   if(c.dataset.sd===key)return;c.dataset.sd=key;
-  const m=(sm.dataset.sdKeep?sm.dataset.sdRest:raw).match(/^(\d[\d,]*)\s*coins?\s*(.*)$/i);
-  if(sm.dataset.sdKeep&&m){sm.innerHTML=`<b class="sd-amt">${n(m[1].replace(/,/g,''))}</b><span class="sd-x">${esc(m[2].replace(/^\+\s*/,'+ '))} ${sm.dataset.sdKeep}</span>`}else sm.innerHTML=m?`<b class="sd-amt">${n(m[1].replace(/,/g,''))}</b>${m[2]?`<span class="sd-x">${esc(m[2].replace(/^\+\s*/,'+ ').replace(/\s*\+\s*SC/,' + SC'))}</span>`:''}`:`<b class="sd-name">${esc(sm.dataset.sdKeep?sm.dataset.sdRest:raw)}</b>${sm.dataset.sdKeep||''}`;
+  const only=!(r.cores||r.surr||r.fin||r.dice||r.frame)&&r.coins; // a plain coin tier: the number is enough next to the coin picture
+  const parts=rewardLabel(r).split(' + ').map(t=>t.replace(/^\d{4,}/,v=>n(v))),big=only?n(r.coins):parts[0],more=parts.slice(1);
+  sm.innerHTML=`<b class="${only?'sd-amt':'sd-name'}">${esc(big)}</b>${more.map(t=>`<i class="sd-x">+ ${esc(t)}</i>`).join('')}${sc?`<small class="sc-reward">${esc(sc)}</small>`:''}`;
+  c.classList.toggle('sd-rich',more.length+(sc?1:0)>1);
   c.setAttribute('aria-label',`${raw}. ${st==='claimed'?'Claimed':st==='claimable'?'Ready to claim':'Locked'}`);
-  const em=c.querySelector('em');if(em){em.dataset.sdRaw=em.dataset.sdRaw||em.textContent;em.textContent=st==='claimed'?'✓ Claimed':st==='claimable'?'Claim':(/Locked/i.test(em.dataset.sdRaw)?'Locked':em.dataset.sdRaw)}
+  // The column says the tier and the row says Free or Premium, so a waiting card needs no third label.
+  const em=c.querySelector('em');if(em)em.textContent=st==='claimed'?'✓ Claimed':st==='claimable'?'Claim':'';
   c.dataset.sdState=st}
  function banner(pane){
   const ban=pane.querySelector('.sban');if(!ban)return;
-  const lbl=ban.querySelector('.sbl'),tot=ban.querySelector('.web-season-total');
-  const m=lbl&&lbl.textContent.match(/Tier\s*(\d+)\s*of\s*(\d+)/),x=lbl&&lbl.textContent.match(/(\d[\d,]*)\s*\/\s*(\d[\d,]*)\s*XP/);
-  const tier=m?+m[1]:0,max=m?+m[2]:40;
+  const tot=ban.querySelector('.web-season-total'),tier=seasonTierNow(),max=TIERS;
   const cells=[...pane.querySelectorAll('#track .scell')],claimable=cells.filter(c=>c.classList.contains('can')).length;
   const done=tier>=max&&claimable===0;
   ban.classList.toggle('sd-done',done);
-  if(tot&&!done&&x){const need=Math.max(0,+x[2].replace(/,/g,'')-+x[1].replace(/,/g,''));const nxt=cells.find(c=>+c.dataset.tier===tier+1);
-   const what=nxt?(nxt.querySelector('small')?.dataset.sdRaw||''):'';tot.title=tot.dataset.sdRaw=tot.dataset.sdRaw||tot.textContent;
-   const txt=claimable?`${claimable} reward${claimable>1?'s':''} ready to claim`:`${n(need)} XP to Tier ${tier+1}${what?' · next: '+what:''}`;if(tot.textContent!==txt)tot.textContent=txt;tot.classList.toggle('sd-ready',!!claimable)}
+  if(tot&&!done){const need=Math.max(0,(tier+1)*TIER_XP-(season().sxp||0)),next=tier<max?rewardLabel(tierReward(tier+1,false)).replace(/\d{4,}/g,v=>n(v)):'';
+   tot.title=tot.dataset.sdRaw=tot.dataset.sdRaw||tot.textContent;
+   const h=claimable?`<span>${claimable} reward${claimable>1?'s':''} ready to claim</span>`:tier<max?`<span>${n(need)} XP to Tier ${tier+1}</span>${next?` · ${next.split(' + ').map(t=>`<span>${esc(t)}</span>`).join(' + ')}`:''}`:'';
+   if(tot.dataset.sdH!==h){tot.dataset.sdH=h;tot.innerHTML=h}tot.classList.toggle('sd-ready',!!claimable)}
   let card=pane.querySelector('.sd-complete');
   if(!done){card?.remove();return}
   if(!card){card=document.createElement('section');card.className='sd-complete';ban.after(card)}
@@ -49,8 +53,17 @@
  #title[data-hub=progress] #track .scell small{display:flex!important;flex-direction:column;align-items:flex-start;gap:1px;line-height:1.1}
  #title[data-hub=progress] #track .scell .sd-amt{font:800 17px/1 system-ui;color:#fff;letter-spacing:.01em}
  #title[data-hub=progress] #track .scell .sd-name{font:800 13px/1.15 system-ui;color:#fff}
- #title[data-hub=progress] #track .scell .sd-x{font:600 9.5px/1.15 system-ui;color:#c9d3e2;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
- #title[data-hub=progress] #track .scell small:has(.sd-x) .sd-amt{font-size:14px}
+ #title[data-hub=progress] #track{grid-auto-columns:max-content!important}
+ #title[data-hub=progress] #track .scell{grid-template-columns:32px max-content auto!important;grid-template-rows:auto!important;align-content:center;min-width:118px;padding-right:12px!important}
+ #title[data-hub=progress] #track .scell>small{align-items:flex-start;align-self:center!important}
+ #title[data-hub=progress] #track .scell>*{grid-row:1!important}#title[data-hub=progress] #track .scell>em{grid-column:3!important;justify-self:end!important;align-self:center;margin-left:4px;white-space:nowrap}
+ #title[data-hub=progress] #track .scell small{min-width:0;overflow:visible;max-height:none;white-space:nowrap;text-align:left}
+ #title[data-hub=progress] #track .scell .sd-x{font:600 10.5px/1.2 system-ui;color:#c9d3e2}
+ #title[data-hub=progress] #track .scell small .sc-reward{display:block!important;font:700 10.5px/1.2 system-ui!important;margin:0!important;padding:0!important;align-self:flex-start!important}
+ #title[data-hub=progress] #track .scell.sd-rich .sd-amt{font-size:15px}
+ @media(min-height:521px),(orientation:portrait){#title[data-hub=progress] #track{grid-template-rows:22px 124px 124px!important}#title[data-hub=progress] #track .scell>small{align-items:center!important}#title[data-hub=progress] #track .scell small .sc-reward{align-self:center!important}}
+ @media(max-height:350px){#title[data-hub=progress] #track .scell.sd-rich small{flex-flow:row wrap;column-gap:6px;align-items:baseline}#title[data-hub=progress] #track .scell.sd-rich small>b{flex:1 0 100%}}
+ #title[data-hub=progress] #track .scell em:empty{display:none!important}
  #title[data-hub=progress] #track .scell em{font:800 10.5px system-ui!important;font-style:normal!important;letter-spacing:.02em}
  #title[data-hub=progress] #track .scell[data-sd-state=claimed]{opacity:.78}
  #title[data-hub=progress] #track .scell[data-sd-state=claimed] em{color:#6ee7a0!important}
@@ -64,7 +77,7 @@
  #title[data-hub=progress] .sd-complete .sd-k{font:800 10px system-ui;letter-spacing:.12em;color:#7ff0e6}
  #title[data-hub=progress] .sd-complete .sd-r{display:flex;flex-direction:column;gap:2px;padding:8px 14px;border-radius:14px;background:rgba(255,255,255,.08)}
  #title[data-hub=progress] .sd-complete .sd-r b{font:800 16px system-ui}#title[data-hub=progress] .sd-complete .sd-r small{font:600 11px system-ui;color:#c9e7ea}
- html.light #title[data-hub=progress] #track .scell .sd-amt,html.light #title[data-hub=progress] #track .scell .sd-name{color:#13284a}html.light #title[data-hub=progress] #track .scell .sd-x{color:#4c5d78}
+ html.light #title[data-hub=progress] #track .scell .sd-amt,html.light #title[data-hub=progress] #track .scell .sd-name{color:#13284a}html.light #title[data-hub=progress] #track .scell .sd-x{color:#4c5d78}html.light #title[data-hub=progress] #track .snum:not(.now){color:#4c5d78}html.light #title[data-hub=progress] #track .scell[data-sd-state=claimed] em{color:#12653a!important}html.light #title[data-hub=progress] .web-season-total.sd-ready{color:#7a5410!important}
  html.light #title[data-hub=progress] .sd-complete{background:#e9fbfa;color:#0d3b40}html.light #title[data-hub=progress] .sd-complete p,html.light #title[data-hub=progress] .sd-complete .sd-r small{color:#2b5b60}`;
  document.head.appendChild(css);
  window.SkylineSeasonDesign={run};

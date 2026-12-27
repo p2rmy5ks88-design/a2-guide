@@ -51,3 +51,14 @@
 4532|Partidas
 4533|Victorias
 4534|Ronda {#0} de {#1}
+4535|Faltan
+4536|Pistas y ayuda
+4537|Ayuda con tu turno
+4538|Muestra una buena jugada
+4539|Jugar este turno
+4540|La IA termina este turno por ti
+4541|Disponible en tu turno
+4542|Jugar todos los turnos
+4543|Hasta que toques detener
+4544|Alquiler 4–10× dados
+4545|Sin dueño · precio {#0}

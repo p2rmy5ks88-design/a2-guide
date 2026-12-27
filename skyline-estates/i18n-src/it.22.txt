@@ -51,3 +51,14 @@
 4532|Partite
 4533|Vittorie
 4534|Round {#0} di {#1}
+4535|Mancano
+4536|Suggerimenti e aiuto
+4537|Aiuto per il tuo turno
+4538|Mostra una buona mossa
+4539|Gioca questo turno
+4540|L’IA finisce questo turno per te
+4541|Disponibile nel tuo turno
+4542|Gioca tutti i turni
+4543|Finché non tocchi stop
+4544|Affitto 4–10× dadi
+4545|Libera · prezzo {#0}

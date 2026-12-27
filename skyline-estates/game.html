@@ -353,7 +353,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--navy);outline-o
 .city.on{border-color:var(--navy);box-shadow:0 0 0 2px var(--navy)}
 .city.locked i{filter:grayscale(1) brightness(.75);opacity:.6}.city.locked b{color:var(--muted)}
 .achpop{position:fixed;left:50%;top:max(14px,env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:80;display:flex;gap:12px;align-items:center;padding:10px 18px 10px 12px;border-radius:18px;background:var(--navy);color:#fff;box-shadow:0 6px 0 rgba(0,0,0,.25);animation:achin .5s cubic-bezier(.2,1.4,.4,1);max-width:calc(100% - 32px)}
-.achpop.bye{animation:achout .4s ease-in forwards}body:has(#modals .endgrid) .achpop{display:none}
+.achpop{width:max-content}.achpop.bye{animation:achout .4s ease-in forwards}body:has(#modals .endgrid) .achpop,body:has(#modals .pf2) .achpop{display:none}
 @keyframes achin{from{transform:translate(-50%,-120%)}}@keyframes achout{to{transform:translate(-50%,-140%);opacity:0}}
 .achpop .trophy{font:34px/1 var(--emoji)}.achpop small{display:block;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--danfo);font-weight:800}
 .achpop b{display:block;font:20px/1.1 var(--display)}.achpop em{display:block;font-style:normal;font-size:12.5px;font-weight:800;color:#bff0cf}
@@ -7389,7 +7389,7 @@ setTimeout(()=>{try{const c=(new URLSearchParams(location.search).get('join')||'
 <script src="./lib/tour-skins.js"></script><script src="./lib/classic-fx.js"></script><script src="./lib/hub-design.js"></script>
 <script src="./lib/collection-ladder.js"></script>
 <script src="./lib/season-live.js"></script><script src="./lib/inbox.js"></script><script src="./lib/i18n.js"></script><script src="./lib/season-design.js"></script>
-<script src="./lib/power-ups.js"></script><script src="./lib/career.js"></script><script src="./lib/landmarks.js"></script><script src="./lib/collection-tokens.js"></script><script src="./lib/token-forge.js"></script><script src="./lib/vault.js"></script><script src="./lib/rankings.js"></script><script src="./lib/board-buildings.js"></script><script src="./lib/match-tidy.js"></script><script src="./lib/career-scenes.js"></script>
+<script src="./lib/power-ups.js"></script><script src="./lib/career.js"></script><script src="./lib/landmarks.js"></script><script src="./lib/collection-tokens.js"></script><script src="./lib/token-forge.js"></script><script src="./lib/vault.js"></script><script src="./lib/rankings.js"></script><script src="./lib/board-buildings.js"></script><script src="./lib/match-tidy.js"></script><script src="./lib/career-scenes.js"></script><script src="./lib/token-trails.js"></script>
 <script src="./lib/cloud-config.js"></script>
 <script src="./lib/account-controller.js"></script>
 <script src="./lib/account-firebase.js"></script>

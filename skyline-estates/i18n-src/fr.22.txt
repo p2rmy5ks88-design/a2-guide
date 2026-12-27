@@ -51,3 +51,14 @@
 4532|Parties
 4533|Victoires
 4534|Tour {#0} sur {#1}
+4535|Il manque
+4536|Indices et aide
+4537|Aide pour votre tour
+4538|Montre un bon coup à jouer
+4539|Jouer ce tour
+4540|L’IA termine ce tour pour vous
+4541|Disponible à votre tour
+4542|Jouer tous les tours
+4543|Jusqu’à ce que vous arrêtiez
+4544|Loyer 4–10× les dés
+4545|Libre · prix {#0}

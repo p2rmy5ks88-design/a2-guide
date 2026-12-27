@@ -51,3 +51,14 @@
 4532|Partier
 4533|Vinster
 4534|Runda {#0} av {#1}
+4535|Saknas
+4536|Tips och hjälp
+4537|Hjälp med din tur
+4538|Visar ett bra nästa drag
+4539|Spela den här turen
+4540|AI:n avslutar den här turen åt dig
+4541|Tillgängligt på din tur
+4542|Spela varje tur
+4543|Tills du trycker på stopp
+4544|Hyra 4–10× tärningarna
+4545|Ägarlös · pris {#0}

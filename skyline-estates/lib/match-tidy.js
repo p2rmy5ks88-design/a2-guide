@@ -43,14 +43,14 @@ if(L)new MutationObserver(speak).observe(L,{childList:true,characterData:true,su
 /* ---------- every item gets its own space ----------
    Measures the match screen's items and shares out the room, so nothing covers anything else on a small phone, in any
    language and with any buttons showing. Works in the page's own frame, also when the page is turned (html.rot). */
-const root=document.documentElement,U=$id('ui'),GAP=6;let tightKey='',queued=0;
+const root=document.documentElement,U=$id('ui'),GAP=6;let queued=0;
 const rot=()=>root.classList.contains('rot');
 const set=(e,o)=>{for(const k in o)if(o[k]===''){if(e.style.getPropertyValue(k))e.style.removeProperty(k)}else{const v=typeof o[k]==='number'?Math.round(o[k])+'px':o[k];if(e.style.getPropertyValue(k)!==v||e.style.getPropertyPriority(k)!=='important')e.style.setProperty(k,v,'important')}};
 const box=e=>{const r=e.getBoundingClientRect(),u=U.getBoundingClientRect();return rot()?{l:r.top-u.top,t:u.right-r.right,r:r.bottom-u.top,b:u.right-r.left,w:r.height,h:r.width}:{l:r.left-u.left,t:r.top-u.top,r:r.right-u.left,b:r.bottom-u.top,w:r.width,h:r.height}};
 const on=e=>{if(!e||e.hidden)return false;const c=getComputedStyle(e);return c.display!=='none'&&c.visibility!=='hidden'&&e.getClientRects().length>0};
 const zoom=e=>+getComputedStyle(e).zoom||1;
-const PLACED={prompt:['max-width'],roster:['top','max-height'],tools:['top','max-height'],round:['max-width'],radio:['left','bottom'],log:['left','max-width','transform'],toast:['top','left','max-width'],skyAssist:['left','transform'],boardKitChip:['right','max-width','font-size'],auroraChip:['right','max-width','font-size'],timer:['right','top'],duelTimer:['right','top']};
-const clear=()=>{for(const id in PLACED){const e=$id(id);if(e)set(e,Object.fromEntries(PLACED[id].map(k=>[k,''])))}const h=document.querySelector('#skyAssist .sa-hint');if(h)set(h,{left:'',top:'',transform:'','max-width':''});const a=$id('skyAssist');if(a&&a.classList.contains('tight')){a.classList.remove('tight');SkylineAssist.refresh()}};
+const PLACED={prompt:['max-width'],roster:['top','max-height'],tools:['top','max-height','gap'],round:['max-width'],radio:['left','bottom'],log:['left','max-width','transform'],toast:['top','left','max-width'],boardKitChip:['right','max-width','font-size'],auroraChip:['right','max-width','font-size'],timer:['right','top'],duelTimer:['right','top']};
+const clear=()=>{for(const id in PLACED){const e=$id(id);if(e)set(e,Object.fromEntries(PLACED[id].map(k=>[k,''])))}const h=document.querySelector('#skyAssist .sa-hint');if(h)set(h,{left:'',top:'',transform:'','max-width':''});};
 function tidy(){
  const iw=innerWidth,ih=innerHeight,W0=rot()?ih:iw,H0=rot()?iw:ih,phone=W0>H0&&H0<=500;
  if(root.classList.contains('mt')!==phone){root.classList.toggle('mt',phone);if(!phone)clear()}
@@ -59,29 +59,26 @@ function tidy(){
  const acts=on(A)&&A.children.length?box(A):null;set(T,{top:'','max-height':'none'});let tb=box(T);const sr=W-tb.r,sl=box(N).l;
  // right column: tools stop above the action buttons (and leave their usual room free between turns)
  // they start a little higher when that keeps them in one column
- {const end=Math.min(acts?acts.t:H,H-88)-GAP,need=tb.h,up=end-need;if(up<tb.t&&up>=6)set(T,{top:up});tb=box(T);set(T,{'max-height':Math.max(44,Math.ceil(end-tb.t)+1)});tb=box(T)}
+ {const end=Math.min(acts?acts.t:H,H-88)-GAP,fit=[...T.children].filter(on).length;set(T,{gap:''});let need=tb.h,up=end-need;if(up<6&&up>=6-2*(fit-1)){set(T,{gap:2});need=box(T).h;up=end-need}if(up<tb.t&&up>=6)set(T,{top:up});tb=box(T);set(T,{'max-height':Math.max(44,Math.ceil(end-tb.t)+1)});tb=box(T)}
  const tools=[...T.children].filter(on).map(box),toolTop=Math.min(...tools.map(b=>b.t)),leftOf=(y0,y1)=>Math.min(W-sr,...tools.filter(b=>b.t<y1+GAP&&b.b>y0-GAP).map(b=>b.l));
- // top row: turn line · assist · the board's rules
+ // top row: turn line · the board's rules
  const pl=box(P).l;let cb=null;
- const row=()=>{let end=W-sr;if(chip){const z=zoom(chip),room=Math.max(150,Math.min(250,(W-sr-pl)*.36));set(chip,{'font-size':'',right:sr/z,'max-width':room/z});cb=box(chip);
-   if(cb.b>toolTop-GAP){set(chip,{'font-size':'10.5px'});cb=box(chip)}if(cb.b>toolTop-GAP){set(chip,{right:(W-leftOf(cb.t,cb.b)+GAP)/z});cb=box(chip)}end=cb.l-GAP-2}
-  if(!on(as))return{ok:true,x:end};const w=box(as.querySelector('.sa-row')).w,want=Math.min(on(P)?250:0,W*.36);const x=Math.max(pl+want+GAP+2,Math.min((W-w)/2,end-w));return{ok:x+w<=end+1,x:Math.min(x,end-w),w}};
- if(as&&as.classList.contains('top')){const key=W+'|'+root.lang+'|'+!!chip+'|'+(G.set&&G.set.layout);if(key!==tightKey){tightKey=key;if(as.classList.contains('tight')){as.classList.remove('tight');SkylineAssist.refresh()}}}
- let r=row();if(!r.ok&&as&&!as.classList.contains('tight')){as.classList.add('tight');SkylineAssist.refresh();r=row()}
- if(on(as)&&as.classList.contains('top'))set(as,{left:r.x,transform:'none'});
- set(P,{'max-width':Math.max(90,r.x-pl-GAP-2)/zoom(P)});
+ const row=()=>{let end=leftOf(0,pl?box(P).b:50)-(toolTop<box(P).b+GAP?GAP:0);if(chip){const z=zoom(chip),room=Math.max(150,Math.min(300,(W-sr-pl)*.4));set(chip,{'font-size':'',right:sr/z,'max-width':room/z});cb=box(chip);
+   if(cb.b>toolTop-GAP){set(chip,{right:(W-leftOf(cb.t,cb.b)+GAP)/z});cb=box(chip)}if(cb.b>74){set(chip,{'font-size':'10.5px'});cb=box(chip)}end=cb.l-GAP-2}return end};
+ const end=row();
+ set(P,{'max-width':Math.max(90,Math.min(320,end-pl-GAP))/zoom(P)});
  // left column: the player list between the turn line and the round box; it scrolls to the active player if it is long
  set(N,{'max-width':Math.max(96,(acts?acts.l:W-sr)-sl-44-(on($id('radio'))?50:0)-3*GAP)/zoom(N)});
- const pb=on(P)?box(P):null,rb=on(N)?box(N):null,radio=$id('radio'),ab=on(as)&&as.classList.contains('top')?box(as.querySelector('.sa-row')):null,top=Math.max(pb?pb.b:8,ab&&ab.l<sl+150?ab.b:0)+4,floor=(rb?rb.t:H)-GAP;
+ const pb=on(P)?box(P):null,rb=on(N)?box(N):null,radio=$id('radio'),top=(pb?pb.b:8)+4,floor=(rb?rb.t:H)-GAP;
  set(R,{top,'max-height':Math.max(48,floor-top)});
  const cur=R.querySelector('.pcard.cur');if(cur&&R.scrollHeight>R.clientHeight+1){const y=cur.offsetTop-10,m=y+cur.offsetHeight+12-R.clientHeight;if(R.scrollTop>y)R.scrollTop=Math.max(0,y);else if(R.scrollTop<m)R.scrollTop=m}
  const cards=[...R.children].map(box),listR=cards.length?Math.max(...cards.map(b=>b.r)):sl;
  // timers sit left of the tools, under the rules box
  let clockL=W;for(const id of['timer','duelTimer']){const c=$id(id);if(!on(c))continue;const ct=Math.max(tb.t,cb?cb.b+GAP:0),h=box(c).h;set(c,{top:ct,right:W-Math.min(clockL,leftOf(ct,ct+h))+GAP});clockL=box(c).l}
  // the hint and short notices, under the top row
- const hint=as&&as.querySelector('.sa-hint'),x0=listR+GAP+2;let y=Math.max(pb?pb.b:0,on(as)?box(as.querySelector('.sa-row')).b:0)+GAP;
+ const hint=as&&as.querySelector('.sa-hint'),x0=listR+GAP+2;let y=(pb?pb.b:8)+GAP;
  const band=h=>{let x1=Math.min(clockL,leftOf(y,y+h))-GAP;if(cb&&cb.b>y-2){if(cb.l-GAP-x0>=190)x1=Math.min(x1,cb.l-GAP);else y=cb.b+GAP}return x1-x0};
- if(on(hint)){const w=band(32),base=box(as);set(hint,{'max-width':w,transform:'none',top:y});const hw=Math.min(w,box(hint).w);set(hint,{left:x0+Math.max(0,Math.min(w-hw,(W-hw)/2-x0))});y=box(hint).b+GAP}
+ if(on(hint)){const w=band(32);set(hint,{'max-width':w,transform:'none',top:y});const hw=Math.min(w,box(hint).w);set(hint,{left:x0+Math.max(0,Math.min(w-hw,(W-hw)/2-x0))});y=box(hint).b+GAP}
  const note=$id('toast');if(note){const w=band(40);set(note,{top:y,left:x0+w/2,'max-width':w})}
  // bottom row: round box · radio · log or trophy · action buttons
  if(on(radio))set(radio,{left:(rb?rb.r+GAP+2:sl),bottom:H-(rb?rb.b:H-12)});

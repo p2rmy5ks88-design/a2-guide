@@ -51,3 +51,14 @@
 4532|Partai
 4533|Menang
 4534|Ronde {#0} dari {#1}
+4535|Masih kurang
+4536|Petunjuk dan bantuan
+4537|Bantuan untuk giliranmu
+4538|Menunjukkan langkah yang bagus
+4539|Mainkan giliran ini
+4540|AI menyelesaikan giliran ini untukmu
+4541|Tersedia saat giliranmu
+4542|Mainkan setiap giliran
+4543|Sampai kamu ketuk berhenti
+4544|Sewa 4–10× dadu
+4545|Tanpa pemilik · harga {#0}

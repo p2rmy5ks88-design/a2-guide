@@ -51,3 +51,14 @@
 4532|Partien
 4533|Siege
 4534|Runde {#0} von {#1}
+4535|Fehlt noch
+4536|Tipps und Hilfe
+4537|Hilfe für deinen Zug
+4538|Zeigt einen guten nächsten Zug
+4539|Diesen Zug spielen
+4540|Die KI beendet diesen Zug für dich
+4541|Verfügbar, wenn du dran bist
+4542|Jeden Zug spielen
+4543|Bis du auf Stopp tippst
+4544|Miete 4–10× Würfel
+4545|Frei · Preis {#0}

@@ -51,3 +51,14 @@
 4532|Oyunlar
 4533|Galibiyetler
 4534|Tur {#0}/{#1}
+4535|Eksik
+4536|İpuçları ve yardım
+4537|Sıran için yardım
+4538|İyi bir hamle gösterir
+4539|Bu turu oyna
+4540|Yapay zekâ bu turu senin için bitirir
+4541|Senin sıranda kullanılabilir
+4542|Her turu oyna
+4543|Sen durdurana kadar
+4544|Kira 4–10× zar
+4545|Sahipsiz · fiyat {#0}

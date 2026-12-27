@@ -51,3 +51,14 @@
 4532|Partidas
 4533|Vitórias
 4534|Rodada {#0} de {#1}
+4535|Faltam
+4536|Dicas e ajuda
+4537|Ajuda na sua vez
+4538|Mostra uma boa jogada
+4539|Jogar esta vez
+4540|A IA termina esta vez por você
+4541|Disponível na sua vez
+4542|Jogar todas as vezes
+4543|Até você tocar em parar
+4544|Aluguel 4–10× dados
+4545|Sem dono · preço {#0}
