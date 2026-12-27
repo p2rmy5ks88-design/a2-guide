@@ -29,8 +29,9 @@ style.textContent=`
 }
 @keyframes achup{from{transform:translate(-50%,130%)}}@keyframes achdown{to{transform:translate(-50%,140%);opacity:0}}`;
 document.head.append(style);
-const round=()=>{const R=$id('round');if(!R||R.querySelector('.rst'))return;const n=R.firstChild;if(!n||n.nodeType!==3)return;const parts=n.data.split(' · ');if(parts.length<3)return;
- const s=document.createElement('span');s.className='rst';s.textContent=parts.slice(1).join(' · ');n.data=parts[0];const d=document.createElement('span');d.className='rsep';d.textContent=' · ';n.after(d,s)};
+const round=()=>{const R=$id('round');if(!R||R.querySelector('.rst'))return;const n=R.firstChild;if(!n||n.nodeType!==3)return;const parts=n.data.split(' · ');if(parts.length<3)return;const lead=parts[1].startsWith('🔔')?2:1;if(parts.length<=lead)return; // the countdown stays beside the round
+ 
+ const s=document.createElement('span');s.className='rst';s.textContent=parts.slice(lead).join(' · ');n.data=parts.slice(0,lead).join(' · ');const d=document.createElement('span');d.className='rsep';d.textContent=' · ';n.after(d,s)};
 {const _r=renderRoster;renderRoster=function(){const x=_r.apply(this,arguments);try{if(!FAST)round()}catch(e){}return x}}
 const L=$id('log');let t=0,last='';
 const place=()=>{const R=$id('round'),r=R&&R.getBoundingClientRect(),u=$id('ui').getBoundingClientRect();if(r&&r.width&&!document.documentElement.classList.contains('rot'))L.style.setProperty('--logx',Math.round(r.right-u.left+8)+'px')};
