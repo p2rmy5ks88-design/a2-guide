@@ -10,8 +10,11 @@ G2=c2b9b042dd57830e7d117dac55ac8ae19407d38e41d88f3215bc3a890444a050
 say(){ printf '\n== %s\n' "$*"; }; stop(){ echo "STOPPED: $*. Nothing was changed."; exit 1; }
 
 say "1/5 Get the tested code"
-W=$(mktemp -d); trap 'rm -rf "$W"' EXIT; cd "$W"
-git init -q . && git remote add origin "$REPO" && git fetch -q --depth 1 origin "$SHA" && git checkout -q FETCH_HEAD
+W=$(mktemp -d); trap 'rm -rf "$W"' EXIT; cd "$W"; export npm_config_cache="$W/npm"
+git init -q . && git remote add origin "$REPO" && git config remote.origin.promisor true && git config remote.origin.partialclonefilter blob:none
+git sparse-checkout set --no-cone /skyline-estates/functions/ /skyline-estates/security/service/   # only the server files
+timeout 180 git fetch -q --depth 1 --filter=blob:none origin "$SHA" </dev/null || stop "the download did not finish"
+timeout 180 git checkout -q FETCH_HEAD </dev/null || stop "the download did not finish"
 [ "$(git rev-parse HEAD)" = "$SHA" ] || stop "wrong version downloaded"
 cd skyline-estates/functions
 
@@ -28,9 +31,9 @@ for c in G3 G2; do curl -fsSL -o "apple-roots/AppleRootCA-$c.cer" "https://www.a
  echo "${!c}  apple-roots/AppleRootCA-$c.cer" | sha256sum -c - || stop "certificate $c does not match"; done
 
 say "4/5 Install and check"
-npm install --no-audit --no-fund --silent && npm run --silent prepare-service && npm run --silent check || stop "a check failed"
+npm install --no-audit --no-fund --silent </dev/null && npm run --silent prepare-service && npm run --silent check || stop "a check failed"
 
 say "5/5 Update the account service"
-npx --yes firebase-tools@latest deploy --non-interactive --project "$P" --config firebase.json --only functions:skyline-player
+npx --yes firebase-tools@latest deploy --non-interactive --project "$P" --config firebase.json --only functions:skyline-player </dev/null
 CODE=$(curl -s -o /dev/null -w '%{http_code}' "$URL")
 [ "$CODE" = 401 ] && echo "DONE: the account service is updated and answering." || { echo "Deployed, but the service answered $CODE instead of 401. Tell Claude."; exit 1; }
