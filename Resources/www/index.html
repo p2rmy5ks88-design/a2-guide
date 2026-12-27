@@ -1054,7 +1054,7 @@ const CHECKED = {
   "runes":"2026-12-08","mode:plant":"2026-12-11","event:2nd Anniversary: Two Years Together":"2026-12-08","event:Island Treasure (Dice)":"2026-12-08","event:Rumble Ladder":"2026-12-08","event:All-Star Cup":"2026-12-08","heroes":"2026-11-09","event:Halloween: Ghostly Path":"2026-11-09","event:Airship Trade":"2026-10-20","event:Treasure Rush":"2026-12-27","chapters":"2026-10-17"
 };
 const CHANGELOG = [
-  ["2026-12-27","Treasure Rush",["New event card from the in-game rules: shared chests, Final Prize, Priority Draw and the Exchange Shop","Chest calculator: tickets, gems and when Priority Draw starts","How to reach the 10 shards that unlock a Mythic artifact"]],
+  ["2026-12-27","Treasure Rush",["New event card from the in-game rules: shared chests, Final Prize, Priority Draw and the Exchange Shop","Chest calculator: tickets, gems and when Priority Draw starts","How to reach the 10 shards that unlock a Mythic artifact","Player result added: about 26,000 points from roughly one full chest"]],
   ["2026-12-12","Modes",["Best chapters to farm: Hard 5 for runes and gear, timed and bridge chapters, plus where scrolls, shovels and gold come from"]],
   ["2026-12-12","Mixed Build details",["Confirmed from the full video: Griffin Amulet for PvP, why each piece is used, the Wukong skin requirement and the fastest way to build it"]],
   ["2026-12-12","Gear sets",["Mixed Build (Dragoon + Oracle hybrid) for PvE and PvP, with and without Wukong","Dragoon + Oracle/Griffin mix in the build checker updated to match"]],
@@ -1222,8 +1222,9 @@ const EVENTS = [
   {name:"Treasure Rush",cyc:"limited",label:"Anniversary week 2 · 26 Dec 2026 – 2 Jan 2027 (UTC)",src:["ingrush","gprush"],visual:"rush",
    what:"You and 199 other players draw from the same shop of prize chests. Every draw removes one reward for everyone, and whoever takes the last reward also gets the chest's Final Prize. Many chests hold shards for one Mythic artifact, so picking the right chest matters more than how many tickets you have.",
    tips:[["Use the arrows to look through the chests before drawing. The best one has few rewards left while Prize A and the Final Prize both still show 1/1.",0],
-         ["An 80-reward artifact chest holds 8 Mythic shards: 4 in Prize A and 4 in the Final Prize. A new Mythic artifact needs 10, so one full chest is not enough on its own.",1],
-         ["Get the missing 2 from the Exchange Shop: the Limited Mythic Artifact Shard Choice Chest ×2 costs 12,000 points. Tap it first to check that your artifact is on the list.",0],
+         ["An 80-reward artifact chest holds 8 Mythic shards: 4 in Prize A and 4 in the Final Prize. A new Mythic artifact needs 10, so the last shards have to come from the Exchange Shop.",1],
+         ["The Limited Mythic Artifact Shard Choice Chest costs 12,000 points and gives 2 chests per purchase. You can buy it twice: 4 chests for 24,000 points. Tap it first to check that your artifact is on the list.",1],
+         ["A player who drew about one full chest and converted the spare prizes ended with roughly 26,000 points. That covers both purchases, so one full chest plus converting should be enough to unlock a Mythic.",0],
          ["Unwanted Prizes B–G can be turned into points when you receive them. Prize A and the Final Prize can't.",1],
          ["Priority Draw: in an 80-reward chest it starts once you have drawn 20 times from it and 20 or fewer rewards remain (30 and 30 in a 120-reward chest).",1],
          ["Priority Draw lasts 1 minute and every draw resets the timer. If you leave the chest and come back, draw once more to start it again.",1],
@@ -1235,7 +1236,7 @@ const EVENTS = [
           ["Artifact chest","80 rewards at 3 tickets a draw. Prize A ×1, B ×2, C ×3, D ×5, E ×9, F ×20, G ×40, plus the Final Prize"],
           ["Ticket price","280 gems each, so a full 240-ticket chest is 67,200 gems without free tickets"],
           ["Ticket rewards","Bonus items for tickets used: Ruin Shovels at 15, Promised Ruin Shovels at 30, Chromatic Keys at 45, and more after that"]],
-   buy:[["1st: finish a Mythic","Limited Mythic Artifact Shard Choice Chest ×2: 12,000 points (max 2)"],
+   buy:[["1st: finish a Mythic","Limited Mythic Artifact Shard Choice Chest: 12,000 points for 2 chests (max 2 purchases, 4 chests)"],
         ["Weapon and hero skins","Razor Starcore or Tidal Starcore: 3,000 points each (max 8 of each)"],
         ["Upgrades","Twinborn Core 3,200 (max 4) · Godforge Core 4,000 (max 4) · Advanced Enchantium 12,000 (max 4)"],
         ["Leftover points","40% off bundles of 5: Chromatic Keys or Wish Coins 1,200, Ruin Shovels 600, Promised Ruin Shovels 900"]],
