@@ -7,7 +7,7 @@ const rows=e=>Object.entries(e.rows||{}).map(([uid,r])=>({uid,...r})).sort((a,b)
 function contribute(root,room,out,at,rated){const w=windowAt(room.created);if(!rated||!room.ranked||!room.weekend||!w.active||at>=w.end||at<room.created)return false;
  root.weekend??={};const pool=root.weekend[room.test?'test':'live']??={},e=pool[w.key]??={start:w.start,end:w.end,rows:{},matches:{}};
  e.matches??={};e.rows??={};if(e.finalized||e.matches[room.code])return false;e.matches[room.code]=true;
- const date=new Date(at).toISOString().slice(0,10);for(const seat of room.seats){const r=e.rows[seat.uid]??={name:seat.name,points:0,wins:0,games:0,days:{}};r.days??={};
+ const date=new Date(at).toISOString().slice(0,10);for(const seat of room.seats){if(seat.gone)continue;const r=e.rows[seat.uid]??={name:seat.name,points:0,wins:0,games:0,days:{}};r.days??={};
   if((r.days[date]||0)>=10)continue;const result=out[seat.uid];r.name=seat.name;r.points+=result.won?10:result.draw?4:2;r.wins+=result.won?1:0;r.games++;r.days[date]=(r.days[date]||0)+1}
  return true}
 function finalize(root,at){for(const pool of Object.values(root.weekend||{}))for(const e of Object.values(pool))if(!e.finalized&&at>=e.end){

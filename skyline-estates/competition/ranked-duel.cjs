@@ -19,14 +19,16 @@ function settle(root,room,result,at){at=room.finishedAt??at;if(!room.queued||roo
  const s=ladder(root,!!room.test,DR.seasonOf(room.created));s.r??={};s.m??={};s.p??={};if(s.m[room.code]?.result)return false;
  const uids=room.seats.map(s=>s.uid);if(uids.length!==2||uids[0]===uids[1])return false;
  const pair=uids.slice().sort().join('~'),date=day(at),p=s.p[pair]??={};const n=p[date]=(p[date]||0)+1,rated=n<=2;
- const a=record(root,!!room.test,uids[0],room.created),b=record(root,!!room.test,uids[1],room.created),recs={[uids[0]]:a,[uids[1]]:b};
+ // A player who removed their account mid-match: the opponent is rated against their last rating, and nothing is stored for them.
+ const seatOf=uid=>room.seats.find(x=>x.uid===uid),rec=uid=>({...record(root,!!room.test,uid,room.created),...(seatOf(uid).gone&&seatOf(uid).rating||{})});
+ const a=rec(uids[0]),b=rec(uids[1]),recs={[uids[0]]:a,[uids[1]]:b};
  const order=result.order||[],draw=order.length===2&&!order[0].bankrupt&&!order[1].bankrupt&&order[0].worth===order[1].worth;
  const out={};for(const uid of uids){const me=recs[uid],opp=recs[uids.find(u=>u!==uid)],won=!draw&&result.winner===uid;
   const score=draw?.5:won?1:0,next=rated?DR.glicko2(me,opp,score):{r:me.r,rd:me.rd,vol:me.vol};
   const streak=won?(me.streak||0)+1:0,d=me.day?.date===date?me.day:{date,n:0},reward=DR.reward(won,streak,d);
-  s.r[uid]={...me,...next,games:me.games+1,wins:me.wins+(won?1:0),losses:me.losses+(!won&&!draw?1:0),draws:(me.draws||0)+(draw?1:0),streak,
+  if(!seatOf(uid).gone)s.r[uid]={...me,...next,games:me.games+1,wins:me.wins+(won?1:0),losses:me.losses+(!won&&!draw?1:0),draws:(me.draws||0)+(draw?1:0),streak,
    day:{date,n:d.n+(reward.capped?0:1)},name:room.seats.find(x=>x.uid===uid).name,updated:at};
-  out[uid]={before:me.r,after:next.r,rated,won,draw,reward};
+  out[uid]=seatOf(uid).gone?{rated,won,draw}:{before:me.r,after:next.r,rated,won,draw,reward};
  }
  s.m[room.code]={at,uids,winner:draw?null:result.winner,result:out};Weekend.contribute(root,room,out,at,rated);Social.contribute(root,room,out,at,rated);return true}
 function createRankedDuel({db,clock,engine,code5,admit,identity,cleanName,requireClient,fail,turnMs}){
