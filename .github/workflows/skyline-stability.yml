@@ -129,6 +129,8 @@ jobs:
           t 'node skyline-estates/tests/account-erase.cjs'
           t 'node skyline-estates/tests/account-erase-client.cjs'
           t 'node skyline-estates/tests/rivalries-browser.cjs'
+          t 'node skyline-estates/tests/rankings.cjs'
+          t 'node skyline-estates/tests/rankings-browser.cjs'
           t 'node skyline-estates/tests/friends-crews-browser.cjs'
           t 'node skyline-estates/tests/skyline-duel-client.cjs'
           t 'node skyline-estates/tests/keep-awake-browser.cjs'

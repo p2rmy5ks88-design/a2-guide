@@ -30,6 +30,14 @@ function createSocialService({db,verifyIdToken,clock=Date.now,randomBytes=crypto
  async function tx(uid,fn){let result;await db.ref('skylineV2').transaction(root=>{root??={};if(root.flags?.social!==true)fail(403,'social-disabled');const s=init(root);result=fn(root,s);return root});return result}
  function fields(b,allowed){if(!b||typeof b!=='object'||Array.isArray(b)||Object.keys(b).some(k=>!allowed.includes(k)))fail(400,'invalid-fields')}
  return{
+  // From Rankings: the other player is known by their public entry, so no friend code changes hands. Same limits and rules
+  // as a request by code. If they already asked, this accepts, because both want it.
+  async link(uid,action,u,name,otherName){return tx(uid,(_root,s)=>{const p=profile(s,uid,name);rate(p);const other=s.profiles[u]||profile(s,u,otherName);for(const k of ['friends','requests','blocked','invites'])other[k]??={};
+   if(action==='block'){for(const k of ['friends','requests','invites']){delete p[k][u];delete other[k][uid]}p.blocked[u]=true;return{state:'blocked'}}
+   if(p.blocked[u]||other.blocked[uid])fail(404,'player-unavailable');if(mutual(s,uid,u))return{state:'friends'};if(Object.keys(p.friends).length>=100||Object.keys(other.requests).length>=20)fail(409,'friends-full');
+   if(p.requests[u]){if(Object.keys(other.friends).length>=100)fail(409,'friends-full');p.friends[u]=other.friends[uid]=true;delete p.requests[u];delete other.requests[uid];return{state:'friends'}}
+   other.requests[uid]=other.requests[uid]||clock();return{state:'sent'}})},
+  async unblock(uid,list){return tx(uid,(_root,s)=>{for(const u of list)if(s.profiles[uid]?.blocked)delete s.profiles[uid].blocked[u]})},
   async view(token,b={}){const uid=await identity(token);fields(b,['name']);return tx(uid,(_root,s)=>{const p=profile(s,uid,b.name);rate(p);p.seen=clock();return view(s,uid)})},
   async act(token,b){const uid=await identity(token);fields(b,['action','code','room']);if(typeof b.action!=='string')fail(400,'invalid-action');
    return tx(uid,(root,s)=>{const p=profile(s,uid);rate(p);const action=b.action;

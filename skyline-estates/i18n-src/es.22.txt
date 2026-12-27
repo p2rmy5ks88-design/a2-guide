@@ -1,0 +1,30 @@
+4482|Clasificación
+4483|Por nivel
+4484|Activos esta semana
+4485|Jugadores que han elegido aparecer. Solo por diversión, sin premios.
+4486|1 jugador
+4487|Aún no hay nadie. ¡Sé el primero!
+4488|Nadie ha jugado esta semana todavía.
+4489|Nivel {#0} · n.º {#1}
+4490|Ha jugado hoy
+4491|Ha jugado esta semana
+4492|Toca a un jugador para ver su ficha.
+4493|¿Aparecer en la clasificación?
+4494|Aparecer en la clasificación
+4495|Los demás verán tu nombre, avatar, nivel y ficha, y si has jugado esta semana. Puedes salir cuando quieras en Ajustes.
+4496|Los demás verán tu nombre, avatar, nivel y ficha, y si has jugado esta semana.
+4497|Aparecer
+4498|Necesitas una cuenta gratuita para unirte.
+4499|Solicitud enviada
+4500|No os veréis en la clasificación y dejaréis de ser amigos. Puedes deshacerlo en Ajustes.
+4501|No os veréis en la clasificación.
+4502|Jugadores bloqueados
+4503|Jugador bloqueado.
+4504|Ya apareces en la clasificación.
+4505|Ya no apareces en la clasificación.
+4506|Todos están desbloqueados.
+4507|Primero inicia sesión o crea una cuenta gratuita.
+4508|Esa lista de amigos está llena.
+4509|La clasificación no está disponible para esta cuenta.
+4510|La clasificación está desactivada ahora mismo.
+4511|La clasificación aún no está disponible. Inténtalo más tarde.

@@ -1,0 +1,30 @@
+4482|Topplista
+4483|Efter nivå
+4484|Aktiva i veckan
+4485|Spelare som valt att synas. Bara för skojs skull, inga belöningar.
+4486|1 spelare
+4487|Ingen har gått med än. Bli först!
+4488|Ingen har spelat den här veckan än.
+4489|Nivå {#0} · plats {#1}
+4490|Spelade i dag
+4491|Spelade i veckan
+4492|Tryck på en spelare för att se kortet.
+4493|Visa mig på topplistan?
+4494|Visa mig på topplistan
+4495|Andra ser ditt namn, din avatar, nivå och pjäs, och om du spelat i veckan. Du kan gå ur när du vill i Inställningar.
+4496|Andra ser ditt namn, din avatar, nivå och pjäs, och om du spelat i veckan.
+4497|Visa mig
+4498|Du behöver ett gratiskonto för att gå med.
+4499|Förfrågan skickad
+4500|Ni ser inte längre varandra på topplistan och vänskapen avslutas. Du kan ångra det i Inställningar.
+4501|Ni ser inte varandra på topplistan.
+4502|Blockerade spelare
+4503|Spelaren är blockerad.
+4504|Du syns nu på topplistan.
+4505|Du syns inte längre på topplistan.
+4506|Alla är avblockerade.
+4507|Logga in eller skapa ett gratiskonto först.
+4508|Den vänlistan är full.
+4509|Topplistan är inte tillgänglig för det här kontot.
+4510|Topplistan är avstängd just nu.
+4511|Topplistan är inte tillgänglig än. Försök igen senare.

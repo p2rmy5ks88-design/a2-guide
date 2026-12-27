@@ -2,8 +2,9 @@
 // Account removal for online play. Called with a fresh sign-in just before the player service deletes the account itself.
 // Everything stored about the player under skylineV2 goes. Matches shared with another person stay for that person, with
 // the leaver replaced by a random one-time id and a neutral name, so nobody's result, reward or running game is lost.
-// One root transaction: either all of it is removed or none, and running it again changes nothing.
+// One transaction per database root (Rankings, then the rest), and running it again changes nothing.
 const crypto=require('node:crypto');
+const {forget,ROOT:COMMUNITY}=require('./rankings-service.cjs');
 const {identityVerifier,ServiceError}=require('../security/service/admission.cjs');
 const RECENT_AUTH_SECONDS=300,GONE='Former player';
 const hash=s=>crypto.createHash('sha256').update(s).digest('hex'),plain=o=>!!o&&typeof o==='object'&&!Array.isArray(o),vals=o=>Object.values(o||{}).filter(plain);
@@ -58,5 +59,7 @@ function createEraseService({db,verifyIdToken,clock=Date.now,randomBytes=crypto.
   let c;try{c=await verifyIdToken(token,true)}catch{throw new ServiceError(401,'unauthenticated')}
   if(!Number.isSafeInteger(c?.auth_time)||clock()/1000-c.auth_time>RECENT_AUTH_SECONDS)throw new ServiceError(401,'recent-sign-in-required');
   const ghost='gone-'+randomBytes(12).toString('hex');
+  // Rankings live in their own root. Each step is safe to repeat, so a retry after a failure finishes the job.
+  await db.ref(COMMUNITY).transaction(root=>root?forget(root,uid):undefined);
   await db.ref('skylineV2').transaction(root=>{root??={};erase(root,uid,ghost);return root});return{removed:true}}}}
 module.exports={createEraseService,erase,GONE,RECENT_AUTH_SECONDS};

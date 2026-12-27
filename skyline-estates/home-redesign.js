@@ -644,7 +644,7 @@ html.light .sc-awards-note{color:#526781!important}
 #title .hd-stage.v2 .hd-goal.on{border-color:#f2c457}
 #title .hd-stage.v2 .hd-actions.has-career{width:calc(36*var(--hd-u));min-width:320px}
 #title .hd-stage.v2:has(.hd-actions.has-career) .hd-gm{--gl:calc(8.5*var(--hd-u) + max(320px,calc(36*var(--hd-u))))}
-#title .hd-stage.v2 .hd-actions.has-career #hdCareer{grid-column:1/-1;justify-self:center;width:64%!important}
+#title .hd-stage.v2 .hd-actions.has-career:not(.has-ranks) #hdCareer{grid-column:1/-1;justify-self:center;width:64%!important}
 @media(max-height:400px){#title .hd-stage.v2 .hd-actions.has-career{top:calc(22*var(--hd-u))}}
 #title .hd-stage.v2 #hdCityForge,#title .hd-stage.v2 #hdModes{padding-inline:8px;gap:6px;font-size:clamp(14px,1.6vw,18px)}
 #title .hd-stage.v2 .hd-gmbtn,#title .hd-stage.v2 .hd-gmbtn span,#title .hd-stage.v2 .hd-career small{white-space:nowrap}

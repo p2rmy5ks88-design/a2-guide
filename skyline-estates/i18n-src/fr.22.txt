@@ -1,0 +1,30 @@
+4482|Classement
+4483|Par niveau
+4484|Actifs cette semaine
+4485|Joueurs ayant choisi d’apparaître. Juste pour le plaisir, sans récompense.
+4486|1 joueur
+4487|Personne pour l’instant. Sois le premier !
+4488|Personne n’a encore joué cette semaine.
+4489|Niveau {#0} · n° {#1}
+4490|A joué aujourd’hui
+4491|A joué cette semaine
+4492|Touche un joueur pour voir sa fiche.
+4493|Apparaître au classement ?
+4494|Apparaître au classement
+4495|Les autres verront ton nom, ton avatar, ton niveau et ton pion, et si tu as joué cette semaine. Tu peux te retirer à tout moment dans les réglages.
+4496|Les autres verront ton nom, ton avatar, ton niveau et ton pion, et si tu as joué cette semaine.
+4497|Apparaître
+4498|Il te faut un compte gratuit pour participer.
+4499|Demande envoyée
+4500|Vous ne vous verrez plus au classement et ne serez plus amis. Tu peux annuler cela dans les réglages.
+4501|Vous ne vous verrez plus au classement.
+4502|Joueurs bloqués
+4503|Joueur bloqué.
+4504|Tu apparais maintenant au classement.
+4505|Tu n’apparais plus au classement.
+4506|Tout le monde est débloqué.
+4507|Connecte-toi ou crée d’abord un compte gratuit.
+4508|Cette liste d’amis est pleine.
+4509|Le classement n’est pas disponible pour ce compte.
+4510|Le classement est désactivé pour le moment.
+4511|Le classement n’est pas encore disponible. Réessaie plus tard.

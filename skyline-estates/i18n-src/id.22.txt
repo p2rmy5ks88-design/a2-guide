@@ -1,0 +1,30 @@
+4482|Peringkat
+4483|Menurut level
+4484|Aktif minggu ini
+4485|Pemain yang memilih tampil. Hanya untuk seru-seruan, tanpa hadiah.
+4486|1 pemain
+4487|Belum ada yang bergabung. Jadilah yang pertama!
+4488|Belum ada yang bermain minggu ini.
+4489|Level {#0} · #{#1}
+4490|Bermain hari ini
+4491|Bermain minggu ini
+4492|Ketuk pemain untuk melihat kartunya.
+4493|Tampil di Peringkat?
+4494|Tampilkan aku di Peringkat
+4495|Pemain lain akan melihat nama, avatar, level, dan token kamu, serta apakah kamu bermain minggu ini. Kamu bisa keluar kapan saja di Pengaturan.
+4496|Pemain lain akan melihat nama, avatar, level, dan token kamu, serta apakah kamu bermain minggu ini.
+4497|Tampilkan aku
+4498|Kamu perlu akun gratis untuk bergabung.
+4499|Permintaan terkirim
+4500|Kalian tidak akan saling melihat di Peringkat dan pertemanan berakhir. Kamu bisa membatalkannya di Pengaturan.
+4501|Kalian tidak akan saling melihat di Peringkat.
+4502|Pemain diblokir
+4503|Pemain diblokir.
+4504|Kamu sekarang tampil di Peringkat.
+4505|Kamu tidak lagi tampil di Peringkat.
+4506|Semua blokir dibuka.
+4507|Masuk atau buat akun gratis dulu.
+4508|Daftar teman itu penuh.
+4509|Peringkat tidak tersedia untuk akun ini.
+4510|Peringkat sedang dimatikan.
+4511|Peringkat belum tersedia. Coba lagi nanti.

@@ -1,0 +1,30 @@
+4482|Ranking
+4483|Por nível
+4484|Ativos esta semana
+4485|Jogadores que escolheram aparecer. Só por diversão, sem prêmios.
+4486|1 jogador
+4487|Ninguém entrou ainda. Seja o primeiro!
+4488|Ninguém jogou esta semana ainda.
+4489|Nível {#0} · #{#1}
+4490|Jogou hoje
+4491|Jogou esta semana
+4492|Toque em um jogador para ver o cartão.
+4493|Aparecer no ranking?
+4494|Aparecer no ranking
+4495|Os outros verão seu nome, avatar, nível e peão, e se você jogou esta semana. Você pode sair quando quiser nas Configurações.
+4496|Os outros verão seu nome, avatar, nível e peão, e se você jogou esta semana.
+4497|Aparecer
+4498|Você precisa de uma conta grátis para entrar.
+4499|Pedido enviado
+4500|Vocês não se verão no ranking e a amizade acaba. Você pode desfazer isso nas Configurações.
+4501|Vocês não se verão no ranking.
+4502|Jogadores bloqueados
+4503|Jogador bloqueado.
+4504|Você agora aparece no ranking.
+4505|Você não aparece mais no ranking.
+4506|Todos foram desbloqueados.
+4507|Entre ou crie uma conta grátis primeiro.
+4508|Essa lista de amigos está cheia.
+4509|O ranking não está disponível para esta conta.
+4510|O ranking está desligado no momento.
+4511|O ranking ainda não está disponível. Tente mais tarde.

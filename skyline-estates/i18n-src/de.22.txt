@@ -1,0 +1,30 @@
+4482|Rangliste
+4483|Nach Stufe
+4484|Diese Woche aktiv
+4485|Spieler, die gelistet sein möchten. Nur zum Spaß, ohne Belohnungen.
+4486|1 Spieler
+4487|Noch niemand dabei. Sei der Erste!
+4488|Diese Woche hat noch niemand gespielt.
+4489|Stufe {#0} · Platz {#1}
+4490|Heute gespielt
+4491|Diese Woche gespielt
+4492|Tippe auf einen Spieler, um seine Karte zu sehen.
+4493|In der Rangliste zeigen?
+4494|In der Rangliste zeigen
+4495|Andere sehen deinen Namen, Avatar, Stufe und deine Figur und ob du diese Woche gespielt hast. Du kannst dich jederzeit in den Einstellungen entfernen.
+4496|Andere sehen deinen Namen, Avatar, Stufe und deine Figur und ob du diese Woche gespielt hast.
+4497|Zeig mich
+4498|Du brauchst ein kostenloses Konto.
+4499|Anfrage gesendet
+4500|Ihr seht euch nicht mehr in der Rangliste, und eine Freundschaft endet. Du kannst das in den Einstellungen rückgängig machen.
+4501|Ihr seht euch nicht in der Rangliste.
+4502|Blockierte Spieler
+4503|Spieler blockiert.
+4504|Du bist jetzt in der Rangliste.
+4505|Du bist nicht mehr in der Rangliste.
+4506|Alle sind entsperrt.
+4507|Melde dich an oder erstelle zuerst ein kostenloses Konto.
+4508|Diese Freundesliste ist voll.
+4509|Die Rangliste ist für dieses Konto nicht verfügbar.
+4510|Die Rangliste ist gerade ausgeschaltet.
+4511|Die Rangliste ist noch nicht verfügbar. Versuche es später erneut.

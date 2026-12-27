@@ -1,0 +1,30 @@
+4482|Sıralama
+4483|Seviyeye göre
+4484|Bu hafta aktif
+4485|Görünmeyi seçen oyuncular. Yalnızca eğlence için, ödül yok.
+4486|1 oyuncu
+4487|Henüz kimse katılmadı. İlk sen ol!
+4488|Bu hafta henüz kimse oynamadı.
+4489|Seviye {#0} · {#1}. sıra
+4490|Bugün oynadı
+4491|Bu hafta oynadı
+4492|Kartını görmek için bir oyuncuya dokun.
+4493|Sıralamada görünmek ister misin?
+4494|Beni sıralamada göster
+4495|Diğerleri adını, avatarını, seviyeni, piyonunu ve bu hafta oynayıp oynamadığını görür. Ayarlar’dan istediğin zaman çıkabilirsin.
+4496|Diğerleri adını, avatarını, seviyeni, piyonunu ve bu hafta oynayıp oynamadığını görür.
+4497|Beni göster
+4498|Katılmak için ücretsiz bir hesap gerekir.
+4499|İstek gönderildi
+4500|Sıralamada birbirinizi görmezsiniz ve arkadaşlığınız biter. Bunu Ayarlar’dan geri alabilirsin.
+4501|Sıralamada birbirinizi görmezsiniz.
+4502|Engellenen oyuncular
+4503|Oyuncu engellendi.
+4504|Artık sıralamadasın.
+4505|Artık sıralamada değilsin.
+4506|Herkesin engeli kaldırıldı.
+4507|Önce giriş yap ya da ücretsiz hesap oluştur.
+4508|O arkadaş listesi dolu.
+4509|Sıralama bu hesap için kullanılamıyor.
+4510|Sıralama şu anda kapalı.
+4511|Sıralama henüz kullanılamıyor. Daha sonra tekrar dene.

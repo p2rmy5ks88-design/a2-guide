@@ -14,6 +14,7 @@ const {createLivingCityService}=require('./living-city-service.cjs');
 const {createWeekendService}=require('./weekend-tournament.cjs');
 const {createSocialService}=require('./social-service.cjs');
 const {createEraseService}=require('./erase-service.cjs');
+const {createRankingsService}=require('./rankings-service.cjs');
 const TOKENS=['🚌','🛺','🏍️','🥁','🍲','🦅'],COLORS=['#f6c400','#ff5d73','#41c8ff','#6be38b','#c08bff','#ff9a3c'];
 function composeCompetition({db,verifyIdToken,clock=Date.now,allowedOrigins=new Set(['https://p2rmy5ks88-design.github.io','capacitor://localhost','http://localhost','https://localhost']),randomBytes,operationLimit=30}){
  const options={db,verifyIdToken,clock,operationLimit,...(randomBytes?{randomBytes}:{})},competition=createCompetitionService(options),admission=createAdmissionService({...options,maxPlayers:2,invitationLifetimeMs:7*864e5});
@@ -26,6 +27,7 @@ function composeCompetition({db,verifyIdToken,clock=Date.now,allowedOrigins=new 
  const livingCity=createLivingCityService({db,verifyIdToken,clock});
  const weekend=createWeekendService({db,verifyIdToken,clock}),social=createSocialService({db,verifyIdToken,clock});
  livingCity.socialView=(t,b)=>social.view(t,b);livingCity.socialAct=(t,b)=>social.act(t,b);
+ const rankings=createRankingsService({db,verifyIdToken,social,clock}),rankingRoutes={'/v3/rankings/view':'view','/v3/rankings/join':'join','/v3/rankings/ping':'ping','/v3/rankings/leave':'leave','/v3/rankings/friend':'friend','/v3/rankings/block':'block','/v3/rankings/unblock':'unblock','/v3/rankings/report':'report'};
  const eraser=createEraseService({db,verifyIdToken,clock});livingCity.eraseAccount=(t,b)=>eraser.erase(t,b);
  livingCity.weekendView=(t,b)=>weekend.view(t,b);livingCity.weekendClaim=(t,b)=>weekend.claim(t,b);
  const verifyIdentity=identityVerifier(verifyIdToken);
@@ -40,10 +42,11 @@ function composeCompetition({db,verifyIdToken,clock=Date.now,allowedOrigins=new 
   if(req.method==='OPTIONS'){res.setHeader('Access-Control-Allow-Methods','GET, POST');res.setHeader('Access-Control-Allow-Headers','Authorization, Content-Type');return res.writeHead(204).end()}
   const send=(status,data)=>res.writeHead(status,{'Content-Type':'application/json'}).end(JSON.stringify(data));
   if(req.method==='GET'&&path==='/v1/competition/capabilities'){const cap=competition.capabilities();try{const lc=await livingCity.capabilities();cap.rulesets={...cap.rulesets,livingCity:{...cap.rulesets.livingCity,...lc.livingCity}}}catch{}try{const sc=await livingCity.seasonContent();if(sc)cap.seasonContent=sc}catch{}try{const ib=await livingCity.inbox();if(ib)cap.inbox=ib}catch{}return send(200,cap)}
-  if(req.method==='POST'&&lcRoutes[path]){try{
+  if(req.method==='POST'&&(lcRoutes[path]||rankingRoutes[path])){try{
    if(!/^application\/json(?:;|$)/i.test(req.headers['content-type']||''))throw new ServiceError(415,'json-required');
    let body;if(req.body&&typeof req.body==='object')body=req.body;else{let raw='';for await(const chunk of req){raw+=chunk;if(Buffer.byteLength(raw)>8192)throw new ServiceError(413,'body-too-large')}try{body=JSON.parse(raw)}catch{throw new ServiceError(400,'invalid-json')}}
    if(Buffer.byteLength(JSON.stringify(body))>8192)throw new ServiceError(413,'body-too-large');const token=/^Bearer ([^\s]+)$/.exec(req.headers.authorization||'')?.[1]||'';
+   if(rankingRoutes[path])return send(200,await rankings[rankingRoutes[path]](token,body)); // own limit and own store: never touches the live games
    await limitV3(token);return send(200,await livingCity[lcRoutes[path]](token,body));
   }catch(e){return send(e instanceof ServiceError?e.status:503,{error:e instanceof ServiceError?e.code:'temporarily-unavailable'})}}
   if(req.method==='POST'&&routes[path]){try{
