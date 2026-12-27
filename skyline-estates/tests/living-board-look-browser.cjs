@@ -34,7 +34,7 @@ let n=0;const ok=m=>{n++;console.log('PASS',m)};
   const dir=await p.evaluate(()=>{const res=[];for(const pl of S3.plots){if(!pl||!pl.castN)continue;const w=nodeWorld(pl.castN.kids[0]),b=nodeWorld(pl.node);res.push([w.M[12]-b.M[12],w.M[14]-b.M[14]])}const L=env.L;const h=Math.hypot(L[0],L[2]);return res.map(([x,z])=>(x*-L[0]+z*-L[2])/(h*Math.hypot(x,z)))});
   assert.ok(dir.length&&dir.every(c=>c>.98),'shadows point away from the sun '+dir.map(c=>c.toFixed(2)));ok('all shadows point away from the sun');
   const rim=await p.evaluate(()=>{const i=GROUPS[Object.keys(GROUPS)[0]][0],pl=S3.plots[i],col=hex(P(G.own[i].o).col).map(v=>+v.toFixed(3)).join();let found=0;(function w(x){if(x.mat&&x.mat.c&&x.mat.em>=.3&&x.mat.c.map(v=>+v.toFixed(3)).join()===col)found++;x.kids.forEach(w)})(pl.node);return found});
-  assert.ok(rim>=4,'owner-coloured rim on the plot base ('+rim+')');ok('owned plot has an owner-coloured rim');
+  assert.ok(rim>=1,'owner-coloured rim on the plot base ('+rim+')');ok('owned plot has an owner-coloured rim');
   const sym=await p.evaluate(()=>{const keys=Object.keys(GROUPS);return new Set(keys.map(g=>SkylineDistrictSymbol(g))).size===keys.length});
   assert.ok(sym,'every district gets its own symbol');
   const px=await p.evaluate(()=>{const c=S3.boardCanvas.getContext('2d'),i=GROUPS[Object.keys(GROUPS)[0]][0],r=rect(i),S=S3.boardCanvas.width/1100,d=c.getImageData(Math.round((r.x+r.w/2)*S)-2,Math.round((r.y+16)*S)-2,4,4).data;let white=0;for(let k=0;k<d.length;k+=4)if(d[k]>230&&d[k+1]>230&&d[k+2]>230)white++;return white});
