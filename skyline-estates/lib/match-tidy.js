@@ -59,7 +59,7 @@ function tidy(){
  const acts=on(A)&&A.children.length?box(A):null;set(T,{top:'','max-height':'none'});let tb=box(T);const sr=W-tb.r,sl=box(N).l;
  // right column: tools stop above the action buttons (and leave their usual room free between turns)
  // they start a little higher when that keeps them in one column
- {const end=Math.min(acts?acts.t:H,H-88)-GAP,need=tb.h,up=end-need;if(up<tb.t&&up>=6)set(T,{top:up});tb=box(T);set(T,{'max-height':Math.max(44,end-tb.t)});tb=box(T)}
+ {const end=Math.min(acts?acts.t:H,H-88)-GAP,need=tb.h,up=end-need;if(up<tb.t&&up>=6)set(T,{top:up});tb=box(T);set(T,{'max-height':Math.max(44,Math.ceil(end-tb.t)+1)});tb=box(T)}
  const tools=[...T.children].filter(on).map(box),toolTop=Math.min(...tools.map(b=>b.t)),leftOf=(y0,y1)=>Math.min(W-sr,...tools.filter(b=>b.t<y1+GAP&&b.b>y0-GAP).map(b=>b.l));
  // top row: turn line · assist · the board's rules
  const pl=box(P).l;let cb=null;
