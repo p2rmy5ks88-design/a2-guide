@@ -62,3 +62,18 @@
 4543|Tills du trycker på stopp
 4544|Hyra 4–10× tärningarna
 4545|Ägarlös · pris {#0}
+4546|Hyra +{#0} %
+4547|{#0} omkast per match
+4548|{#0} omkast per match
+4549|Lön +{#0} %
+4550|matchmynt +{#0} %
+4551|spelar-XP +{#0} %
+4552|Vunna karriärbräden
+4553|Trofénivå
+4554|Förlorade
+4555|Mytisk investerare
+4556|Hamnmagnat
+4557|Dina vänner ser din pjäs, troféer, vinster, karriär, samling och dina fastigheter.
+4558|Bara dina vänner ser din pjäs, troféer, vinster, karriär, samling och dina fastigheter. Du kan sluta när du vill.
+4559|Bara dina vänner ser din pjäs, troféer, vinster, karriär, samling och dina fastigheter.
+4560|Förluster

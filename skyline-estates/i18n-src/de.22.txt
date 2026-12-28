@@ -62,3 +62,18 @@
 4543|Bis du auf Stopp tippst
 4544|Miete 4–10× Würfel
 4545|Frei · Preis {#0}
+4546|Miete +{#0} %
+4547|{#0} Neuwurf pro Partie
+4548|{#0} Neuwürfe pro Partie
+4549|Zahltag +{#0} %
+4550|Spielmünzen +{#0} %
+4551|Spieler-EP +{#0} %
+4552|Karriere-Bretter gewonnen
+4553|Trophäenstufe
+4554|Verloren
+4555|Mythischer Investor
+4556|Hafenmagnat
+4557|Deine Freunde sehen deine Figur, Trophäen, Siege, Karriere, Sammlung und deinen Besitz.
+4558|Nur deine Freunde sehen deine Figur, Trophäen, Siege, Karriere, Sammlung und deinen Besitz. Du kannst das jederzeit beenden.
+4559|Nur deine Freunde sehen deine Figur, Trophäen, Siege, Karriere, Sammlung und deinen Besitz.
+4560|Niederlagen

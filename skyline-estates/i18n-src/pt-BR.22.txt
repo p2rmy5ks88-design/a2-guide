@@ -62,3 +62,18 @@
 4543|Até você tocar em parar
 4544|Aluguel 4–10× dados
 4545|Sem dono · preço {#0}
+4546|Aluguel +{#0}%
+4547|{#0} relançamento por partida
+4548|{#0} relançamentos por partida
+4549|Pagamento +{#0}%
+4550|moedas de partida +{#0}%
+4551|XP de jogador +{#0}%
+4552|Tabuleiros da Carreira vencidos
+4553|Nível de troféus
+4554|Perdidas
+4555|Investidor Mítico
+4556|Magnata do Porto
+4557|Seus amigos veem seu peão, troféus, vitórias, progresso na Carreira, coleção e propriedades.
+4558|Só seus amigos verão seu peão, troféus, vitórias, progresso na Carreira, coleção e propriedades. Você pode parar quando quiser.
+4559|Só seus amigos verão seu peão, troféus, vitórias, progresso na Carreira, coleção e propriedades.
+4560|Derrotas

@@ -62,3 +62,18 @@
 4543|Jusqu’à ce que vous arrêtiez
 4544|Loyer 4–10× les dés
 4545|Libre · prix {#0}
+4546|Loyer +{#0} %
+4547|{#0} relance par partie
+4548|{#0} relances par partie
+4549|Paie +{#0} %
+4550|pièces de partie +{#0} %
+4551|XP de joueur +{#0} %
+4552|Plateaux Carrière gagnés
+4553|Niveau de trophées
+4554|Perdues
+4555|Investisseur mythique
+4556|Magnat du port
+4557|Vos amis voient votre pion, vos trophées, vos victoires, votre Carrière, votre collection et votre domaine.
+4558|Seuls vos amis verront votre pion, vos trophées, vos victoires, votre Carrière, votre collection et votre domaine. Vous pouvez arrêter à tout moment.
+4559|Seuls vos amis verront votre pion, vos trophées, vos victoires, votre Carrière, votre collection et votre domaine.
+4560|Défaites

@@ -62,3 +62,18 @@
 4543|Finché non tocchi stop
 4544|Affitto 4–10× dadi
 4545|Libera · prezzo {#0}
+4546|Affitto +{#0}%
+4547|{#0} rilancio a partita
+4548|{#0} rilanci a partita
+4549|Paga +{#0}%
+4550|monete di partita +{#0}%
+4551|XP giocatore +{#0}%
+4552|Tabelloni Carriera vinti
+4553|Livello trofei
+4554|Perse
+4555|Investitore Mitico
+4556|Magnate del Porto
+4557|I tuoi amici vedono pedina, trofei, vittorie, Carriera, collezione e proprietà.
+4558|Solo i tuoi amici vedranno pedina, trofei, vittorie, Carriera, collezione e proprietà. Puoi smettere quando vuoi.
+4559|Solo i tuoi amici vedranno pedina, trofei, vittorie, Carriera, collezione e proprietà.
+4560|Sconfitte

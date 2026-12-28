@@ -62,3 +62,18 @@
 4543|Hasta que toques detener
 4544|Alquiler 4–10× dados
 4545|Sin dueño · precio {#0}
+4546|Alquiler +{#0}%
+4547|{#0} relanzamiento por partida
+4548|{#0} relanzamientos por partida
+4549|Paga +{#0}%
+4550|monedas de partida +{#0}%
+4551|XP de jugador +{#0}%
+4552|Tableros de Carrera ganados
+4553|Nivel de trofeos
+4554|Perdidas
+4555|Inversor Mítico
+4556|Magnate del Puerto
+4557|Tus amigos ven tu ficha, trofeos, victorias, progreso de Carrera, colección y propiedades.
+4558|Solo tus amigos verán tu ficha, trofeos, victorias, progreso de Carrera, colección y propiedades. Puedes parar cuando quieras.
+4559|Solo tus amigos verán tu ficha, trofeos, victorias, progreso de Carrera, colección y propiedades.
+4560|Derrotas

@@ -62,3 +62,18 @@
 4543|Sampai kamu ketuk berhenti
 4544|Sewa 4–10× dadu
 4545|Tanpa pemilik · harga {#0}
+4546|Sewa +{#0}%
+4547|{#0} lempar ulang per game
+4548|{#0} lempar ulang per game
+4549|Gajian +{#0}%
+4550|koin game +{#0}%
+4551|XP pemain +{#0}%
+4552|Papan Karier dimenangkan
+4553|Level trofi
+4554|Kalah
+4555|Investor Mitos
+4556|Raja Pelabuhan
+4557|Temanmu bisa melihat bidak, trofi, kemenangan, progres Karier, koleksi, dan propertimu.
+4558|Hanya temanmu yang melihat bidak, trofi, kemenangan, progres Karier, koleksi, dan propertimu. Kamu bisa berhenti kapan saja.
+4559|Hanya temanmu yang melihat bidak, trofi, kemenangan, progres Karier, koleksi, dan propertimu.
+4560|Kalah

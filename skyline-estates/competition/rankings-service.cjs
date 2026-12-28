@@ -3,7 +3,7 @@
 // For fun only: the level comes from the player's own game, so nothing here pays a reward or touches Leagues.
 // Own database root, so opening the list or saying "I played today" never rewrites the live games in skylineV2.
 //   m/<uid>  {id,name,xp,tok,tl,ch,seen,since}   people who joined (removed when they leave or delete the account)
-//   c/<uid>  a player's own profile card (token, trophies, collection), only ever shown to their mutual friends
+//   c/<uid>  a player's own profile card (token, trophies, wins, Career, collection, estate), only ever shown to their mutual friends
 //   b/<uid>/<other>  blocks      r/<target>/<reporter>  {why,name,at}      ban/<uid> true (owner, by hand)
 //   off true (owner, by hand) switches the feature off
 const crypto=require('node:crypto');
@@ -16,14 +16,19 @@ const fail=(s,c)=>{throw new ServiceError(s,c)},level=xp=>Math.floor((1+Math.sqr
 function fields(b,allowed){if(!b||typeof b!=='object'||Array.isArray(b)||Object.keys(b).some(k=>!allowed.includes(k)))fail(400,'invalid-fields')}
 function card(b){const {xp,tok,tl,ch}=b;if(!Number.isSafeInteger(xp)||xp<0||typeof tok!=='string'||!TOK.test(tok)||!Number.isInteger(tl)||tl<1||tl>6||!CH.test(ch||''))fail(400,'invalid-card');return{name:nickname(b.name),xp:Math.min(xp,MAX_XP),tok,tl,ch}}
 // The profile a player shares with friends. Counts and known item ids only, each within the game's own limits.
-const COUNTS={wins:1e6,games:1e6,p:200,g:200,s:200,b:200,aw:200,dice:60,fin:60,surr:60,lands:40},SLUG=/^[a-z0-9_-]{1,40}$/i,FRAME=/^(c:)?[a-z0-9_-]{1,40}$/;
+const COUNTS={wins:1e6,games:1e6,p:200,g:200,s:200,b:200,aw:200,dice:60,fin:60,surr:60,lands:40},LATER={on:1e6,ow:1e6,cw:20},SLUG=/^[a-z0-9_-]{1,40}$/i,FRAME=/^(c:)?[a-z0-9_-]{1,40}$/;
 function profile(b){const out=card(b);if(b.fx!=null){if(typeof b.fx!=='string'||!TOK.test(b.fx))fail(400,'invalid-card');out.fx=b.fx}
  if(b.fr!=null){if(typeof b.fr!=='string'||!FRAME.test(b.fr))fail(400,'invalid-card');out.fr=b.fr}
  for(const [k,max] of Object.entries(COUNTS)){if(!Number.isSafeInteger(b[k])||b[k]<0||b[k]>max)fail(400,'invalid-card');out[k]=b[k]}
  if(!Array.isArray(b.toks)||b.toks.length>40||!Array.isArray(b.best)||b.best.length>6)fail(400,'invalid-card');
  out.toks=b.toks.map(t=>{if(!Array.isArray(t)||t.length!==2||typeof t[0]!=='string'||!TOK.test(t[0])||!Number.isInteger(t[1])||t[1]<1||t[1]>6)fail(400,'invalid-card');return[t[0],t[1]]});
- out.best=b.best.map(x=>{if(typeof x!=='string'||!SLUG.test(x))fail(400,'invalid-card');return x});return out}
-const PROFILE_KEYS=['name','xp','tok','tl','ch','fx','fr','toks','best',...Object.keys(COUNTS)];
+ out.best=b.best.map(x=>{if(typeof x!=='string'||!SLUG.test(x))fail(400,'invalid-card');return x});
+ // Online games finished and won, and Career boards won: newer parts, so older apps may leave them out.
+ for(const [k,max] of Object.entries(LATER))if(b[k]!=null){if(!Number.isSafeInteger(b[k])||b[k]<0||b[k]>max)fail(400,'invalid-card');out[k]=b[k]}if((out.ow||0)>(out.on||0))fail(400,'invalid-card');
+ // Estate: one rarity (0 = not collected) and one mastery level for each of the 22 streets.
+ if(b.est!=null){fields(b.est,['l','m']);const row=(a,max)=>{if(!Array.isArray(a)||a.length!==22||a.some(n=>!Number.isInteger(n)||n<0||n>max))fail(400,'invalid-card');return[...a]};out.est={l:row(b.est.l,5),m:row(b.est.m,3)}}
+ return out}
+const PROFILE_KEYS=['name','xp','tok','tl','ch','fx','fr','est','toks','best',...Object.keys(COUNTS),...Object.keys(LATER)];
 // Everything about one person, for account removal: their entry, their blocks and reports, and those that name them.
 function forget(root,uid){if(!root)return root;for(const k of ['m','c','b','r','ban'])if(root[k])delete root[k][uid];for(const k of ['b','r'])for(const list of Object.values(root[k]||{}))if(list&&typeof list==='object')delete list[uid];return root}
 function createRankingsService({db,verifyIdToken,social,clock=Date.now,randomBytes=crypto.randomBytes}){

@@ -62,3 +62,18 @@
 4543|Sen durdurana kadar
 4544|Kira 4–10× zar
 4545|Sahipsiz · fiyat {#0}
+4546|Kira +%{#0}
+4547|Oyun başına {#0} yeniden atış
+4548|Oyun başına {#0} yeniden atış
+4549|Maaş +%{#0}
+4550|oyun jetonu +%{#0}
+4551|oyuncu XP +%{#0}
+4552|Kazanılan Kariyer tahtası
+4553|Kupa seviyesi
+4554|Kaybedilen
+4555|Mitik Yatırımcı
+4556|Liman Kralı
+4557|Arkadaşların piyonunu, kupalarını, galibiyetlerini, Kariyer ilerlemeni, koleksiyonunu ve mülklerini görür.
+4558|Piyonunu, kupalarını, galibiyetlerini, Kariyer ilerlemeni, koleksiyonunu ve mülklerini yalnızca arkadaşların görür. İstediğin zaman durdurabilirsin.
+4559|Piyonunu, kupalarını, galibiyetlerini, Kariyer ilerlemeni, koleksiyonunu ve mülklerini yalnızca arkadaşların görür.
+4560|Yenilgi
