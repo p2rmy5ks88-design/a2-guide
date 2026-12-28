@@ -38,7 +38,7 @@ jobs:
     needs: changes
     if: needs.changes.outputs.game == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -91,6 +91,7 @@ jobs:
           t 'node skyline-estates/tests/season-content.cjs'
           t 'node skyline-estates/tests/verified-leagues-browser.cjs'
           t 'node skyline-estates/tests/token-forge-browser.cjs'
+          t 'node skyline-estates/tests/skyline-vault-browser.cjs'
           t 'node skyline-estates/tests/token-forge-engine.cjs'
           t 'node skyline-estates/tests/i18n-browser.cjs'
           t 'node skyline-estates/tests/boards-7-10-browser.cjs'
@@ -126,7 +127,11 @@ jobs:
           t 'node skyline-estates/tests/friends-crews.cjs'
           t 'node skyline-estates/tests/rivalries.cjs'
           t 'node skyline-estates/tests/account-erase.cjs'
+          t 'node skyline-estates/tests/account-erase-client.cjs'
+          t 'node skyline-estates/tests/rivalries-browser.cjs'
           t 'node skyline-estates/tests/rankings.cjs'
+          t 'node skyline-estates/tests/rankings-browser.cjs'
+          t 'node skyline-estates/tests/friend-profile-browser.cjs'
           t 'node skyline-estates/tests/friends-crews-browser.cjs'
           t 'node skyline-estates/tests/skyline-duel-client.cjs'
           t 'node skyline-estates/tests/keep-awake-browser.cjs'
@@ -137,6 +142,10 @@ jobs:
           t 'node skyline-estates/tests/tutorial-v2-browser.cjs'
           t 'node skyline-estates/tests/living-board-render-scale.cjs'
           t 'node skyline-estates/tests/living-board-look-browser.cjs'
+          t 'node skyline-estates/tests/board-visuals-browser.cjs'
+          t 'node skyline-estates/tests/small-phone-overlap-browser.cjs'
+          t 'node skyline-estates/tests/match-help-browser.cjs'
+          t 'node skyline-estates/tests/token-live-browser.cjs'
           t 'node skyline-estates/tests/career-model.cjs'
           t 'node skyline-estates/tests/origins-round-study.cjs'
           t 'node skyline-estates/tests/living-city-parity.cjs 6 2'

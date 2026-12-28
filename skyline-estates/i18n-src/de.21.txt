@@ -1,0 +1,31 @@
+4451|Rivalitäten
+4452|Deine privaten Skyline Duels gegen Freunde. Nur ihr zwei seht den Stand.
+4453|Du führst
+4454|Dein Rivale führt
+4455|Gleichstand
+4456|{#0} Duell
+4457|{#0} Duelle
+4458|{#0} Duelle · {#1} Unentschieden
+4459|{#0} Duelle · {#1} Unentschieden
+4460|Letztes Duell
+4461|Spiele ein Duell gegen diesen Freund, um eure Rivalität zu starten.
+4462|Spiele ein Duell gegen einen Freund, um eine Rivalität zu starten.
+4463|Revanche
+4464|Herausfordern
+4465|Rivalitäten sind noch nicht verfügbar. Versuche es später erneut.
+4466|Gezählt seit Beginn der Aufzeichnung. Ranglistenpartien und andere Modi zählen nicht.
+4467|Einladung gesendet. Sie gilt 10 Minuten.
+4468|Online
+4469|Offline
+4470|Platin-Wappen
+4471|Gold und 25 Siege
+4472|Gold-Wahrzeichen und 25 Siege
+4473|Erst Gold holen
+4474|Wappen tragen
+4475|Platin-Wahrzeichen verdient! Das Platin-Wappen gehört dir.
+4476|Niederlage
+4477|Unentschieden
+4478|{#0} Siege, {#1} Niederlagen, {#2} Unentschieden
+4479|Auch deine Freunde, deine Crew, Rivalitäten, Ranglisten-Duelle und Weekend-Cup-Einträge werden gelöscht. Gegner behalten ihre Ergebnisse, ohne deinen Namen.
+4480|Deine Online-Daten konnten nicht entfernt werden, daher wurde dein Konto nicht gelöscht. Versuche es erneut.
+4481|Ehemaliger Spieler

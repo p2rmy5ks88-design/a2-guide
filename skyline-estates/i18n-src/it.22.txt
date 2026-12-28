@@ -1,0 +1,79 @@
+4482|Classifica
+4483|Per livello
+4484|Attivi in settimana
+4485|Giocatori che hanno scelto di apparire. Solo per divertimento, senza premi.
+4486|1 giocatore
+4487|Non c’è ancora nessuno. Inizia tu!
+4488|Nessuno ha ancora giocato questa settimana.
+4489|Livello {#0} · n. {#1}
+4490|Ha giocato oggi
+4491|Ha giocato questa settimana
+4492|Tocca un giocatore per vedere la sua scheda.
+4493|Vuoi apparire in classifica?
+4494|Appari in classifica
+4495|Gli altri vedranno nome, avatar, livello e pedina, e se hai giocato questa settimana. Puoi uscire quando vuoi dalle Impostazioni.
+4496|Gli altri vedranno nome, avatar, livello e pedina, e se hai giocato questa settimana.
+4497|Appari
+4498|Ti serve un account gratuito.
+4499|Richiesta inviata
+4500|Non vi vedrete più in classifica e l’amicizia finisce. Puoi annullare dalle Impostazioni.
+4501|Non vi vedrete in classifica.
+4502|Giocatori bloccati
+4503|Giocatore bloccato.
+4504|Ora appari in classifica.
+4505|Non appari più in classifica.
+4506|Tutti sono stati sbloccati.
+4507|Prima accedi o crea un account gratuito.
+4508|Quella lista amici è piena.
+4509|La classifica non è disponibile per questo account.
+4510|La classifica è disattivata al momento.
+4511|La classifica non è ancora disponibile. Riprova più tardi.
+4512|Richiesta di amicizia
+4513|Accetta
+4514|Ancora nessun amico. Tocca un giocatore in classifica per aggiungerlo.
+4515|Il tuo profilo
+4516|I tuoi amici possono vedere pedina, trofei e collezione.
+4517|Vedi il mio profilo
+4518|Smetti di condividere
+4519|Condividere il profilo?
+4520|Solo i tuoi amici vedranno pedina, trofei, vittorie e collezione. Puoi smettere quando vuoi.
+4521|Solo i tuoi amici vedranno pedina, trofei, vittorie e collezione.
+4522|Condividi con gli amici
+4523|Condividi il mio profilo con gli amici
+4524|Ti serve un account gratuito per condividere il profilo.
+4525|Codice e squadre
+4526|Questo amico non ha ancora condiviso il profilo.
+4527|Rimuovi amico
+4528|Tocca di nuovo
+4529|Scheda giocatore
+4530|Squadra
+4531|Trofei migliori
+4532|Partite
+4533|Vittorie
+4534|Round {#0} di {#1}
+4535|Mancano
+4536|Suggerimenti e aiuto
+4537|Aiuto per il tuo turno
+4538|Mostra una buona mossa
+4539|Gioca questo turno
+4540|L’IA finisce questo turno per te
+4541|Disponibile nel tuo turno
+4542|Gioca tutti i turni
+4543|Finché non tocchi stop
+4544|Affitto 4–10× dadi
+4545|Libera · prezzo {#0}
+4546|Affitto +{#0}%
+4547|{#0} rilancio a partita
+4548|{#0} rilanci a partita
+4549|Paga +{#0}%
+4550|monete di partita +{#0}%
+4551|XP giocatore +{#0}%
+4552|Tabelloni Carriera vinti
+4553|Livello trofei
+4554|Perse
+4555|Investitore Mitico
+4556|Magnate del Porto
+4557|I tuoi amici vedono pedina, trofei, vittorie, Carriera, collezione e proprietà.
+4558|Solo i tuoi amici vedranno pedina, trofei, vittorie, Carriera, collezione e proprietà. Puoi smettere quando vuoi.
+4559|Solo i tuoi amici vedranno pedina, trofei, vittorie, Carriera, collezione e proprietà.
+4560|Sconfitte

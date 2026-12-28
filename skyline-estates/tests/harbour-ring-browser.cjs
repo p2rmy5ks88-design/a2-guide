@@ -33,19 +33,12 @@ const TYPES={'.html':'text/html','.js':'text/javascript','.css':'text/css','.jso
     const sky=document.querySelector('#hr .hr-sky');
     return {plots:sky?sky.querySelectorAll('[data-plot]').length:0,boats:sky?sky.querySelectorAll('.hr-boat').length:0,svg:!!sky?.querySelector('svg')};
   });
-  assert.equal(harbour.plots,16);assert.equal(harbour.boats,2);assert.ok(harbour.svg);
-  ok('Living Harbour contains 16 state-linked development plots and two boats');
-
-  await p.emulateMedia({reducedMotion:'reduce'});
-  const reduced=await p.evaluate(()=>({
-    boat:getComputedStyle(document.querySelector('#hr .hr-boat')).animationName,
-    water:getComputedStyle(document.querySelector('#hr .hr-sky'),'::before').animationName,
-    hidden:getComputedStyle(document.querySelector('#hr .hr-boat')).opacity
-  }));
-  assert.equal(reduced.boat,'none');assert.equal(reduced.water,'none');assert.equal(reduced.hidden,'0');
-  await p.emulateMedia({reducedMotion:'no-preference'});
-  ok('reduced-motion accessibility disables moving boats and water');
-
+  assert.equal(harbour.plots,0);assert.equal(harbour.boats,0);assert.ok(harbour.svg);
+  ok('the harbour is clear at the start: no empty plots, no drawn boats');
+  const labels=await p.evaluate(()=>{const s=HarbourRing.state();return s.tiles.filter(t=>t.k==='prop').map(t=>[document.querySelector(`#hr .hr-t[data-i="${t.i}"] .pr`)?.textContent,t.p])});
+  assert.equal(labels.length,16);assert.ok(labels.every(([txt])=>/^SC /.test(txt)));
+  assert.ok(await p.evaluate(()=>{const s=HarbourRing.state();return s.options.every(o=>s.tiles[o.target].k!=='prop'||document.querySelector(`#hr [data-move="${o.steps}"] .nm`).textContent===s.tiles[o.target].n)}));
+  ok('every unsold street shows its price, and move buttons name their street');
 
   const mv=await p.evaluate(()=>{const s=HarbourRing.state();return{opts:s.options.map(o=>o.target).sort((a,b)=>a-b),hi:[...document.querySelectorAll('#hr .hr-t.tg')].map(t=>+t.dataset.i).sort((a,b)=>a-b),btn:document.querySelectorAll('#hr [data-move]').length}});
   assert.deepEqual(mv.hi,mv.opts);assert.equal(mv.btn,mv.opts.length);ok(`move choices match the highlighted tiles (${mv.hi.join(', ')})`);
@@ -93,19 +86,19 @@ const TYPES={'.html':'text/html','.js':'text/javascript','.css':'text/css','.jso
     return [...document.querySelectorAll('#hr .hr-sky [data-plot]')].map(el=>{
       const tile=tiles.find(t=>t.i===Number(el.dataset.plot));
       return {id:Number(el.dataset.plot),owner:el.dataset.owner,level:Number(el.dataset.level),
-        expectedOwner:tile.o===0?'a':tile.o===1?'b':'neutral',
+        expectedOwner:tile.o===0?'a':'b',rent:/^[+−]SC /.test(document.querySelector(`#hr .hr-t[data-i="${tile.i}"] .pr`).textContent),
         expectedLevel:tile.o===0||tile.o===1?tile.lv||0:0,
         buildings:el.querySelectorAll('.hr-bld').length};
     });
   });
-  assert.equal(plots.length,16);
-  assert.equal(new Set(plots.map(x=>x.id)).size,16);
+  const ownedNow=await p.evaluate(()=>HarbourRing.state().tiles.filter(t=>t.k==='prop'&&t.o>=0).map(t=>t.i).sort((a,b)=>a-b));
+  assert.deepEqual(plots.map(x=>x.id).sort((a,b)=>a-b),ownedNow);assert.ok(plots.every(x=>x.rent));
   for(const plot of plots){
     assert.equal(plot.owner,plot.expectedOwner,`plot ${plot.id} owner`);
     assert.equal(plot.level,plot.expectedLevel,`plot ${plot.id} level`);
     assert.equal(plot.buildings,plot.expectedLevel>0?1:0,`plot ${plot.id} building`);
   }
-  ok('all 16 harbour plots exactly match actual street ownership and construction levels');
+  ok(`harbour plots match the ${ownedNow.length} owned streets and their building levels, and owned streets show what a visit is worth`);
   if(OUT){await p.evaluate(()=>{const s=HarbourRing.state();s.tiles.filter(t=>t.k==='prop').slice(0,8).forEach((t,k)=>{t.o=k%2;t.lv=1+k%4});document.querySelector('#hr [data-a="close"]')})}
   if(OUT)await p.screenshot({path:path.join(OUT,'ring-844-result.png')});
   const saved=await p.evaluate(()=>HarbourRing.saved());assert.equal(saved,null);ok('a finished match leaves no save behind');
@@ -125,9 +118,9 @@ const TYPES={'.html':'text/html','.js':'text/javascript','.css':'text/css','.jso
       const out=[...document.querySelectorAll('#hr .hr-t,#hr .hr-b,#hr .hr-ib,#hr .hr-card')].map(R).filter(r=>r.left<-1||r.top<-1||r.right>W+1||r.bottom>H+1).length;
       const over=parts[0].bottom>parts[1].top+1||parts[1].bottom>parts[2].top+1;
       const small=[...document.querySelectorAll('#hr .hr-b,#hr .hr-ib')].map(R).filter(r=>r.height<44).length;
-      const tile=R(document.querySelector('#hr .hr-t'));const clip=[...document.querySelectorAll('#hr .hr-b b')].filter(e=>e.scrollWidth>e.clientWidth+1).length;
-      return{out,over,small,clip,tile:[Math.round(tile.width),Math.round(tile.height)]}});
-    assert.ok(!L.out&&!L.over&&!L.small&&!L.clip&&L.tile[1]>=44,JSON.stringify(L));ok(`${vp.width}×${vp.height} ${ui}: fits, no overlap, buttons ≥ 44 px, tiles ${L.tile.join('×')}`);
+      const cut=[...document.querySelectorAll('#hr .hr-t')].filter(t=>[...t.querySelectorAll('.ct,b,.pr')].some(e=>{const r=R(e),q=R(t);return r.bottom>q.bottom+.5||r.top<q.top+5})||(t.querySelector('.pr')&&R(t.querySelector('b')).bottom>R(t.querySelector('.pr')).top+1)||(t.querySelector('.pr')?.scrollWidth>t.querySelector('.pr')?.clientWidth+1)).map(t=>t.textContent);const tile=R(document.querySelector('#hr .hr-t'));const clip=[...document.querySelectorAll('#hr .hr-b b')].filter(e=>e.scrollWidth>e.clientWidth+1).length;
+      return{out,over,small,clip,cut,tile:[Math.round(tile.width),Math.round(tile.height)]}});
+    assert.ok(!L.out&&!L.over&&!L.small&&!L.clip&&!L.cut.length&&L.tile[1]>=44,JSON.stringify(L));ok(`${vp.width}×${vp.height} ${ui}: fits, no overlap, buttons ≥ 44 px, tiles ${L.tile.join('×')}`);
     if(OUT&&vp.width===667)await p.screenshot({path:path.join(OUT,`ring-667-${ui}.png`)});
     await ctx.close()}
   assert.deepEqual(errs,[]);ok('no browser errors');

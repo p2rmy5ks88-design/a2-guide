@@ -1,0 +1,79 @@
+4482|Topplista
+4483|Efter nivå
+4484|Aktiva i veckan
+4485|Spelare som valt att synas. Bara för skojs skull, inga belöningar.
+4486|1 spelare
+4487|Ingen har gått med än. Bli först!
+4488|Ingen har spelat den här veckan än.
+4489|Nivå {#0} · plats {#1}
+4490|Spelade i dag
+4491|Spelade i veckan
+4492|Tryck på en spelare för att se kortet.
+4493|Visa mig på topplistan?
+4494|Visa mig på topplistan
+4495|Andra ser ditt namn, din avatar, nivå och pjäs, och om du spelat i veckan. Du kan gå ur när du vill i Inställningar.
+4496|Andra ser ditt namn, din avatar, nivå och pjäs, och om du spelat i veckan.
+4497|Visa mig
+4498|Du behöver ett gratiskonto för att gå med.
+4499|Förfrågan skickad
+4500|Ni ser inte längre varandra på topplistan och vänskapen avslutas. Du kan ångra det i Inställningar.
+4501|Ni ser inte varandra på topplistan.
+4502|Blockerade spelare
+4503|Spelaren är blockerad.
+4504|Du syns nu på topplistan.
+4505|Du syns inte längre på topplistan.
+4506|Alla är avblockerade.
+4507|Logga in eller skapa ett gratiskonto först.
+4508|Den vänlistan är full.
+4509|Topplistan är inte tillgänglig för det här kontot.
+4510|Topplistan är avstängd just nu.
+4511|Topplistan är inte tillgänglig än. Försök igen senare.
+4512|Vänförfrågan
+4513|Godkänn
+4514|Inga vänner än. Tryck på en spelare i topplistan för att lägga till.
+4515|Din profil
+4516|Dina vänner ser din pjäs, dina troféer och din samling.
+4517|Se min profil
+4518|Sluta dela
+4519|Dela din profil?
+4520|Bara dina vänner ser din pjäs, dina troféer, vinster och samling. Du kan sluta när du vill.
+4521|Bara dina vänner ser din pjäs, dina troféer, vinster och samling.
+4522|Dela med vänner
+4523|Dela min profil med vänner
+4524|Du behöver ett gratiskonto för att dela din profil.
+4525|Vänkod och crew
+4526|Den här vännen har inte delat sin profil än.
+4527|Ta bort vän
+4528|Tryck igen
+4529|Spelarkort
+4530|Crew
+4531|Bästa troféer
+4532|Partier
+4533|Vinster
+4534|Runda {#0} av {#1}
+4535|Saknas
+4536|Tips och hjälp
+4537|Hjälp med din tur
+4538|Visar ett bra nästa drag
+4539|Spela den här turen
+4540|AI:n avslutar den här turen åt dig
+4541|Tillgängligt på din tur
+4542|Spela varje tur
+4543|Tills du trycker på stopp
+4544|Hyra 4–10× tärningarna
+4545|Ägarlös · pris {#0}
+4546|Hyra +{#0} %
+4547|{#0} omkast per match
+4548|{#0} omkast per match
+4549|Lön +{#0} %
+4550|matchmynt +{#0} %
+4551|spelar-XP +{#0} %
+4552|Vunna karriärbräden
+4553|Trofénivå
+4554|Förlorade
+4555|Mytisk investerare
+4556|Hamnmagnat
+4557|Dina vänner ser din pjäs, troféer, vinster, karriär, samling och dina fastigheter.
+4558|Bara dina vänner ser din pjäs, troféer, vinster, karriär, samling och dina fastigheter. Du kan sluta när du vill.
+4559|Bara dina vänner ser din pjäs, troféer, vinster, karriär, samling och dina fastigheter.
+4560|Förluster

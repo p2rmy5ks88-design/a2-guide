@@ -1,0 +1,79 @@
+4482|Clasificación
+4483|Por nivel
+4484|Activos esta semana
+4485|Jugadores que han elegido aparecer. Solo por diversión, sin premios.
+4486|1 jugador
+4487|Aún no hay nadie. ¡Sé el primero!
+4488|Nadie ha jugado esta semana todavía.
+4489|Nivel {#0} · n.º {#1}
+4490|Ha jugado hoy
+4491|Ha jugado esta semana
+4492|Toca a un jugador para ver su ficha.
+4493|¿Aparecer en la clasificación?
+4494|Aparecer en la clasificación
+4495|Los demás verán tu nombre, avatar, nivel y ficha, y si has jugado esta semana. Puedes salir cuando quieras en Ajustes.
+4496|Los demás verán tu nombre, avatar, nivel y ficha, y si has jugado esta semana.
+4497|Aparecer
+4498|Necesitas una cuenta gratuita para unirte.
+4499|Solicitud enviada
+4500|No os veréis en la clasificación y dejaréis de ser amigos. Puedes deshacerlo en Ajustes.
+4501|No os veréis en la clasificación.
+4502|Jugadores bloqueados
+4503|Jugador bloqueado.
+4504|Ya apareces en la clasificación.
+4505|Ya no apareces en la clasificación.
+4506|Todos están desbloqueados.
+4507|Primero inicia sesión o crea una cuenta gratuita.
+4508|Esa lista de amigos está llena.
+4509|La clasificación no está disponible para esta cuenta.
+4510|La clasificación está desactivada ahora mismo.
+4511|La clasificación aún no está disponible. Inténtalo más tarde.
+4512|Solicitud de amistad
+4513|Aceptar
+4514|Aún no tienes amigos. Toca a un jugador de la clasificación para añadirlo.
+4515|Tu perfil
+4516|Tus amigos pueden ver tu ficha, trofeos y colección.
+4517|Ver mi perfil
+4518|Dejar de compartir
+4519|¿Compartir tu perfil?
+4520|Solo tus amigos verán tu ficha, trofeos, victorias y colección. Puedes dejarlo cuando quieras.
+4521|Solo tus amigos verán tu ficha, trofeos, victorias y colección.
+4522|Compartir con amigos
+4523|Compartir mi perfil con amigos
+4524|Necesitas una cuenta gratuita para compartir tu perfil.
+4525|Código y equipos
+4526|Este amigo aún no ha compartido su perfil.
+4527|Eliminar amigo
+4528|Toca otra vez
+4529|Ficha de jugador
+4530|Equipo
+4531|Mejores trofeos
+4532|Partidas
+4533|Victorias
+4534|Ronda {#0} de {#1}
+4535|Faltan
+4536|Pistas y ayuda
+4537|Ayuda con tu turno
+4538|Muestra una buena jugada
+4539|Jugar este turno
+4540|La IA termina este turno por ti
+4541|Disponible en tu turno
+4542|Jugar todos los turnos
+4543|Hasta que toques detener
+4544|Alquiler 4–10× dados
+4545|Sin dueño · precio {#0}
+4546|Alquiler +{#0}%
+4547|{#0} relanzamiento por partida
+4548|{#0} relanzamientos por partida
+4549|Paga +{#0}%
+4550|monedas de partida +{#0}%
+4551|XP de jugador +{#0}%
+4552|Tableros de Carrera ganados
+4553|Nivel de trofeos
+4554|Perdidas
+4555|Inversor Mítico
+4556|Magnate del Puerto
+4557|Tus amigos ven tu ficha, trofeos, victorias, progreso de Carrera, colección y propiedades.
+4558|Solo tus amigos verán tu ficha, trofeos, victorias, progreso de Carrera, colección y propiedades. Puedes parar cuando quieras.
+4559|Solo tus amigos verán tu ficha, trofeos, victorias, progreso de Carrera, colección y propiedades.
+4560|Derrotas

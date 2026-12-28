@@ -1,0 +1,33 @@
+4418|Tresor
+4419|Skyline-Tresor
+4420|Ressourcen
+4421|Ressource
+4422|Boost
+4423|Würfeldesign
+4424|Doppelte XP
+4425|{#0} Schmiedekerne · {#1} Doppelte XP
+4426|Schmiedekern
+4427|Für Verschmelzungen
+4428|Verdoppelt die XP der nächsten Partie
+4429|Gehört dir dauerhaft
+4430|Im Besitz: {#0}
+4431|Bereit zum Verschmelzen
+4432|{#0} von {#1} für eine Verschmelzung
+4433|Ranglisten-Skyline-Duels gewinnen
+4434|{#0}/{#1} heute
+4435|Saisonstufen
+4436|Event-Geschenke
+4437|Zum Verschmelzen brauchst du zwei Chaotische Figuren derselben Familie.
+4438|Figuren ansehen
+4439|Saison öffnen
+4440|Nach jeder beendeten Partie wird automatisch einer verbraucht.
+4441|Die Standardwürfel.
+4442|Ein Design für deine Würfel. Es ändert deine Würfe nicht.
+4443|Noch nicht im Besitz
+4444|Im Shop
+4445|Premium-Saisonbelohnung
+4446|Erreiche die Liga {@0}
+4447|Keine Boosts gespeichert
+4448|Doppelte XP gibt es in der Saison, beim Glücksrad und im Shop.
+4449|Hier ist noch nichts.
+4450|{#0} Schmiedekern · {#1} Doppelte XP

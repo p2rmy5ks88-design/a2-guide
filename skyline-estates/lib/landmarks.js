@@ -7,7 +7,12 @@
    Compact layout sized for iPhone landscape and upright. No prices: landmarks are never sold. */
 (()=>{'use strict';
  if(window.SkylineLandmarks)return;
- const TIER={bronze:{c:'#c98a52',label:'Bronze',need:'1 win'},silver:{c:'#c9d4de',label:'Silver',need:'3 wins'},gold:{c:'#e2b13c',label:'Gold',need:'City Champion'}};
+ const TIER={bronze:{c:'#c98a52',label:'Bronze',need:'1 win'},silver:{c:'#c9d4de',label:'Silver',need:'3 wins'},gold:{c:'#e2b13c',label:'Gold',need:'City Champion'},platinum:{c:'#b9e2f3',label:'Platinum',need:'Gold and 25 wins'}};
+ // Platinum (owner decision, 24 Dec 2026): Gold plus 25 wins on the board, from the wins players already have. Its Platinum
+ // Crest is a frame granted once into the synced inventory, so it is never lost and never paid twice. No coins, no power.
+ const PLAT_WINS=25,platCity=()=>PLAY_CITIES[0],platOwned=()=>!!(PREF.inv&&PREF.inv.frame&&PREF.inv.frame.platinum);
+ function checkPlatinum(){const c=platCity();if(platOwned()||!(PREF.champ&&PREF.champ[c])||wins(c)<PLAT_WINS)return false;
+  PREF.inv.frame=PREF.inv.frame||{};PREF.inv.frame.platinum=1;savePref();try{toast('Platinum landmark earned! The Platinum Crest is yours.')}catch{}return true}
  const PLINTH={'':{name:'Stone plinth',c:'#8a97a3'},garden:{name:'Garden Plinth',c:'#4f9a5c'},solar:{name:'Solar Plinth',c:'#2f6fb0'},pool:{name:'Pool Plinth',c:'#2fb4c8'},crown:{name:'Crown Plinth',c:'#d9a845'}};
  // Rooftops become plinths: rename in place so Spotlight and every existing label follow.
  for(const r of ROOFS){const p=PLINTH[r.id];r.name=p?p.name:r.name.replace(/Rooftop |Roof\b/g,'').trim()+' Plinth';r.desc='A display plinth for your Landmarks showcase.';if(!p)PLINTH[r.id]={name:r.name,c:r.rc||'#c9a85a'}}
@@ -18,7 +23,8 @@
  function marks(c){const C=CITY_DATA[c];if(!C)return[];const top=(C.props[20]||C.props[C.props.length-1])[0];
   return[{city:c,tier:'bronze',name:C.free,kind:kindOf(C.free),have:wins(c)>=1,prog:`${Math.min(1,wins(c))}/1 win`},
    {city:c,tier:'silver',name:C.traffic,kind:kindOf(C.traffic)==='plaza'?'gate':kindOf(C.traffic),have:wins(c)>=3,prog:`${Math.min(3,wins(c))}/3 wins`},
-   {city:c,tier:'gold',name:top,kind:'tower',have:!!(PREF.champ&&PREF.champ[c]),prog:`${awards(c)}/${CT.length} City Awards`}]}
+   {city:c,tier:'gold',name:top,kind:'tower',have:!!(PREF.champ&&PREF.champ[c]),prog:`${awards(c)}/${CT.length} City Awards`},
+   ...(c===platCity()?[{city:c,tier:'platinum',name:'Platinum Crest',kind:'crest',have:platOwned(),prog:wins(c)>=PLAT_WINS&&!(PREF.champ&&PREF.champ[c])?'Earn Gold first':`${Math.min(PLAT_WINS,wins(c))}/${PLAT_WINS} wins`}]:[])]}
  const WONDERS=[['gala','Gala Tower','Premium Season pass, tier 40'],['crown','Crown Pavilion','Champion of Skyline International']]
   .map(([id,name,how])=>({city:'',tier:'gold',name,kind:'wonder',wonder:id,how}));
  const wonderHave=w=>{try{return !!frameDef(w.wonder).own}catch{return false}};
@@ -32,7 +38,7 @@
   const c=ids.map(i=>String(i)).find(i=>i.startsWith('c:'));try{toast(c?`New Gold landmark: ${marks(c.slice(2))[2].name}`:'New Wonder landmark unlocked')}catch{}};
  const SVG={plaza:'M6 28 L34 28 L30 22 L10 22 Z M18 22 L18 8 L20 3 L22 8 L22 22 Z',bridge:'M3 26 Q10 14 17 26 Q24 14 31 26 Q35 20 37 26 L37 28 L3 28 Z',
   gate:'M7 28 L7 9 L12 9 L12 28 Z M28 28 L28 9 L33 9 L33 28 Z M5 9 Q20 -1 35 9 L35 12 Q20 4 5 12 Z',tower:'M14 28 L14 10 L17 6 L17 2 L19 2 L19 6 L22 10 L22 28 Z M24 28 L24 16 L30 16 L30 28 Z M8 28 L8 18 L12 18 L12 28 Z',
-  dome:'M8 28 L8 20 Q20 4 32 20 L32 28 Z M19 8 L21 8 L20 3 Z',rock:'M4 28 Q8 10 18 8 Q30 6 36 28 Z',wonder:'M16 28 L16 12 L20 2 L24 12 L24 28 Z M10 28 L10 18 L14 15 L14 28 Z M26 28 L26 15 L30 18 L30 28 Z'};
+  dome:'M8 28 L8 20 Q20 4 32 20 L32 28 Z M19 8 L21 8 L20 3 Z',rock:'M4 28 Q8 10 18 8 Q30 6 36 28 Z',crest:'M20 2 L33 6 L33 16 Q33 25 20 31 Q7 25 7 16 L7 6 Z',wonder:'M16 28 L16 12 L20 2 L24 12 L24 28 Z M10 28 L10 18 L14 15 L14 28 Z M26 28 L26 15 L30 18 L30 28 Z'};
  const icon=(m,have,w=34,h=28)=>`<svg width="${w}" height="${h}" viewBox="0 0 40 33" aria-hidden="true"><path d="${SVG[m.kind]}" fill="${have?TIER[m.tier].c:'#1d3a4e'}" stroke="${have?'#ffffff88':'#3d6075'}" stroke-width="1.2" stroke-linejoin="round"/><ellipse cx="20" cy="30.5" rx="15" ry="2.4" fill="${have?plinth().c:'#24465a'}"/></svg>`;
  const plinthId=()=>{const r=PREF.eq&&PREF.eq.roof;return r&&roofOwned(r)?r:''};
  const plinth=()=>PLINTH[plinthId()]||PLINTH[''];
@@ -64,14 +70,14 @@
  // ---- pane ----
  function playIn(c){if(!cityUnlocked(c)){toast(`Unlock ${CITY_DATA[c].name} first in Change City`);return}setup.city=c;PREF.city=c;savePref();try{applyTheme(c)}catch{}homeTab('play');toast(`${CITY_DATA[c].name} selected. Tap Play Solo`)}
  const LS={filter:'all'};
- function pane(T){try{clearPreview();peekOver(null)}catch{}checkSets();
+ function pane(T){try{clearPreview();peekOver(null)}catch{}checkSets();checkPlatinum();
   const ck=countryNow(),C=COUNTRIES.find(x=>x.key===ck)||COUNTRIES[0],cities=C.cities.filter(c=>CITY_DATA[c]);
   const rows=cities.map(c=>({c,ms:marks(c)})),bronze=rows.filter(r=>r.ms[0].have).length,setDone=!!(PREF[SETS_KEY]&&PREF[SETS_KEY][C.key]);
   const wonders=WONDERS.map(w=>({...w,have:wonderHave(w),prog:w.how}));
   const all=[...rows.flatMap(r=>r.ms),...wonders],earned=all.filter(m=>m.have).length;
   const list=all.filter(m=>LS.filter==='all'||(LS.filter==='own'?m.have:!m.have));
   const key=m=>m.city+'|'+m.name,selKey=S.sel?S.sel.city+'|'+S.sel.name:'';
-  const pct=m=>{if(m.have)return 100;if(!m.city)return 0;const w=wins(m.city);return Math.round(100*(m.tier==='bronze'?Math.min(1,w):m.tier==='silver'?Math.min(3,w)/3:awards(m.city)/CT.length))};
+  const pct=m=>{if(m.have)return 100;if(!m.city)return 0;const w=wins(m.city);return Math.round(100*(m.tier==='bronze'?Math.min(1,w):m.tier==='silver'?Math.min(3,w)/3:m.tier==='platinum'?Math.min(PLAT_WINS,w)/PLAT_WINS*.99:awards(m.city)/CT.length))};
   const card=m=>{const on=key(m)===selKey,cn=m.city?CITY_DATA[m.city].name:'Wonder';return `<button class="lmk-card${m.have?' have':''}${on?' on':''}" data-lm="${esc(key(m))}" aria-pressed="${on}" aria-label="${esc(m.name)}, ${cn}, ${TIER[m.tier].label}, ${m.have?'earned':'needs '+esc(m.city?TIER[m.tier].need:m.prog)}">
    <span class="lmk-art">${icon(m,m.have,50,42)}</span>
    ${m.have?'<span class="lmk-ok" aria-hidden="true">✓</span>':'<span class="lmk-lock" aria-hidden="true">🔒</span>'}
@@ -80,7 +86,7 @@
    <small>${esc(cn)}</small>
    <span class="lmk-bar"><i style="width:${pct(m)}%"></i></span>
    <small>${m.have?'Earned':esc(m.prog)}</small>
-   ${on&&m.city?`<span class="lmk-go" data-lm-play="${esc(m.city)}" role="button" tabindex="0">Play in ${esc(cn)}</span>`:''}</button>`};
+   ${on&&m.tier==='platinum'&&m.have?`<span class="lmk-go" data-lm-wear="1" role="button" tabindex="0">${PREF.eq.frame==='platinum'?'Wearing':'Wear crest'}</span>`:on&&m.city?`<span class="lmk-go" data-lm-play="${esc(m.city)}" role="button" tabindex="0">Play in ${esc(cn)}</span>`:''}</button>`};
   const owned=Object.keys((PREF.inv&&PREF.inv.roof)||{}).filter(id=>PLINTH[id]);
   T.innerHTML=`<div class="lmk2">
    <div class="lmk-filters">${COUNTRIES.length>1?`<label class="lmk-country"><span>Country</span><select aria-label="Country">${COUNTRIES.map(x=>`<option value="${x.key}"${x.key===C.key?' selected':''}>${esc(x.name)}</option>`).join('')}</select></label>`:''}
@@ -91,8 +97,9 @@
     <p>${setDone?'Set complete ✓ Reward collected.':(COUNTRIES.length>1?`Earn every Bronze landmark in ${esc(C.name)} (1 win in each city)`:'Earn the Bronze landmark (1 win on the International board)')+' → <b>+500 Coins</b> and the Gold token finish.'}</p>
     <label class="lmk-plinth">Display plinth <select aria-label="Display plinth"><option value="">Stone</option>${owned.map(id=>`<option value="${id}"${plinthId()===id?' selected':''}>${esc(PLINTH[id].name.replace(' Plinth',''))}</option>`).join('')}</select></label></section>
   </div>`;
-  T.querySelectorAll('[data-lm]').forEach(b=>b.onclick=e=>{if(e.target.closest('[data-lm-play]'))return;const[c,n]=b.dataset.lm.split('|');S.sel={city:c,name:n};const sc=T.querySelector('.lmk2').scrollTop;pane(T);T.querySelector('.lmk2').scrollTop=sc});
+  T.querySelectorAll('[data-lm]').forEach(b=>b.onclick=e=>{if(e.target.closest('[data-lm-play],[data-lm-wear]'))return;const[c,n]=b.dataset.lm.split('|');S.sel={city:c,name:n};const sc=T.querySelector('.lmk2').scrollTop;pane(T);T.querySelector('.lmk2').scrollTop=sc});
   T.querySelectorAll('[data-lm-play]').forEach(x=>{const go=e=>{e.stopPropagation();playIn(x.dataset.lmPlay)};x.onclick=go;x.onkeydown=e=>{if(e.key==='Enter'||e.key===' ')go(e)}});
+  T.querySelectorAll('[data-lm-wear]').forEach(x=>{const go=e=>{e.stopPropagation();PREF.eq.frame=PREF.eq.frame==='platinum'?'':'platinum';savePref();railProfile();const sc=T.querySelector('.lmk2').scrollTop;pane(T);T.querySelector('.lmk2').scrollTop=sc};x.onclick=go;x.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go(e)}}});
   T.querySelectorAll('[data-lmf]').forEach(b=>b.onclick=()=>{LS.filter=b.dataset.lmf;pane(T)});
   const lmkSel=T.querySelector('.lmk-country select');if(lmkSel)lmkSel.onchange=e=>{S.country=e.target.value;S.sel=null;pane(T)};
   T.querySelector('.lmk-plinth select').onchange=e=>{PREF.eq.roof=e.target.value||null;savePref();pane(T)};
@@ -102,6 +109,7 @@
   if(a.height&&a.bottom>b.top)l.style.paddingTop=Math.ceil(a.bottom-b.top+6)+'px'}
  addEventListener('resize',()=>{const T=document.querySelector('.lmk2')?.parentElement;if(T)requestAnimationFrame(()=>clearNav(T))});
  paneFrames=pane;
+ if(typeof progressGameEnd==='function'){const end=progressGameEnd;progressGameEnd=function(){const r=end.apply(this,arguments);try{checkPlatinum()}catch{}return r}}
  // Buildings tab: drop the old Rooftops panel.
  const pb=paneBuildings;paneBuildings=function(T){const r=pb.apply(this,arguments);T.querySelectorAll('.rf-roofs-panel,.roofs').forEach(n=>n.remove());return r};
  // Tab label: Frames → Landmarks.
@@ -165,5 +173,5 @@ html.light .lmk-filters button,html.light .lmk-country select,html.light .lmk-pl
 `;
  document.head.append(st);
  addEventListener('DOMContentLoaded',()=>{try{checkSets()}catch{}});
- window.SkylineLandmarks=Object.freeze({marks,checkSets,PLINTH});
+ window.SkylineLandmarks=Object.freeze({marks,checkSets,checkPlatinum,PLAT_WINS,PLINTH});
 })();

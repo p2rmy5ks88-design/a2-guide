@@ -122,7 +122,7 @@ function turnFlash(g){flash=1;try{toast(`🌌 The aurora moves to ${(typeof GNAM
 function stepFlash(dt){const c=S3.centers&&S3.centers['skin:aurora'],A=c&&c.aurora;if(!A)return;flash=Math.max(0,flash-dt*1.4);A.crystal.em=.55+flash*1.6;const s=1+flash*.25;A.prism.s=[s,s,s]}
 
 /* ---------- camera ---------- */
-// The board is framed a little closer than the default overview (owner request 5 Dec 2026); the city stays around it.
+// The board is framed a little closer than the default overview (owner request 5 Dec 2026); its winter city is in lib/career-scenes.js.
 if(typeof camOverview==='function'){const _co=camOverview;camOverview=function(){const r=_co.apply(this,arguments);try{if(on())camT.L*=.94}catch(e){}return r}}
 
 /* ---------- rules ---------- */

@@ -1,0 +1,79 @@
+4482|Peringkat
+4483|Menurut level
+4484|Aktif minggu ini
+4485|Pemain yang memilih tampil. Hanya untuk seru-seruan, tanpa hadiah.
+4486|1 pemain
+4487|Belum ada yang bergabung. Jadilah yang pertama!
+4488|Belum ada yang bermain minggu ini.
+4489|Level {#0} · #{#1}
+4490|Bermain hari ini
+4491|Bermain minggu ini
+4492|Ketuk pemain untuk melihat kartunya.
+4493|Tampil di Peringkat?
+4494|Tampilkan aku di Peringkat
+4495|Pemain lain akan melihat nama, avatar, level, dan token kamu, serta apakah kamu bermain minggu ini. Kamu bisa keluar kapan saja di Pengaturan.
+4496|Pemain lain akan melihat nama, avatar, level, dan token kamu, serta apakah kamu bermain minggu ini.
+4497|Tampilkan aku
+4498|Kamu perlu akun gratis untuk bergabung.
+4499|Permintaan terkirim
+4500|Kalian tidak akan saling melihat di Peringkat dan pertemanan berakhir. Kamu bisa membatalkannya di Pengaturan.
+4501|Kalian tidak akan saling melihat di Peringkat.
+4502|Pemain diblokir
+4503|Pemain diblokir.
+4504|Kamu sekarang tampil di Peringkat.
+4505|Kamu tidak lagi tampil di Peringkat.
+4506|Semua blokir dibuka.
+4507|Masuk atau buat akun gratis dulu.
+4508|Daftar teman itu penuh.
+4509|Peringkat tidak tersedia untuk akun ini.
+4510|Peringkat sedang dimatikan.
+4511|Peringkat belum tersedia. Coba lagi nanti.
+4512|Permintaan pertemanan
+4513|Terima
+4514|Belum ada teman. Ketuk pemain di Peringkat untuk menambahkannya.
+4515|Profilmu
+4516|Temanmu bisa melihat token, trofi, dan koleksimu.
+4517|Lihat profilku
+4518|Berhenti berbagi
+4519|Bagikan profilmu?
+4520|Hanya temanmu yang melihat token, trofi, kemenangan, dan koleksimu. Kamu bisa berhenti kapan saja.
+4521|Hanya temanmu yang melihat token, trofi, kemenangan, dan koleksimu.
+4522|Bagikan ke teman
+4523|Bagikan profilku ke teman
+4524|Kamu perlu akun gratis untuk berbagi profil.
+4525|Kode teman & kru
+4526|Teman ini belum membagikan profil.
+4527|Hapus teman
+4528|Ketuk lagi
+4529|Kartu pemain
+4530|Kru
+4531|Trofi terbaik
+4532|Partai
+4533|Menang
+4534|Ronde {#0} dari {#1}
+4535|Masih kurang
+4536|Petunjuk dan bantuan
+4537|Bantuan untuk giliranmu
+4538|Menunjukkan langkah yang bagus
+4539|Mainkan giliran ini
+4540|AI menyelesaikan giliran ini untukmu
+4541|Tersedia saat giliranmu
+4542|Mainkan setiap giliran
+4543|Sampai kamu ketuk berhenti
+4544|Sewa 4–10× dadu
+4545|Tanpa pemilik · harga {#0}
+4546|Sewa +{#0}%
+4547|{#0} lempar ulang per game
+4548|{#0} lempar ulang per game
+4549|Gajian +{#0}%
+4550|koin game +{#0}%
+4551|XP pemain +{#0}%
+4552|Papan Karier dimenangkan
+4553|Level trofi
+4554|Kalah
+4555|Investor Mitos
+4556|Raja Pelabuhan
+4557|Temanmu bisa melihat bidak, trofi, kemenangan, progres Karier, koleksi, dan propertimu.
+4558|Hanya temanmu yang melihat bidak, trofi, kemenangan, progres Karier, koleksi, dan propertimu. Kamu bisa berhenti kapan saja.
+4559|Hanya temanmu yang melihat bidak, trofi, kemenangan, progres Karier, koleksi, dan propertimu.
+4560|Kalah

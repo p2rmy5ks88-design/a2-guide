@@ -1,0 +1,31 @@
+4451|Rivalidades
+4452|Seus Skyline Duels privados contra amigos. Só vocês dois veem o placar.
+4453|Você lidera
+4454|Seu rival lidera
+4455|Empatados
+4456|{#0} duelo
+4457|{#0} duelos
+4458|{#0} duelos · {#1} empate
+4459|{#0} duelos · {#1} empates
+4460|Último duelo
+4461|Jogue um duelo com este amigo para começar a rivalidade.
+4462|Jogue um duelo com um amigo para começar uma rivalidade.
+4463|Revanche
+4464|Desafiar
+4465|As rivalidades ainda não estão disponíveis. Tente mais tarde.
+4466|Contado desde o início do registro. Não inclui partidas ranqueadas nem outros modos.
+4467|Convite enviado. Vale por 10 minutos.
+4468|Online
+4469|Offline
+4470|Brasão de Platina
+4471|Ouro e 25 vitórias
+4472|Marco de Ouro e 25 vitórias
+4473|Ganhe o Ouro primeiro
+4474|Usar brasão
+4475|Marco de Platina conquistado! O Brasão de Platina é seu.
+4476|Derrota
+4477|Empate
+4478|{#0} vitórias, {#1} derrotas, {#2} empates
+4479|Seus amigos, equipe, rivalidades, duelos ranqueados e a Weekend Cup também são excluídos. Os adversários mantêm os próprios resultados, sem o seu nome.
+4480|Não foi possível remover seus registros online, então sua conta não foi excluída. Tente novamente.
+4481|Ex-jogador

@@ -1,0 +1,79 @@
+4482|Rangliste
+4483|Nach Stufe
+4484|Diese Woche aktiv
+4485|Spieler, die gelistet sein möchten. Nur zum Spaß, ohne Belohnungen.
+4486|1 Spieler
+4487|Noch niemand dabei. Sei der Erste!
+4488|Diese Woche hat noch niemand gespielt.
+4489|Stufe {#0} · Platz {#1}
+4490|Heute gespielt
+4491|Diese Woche gespielt
+4492|Tippe auf einen Spieler, um seine Karte zu sehen.
+4493|In der Rangliste zeigen?
+4494|In der Rangliste zeigen
+4495|Andere sehen deinen Namen, Avatar, Stufe und deine Figur und ob du diese Woche gespielt hast. Du kannst dich jederzeit in den Einstellungen entfernen.
+4496|Andere sehen deinen Namen, Avatar, Stufe und deine Figur und ob du diese Woche gespielt hast.
+4497|Zeig mich
+4498|Du brauchst ein kostenloses Konto.
+4499|Anfrage gesendet
+4500|Ihr seht euch nicht mehr in der Rangliste, und eine Freundschaft endet. Du kannst das in den Einstellungen rückgängig machen.
+4501|Ihr seht euch nicht in der Rangliste.
+4502|Blockierte Spieler
+4503|Spieler blockiert.
+4504|Du bist jetzt in der Rangliste.
+4505|Du bist nicht mehr in der Rangliste.
+4506|Alle sind entsperrt.
+4507|Melde dich an oder erstelle zuerst ein kostenloses Konto.
+4508|Diese Freundesliste ist voll.
+4509|Die Rangliste ist für dieses Konto nicht verfügbar.
+4510|Die Rangliste ist gerade ausgeschaltet.
+4511|Die Rangliste ist noch nicht verfügbar. Versuche es später erneut.
+4512|Freundschaftsanfrage
+4513|Annehmen
+4514|Noch keine Freunde. Tippe in der Rangliste auf einen Spieler, um ihn hinzuzufügen.
+4515|Dein Profil
+4516|Deine Freunde sehen deine Figur, Trophäen und Sammlung.
+4517|Mein Profil ansehen
+4518|Nicht mehr teilen
+4519|Profil teilen?
+4520|Nur deine Freunde sehen deine Figur, Trophäen, Siege und Sammlung. Du kannst das jederzeit beenden.
+4521|Nur deine Freunde sehen deine Figur, Trophäen, Siege und Sammlung.
+4522|Mit Freunden teilen
+4523|Mein Profil mit Freunden teilen
+4524|Zum Teilen brauchst du ein kostenloses Konto.
+4525|Freundescode & Crews
+4526|Dieser Freund hat noch kein Profil geteilt.
+4527|Freund entfernen
+4528|Nochmal tippen
+4529|Spielerkarte
+4530|Crew
+4531|Beste Trophäen
+4532|Partien
+4533|Siege
+4534|Runde {#0} von {#1}
+4535|Fehlt noch
+4536|Tipps und Hilfe
+4537|Hilfe für deinen Zug
+4538|Zeigt einen guten nächsten Zug
+4539|Diesen Zug spielen
+4540|Die KI beendet diesen Zug für dich
+4541|Verfügbar, wenn du dran bist
+4542|Jeden Zug spielen
+4543|Bis du auf Stopp tippst
+4544|Miete 4–10× Würfel
+4545|Frei · Preis {#0}
+4546|Miete +{#0} %
+4547|{#0} Neuwurf pro Partie
+4548|{#0} Neuwürfe pro Partie
+4549|Zahltag +{#0} %
+4550|Spielmünzen +{#0} %
+4551|Spieler-EP +{#0} %
+4552|Karriere-Bretter gewonnen
+4553|Trophäenstufe
+4554|Verloren
+4555|Mythischer Investor
+4556|Hafenmagnat
+4557|Deine Freunde sehen deine Figur, Trophäen, Siege, Karriere, Sammlung und deinen Besitz.
+4558|Nur deine Freunde sehen deine Figur, Trophäen, Siege, Karriere, Sammlung und deinen Besitz. Du kannst das jederzeit beenden.
+4559|Nur deine Freunde sehen deine Figur, Trophäen, Siege, Karriere, Sammlung und deinen Besitz.
+4560|Niederlagen

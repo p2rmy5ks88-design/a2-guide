@@ -15,7 +15,7 @@ await page.waitForTimeout(2500);
 const r=await page.evaluate(async()=>{const A=SkylineAurora,out={};
  // Look: skin, polar night, the prism centre, the town hidden, the forecast chip.
  out.skin=(boardSkin()||{}).id;out.theme=CUR_THEME;const c=S3.centers&&S3.centers['skin:aurora'];out.centre=!!c&&c.visible&&!!c.aurora;
- out.townHidden=Object.values(S3.towns||{}).every(t=>!t.visible);const chip=document.getElementById('auroraChip');out.chip=!!chip&&!chip.hidden&&chip.textContent;
+ out.scene=window.SkylineScenes&&SkylineScenes.shown().join();out.townHidden=Object.values(S3.towns||{}).every(t=>!t.visible);const chip=document.getElementById('auroraChip');out.chip=!!chip&&!chip.hidden&&chip.textContent;
  // The aurora moves through the colours, one per round, with a forecast.
  out.cycle=[0,1,2,9].map(k=>{G.round=k;return[A.litGroup(),A.nextGroup()]});
  // Rent ×1.5 on a lit street only.
@@ -42,7 +42,7 @@ const r=await page.evaluate(async()=>{const A=SkylineAurora,out={};
  const B=SkylineCareerCore.BOARDS.find(b=>b.id==='aurora');out.career=B&&{tier:B.tier,ruleset:B.alpha.ruleset,req:B.requires.map(q=>q.board+':'+q.kind)};
  return out});
 check('Skyline Aurora uses the Polar Night skin at night with the Aurora Prism in the middle',r.skin==='aurora'&&r.theme==='night'&&r.centre,r);
-check('The city around the board stays (owner choice)',!r.townHidden,r);
+check('Its own winter city stands around the board (owner choice, 27 Dec 2026)',r.townHidden&&r.scene==='aurora',r);
 check('The chip shows the lit colour, the next one and your shards',typeof r.chip==='string'&&/Next/.test(r.chip)&&/Shards/.test(r.chip),r.chip);
 check('The aurora lights one colour per round and forecasts the next',JSON.stringify(r.cycle)===JSON.stringify([['pink','sky'],['sky','green'],['green','orange'],['sky','green']]),r.cycle);
 check('Rent on a lit street is ×1.5; other streets pay normal rent',r.rent.isLit&&!r.rent.otherLit&&r.rent.lit===Math.round(r.rent.unlit*1.5),r.rent);

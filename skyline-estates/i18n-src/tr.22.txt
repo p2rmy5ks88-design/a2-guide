@@ -1,0 +1,79 @@
+4482|Sıralama
+4483|Seviyeye göre
+4484|Bu hafta aktif
+4485|Görünmeyi seçen oyuncular. Yalnızca eğlence için, ödül yok.
+4486|1 oyuncu
+4487|Henüz kimse katılmadı. İlk sen ol!
+4488|Bu hafta henüz kimse oynamadı.
+4489|Seviye {#0} · {#1}. sıra
+4490|Bugün oynadı
+4491|Bu hafta oynadı
+4492|Kartını görmek için bir oyuncuya dokun.
+4493|Sıralamada görünmek ister misin?
+4494|Beni sıralamada göster
+4495|Diğerleri adını, avatarını, seviyeni, piyonunu ve bu hafta oynayıp oynamadığını görür. Ayarlar’dan istediğin zaman çıkabilirsin.
+4496|Diğerleri adını, avatarını, seviyeni, piyonunu ve bu hafta oynayıp oynamadığını görür.
+4497|Beni göster
+4498|Katılmak için ücretsiz bir hesap gerekir.
+4499|İstek gönderildi
+4500|Sıralamada birbirinizi görmezsiniz ve arkadaşlığınız biter. Bunu Ayarlar’dan geri alabilirsin.
+4501|Sıralamada birbirinizi görmezsiniz.
+4502|Engellenen oyuncular
+4503|Oyuncu engellendi.
+4504|Artık sıralamadasın.
+4505|Artık sıralamada değilsin.
+4506|Herkesin engeli kaldırıldı.
+4507|Önce giriş yap ya da ücretsiz hesap oluştur.
+4508|O arkadaş listesi dolu.
+4509|Sıralama bu hesap için kullanılamıyor.
+4510|Sıralama şu anda kapalı.
+4511|Sıralama henüz kullanılamıyor. Daha sonra tekrar dene.
+4512|Arkadaşlık isteği
+4513|Kabul et
+4514|Henüz arkadaşın yok. Eklemek için sıralamada bir oyuncuya dokun.
+4515|Profilin
+4516|Arkadaşların piyonunu, kupalarını ve koleksiyonunu görebilir.
+4517|Profilimi gör
+4518|Paylaşmayı bırak
+4519|Profilini paylaş?
+4520|Piyonunu, kupalarını, galibiyetlerini ve koleksiyonunu yalnızca arkadaşların görür. İstediğin zaman bırakabilirsin.
+4521|Piyonunu, kupalarını, galibiyetlerini ve koleksiyonunu yalnızca arkadaşların görür.
+4522|Arkadaşlarla paylaş
+4523|Profilimi arkadaşlarımla paylaş
+4524|Profilini paylaşmak için ücretsiz bir hesap gerekir.
+4525|Arkadaş kodu ve ekipler
+4526|Bu arkadaşın henüz profil paylaşmadı.
+4527|Arkadaşı sil
+4528|Tekrar dokun
+4529|Oyuncu kartı
+4530|Ekip
+4531|En iyi kupalar
+4532|Oyunlar
+4533|Galibiyetler
+4534|Tur {#0}/{#1}
+4535|Eksik
+4536|İpuçları ve yardım
+4537|Sıran için yardım
+4538|İyi bir hamle gösterir
+4539|Bu turu oyna
+4540|Yapay zekâ bu turu senin için bitirir
+4541|Senin sıranda kullanılabilir
+4542|Her turu oyna
+4543|Sen durdurana kadar
+4544|Kira 4–10× zar
+4545|Sahipsiz · fiyat {#0}
+4546|Kira +%{#0}
+4547|Oyun başına {#0} yeniden atış
+4548|Oyun başına {#0} yeniden atış
+4549|Maaş +%{#0}
+4550|oyun jetonu +%{#0}
+4551|oyuncu XP +%{#0}
+4552|Kazanılan Kariyer tahtası
+4553|Kupa seviyesi
+4554|Kaybedilen
+4555|Mitik Yatırımcı
+4556|Liman Kralı
+4557|Arkadaşların piyonunu, kupalarını, galibiyetlerini, Kariyer ilerlemeni, koleksiyonunu ve mülklerini görür.
+4558|Piyonunu, kupalarını, galibiyetlerini, Kariyer ilerlemeni, koleksiyonunu ve mülklerini yalnızca arkadaşların görür. İstediğin zaman durdurabilirsin.
+4559|Piyonunu, kupalarını, galibiyetlerini, Kariyer ilerlemeni, koleksiyonunu ve mülklerini yalnızca arkadaşların görür.
+4560|Yenilgi

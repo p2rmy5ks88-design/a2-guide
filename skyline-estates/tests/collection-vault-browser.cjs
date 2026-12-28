@@ -15,7 +15,7 @@ let browser;
  if(process.env.COLLECTION_BEFORE){await p.screenshot({path:path.join(out,'collection-before.png')});await c.close();return}
 
  const before=await p.evaluate(()=>({profile:JSON.stringify({...PREF,lastOpen:undefined}),balance:SkylineCollectionSC.balance()}));
- check('three Collection categories (Tokens, Landmarks, Buildings)',JSON.stringify(await p.locator('.subtabs .stab').allTextContents())===JSON.stringify(['Tokens','Landmarks','Buildings']));
+ check('Collection categories (Tokens, Vault, Landmarks, hidden Buildings)',JSON.stringify(await p.locator('.subtabs .stab').allTextContents())===JSON.stringify(['Tokens','Vault','Landmarks','Buildings']));
  check('real token inventory is a grid',await p.locator('.rf-token-card').count()===await p.evaluate(()=>TOKENS.concat(NEW_TOKENS).length));
  check('six real evolution stages and seven cosmetic finishes',await p.locator('[data-stage]').count()===6&&await p.locator('[data-finish]').count()===7);
  check('XP is accumulated / next milestone and price is saved SC',/1,400 \/ 3,000 XP/.test(await p.locator('.rf-xp-total').innerText())&&/SC 900M/.test(await p.locator('[data-sc-cost]').innerText()));

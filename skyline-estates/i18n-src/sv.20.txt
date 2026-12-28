@@ -1,0 +1,33 @@
+4418|Valv
+4419|Skyline-valvet
+4420|Resurser
+4421|Resurs
+4422|Boost
+4423|Tärningsutseende
+4424|Dubbel XP
+4425|{#0} Smideskärnor · {#1} Dubbel XP
+4426|Smideskärna
+4427|För att smälta samman pjäser
+4428|Dubblar XP i nästa match
+4429|Din för alltid
+4430|Äger: {#0}
+4431|Redo att smälta samman
+4432|{#0} av {#1} för en sammansmältning
+4433|Vinn rankade Skyline Duels
+4434|{#0}/{#1} i dag
+4435|Säsongsnivåer
+4436|Eventgåvor
+4437|Du behöver två Kaotiska pjäser ur samma familj för att smälta samman.
+4438|Visa pjäser
+4439|Öppna Säsong
+4440|En används automatiskt när du avslutar en match.
+4441|Standardtärningarna.
+4442|Ett utseende för dina tärningar. Det ändrar inte dina slag.
+4443|Äger du inte än
+4444|I Butiken
+4445|Premiumsäsongsbelöning
+4446|Nå ligan {@0}
+4447|Inga boostar sparade
+4448|Dubbel XP kommer från Säsongen, Lyckohjulet och Butiken.
+4449|Inget här ännu.
+4450|{#0} Smideskärna · {#1} Dubbel XP

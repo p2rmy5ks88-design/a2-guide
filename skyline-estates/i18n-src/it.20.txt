@@ -1,0 +1,33 @@
+4418|Caveau
+4419|Caveau Skyline
+4420|Risorse
+4421|Risorsa
+4422|Potenziamento
+4423|Aspetto dei dadi
+4424|XP doppi
+4425|{#0} Nuclei della forgia · {#1} XP doppi
+4426|Nucleo della forgia
+4427|Per le fusioni della Forgia
+4428|Raddoppia gli XP della prossima partita
+4429|Tuo per sempre
+4430|Possiedi: {#0}
+4431|Pronto per una fusione
+4432|{#0} di {#1} per una fusione
+4433|Vinci Skyline Duel classificati
+4434|{#0}/{#1} oggi
+4435|Livelli della Stagione
+4436|Regali degli eventi
+4437|Per fondere servono due pedine Caotiche della stessa famiglia.
+4438|Vedi pedine
+4439|Apri Stagione
+4440|Se ne usa uno automaticamente a ogni partita finita.
+4441|I dadi standard.
+4442|Un aspetto per i tuoi dadi. Non cambia i tiri.
+4443|Non ancora tuoi
+4444|Nel Negozio
+4445|Ricompensa Stagione Premium
+4446|Raggiungi la lega {@0}
+4447|Nessun potenziamento
+4448|Gli XP doppi arrivano da Stagione, Ruota e Negozio.
+4449|Ancora nulla qui.
+4450|{#0} Nucleo della forgia · {#1} XP doppi
