@@ -18,5 +18,11 @@ const assert=require('node:assert/strict'),path=require('node:path');
  assert.deepEqual(r.hidden,{a:true,b:true,saved:true},'streams paused and match saved when hidden');
  assert.deepEqual(r.shown,{a:false,b:true,plays:1},'only the playing stream resumes');
  assert.equal(r.off,1,'radio switched off stays off');
- console.log('LIFECYCLE 3 checks');await browser.close();
+ // Lock screen: nothing may keep running or stay loaded, or iOS shows a "localhost" player.
+ const q=await p.evaluate(async()=>{const wait=ms=>new Promise(r=>setTimeout(r,ms));FMS.slots.length=0;initAudio();SkylineFeel.haptic('tap');dispatchEvent(new Event('pointerdown'));
+  const a=new Audio('data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA='),x=new AudioContext();await x.resume().catch(()=>{});await wait(300);const src=a.getAttribute('src'),ran=x.state;
+  SkylineLifecycle.hide();SkylineLifecycle.hide();await wait(300);const hid={src:a.getAttribute('src'),paused:a.paused,ac:AC&&AC.state,x:x.state,meta:navigator.mediaSession?.metadata||null};
+  SkylineLifecycle.show();await wait(300);return{ran,hid,same:a.getAttribute('src')===src,x:x.state,title:navigator.mediaSession?.metadata?.title}});
+ assert.equal(q.hid.src,null,'sound file let go');assert.equal(q.hid.paused,true);assert.notEqual(q.hid.ac,'running');assert.notEqual(q.hid.x,'running','every sound engine sleeps');assert.equal(q.hid.meta,null);assert.equal(q.same,true,'file is back');assert.equal(q.x,q.ran,'engine is back');assert.equal(q.title,'Skyline Estates');
+ console.log('LIFECYCLE 4 checks');await browser.close();
 })().catch(e=>{console.error(e);process.exit(1)});
