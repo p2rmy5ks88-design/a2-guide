@@ -77,3 +77,6 @@
 4558|Só seus amigos verão seu peão, troféus, vitórias, progresso na Carreira, coleção e propriedades. Você pode parar quando quiser.
 4559|Só seus amigos verão seu peão, troféus, vitórias, progresso na Carreira, coleção e propriedades.
 4560|Derrotas
+4561|{@0}: agora os visitantes pagam {#0} a você
+4562|{@0} parou em {@1}. Você recebe {#0}
+4563|Só uma rua Marco pode passar de Prédio alto. Tenha o distrito inteiro para escolher o Marco.

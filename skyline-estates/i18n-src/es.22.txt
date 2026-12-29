@@ -77,3 +77,6 @@
 4558|Solo tus amigos verán tu ficha, trofeos, victorias, progreso de Carrera, colección y propiedades. Puedes parar cuando quieras.
 4559|Solo tus amigos verán tu ficha, trofeos, victorias, progreso de Carrera, colección y propiedades.
 4560|Derrotas
+4561|{@0}: ahora los visitantes te pagan {#0}
+4562|{@0} cayó en {@1}. Cobras {#0}
+4563|Solo una calle Monumento puede subir más que un Edificio alto. Consigue todo el distrito para elegir su Monumento.

@@ -4559,5 +4559,8 @@
 "Your friends can see your token, trophies, wins, Career progress, collection and estate.",
 "Only your friends will see your token, trophies, wins, Career progress, collection and estate. You can stop at any time.",
 "Only your friends will see your token, trophies, wins, Career progress, collection and estate.",
-"Losses"
+"Losses",
+"{@0}: visitors now pay you {#0}",
+"{@0} landed on {@1}. You collect {#0}",
+"Only a Landmark street can go higher than a High-rise. Own the whole district to choose its Landmark."
 ]

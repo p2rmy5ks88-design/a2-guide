@@ -77,3 +77,6 @@
 4558|Hanya temanmu yang melihat bidak, trofi, kemenangan, progres Karier, koleksi, dan propertimu. Kamu bisa berhenti kapan saja.
 4559|Hanya temanmu yang melihat bidak, trofi, kemenangan, progres Karier, koleksi, dan propertimu.
 4560|Kalah
+4561|{@0}: pengunjung kini membayarmu {#0}
+4562|{@0} berhenti di {@1}. Kamu menerima {#0}
+4563|Hanya jalan Landmark yang bisa lebih tinggi dari Gedung tinggi. Miliki seluruh distrik untuk memilih Landmark-nya.

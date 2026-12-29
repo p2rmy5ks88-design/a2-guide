@@ -77,3 +77,6 @@
 4558|Solo i tuoi amici vedranno pedina, trofei, vittorie, Carriera, collezione e proprietà. Puoi smettere quando vuoi.
 4559|Solo i tuoi amici vedranno pedina, trofei, vittorie, Carriera, collezione e proprietà.
 4560|Sconfitte
+4561|{@0}: ora i visitatori ti pagano {#0}
+4562|{@0} è finito su {@1}. Incassi {#0}
+4563|Solo una via Monumento può superare l’Edificio alto. Possiedi tutto il quartiere per scegliere il suo Monumento.

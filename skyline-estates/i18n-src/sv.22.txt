@@ -77,3 +77,6 @@
 4558|Bara dina vänner ser din pjäs, troféer, vinster, karriär, samling och dina fastigheter. Du kan sluta när du vill.
 4559|Bara dina vänner ser din pjäs, troféer, vinster, karriär, samling och dina fastigheter.
 4560|Förluster
+4561|{@0}: besökare betalar dig nu {#0}
+4562|{@0} hamnade på {@1}. Du får {#0}
+4563|Bara en Landmärkesgata kan bli högre än ett Höghus. Äg hela distriktet för att välja dess Landmärke.

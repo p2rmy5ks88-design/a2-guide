@@ -77,3 +77,6 @@
 4558|Piyonunu, kupalarını, galibiyetlerini, Kariyer ilerlemeni, koleksiyonunu ve mülklerini yalnızca arkadaşların görür. İstediğin zaman durdurabilirsin.
 4559|Piyonunu, kupalarını, galibiyetlerini, Kariyer ilerlemeni, koleksiyonunu ve mülklerini yalnızca arkadaşların görür.
 4560|Yenilgi
+4561|{@0}: ziyaretçiler artık sana {#0} öder
+4562|{@0}, {@1} karesine geldi. {#0} alırsın
+4563|Yalnızca Simge yapı sokağı Yüksek binadan daha yükseğe çıkabilir. Simge yapıyı seçmek için tüm bölgeye sahip ol.

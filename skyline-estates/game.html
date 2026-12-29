@@ -2821,7 +2821,7 @@ async function land(p,d,o2={}){
     const o=G.own[i];
     if(o.o<0)await offerBuy(p,i);
     else if(o.o!==p.id&&!o.m&&G.set.jailRent&&P(o.o).inJail)toast(`${P(o.o).name} is in the Lockup. No rent today.`);
-    else if(o.o!==p.id&&!o.m){const ow=P(o.o);const amt=rentFor(i,d[0]+d[1],o2);toast(`${s.n}: rent ${fmt(amt)} to ${ow.name}`);await sleep(500);await pay(p,amt,ow,'rent')}
+    else if(o.o!==p.id&&!o.m){const ow=P(o.o);const amt=rentFor(i,d[0]+d[1],o2);toast(isLocalHuman(ow)&&!isLocalHuman(p)?`${p.name} landed on ${s.n}. You collect ${fmt(amt)}`:`${s.n}: rent ${fmt(amt)} to ${ow.name}`);await sleep(500);await pay(p,amt,ow,'rent')}
     else if(o.o!==p.id&&o.m)toast(`${s.n} is mortgaged. No rent.`);
   }else if(s.t==='tax'){toast(`${s.n}: pay ${fmt(s.amt)}`);await sleep(400);await pay(p,s.amt,null,'fee')}
   else if(s.t==='chance'||s.t==='esusu')await drawCard(p,s.t,d);
@@ -7389,7 +7389,7 @@ setTimeout(()=>{try{const c=(new URLSearchParams(location.search).get('join')||'
 <script src="./lib/tour-skins.js"></script><script src="./lib/classic-fx.js"></script><script src="./lib/hub-design.js"></script>
 <script src="./lib/collection-ladder.js"></script>
 <script src="./lib/season-live.js"></script><script src="./lib/inbox.js"></script><script src="./lib/i18n.js"></script><script src="./lib/season-design.js"></script>
-<script src="./lib/power-ups.js"></script><script src="./lib/career.js"></script><script src="./lib/landmarks.js"></script><script src="./lib/collection-tokens.js"></script><script src="./lib/token-forge.js"></script><script src="./lib/vault.js"></script><script src="./lib/rankings.js"></script><script src="./lib/board-buildings.js"></script><script src="./lib/match-tidy.js"></script><script src="./lib/career-scenes.js"></script><script src="./lib/token-trails.js"></script><script src="./lib/token-live.js"></script>
+<script src="./lib/power-ups.js"></script><script src="./lib/career.js"></script><script src="./lib/landmarks.js"></script><script src="./lib/collection-tokens.js"></script><script src="./lib/token-forge.js"></script><script src="./lib/vault.js"></script><script src="./lib/rankings.js"></script><script src="./lib/board-buildings.js"></script><script src="./lib/match-tidy.js"></script><script src="./lib/career-scenes.js"></script><script src="./lib/token-trails.js"></script><script src="./lib/token-live.js"></script><script src="./lib/rent-notes.js"></script>
 <script src="./lib/cloud-config.js"></script>
 <script src="./lib/account-controller.js"></script>
 <script src="./lib/account-firebase.js"></script>

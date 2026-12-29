@@ -77,3 +77,6 @@
 4558|Seuls vos amis verront votre pion, vos trophées, vos victoires, votre Carrière, votre collection et votre domaine. Vous pouvez arrêter à tout moment.
 4559|Seuls vos amis verront votre pion, vos trophées, vos victoires, votre Carrière, votre collection et votre domaine.
 4560|Défaites
+4561|{@0} : les visiteurs te paient maintenant {#0}
+4562|{@0} est tombé sur {@1}. Tu touches {#0}
+4563|Seule une rue Monument peut dépasser le Grand immeuble. Possède tout le quartier pour choisir son Monument.
