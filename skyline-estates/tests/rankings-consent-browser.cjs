@@ -6,7 +6,9 @@ run(async({app,db,clock,assert})=>{let n=0,t=Date.now();const ok=m=>{n++;console
  const p=await app('alice',{nick:'Ada',xp:90000,stats:{games:60,wins:21}});
  if(legacy){const src=fs.readFileSync(legacy,'utf8');await p.route('**/lib/rankings.js*',r=>r.fulfill({status:200,contentType:'text/javascript',body:src}))}
  const card=u=>db.data.skylineCommunity?.c?.[u],mem=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('skylineRankings')||'{}'));
- const as=async u=>{await p.reload();await p.locator('#boot').waitFor({state:'detached',timeout:30000});await p.evaluate(u=>{window.__who=u;window.__subs=[];window.SkylineAccounts={enabled:()=>true,player:async()=>{if(window.__off)throw Error('offline');return window.__who?{token:window.__who,uid:window.__who}:null},subscribe:async f=>{window.__subs.push(f);return()=>{}}}},u)};
+ // The stand-in for sign-in is there before any game code runs, and the real account module cannot replace it.
+ await p.addInitScript(()=>{window.__who=sessionStorage.getItem('__who')||null;window.__subs=[];const A={enabled:()=>true,player:async()=>{if(window.__off)throw Error('offline');return window.__who?{token:window.__who,uid:window.__who}:null},subscribe:async f=>{window.__subs.push(f);return()=>{}}};Object.defineProperty(window,'SkylineAccounts',{get:()=>A,set(){}})});
+ const as=async u=>{await p.evaluate(u=>sessionStorage.setItem('__who',u),u);await p.reload();await p.locator('#boot').waitFor({state:'detached',timeout:30000})};
  const stale=()=>p.evaluate(()=>{const v=JSON.parse(localStorage.getItem('skylineRankings')||'{}');localStorage.setItem('skylineRankings',JSON.stringify({...v,at:0,shared:0}))});
  const home=async()=>{await p.evaluate(()=>{document.querySelectorAll('#modals .ov').forEach(x=>x.remove());homeTab('play')});await p.waitForTimeout(3600)};
  const settings=async()=>{await p.evaluate(()=>{document.querySelectorAll('#modals .ov').forEach(x=>x.remove());setup.stCat='help';homeTab('settings')});await p.locator('#stShare').waitFor();await p.waitForTimeout(500)};
@@ -22,10 +24,10 @@ run(async({app,db,clock,assert})=>{let n=0,t=Date.now();const ok=m=>{n++;console
  if(legacy){console.log(`RANKINGS CONSENT (older app) ${n} checks`);return}
  assert.equal(m.who,'bob');assert.equal(m.rank,null);await settings();assert.equal(await shows(),'false');ok('B sees sharing off, and not A\'s place');
 
- await as('alice');await settings();assert.equal(await shows(),'true');await p.evaluate(()=>{window.__who='bob';window.__subs.forEach(f=>f({user:{uid:'bob',anonymous:false},busy:false}))});assert.equal(!!(await mem()).sharing,false);later();await p.waitForTimeout(2200);assert.equal(card('bob'),undefined);ok('switching account without closing the game clears it at once');
+ await as('alice');await settings();assert.equal(await shows(),'true');await p.waitForFunction(()=>window.__subs.length===1);await p.evaluate(()=>{window.__who='bob';window.__subs.forEach(f=>f({user:{uid:'bob',anonymous:false},busy:false}))});assert.equal(!!(await mem()).sharing,false);later();await p.waitForTimeout(2200);assert.equal(card('bob'),undefined);ok('switching account without closing the game clears it at once');
  await p.evaluate(()=>{window.__who=null;window.__subs.forEach(f=>f({user:null,busy:false}))});assert.equal(!!(await mem()).sharing,false);ok('signing out clears it too');
 
- await as('bob');await settings();await tap('true');assert.equal(card('bob').wins,21);const first=card('bob').at;later();await stale();await as('bob');await p.evaluate(()=>{PREF.stats.wins=22});await home();assert.equal(card('bob').wins,22);assert.ok(card('bob').at>first);ok('B says yes, and later play keeps B\'s card up to date');
+ await as('bob');await settings();await tap('true');assert.equal(card('bob').wins,21);const first=card('bob').at;later();await p.waitForTimeout(3000);await p.evaluate(()=>{PREF.stats.wins=22});await stale();await home();assert.equal(card('bob').wins,22);assert.ok(card('bob').at>first);ok('B says yes, and later play keeps B\'s card up to date');
 
  delete db.data.skylineCommunity.c.bob;later();await stale();assert.equal((await mem()).sharing,true);await as('bob');await home();assert.equal(card('bob'),undefined);assert.equal((await mem()).sharing,false);ok('stopped on another device: this device does not turn it back on');
 
