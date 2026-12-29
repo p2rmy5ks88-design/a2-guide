@@ -11,7 +11,7 @@
  const fail=c=>Object.assign(Error(c),{code:c});
  const read=()=>{try{const v=JSON.parse(localStorage.getItem(KEY)||'{}');return v&&typeof v==='object'?v:{}}catch(e){return{}}};
  const write=v=>{try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}paintButton()};
- const account=async()=>{try{const A=window.SkylineAccounts;if(A&&(typeof A.enabled!=='function'||A.enabled()))return await A.player()||null}catch(e){}return null};
+ const account=async()=>{try{const A=window.SkylineAccounts;if(A&&(typeof A.enabled!=='function'||A.enabled()))return await A.player()||null}catch(e){return undefined}return null}; // undefined: could not tell (offline), which is not the same as signed out
  const card=()=>({name:cleanName(myName()||PREF.nick||'Player'),xp:Math.max(0,Math.floor(PREF.xp||0)),tok:setup.slots[0].tok,tl:Math.min(6,Math.max(1,tokLv(setup.slots[0].tok)|0)),ch:window.SkylineAvatars?SkylineAvatars.resolve(myChar()):'avatar_01'});
  // ---- what friends see on your profile: only after you tap Share ----
  const TROPHY=['p','g','s','b'];
@@ -26,15 +26,30 @@
   const lands=window.SkylineLandmarks?n(PLAY_CITIES.flatMap(c=>SkylineLandmarks.marks(c).map(m=>m.have))):0;
   return{...card(),...(fx?{fx}:{}),...(myFrame()?{fr:PREF.eq.frame}:{}),wins:(PREF.stats&&PREF.stats.wins)|0,games:(PREF.stats&&PREF.stats.games)|0,p:t.p,g:t.g,s:t.s,b:t.b,aw:ACH.length,dice:own('dice',DICE_SKINS),fin:own('fin',FINISHES),surr:own('surr',SURROUND_PREMIUM),lands,...extra(),
    toks:Object.keys(TOKEN_FAMILY).filter(tokenUnlocked).map(x=>[x,Math.min(6,tokLv(x))]).sort((a,b)=>b[1]-a[1]).slice(0,40),best:ACH.filter(achDone).sort((a,b)=>'bsgp'.indexOf(b.tier)-'bsgp'.indexOf(a.tier)).slice(0,4).map(a=>a.id)}}
- async function api(path,body={},guest=false){const a=await account();let token=a&&a.token;if(!token&&guest&&typeof FIRE!=='undefined'&&FIRE)try{token=await FIRE.token()}catch(e){}
+ // What this device remembers (your place, and whether you share) belongs to one account. Another account starts empty.
+ let confirmed=null; // the account the server has said is sharing, since the game was opened
+ let active=null; // who is signed in right now, as far as the game knows
+ const keep=uid=>{active=uid||null;const s=read();if((s.who||null)!==(uid||null)){confirmed=null;if(Object.keys(s).length)write({});asked=false;return true}return false};
+ let listening=false;
+ const settle=async()=>{const a=await account();if(a!==undefined)keep(a&&a.uid);
+  // From then on, clear at once when somebody else signs in or you sign out.
+  if(!listening&&a!==undefined&&window.SkylineAccounts&&SkylineAccounts.subscribe){listening=true;try{SkylineAccounts.subscribe(({user,busy}={})=>{if(!busy&&keep(user&&!user.anonymous?user.uid:null))setTimeout(refresh,1500)}).catch(()=>{listening=false})}catch(e){listening=false}}
+  return a||null};
+ async function api(path,body={},guest=false,only=null){const a=await settle();if(only&&(!a||a.uid!==only))throw fail('account-required');let token=a&&a.token;if(!token&&guest&&typeof FIRE!=='undefined'&&FIRE)try{token=await FIRE.token()}catch(e){}
   if(!token)throw fail(guest?'sign-in':'account-required');let r,j=null;
   try{r=await fetch(SVC+'/v3/rankings/'+path,{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+token},body:JSON.stringify(body)})}catch(e){throw fail('network')}
   try{j=await r.json()}catch(e){}if(!r.ok)throw fail(r.status===404&&(!j||j.error!=='player-unavailable')?'not-found':(j&&j.error)||'http');
-  const y=j&&(j.you||('joined' in j?j:null));if(y)write({joined:!!y.joined,rank:y.rank||null,total:y.total||0,blocked:y.blocked||0,sharing:!!read().sharing,shared:read().shared||0,who:a?a.uid||null:null,at:Date.now()});
-  if(j&&typeof j.sharing==='boolean')write({...read(),sharing:j.sharing,shared:path==='share'?Date.now():read().shared||0});return j}
+  if((a&&a.uid||null)!==active)return j; // a late answer for an account that has since left: remember nothing
+  const y=j&&(j.you||('joined' in j?j:null));if(y)write({joined:!!y.joined,rank:y.rank||null,total:y.total||0,blocked:y.blocked||0,sharing:typeof y.sharing==='boolean'?y.sharing:!!read().sharing,shared:read().shared||0,who:a?a.uid||null:null,at:Date.now()});
+  const says=j&&typeof j.sharing==='boolean'?j.sharing:y&&typeof y.sharing==='boolean'?y.sharing:null;
+  if(says!==null&&a)confirmed=says?a.uid:null;
+  if(j&&typeof j.sharing==='boolean')write({...read(),who:a?a.uid||null:null,sharing:j.sharing,shared:path==='share'?Date.now():read().shared||0});return j}
  // A server that does not know the newer parts yet refuses the whole card, so share it without that part.
- const share=async()=>{const p=profile();try{return await api('share',p)}catch(e){if(e.code!=='invalid-fields')throw e;NEW.forEach(k=>delete p[k]);return api('share',p)}};
- const reshare=async()=>{const s=read();if(s.sharing&&Date.now()-(s.shared||0)>36e5)try{await share()}catch(e){}};
+ const send=async(more,only)=>{const p={...profile(),...more};for(const drop of[NEW,['opt'],null])try{return await api('share',p,false,only)}catch(e){if(e.code!=='invalid-fields'||!drop)throw e;drop.forEach(k=>delete p[k])}};
+ // Saying yes: only from a tap on Share, for the account that is signed in at that moment.
+ const share=async()=>{const a=await settle();if(!a)throw fail('account-required');return send({opt:true},a.uid)};
+ // Keeping an already shared card up to date: only when the server has confirmed that this very account shares.
+ const reshare=async()=>{const a=await settle(),s=read();if(a&&confirmed===a.uid&&s.sharing&&Date.now()-(s.shared||0)>36e5)try{await send({},a.uid)}catch(e){}};
 
  // ---- Home button: your place once you have joined, otherwise an invitation to join ----
  const ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 20V6h6v14M3 20v-8h6M15 20v-5h6v5M2 20h20"/></svg>';
@@ -47,8 +62,8 @@
   const hint=bs[1].querySelector('small');hint.hidden=false;bs.forEach(b=>b.style.fontSize='');let f=parseFloat(getComputedStyle(bs[0]).fontSize);const shrink=min=>{while(over()&&f>min){f-=.5;bs.forEach(b=>b.style.setProperty('font-size',f+'px','important'))}};shrink(13);if(over()&&!read().joined)hint.hidden=true;shrink(11)}
  const watch=typeof ResizeObserver==='function'?new ResizeObserver(()=>requestAnimationFrame(fit)):null;
  let asked=false,busyPing=false;
- async function refresh(){const s=read();if(busyPing||document.hidden||Date.now()-(s.at||0)<FRESH||!s.joined&&asked)return;busyPing=true;asked=true;
-  try{const a=await account();if(!a){if(s.joined)write({})}else{await api('ping',card());await reshare()}}catch(e){}finally{busyPing=false}}
+ async function refresh(){await settle();const s=read();if(busyPing||document.hidden||Date.now()-(s.at||0)<FRESH||!s.joined&&asked)return;busyPing=true;asked=true;
+  try{const a=await account();if(a){await api('ping',card());await reshare()}}catch(e){}finally{busyPing=false}}
  const prior=homeTab;homeTab=function(k){const r=prior.apply(this,arguments);try{button();if(k==='play')setTimeout(refresh,2500)}catch(e){console.warn('Rankings button',e)}return r};
  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&document.querySelector('#hdRanks'))setTimeout(refresh,1500)});
 
@@ -126,8 +141,10 @@
  if(typeof paneSettings==='function'){const ps=paneSettings;paneSettings=function(T0){const r=ps.apply(this,arguments);try{const body=T0.querySelector('.stbody');if(setup.stCat==='help'&&body&&!body.querySelector('#stRanks')){
    const s=read(),sec=document.createElement('section');sec.className='stp';sec.innerHTML='<h3>Rankings</h3>'+stRow('Show me in Rankings','Others will see your name, avatar, level and token, and whether you played this week.',stSw('stRanks',!!s.joined,'Show me in Rankings'))+stRow('Share my profile with friends','Only your friends will see your token, trophies, wins, Career progress, collection and estate.',stSw('stShare',!!s.sharing,'Share my profile with friends'))+(s.blocked?stRow('Blocked players','You will not see each other in Rankings.','<button type="button" class="ibtn stbtn" id="stRkUn">Unblock everyone</button>'):'');
    const at=body.querySelector('.stcard')?.closest('.stp');at?at.before(sec):body.append(sec);
-   const b=sec.querySelector('#stRanks');b.onclick=async()=>{const on=!read().joined;b.disabled=true;try{if(on)await api('join',card());else await api('leave');toast(on?'You are now in Rankings.':'You are no longer in Rankings.')}catch(e){toast(T(e.code))}b.disabled=false;const j=!!read().joined;b.classList.toggle('on',j);b.setAttribute('aria-checked',j)};
-   const h=sec.querySelector('#stShare');h.onclick=async()=>{const on=!read().sharing;h.disabled=true;try{await (on?share():api('unshare'))}catch(e){toast(T(e.code))}h.disabled=false;const j=!!read().sharing;h.classList.toggle('on',j);h.setAttribute('aria-checked',j)};
+   const b=sec.querySelector('#stRanks');b.onclick=async()=>{const on=b.getAttribute('aria-checked')!=='true';b.disabled=true;try{if(on)await api('join',card());else await api('leave');toast(on?'You are now in Rankings.':'You are no longer in Rankings.')}catch(e){toast(T(e.code))}b.disabled=false;const j=!!read().joined;b.classList.toggle('on',j);b.setAttribute('aria-checked',j)};
+   const h=sec.querySelector('#stShare');h.onclick=async()=>{const on=h.getAttribute('aria-checked')!=='true';h.disabled=true;try{await (on?share():api('unshare'))}catch(e){toast(T(e.code))}h.disabled=false;const j=!!read().sharing;h.classList.toggle('on',j);h.setAttribute('aria-checked',j)};
+   // The switches show what this account chose: ask again when the device does not know yet or somebody else signed in.
+   (async()=>{const a=await settle();if(a&&!read().at)try{await api('ping',card())}catch(e){}if(!b.isConnected||b.disabled||h.disabled)return;for(const[x,on]of[[b,!!read().joined],[h,!!read().sharing]]){x.classList.toggle('on',on);x.setAttribute('aria-checked',on)}})();
    const u=sec.querySelector('#stRkUn');if(u)u.onclick=async()=>{u.disabled=true;try{await api('unblock');write({...read(),blocked:0});u.closest('.strow').remove();toast('Everyone is unblocked.')}catch(e){u.disabled=false;toast(T(e.code))}}}}catch(e){console.warn('Rankings setting',e)}return r}}
 
  const st=document.createElement('style');st.id='skyline-rankings';st.textContent=`

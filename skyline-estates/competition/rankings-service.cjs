@@ -42,7 +42,7 @@ function createRankingsService({db,verifyIdToken,social,clock=Date.now,randomByt
  const shown=(root,uid,p)=>Object.values(root.r?.[uid]||{}).filter(r=>r.why==='name'&&r.name===p.name).length>=NAME_REPORTS?'Player':p.name;
  const all=root=>Object.entries(root.m||{}).filter(([u,p])=>!root.ban?.[u]&&clock()-p.seen<KEEP).sort((a,b)=>b[1].xp-a[1].xp||a[1].since-b[1].since||a[0].localeCompare(b[0]));
  const recent=(list)=>list.filter(([,p])=>clock()-p.seen<WEEK);
- const mine=(root,uid,list=all(root))=>{const i=list.findIndex(([u])=>u===uid);return{joined:i>=0,...(i>=0?{rank:i+1,level:level(list[i][1].xp)}:{}),total:list.length,blocked:Object.keys(root.b?.[uid]||{}).length}};
+ const mine=(root,uid,list=all(root))=>{const i=list.findIndex(([u])=>u===uid);return{joined:i>=0,...(i>=0?{rank:i+1,level:level(list[i][1].xp)}:{}),total:list.length,blocked:Object.keys(root.b?.[uid]||{}).length,sharing:!!root.c?.[uid]}};
  const byId=(root,id)=>{if(!ID.test(id||''))fail(400,'invalid-code');const e=Object.entries(root.m||{}).find(([,p])=>p.id===id);if(!e||root.ban?.[e[0]])fail(404,'player-unavailable');return e};
  const prune=root=>{for(const [u,p] of Object.entries(root.m||{}))if(clock()-p.seen>=KEEP)delete root.m[u]};
  return{
@@ -58,7 +58,9 @@ function createRankingsService({db,verifyIdToken,social,clock=Date.now,randomByt
   async friend(token,b){const uid=await who(token);fields(b,['id','name']);const name=nickname(b.name);const [other,p]=await tx(root=>{const e=byId(root,b.id);if(e[0]===uid||blocked(root,uid,e[0]))fail(404,'player-unavailable');return e});return social.link(uid,'request',other,name,p.name)},
   // Friends: your list, their shared cards, and open requests. A card appears only while you are mutual friends.
   async friends(token,b={}){const uid=await who(token,{account:false});fields(b,[]);const s=await social.friends(uid);return tx(root=>({sharing:!!root.c?.[uid],requests:s.requests,friends:s.friends.map(({uid:u,...f})=>{const c=root.c?.[u];if(!c||blocked(root,uid,u))return{...f,card:null};const {xp,at,...rest}=c;return{...f,card:{...rest,level:level(xp)}}})}))},
-  async share(token,b){const uid=await who(token);fields(b,PROFILE_KEYS);const c=profile(b);return tx((root,write)=>{(root.c??={})[uid]={...c,at:clock()};write();return{sharing:true}})},
+  // Sharing starts only when this account says so itself (opt: true). A call without it may refresh a card that is already
+  // shared, never create one: app 1.0.5 can still carry the "yes" of another account that used the same device.
+  async share(token,b){const uid=await who(token);fields(b,[...PROFILE_KEYS,'opt']);if(b.opt!=null&&b.opt!==true)fail(400,'invalid-card');const{opt,...sent}=b,c=profile(sent);return tx((root,write)=>{if(!opt&&!root.c?.[uid])return{sharing:false};(root.c??={})[uid]={...c,at:clock()};write();return{sharing:true}})},
   async unshare(token,b={}){const uid=await who(token);fields(b,[]);return tx((root,write)=>{if(root.c?.[uid]){delete root.c[uid];write()}return{sharing:false}})},
   async block(token,b){const uid=await who(token);fields(b,['id','name']);const name=nickname(b.name);const e=await tx((root,write)=>{const e=byId(root,b.id);if(e[0]===uid)fail(404,'player-unavailable');const list=(root.b??={})[uid]??={};if(!list[e[0]]&&Object.keys(list).length>=MAX_LINKS)fail(409,'list-full');list[e[0]]=true;write();return e});
    try{await social.link(uid,'block',e[0],name,e[1].name)}catch(x){if(!(x instanceof ServiceError)||x.code!=='social-disabled')throw x}return{blocked:true}},
