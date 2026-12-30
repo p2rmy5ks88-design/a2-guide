@@ -141,3 +141,16 @@
 4622|Noch {#0} Stufe bis zum nächsten Abzeichen.
 4623|Noch {#0} Stufen bis zum nächsten Abzeichen.
 4624|Abzeichen sind nur Schmuck. Sie ändern nie die Kraft einer Figur.
+4625|{#0} weitere
+4626|Sieg gespeichert
+4627|Gute Platzierung gespeichert
+4628|Letzter Platz: Trophäen abgezogen
+4629|Keine Trophäen für diesen Platz: gewinne oder werde Zweiter bei 3+ Spielern
+4630|Saison {#0}: {#1} 🏆
+4631|gesamt {#0}
+4632|🏆 Sieg teilen
+4633|Meine Skyline teilen
+4634|{#0} Figuren-EP
+4635|{#0} / {#1} EP bis Stufe {#2}
+4636|Saisonstufe {#0} / {#1}
+4637|Trophäen

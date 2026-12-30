@@ -141,3 +141,16 @@
 4622|Falta {#0} paso para la próxima insignia.
 4623|Faltan {#0} pasos para la próxima insignia.
 4624|Las insignias son solo un adorno. Nunca cambian el poder de una ficha.
+4625|{#0} más
+4626|Victoria registrada
+4627|Buen puesto registrado
+4628|Último puesto: se restan trofeos
+4629|Sin trofeos por este puesto: gana o queda 2.º en una partida de 3 o más jugadores
+4630|Temporada {#0}: {#1} 🏆
+4631|total {#0}
+4632|🏆 Compartir mi victoria
+4633|Compartir mi skyline
+4634|{#0} XP de ficha
+4635|{#0} / {#1} XP para el nivel {#2}
+4636|Nivel de temporada {#0} / {#1}
+4637|trofeos

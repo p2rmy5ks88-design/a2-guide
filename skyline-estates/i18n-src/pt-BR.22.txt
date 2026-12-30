@@ -141,3 +141,16 @@
 4622|Falta {#0} etapa para a próxima insígnia.
 4623|Faltam {#0} etapas para a próxima insígnia.
 4624|As insígnias são só visuais. Nunca mudam o poder do peão.
+4625|{#0} a mais
+4626|Vitória registrada
+4627|Boa colocação registrada
+4628|Último lugar: troféus descontados
+4629|Sem troféus por esta colocação: vença ou fique em 2º em partida de 3+ jogadores
+4630|Temporada {#0}: {#1} 🏆
+4631|total {#0}
+4632|🏆 Compartilhar vitória
+4633|Compartilhar minha cidade
+4634|{#0} XP do peão
+4635|{#0} / {#1} XP para o nível {#2}
+4636|Nível da temporada {#0} / {#1}
+4637|troféus

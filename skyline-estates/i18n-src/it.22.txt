@@ -141,3 +141,16 @@
 4622|Manca {#0} passo al prossimo distintivo.
 4623|Mancano {#0} passi al prossimo distintivo.
 4624|I distintivi sono solo estetici. Non cambiano mai il potere di una pedina.
+4625|{#0} altri
+4626|Vittoria registrata
+4627|Buon piazzamento registrato
+4628|Ultimo posto: trofei tolti
+4629|Nessun trofeo per questo posto: vinci o arriva 2º con 3+ giocatori
+4630|Stagione {#0}: {#1} 🏆
+4631|totale {#0}
+4632|🏆 Condividi la vittoria
+4633|Condividi la mia città
+4634|{#0} XP pedina
+4635|{#0} / {#1} XP al livello {#2}
+4636|Livello stagione {#0} / {#1}
+4637|trofei

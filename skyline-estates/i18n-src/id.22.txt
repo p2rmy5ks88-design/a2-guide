@@ -141,3 +141,16 @@
 4622|{#0} langkah lagi untuk lencana berikutnya.
 4623|{#0} langkah lagi untuk lencana berikutnya.
 4624|Lencana hanya hiasan. Tidak pernah mengubah kekuatan bidak.
+4625|{#0} lagi
+4626|Kemenangan tercatat
+4627|Hasil bagus tercatat
+4628|Posisi terakhir: trofi dikurangi
+4629|Tidak ada trofi untuk posisi ini: menang, atau posisi 2 di permainan 3+ pemain
+4630|Musim {#0}: {#1} 🏆
+4631|total {#0}
+4632|🏆 Bagikan kemenangan
+4633|Bagikan kotaku
+4634|{#0} XP bidak
+4635|{#0} / {#1} XP ke level {#2}
+4636|Tingkat musim {#0} / {#1}
+4637|trofi

@@ -141,3 +141,16 @@
 4622|Encore {#0} étape pour le prochain badge.
 4623|Encore {#0} étapes pour le prochain badge.
 4624|Les badges sont décoratifs. Ils ne changent jamais le pouvoir d’un pion.
+4625|{#0} de plus
+4626|Victoire enregistrée
+4627|Belle place enregistrée
+4628|Dernière place : trophées retirés
+4629|Pas de trophée pour cette place : gagne ou finis 2e à 3 joueurs ou plus
+4630|Saison {#0} : {#1} 🏆
+4631|total {#0}
+4632|🏆 Partager ma victoire
+4633|Partager ma ville
+4634|{#0} XP du pion
+4635|{#0} / {#1} XP pour le niveau {#2}
+4636|Palier de saison {#0} / {#1}
+4637|trophées

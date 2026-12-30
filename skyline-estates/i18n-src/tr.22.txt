@@ -141,3 +141,16 @@
 4622|Sonraki rozete {#0} adım kaldı.
 4623|Sonraki rozete {#0} adım kaldı.
 4624|Rozetler sadece gösteriş içindir. Piyonun gücünü asla değiştirmez.
+4625|{#0} tane daha
+4626|Galibiyet kaydedildi
+4627|İyi derece kaydedildi
+4628|Son sıra: kupa düşüldü
+4629|Bu sıraya kupa yok: kazan ya da 3+ kişilik maçta 2. ol
+4630|Sezon {#0}: {#1} 🏆
+4631|toplam {#0}
+4632|🏆 Galibiyetimi paylaş
+4633|Şehrimi paylaş
+4634|{#0} piyon XP
+4635|{#2}. seviyeye {#0} / {#1} XP
+4636|Sezon kademesi {#0} / {#1}
+4637|kupa

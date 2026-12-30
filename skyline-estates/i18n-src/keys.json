@@ -4623,5 +4623,18 @@
 "Token badge: +{#0} Coins",
 "{#0} more step for the next badge.",
 "{#0} more steps for the next badge.",
-"Badges are for show. They never change a token’s power."
+"Badges are for show. They never change a token’s power.",
+"{#0} more",
+"Win recorded",
+"Strong finish recorded",
+"Last place: trophies deducted",
+"No trophies for this finish: win, or finish 2nd in a 3+ player game",
+"Season {#0}: {#1} 🏆",
+"total {#0}",
+"🏆 Share my win",
+"Share my skyline",
+"{#0} token XP",
+"{#0} / {#1} XP to level {#2}",
+"Season tier {#0} / {#1}",
+"trophies"
 ]

@@ -141,3 +141,16 @@
 4622|{#0} steg kvar till nästa märke.
 4623|{#0} steg kvar till nästa märke.
 4624|Märken är bara för syns skull. De ändrar aldrig pjäsens kraft.
+4625|{#0} till
+4626|Vinst registrerad
+4627|Bra placering registrerad
+4628|Sista plats: troféer dras av
+4629|Inga troféer för den här placeringen: vinn, eller kom tvåa med minst 3 spelare
+4630|Säsong {#0}: {#1} 🏆
+4631|totalt {#0}
+4632|🏆 Dela min vinst
+4633|Dela min skyline
+4634|{#0} pjäs-XP
+4635|{#0} / {#1} XP till nivå {#2}
+4636|Säsongsnivå {#0} / {#1}
+4637|troféer
