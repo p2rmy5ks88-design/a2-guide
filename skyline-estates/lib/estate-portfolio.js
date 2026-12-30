@@ -26,7 +26,7 @@ const groups=R=>Object.keys(GROUPS).filter(g=>R.some(r=>r.g===g)).map(g=>({g,nam
 // For the player card: 0 = not collected, 1-5 = rarity, plus mastery 0-3, in street order. districts() turns that back into the page's own numbers.
 const cardData=()=>{const R=rows();return{l:R.map(r=>r.collected?r.lv:0),m:R.map(r=>r.collected?r.ml:0)}};
 function districts(e){const c=city(),C=CITY_DATA[c],R=PROP_IDX.map((i,k)=>{const l=e.l[k]|0;return{g:SQ[i].g,name:C.props[k][0],lv:l,collected:l>0,bonus:l?BOOST[l]+MBOOST[e.m[k]|0]:0}}),col=R.filter(r=>r.collected),myth=col.filter(r=>r.lv===5).length,avg=a=>a.length?Math.round(a.reduce((n,r)=>n+r.bonus,0)/a.length):0;
- return{total:R.length,have:col.length,ms:e.ms|0,myth,avg:avg(col),title:MILESTONES.filter(m=>myth>=m.n).pop()?.title||'',list:Object.keys(GROUPS).map(g=>({g,name:C.gname[g],col:GC[g],rows:R.filter(r=>r.g===g)})).filter(d=>d.rows.length).map(d=>{const h=d.rows.filter(r=>r.collected);return{...d,have:h.length,avg:avg(h),set:setBonus(d)}})}}
+ return{total:R.length,have:col.length,ms:e.ms|0,evo:window.SkylineStreetEvolution?[1,2,3,4,5,6,7,8].filter(n=>(e.evo|0)>>(n-1)&1):[],myth,avg:avg(col),title:MILESTONES.filter(m=>myth>=m.n).pop()?.title||'',list:Object.keys(GROUPS).map(g=>({g,name:C.gname[g],col:GC[g],rows:R.filter(r=>r.g===g)})).filter(d=>d.rows.length).map(d=>{const h=d.rows.filter(r=>r.collected);return{...d,have:h.length,avg:avg(h),set:setBonus(d)}})}}
 window.SkylineEstateCard={data:cardData,districts,colours:RCO,names:RNAME};
 const setBonus=d=>d.rows.every(r=>r.lv>=3);
 const gain=(r,to)=>Math.round(r.hotel*(BOOST[to]-BOOST[r.lv])/100);

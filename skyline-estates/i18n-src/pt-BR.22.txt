@@ -112,3 +112,11 @@
 4593|+{#0} a mais
 4594|Maestria de prédios: +{#0} moedas
 4595|Ruas dominadas
+4596|Evolução de ruas
+4597|Este distrito tem seu próprio design de prédios
+4598|Domine todas as ruas daqui para liberar este visual
+4599|Visual evoluído
+4600|Visual original
+4601|evoluiu!
+4602|Você dominou todas as ruas daqui. Seus prédios neste distrito agora têm design próprio.
+4603|Ótimo!

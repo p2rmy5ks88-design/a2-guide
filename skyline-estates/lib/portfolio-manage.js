@@ -53,7 +53,7 @@
    const goTo=i=>{close('done');setTimeout(()=>{try{camFocus(i)}catch{}highlight(i)},250)};
    const pin='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg>';
    const locate=i=>{const b=el('button','pfm-btn ghost pfm-loc',pin);b.setAttribute('aria-label','Locate '+SQ[i].n+' on the board');b.title='Locate';b.onclick=()=>goTo(i);return b};
-   const picture=(i,h)=>{const t=SQ[i].t;return t==='prop'?`<img class="pfm-pic" src="items/board/bld-${h}.webp" alt="" width="52" height="52" decoding="async">`:`<span class="pfm-pic pfm-ico" aria-hidden="true">${t==='rail'?'🚆':/water/i.test(SQ[i].n)?'💧':'⚡'}</span>`};
+   const picture=(i,h)=>{const t=SQ[i].t;return t==='prop'?`<img class="pfm-pic" src="${window.SkylineStreetEvolution?SkylineStreetEvolution.picture(i,h):`items/board/bld-${h}.webp`}" alt="" width="52" height="52" decoding="async">`:`<span class="pfm-pic pfm-ico" aria-hidden="true">${t==='rail'?'🚆':/water/i.test(SQ[i].n)?'💧':'⚡'}</span>`};
    // A street that would complete the set: tap to trade with its owner, or to see where it is while nobody owns it.
    function goneChip(j){const o=G.own[j],owner=o.o>=0?P(o.o):null,deal=owner&&!ro&&!owner.bankrupt&&typeof openTrade==='function',b=el('button','pfm-chip'+(deal?' deal':''));
     b.innerHTML=`<b>${esc(SQ[j].n)}</b><small>${bit(owner?esc(owner.name):'Unowned')}${deal?' · '+bit('Offer trade'):owner?'':' · '+fmt(SQ[j].p)}</small>`;

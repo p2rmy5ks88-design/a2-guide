@@ -112,3 +112,11 @@
 4593|+{#0} lagi
 4594|Penguasaan Bangunan: +{#0} koin
 4595|Jalan dikuasai
+4596|Evolusi Jalan
+4597|Distrik ini punya desain bangunan sendiri
+4598|Kuasai semua jalan di sini untuk membuka tampilan ini
+4599|Tampilan evolusi
+4600|Tampilan asli
+4601|berevolusi!
+4602|Kamu menguasai semua jalan di sini. Bangunanmu di distrik ini kini punya desain sendiri.
+4603|Mantap!

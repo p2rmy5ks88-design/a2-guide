@@ -13,5 +13,6 @@ Owner confirmations are recorded as given; terms were checked on 30 Oct 2026. Ap
 | three.js r160 and addons (`lib/`) | three.js | MIT (`lib/three-LICENSE.txt`). |
 | Manrope, Outfit fonts | @fontsource packages | SIL Open Font License 1.1. |
 | Firebase JS SDK | Google | Apache 2.0. |
+| Evolved hotel pictures (`items/board/evo-1.webp` to `evo-8.webp`) | Made with ChatGPT for the owner, supplied 30 Dec 2026 | Original designs, no real landmarks, logos or text; resized to 512 px. The 3D board versions are modelled in code (`lib/street-evolution.js`). |
 
 Before adding assets: record the tool, the account plan at creation time and confirm originality here.

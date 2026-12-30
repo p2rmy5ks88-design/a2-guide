@@ -112,3 +112,11 @@
 4593|+{#0} till
 4594|Byggmästarskap: +{#0} mynt
 4595|Bemästrade gator
+4596|Gatuevolution
+4597|Distriktet har en egen byggnadsdesign
+4598|Bemästra alla gator här för att låsa upp utseendet
+4599|Utvecklat utseende
+4600|Ursprungligt utseende
+4601|har utvecklats!
+4602|Du har bemästrat alla gator här. Dina byggnader i distriktet har nu en egen design.
+4603|Toppen!

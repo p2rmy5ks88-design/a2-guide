@@ -112,3 +112,11 @@
 4593|+{#0} weitere
 4594|Gebäude-Meisterschaft: +{#0} Münzen
 4595|Gemeisterte Straßen
+4596|Straßen-Evolution
+4597|Dieses Viertel hat sein eigenes Gebäudedesign
+4598|Meistere alle Straßen hier, um diesen Look freizuschalten
+4599|Neuer Look
+4600|Alter Look
+4601|hat sich entwickelt!
+4602|Du hast hier jede Straße gemeistert. Deine Gebäude in diesem Viertel haben jetzt ihr eigenes Design.
+4603|Super!

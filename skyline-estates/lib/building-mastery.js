@@ -64,15 +64,16 @@ function unpack(vals){for(const [k,v0] of Object.entries(vals||{})){const p=k.sp
   else if(p[3]==='b'||p[3]==='r')up(((PREF.estateDeeds??={})[c]??={})[i]??={},p[3]);
   else if(p[3]==='l'){const l=((PREF.estateOwned??={})[c]??=[]);if(!l.includes(i))l.push(i);const q=((PREF.estateRarity??={})[c]??={});if(v>1&&!(q[i]>=v))q[i]=Math.min(5,v)}}}
 // Another account takes over this device (its full backup is already made): its streets must not mix with the last one's.
-function clear(){for(const k of ['estateMastery','estateDeeds','estateOwned','estateRarity','estateMilestones','estateDistricts','estatePerk','estateFavourites','estateTitle'])delete PREF[k]}
+function clear(){for(const k of ['estateMastery','estateDeeds','estateOwned','estateRarity','estateMilestones','estateDistricts','estatePerk','estateFavourites','estateTitle','estateLook','estateSeen'])delete PREF[k]}
 
 /* ---------- the screen ---------- */
+const EV=()=>window.SkylineStreetEvolution;
 async function open(i,c=known(setup.city)){const s=street(c,i),g=SQ[i].g,d=district(c,g),lvl=s.s[0],C=CITY_DATA[c],top=s.n[1]?5:s.n[0]?3:1;
  const medal=s.full?'Street mastered':lvl?MED[lvl-1]+' mastery':'Not mastered yet';
  await modal({cls:'wide bm-modal',html:`<div class="bm-head"><div class="mh">Building Mastery</div><span>${E(names(c,i))}</span><div class="slotbar"></div></div><div class="bm-body">
-  <div class="bm-left${s.full?' full':''}" style="--g:${GC[g]}"><img src="items/board/bld-${top}.webp" alt=""><b class="bm-pill m${s.full?4:lvl}">${medal}</b><p><span>${E(C.gname[g])}</span>${lvl>1?` · <span>Rent +${lvl===3?5:3}%</span>`:''}</p><p>${s.done} of 9 steps done</p></div>
+  <div class="bm-left${s.full?' full':''}" style="--g:${GC[g]}"><img src="${top===5&&EV()?.look(c,i)?EV().pic(EV().look(c,i)):`items/board/bld-${top}.webp`}" alt=""><b class="bm-pill m${s.full?4:lvl}">${medal}</b><p><span>${E(C.gname[g])}</span>${lvl>1?` · <span>Rent +${lvl===3?5:3}%</span>`:''}</p><p>${s.done} of 9 steps done</p></div>
   <div class="bm-tasks">${TASKS.map((t,k)=>{const n=s.n[k],st=s.s[k],goal=t.need[Math.min(st,2)];return`<div class="bm-task"><i aria-hidden="true">${t.ic}</i><div><b>${t.n}</b><small>${t.t}</small></div><div class="bm-steps" role="img" aria-label="${st} / 3">${[0,1,2].map(x=>`<em class="${x<st?'s'+x:''}">${x+1}</em>`).join('')}</div><div class="bm-bar"><span style="width:${Math.min(100,n/goal*100)}%"></span></div><div class="bm-n">${st===3?'<span>Done ✓</span>':`${n} / ${goal} <small>+${COINS[st]} Coins</small>`}</div></div>`}).join('')}
-  <div class="bm-task bm-dist${d.have===d.all?' done':''}"><i aria-hidden="true">🏙️</i><div><b>District mastery</b><small>Master every street in this district</small></div><div class="bm-n">${d.have===d.all?'<span>Done ✓</span>':`${d.have} / ${d.all} <small>+${nf(DISTRICT)} Coins</small>`}</div></div></div></div>`,btns:[{k:'x',label:'Close'}]})}
+  ${EV()?EV().row(c,g):`<div class="bm-task bm-dist${d.have===d.all?' done':''}"><i aria-hidden="true">🏙️</i><div><b>District mastery</b><small>Master every street in this district</small></div><div class="bm-n">${d.have===d.all?'<span>Done ✓</span>':`${d.have} / ${d.all} <small>+${nf(DISTRICT)} Coins</small>`}</div></div>`}</div></div>`,btns:[{k:'x',label:'Close'}]})}
 // My Estate: the street sheet opens this screen, and the street list shows how far each street is.
 const plaque=(c,i)=>mastered(c,i)?'<span class="bm-star" title="Street mastered">★</span>':'';
 function sheet(c,i){const s=street(c,i);return`<div class="bm-row"><span>${[0,1,2].map(k=>`<i aria-hidden="true">${TASKS[k].ic}</i> <b>${s.s[k]}/3</b>`).join(' ')}</span><button type="button" class="ep2-ghost" data-bm="${i}">Building Mastery</button></div>`}

@@ -112,3 +112,11 @@
 4593|+{#0} tane daha
 4594|Bina Ustalığı: +{#0} jeton
 4595|Ustalaşılan sokaklar
+4596|Sokak Evrimi
+4597|Bu bölgenin kendine özgü bina tasarımı var
+4598|Bu görünümü açmak için buradaki her sokakta ustalaş
+4599|Evrimleşmiş görünüm
+4600|Eski görünüm
+4601|evrim geçirdi!
+4602|Buradaki her sokakta ustalaştın. Bu bölgedeki binaların artık kendi tasarımına sahip.
+4603|Harika!

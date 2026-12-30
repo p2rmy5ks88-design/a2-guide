@@ -82,9 +82,10 @@ const MODEL=[
   for(const s of[-1,1]){palm(p,K,s*.245,y,.245,.3);palm(p,K,s*.17,y,.265,.22);palm(p,K,s*.26,y,.17,.24);bBox(p,K.pot,s*.21,y,.245,.13,.03,.06);bush(p,K,s*.21,y+.01,.25,.04)}return y+1.62}];
 function merged(key,make){const C=S3.BC||(S3.BC=new Map());let e=C.get(key);if(!e){const g=new Node(),top=make(g);mergeStatic(g,[]);e={top,parts:g.kids.map(k=>[k.geo,k.mat])};C.set(key,e)}
   const n=new Node();e.parts.forEach(([g,m])=>n.add(new Node(g,m)));return[n,e.top]}
-boardHouse=function(b,lv,col,mort){try{const[base]=merged('b'+col+(mort?1:0),g=>{famBase(g,col,mort);return 0});const[h,top]=merged('h'+lv,g=>MODEL[lv](g,kit(),FM()));b.add(base,h);b.rise=h;b.lv=lv;return top}catch(e){console.warn('Board buildings:',e);b.kids.length=0;b.rise=null;return _plain.apply(this,arguments)}};
+boardHouse=function(b,lv,col,mort){try{const[base]=merged('b'+col+(mort?1:0),g=>{famBase(g,col,mort);return 0});const EV=API.evolved,n=EV&&lv>0&&!mort?API.look|0:0;const[h,top]=n?merged('e'+n+'h'+lv,g=>lv===5?EV.tower[n](g,EV.kit(n)):MODEL[lv](g,EV.kit(n),FM())):merged('h'+lv,g=>MODEL[lv](g,kit(),FM()));b.add(base,h);b.rise=h;b.lv=lv;return top}catch(e){console.warn('Board buildings:',e);b.kids.length=0;b.rise=null;return _plain.apply(this,arguments)}};
 /* Homes pop up; the Skyline Tower climbs out of its base. Upgrades keep the base still. */
 boardRise=function(b,top,sameOwner){if(!b.rise)return false;if(quiet())return true;const h=b.rise,tower=b.lv===5;if(!sameOwner){b.sc(1,.01,1);tween(300,t=>b.sc(1,Math.max(.01,t),1),eOut)}
   if(tower){h.p=[0,-top,0];tween(1500,t=>{h.p=[0,-top*(1-t),0]},eOut)}else{h.sc(.86,.01,.86);tween(560,t=>h.sc(.86+.14*t,Math.max(.01,t),.86+.14*t),eBack)}return true};
-window.SkylineBoardBuildings={draws:lv=>{const e=S3&&S3.BC&&S3.BC.get('h'+lv);return e?e.parts.length:0}};
+// look: 1-8 while an evolved street is drawn (street-evolution.js), 0 otherwise.
+const API=window.SkylineBoardBuildings={look:0,evolved:null,kit,draws:lv=>{const e=S3&&S3.BC&&S3.BC.get('h'+lv);return e?e.parts.length:0}};
 })();

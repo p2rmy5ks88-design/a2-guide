@@ -112,3 +112,11 @@
 4593|+{#0} altri
 4594|Maestria degli edifici: +{#0} monete
 4595|Vie padroneggiate
+4596|Evoluzione delle vie
+4597|Questo quartiere ha un suo stile di edifici
+4598|Padroneggia tutte le vie qui per sbloccare questo stile
+4599|Stile evoluto
+4600|Stile originale
+4601|si è evoluto!
+4602|Hai padroneggiato tutte le vie qui. I tuoi edifici in questo quartiere hanno ora un loro stile.
+4603|Ottimo!
