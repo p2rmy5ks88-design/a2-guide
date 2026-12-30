@@ -89,3 +89,6 @@
 4570|Seuls les amis voient les trophées et la collection de ce joueur.
 4571|Montrer ma fiche complète à tous
 4572|Tout le monde dans le Classement la verra, pas seulement tes amis.
+4573|Vous êtes maintenant amis.
+4574|Demande refusée.
+4575|Un problème est survenu. Réessaie.

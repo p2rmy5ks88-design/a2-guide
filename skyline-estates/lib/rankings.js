@@ -29,7 +29,7 @@
  // What this device remembers (your place, and whether you share) belongs to one account. Another account starts empty.
  let confirmed=null; // the account the server has said is sharing, since the game was opened
  let active=null; // who is signed in right now, as far as the game knows
- const keep=uid=>{active=uid||null;const s=read();if((s.who||null)!==(uid||null)){confirmed=null;if(Object.keys(s).length)write({});asked=false;return true}return false};
+ const keep=uid=>{active=uid||null;const s=read();if((s.who||null)!==(uid||null)){confirmed=null;reqAt=0;window.SkylineInbox?.requests?.([]);if(Object.keys(s).length)write({});asked=false;return true}return false};
  let listening=false;
  const settle=async()=>{const a=await account();if(a!==undefined)keep(a&&a.uid);
   // From then on, clear at once when somebody else signs in or you sign out.
@@ -64,8 +64,15 @@
  let asked=false,busyPing=false;
  async function refresh(){await settle();const s=read();if(busyPing||document.hidden||Date.now()-(s.at||0)<FRESH||!s.joined&&asked)return;busyPing=true;asked=true;
   try{const a=await account();if(a){await api('ping',card());await reshare()}}catch(e){}finally{busyPing=false}}
- const prior=homeTab;homeTab=function(k){const r=prior.apply(this,arguments);try{button();if(k==='play')setTimeout(refresh,2500)}catch(e){console.warn('Rankings button',e)}return r};
- document.addEventListener('visibilitychange',()=>{if(!document.hidden&&document.querySelector('#hdRanks'))setTimeout(refresh,1500)});
+ // Accept, decline or remove: the same friend actions as everywhere else in the game.
+ async function answer(action,code){const a=await account();let token=a&&a.token;if(!token&&typeof FIRE!=='undefined'&&FIRE)token=await FIRE.token();const r=await fetch(SVC+'/v3/social/act',{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+token},body:JSON.stringify({action,code})}).catch(()=>{throw fail('network')});if(!r.ok){const j=await r.json().catch(()=>null);throw fail((j&&j.error)||'http')}setTimeout(()=>requests(true),300)}
+ // Friend requests also arrive in the inbox on Home. Asked for at most every three minutes, and kept in memory only.
+ let reqAt=0;
+ async function requests(force){if(!window.SkylineInbox||!SkylineInbox.requests||document.hidden||!force&&Date.now()-reqAt<18e4)return;
+  const a=await settle();let social=false;try{social=localStorage.getItem('skylineSocialRegistered')==='1'}catch(e){}if(!a&&!social)return;reqAt=Date.now();const who=active;
+  try{const j=await api('friends',{},true);if(who===active)SkylineInbox.requests(j.requests,async(yes,code)=>{await answer(yes?'accept':'decline',code)},c=>T(c))}catch(e){}}
+ const prior=homeTab;homeTab=function(k){const r=prior.apply(this,arguments);try{button();if(k==='play'){setTimeout(refresh,2500);setTimeout(requests,3000)}}catch(e){console.warn('Rankings button',e)}return r};
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&document.querySelector('#hdRanks')){setTimeout(refresh,1500);setTimeout(requests,2000)}});
 
  // ---- the screen ----
  const face=r=>`<span class="rk-av">${charSVG(r.ch,34)}</span>`;
@@ -91,7 +98,6 @@
      pn.querySelectorAll('[data-yes],[data-no]').forEach(b=>run(b,async()=>{await answer(b.dataset.yes?'accept':'decline',b.dataset.yes||b.dataset.no);await friends(true)}));
      pn.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{const f=F.friends.find(x=>x.code===b.dataset.f);show(f.card,f)});
      pn.querySelectorAll('[data-s]').forEach(b=>{const k=b.dataset.s;if(k==='more')b.onclick=()=>{close('x');window.SkylineLivingCityOnline?.socialShow().catch(()=>{})};else if(k==='mine')b.onclick=mine;else if(k==='all')b.onclick=()=>askAll(()=>friends(true));else run(b,async()=>{await (k==='on'?share():api('unshare'));await friends(true)})})}
-    async function answer(action,code){const a=await account();let token=a&&a.token;if(!token&&typeof FIRE!=='undefined'&&FIRE)token=await FIRE.token();const r=await fetch(SVC+'/v3/social/act',{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+token},body:JSON.stringify({action,code})}).catch(()=>{throw fail('network')});if(!r.ok){const j=await r.json().catch(()=>null);throw fail((j&&j.error)||'http')}}
     // Opening your full card to everyone is asked separately, and says exactly what others will see.
     function askAll(back){const B=q('.rk-side');say('');B.innerHTML='<div class="rk-card"><h3>Show your full card to everyone?</h3><p class="rk-hint">Everyone in Rankings will see your token, trophies, wins, Career progress, collection and estate. You can change this at any time.</p></div><button type="button" class="btn pri" data-all>Show to everyone</button><button type="button" class="btn" data-c>Cancel</button>';
      B.querySelector('[data-c]').onclick=back;B.querySelector('[data-all]').onclick=async e=>{const b=e.currentTarget;b.disabled=true;try{const j=await share(true);v.you={...v.you,sharing:true,everyone:!!j.everyone};await back()}catch(x){b.disabled=false;say(T(x.code))}}}

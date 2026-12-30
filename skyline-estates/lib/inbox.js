@@ -6,21 +6,26 @@
   if(window.SkylineInbox)return;
   const KEY='skyline-inbox-v1',KINDS={news:['📰','News'],update:['⬆️','Update'],event:['🎉','Event'],maintenance:['🛠️','Maintenance']};
   const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
-  let box={messages:[],read:{}};
+  let box={messages:[],read:{}},reqs=[],act=null,why=()=>'Something went wrong. Try again.';
   try{const c=JSON.parse(localStorage.getItem(KEY)||'null');if(c&&Array.isArray(c.messages)&&c.read&&typeof c.read==='object')box=c}catch(e){}
   const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(box))}catch(e){}};
   const ok=m=>m&&typeof m.id==='string'&&/^[A-Za-z0-9_-]{1,40}$/.test(m.id)&&typeof m.title==='string'&&m.title.length<=60&&typeof m.body==='string'&&m.body.length<=600;
   const live=()=>box.messages.filter(m=>!m.until||m.until>Date.now());
-  const unread=()=>live().filter(m=>!box.read[m.id]).length;
+  const unread=()=>live().filter(m=>!box.read[m.id]).length+reqs.filter(r=>!box.read['fr-'+r.code]).length;
+  // Friend requests (rankings.js brings them): who asked, with Accept and Decline. They are never stored on the device.
+  function requests(list,answer,words){reqs=(Array.isArray(list)?list:[]).filter(r=>r&&typeof r.code==='string'&&/^[A-Za-z0-9]{4,20}$/.test(r.code)&&typeof r.name==='string').slice(0,20);if(answer)act=answer;if(words)why=words;
+    if(answer){const ids=new Set(reqs.map(r=>'fr-'+r.code));Object.keys(box.read).forEach(k=>{if(k.startsWith('fr-')&&!ids.has(k))delete box.read[k]});save()}bell()}
   function take(j){const ib=j&&j.inbox;if(!ib||ib.version!==1||!Array.isArray(ib.messages))return;
     box.messages=ib.messages.filter(ok).slice(0,20).map(m=>({id:m.id,title:m.title,body:m.body,kind:KINDS[m.kind]?m.kind:'news',at:Number.isSafeInteger(m.at)?m.at:0,...(Number.isSafeInteger(m.until)?{until:m.until}:{}),...(m.pinned===true?{pinned:true}:{})}));
-    const ids=new Set(box.messages.map(m=>m.id));Object.keys(box.read).forEach(k=>{if(!ids.has(k))delete box.read[k]});save();bell()}
+    const ids=new Set(box.messages.map(m=>m.id));Object.keys(box.read).forEach(k=>{if(!ids.has(k)&&!k.startsWith('fr-'))delete box.read[k]});save();bell()}
   function when(at){if(!at)return'';try{return new Date(at).toLocaleDateString(undefined,{day:'numeric',month:'short'})}catch(e){return''}}
-  async function open(){const L=live();const html=L.length?L.map(m=>{const k=KINDS[m.kind]||KINDS.news,n=!box.read[m.id];
+  async function open(){const L=live();const ask=reqs.map(r=>`<div class="ib-m ib-fr${box.read['fr-'+r.code]?'':' new'}" data-fr="${esc(r.code)}"><span class="ib-k" aria-hidden="true">👋</span><span class="ib-t"><b>${esc(r.name)}</b><small>Friend request</small></span><span class="ib-b"><button type="button" class="btn pri" data-y>Accept</button><button type="button" class="btn" data-n>Decline</button></span></div>`).join('');
+    const html=ask+(L.length?L.map(m=>{const k=KINDS[m.kind]||KINDS.news,n=!box.read[m.id];
       return`<details class="ib-m${n?' new':''}"${n?' open':''}><summary><span class="ib-k" aria-hidden="true">${k[0]}</span><span class="ib-t"><b>${esc(m.title)}</b><small>${esc(k[1])}${m.at?' · '+esc(when(m.at)):''}${m.pinned?' · Pinned':''}</small></span>${n?'<i class="ib-dot" aria-label="New"></i>':''}</summary><p>${esc(m.body).replace(/\n/g,'<br>')}</p></details>`}).join('')
-      :'<p class="ib-empty">No messages right now. News, updates and events from Skyline Estates show up here.</p>';
-    L.forEach(m=>box.read[m.id]=1);save();bell();
-    if(typeof modal==='function')await modal({cls:'wide ib-modal',html:`<div class="mh">Inbox</div><div class="ib-list">${html}</div>`,btns:[{k:'x',label:'Close',primary:true}]})}
+      :ask?'':'<p class="ib-empty">No messages right now. News, updates and events from Skyline Estates show up here.</p>');
+    L.forEach(m=>box.read[m.id]=1);reqs.forEach(r=>box.read['fr-'+r.code]=1);save();bell();
+    if(typeof modal==='function')await modal({cls:'wide ib-modal',html:`<div class="mh">Inbox</div><div class="ib-list">${html}</div>`,btns:[{k:'x',label:'Close',primary:true}],onMount:pn=>pn.querySelectorAll('[data-fr]').forEach(row=>{const code=row.dataset.fr,bs=row.querySelectorAll('button'),say=t=>{row.querySelector('small').textContent=t};
+      bs.forEach(b=>b.onclick=async()=>{const yes='y' in b.dataset;bs.forEach(x=>x.disabled=true);try{await act(yes,code);reqs=reqs.filter(r=>r.code!==code);delete box.read['fr-'+code];save();bell();row.querySelector('.ib-b').remove();say(yes?'You are now friends.':'Request declined.')}catch(e){bs.forEach(x=>x.disabled=false);say(why(e&&e.code))}})})})}
   // Sits just before the visible settings gear on Home (the redesigned header's gear, or the rail gear on older layouts).
   function bell(){const gear=document.querySelector('#title .home.hd-on .hd-gear')||document.getElementById('hGear');if(!gear)return;let b=document.getElementById('hInbox');
     if(b&&b.parentNode!==gear.parentNode){b.remove();b=null}
@@ -30,9 +35,10 @@
   .ib-bell{position:relative}.ib-n{position:absolute;top:-3px;right:-3px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:#ff4d5e;color:#fff;font:700 10px/17px system-ui;font-style:normal;text-align:center;box-shadow:0 0 0 2px #0e1626}
   .ib-list{display:grid;gap:8px;max-height:62vh;overflow:auto;margin-top:6px}.ib-m{border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
   .ib-m.new{border-color:rgba(246,196,0,.55)}.ib-m summary{display:flex;gap:10px;align-items:center;padding:10px 12px;cursor:pointer;list-style:none}.ib-m summary::-webkit-details-marker{display:none}
+  .ib-fr{display:flex;align-items:center;gap:10px;padding:8px 12px}.ib-b{display:flex;gap:8px;flex:none}.ib-b .btn{margin:0;min-height:44px;min-width:84px;width:auto;padding:0 12px;font-size:13px}
   .ib-k{font-size:20px}.ib-t{display:grid;flex:1;min-width:0}.ib-t small{opacity:.7}.ib-dot{width:9px;height:9px;border-radius:50%;background:#ff4d5e}
   .ib-m p{margin:0;padding:0 12px 12px 42px;line-height:1.5;opacity:.9}.ib-empty{opacity:.8;line-height:1.5}`;document.head.append(css);
   addEventListener('skyline-capabilities',e=>take(e.detail));
   const T=document.getElementById('title');let pend=0;if(T)new MutationObserver(()=>{if(pend)return;pend=requestAnimationFrame(()=>{pend=0;const g=document.querySelector('#title .home.hd-on .hd-gear')||document.getElementById('hGear'),b=document.getElementById('hInbox');if(g&&(!b||b.parentNode!==g.parentNode))bell()})}).observe(T,{childList:true,subtree:true});bell();
-  window.SkylineInbox=Object.freeze({version:1,open,unread,messages:()=>live().map(m=>({...m})),_take:take});
+  window.SkylineInbox=Object.freeze({version:1,open,unread,requests,messages:()=>live().map(m=>({...m})),_take:take});
 })();

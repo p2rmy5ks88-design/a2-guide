@@ -89,3 +89,6 @@
 4570|Solo gli amici vedono trofei e collezione di questo giocatore.
 4571|Mostra la mia scheda completa a tutti
 4572|La vedranno tutti in Classifica, non solo i tuoi amici.
+4573|Ora siete amici.
+4574|Richiesta rifiutata.
+4575|Qualcosa è andato storto. Riprova.

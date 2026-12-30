@@ -89,3 +89,6 @@
 4570|Bara vänner kan se spelarens troféer och samling.
 4571|Visa hela mitt kort för alla
 4572|Alla i Topplistan ser det, inte bara dina vänner.
+4573|Nu är ni vänner.
+4574|Förfrågan avböjdes.
+4575|Något gick fel. Försök igen.

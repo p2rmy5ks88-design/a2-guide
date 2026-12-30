@@ -89,3 +89,6 @@
 4570|Só amigos podem ver os troféus e a coleção deste jogador.
 4571|Mostrar meu cartão completo a todos
 4572|Todos no Ranking vão ver, não só seus amigos.
+4573|Agora vocês são amigos.
+4574|Pedido recusado.
+4575|Algo deu errado. Tente de novo.

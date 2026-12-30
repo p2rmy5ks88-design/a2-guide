@@ -89,3 +89,6 @@
 4570|Bu oyuncunun kupalarını ve koleksiyonunu yalnızca arkadaşları görebilir.
 4571|Kartımın tamamını herkese göster
 4572|Yalnızca arkadaşların değil, Sıralamadaki herkes görür.
+4573|Artık arkadaşsınız.
+4574|İstek reddedildi.
+4575|Bir sorun oluştu. Tekrar dene.

@@ -89,3 +89,6 @@
 4570|Nur Freunde sehen Trophäen und Sammlung dieses Spielers.
 4571|Meine ganze Karte allen zeigen
 4572|Alle in der Rangliste sehen sie, nicht nur deine Freunde.
+4573|Ihr seid jetzt Freunde.
+4574|Anfrage abgelehnt.
+4575|Etwas ist schiefgelaufen. Versuch es noch einmal.

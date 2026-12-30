@@ -89,3 +89,6 @@
 4570|Hanya teman yang bisa melihat trofi dan koleksi pemain ini.
 4571|Tampilkan kartu lengkapku ke semua
 4572|Semua orang di Peringkat akan melihatnya, bukan hanya temanmu.
+4573|Kalian sekarang berteman.
+4574|Permintaan ditolak.
+4575|Terjadi kesalahan. Coba lagi.
