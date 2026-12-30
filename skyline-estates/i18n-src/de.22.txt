@@ -154,3 +154,10 @@
 4635|{#0} / {#1} EP bis Stufe {#2}
 4636|Saisonstufe {#0} / {#1}
 4637|Trophäen
+4638|NEU
+4639|Entwickelt
+4640|Deine Gebäude in diesem Viertel haben diesen Look
+4641|Um eine Straße zu meistern, besitze sie, baue sie ganz aus und kassiere dort Miete.
+4642|Neu: Straßen-Evolution und Figuren-Abzeichen
+4643|Meistere alle Straßen eines Viertels, und deine Gebäude dort verändern sich dauerhaft. Alle acht Hotels siehst du oben im Portfolio.
+4644|Deine Figuren verdienen jetzt Bronze-, Silber- und Gold-Abzeichen. Du findest sie in der Sammlung.

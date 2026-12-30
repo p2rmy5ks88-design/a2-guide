@@ -33,7 +33,7 @@
   const rows=[1,2,3,4,5,6].map(k=>{const R=rar(k),p=(!perksAt(t,k).list||/^No power/.test(perksAt(t,k).list))?'No perks yet':perksAt(t,k).list,here=owned&&k===l,done=owned&&k<l,next=owned&&k===l+1;
    const tag=here?'<em class="cl-here">YOU ARE HERE</em>':done?'<em class="cl-done" aria-label="Reached">✓</em>':next&&st&&st.price?`<em>${esc(fmt(st.price))}</em>`:(!owned&&k===1?'<em>Unlock first</em>':`<em>${esc(price(k))}</em>`);
    return `<li class="${here?'here':done?'done':'todo'}"><span class="cl-pill" style="--cl-rar:${R.solid};--cl-rarbg:${R.ui}">${esc(R.name)}</span><span class="cl-perk">${esc(p)}</span>${tag}</li>`}).join('');
-  box.innerHTML=`<header><img src="${esc(img)}" alt="" style="--cl-rar:${r.solid}"><div><h2>${esc(info[0])}</h2><p>Power: <b>${esc(P.name)}</b></p></div>${eq?`<button type="button" class="cl-equip"${eq.disabled?' disabled':''}>${esc(/Equipped/.test(eq.textContent)?'Equipped ✓':'Equip')}</button>`:''}</header>
+  box.innerHTML=`<header><img src="${esc(img)}" alt="" style="--cl-rar:${r.solid}"><div><h2>${esc(info[0])}</h2><p>Power: <b>${esc(P.name)}</b></p></div>${eq?`<button type="button" class="cl-equip"${eq.disabled?' disabled':''}>${esc(setup.slots[0].tok===t?'Equipped ✓':'Equip')}</button>`:''}</header>
    <div class="cl-lbl">PERK LADDER</div><ol class="cl-rows">${rows}</ol>
    ${up?`<button type="button" class="cl-up"${up.disabled?' disabled':''}>${esc(up.textContent.trim().replace(/^↑\s*/,''))}</button>`:''}
    ${st&&st.reason&&up&&up.disabled?`<small class="cl-why">${esc(st.reason)}</small>`:''}${st&&!st.next&&owned?'<small class="cl-why">Highest rarity reached ✨</small>':''}`;

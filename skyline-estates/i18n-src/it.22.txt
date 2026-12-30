@@ -154,3 +154,10 @@
 4635|{#0} / {#1} XP al livello {#2}
 4636|Livello stagione {#0} / {#1}
 4637|trofei
+4638|NUOVO
+4639|Evoluti
+4640|I tuoi edifici in questo quartiere hanno questo stile
+4641|Per padroneggiare una via, possiedila, costruiscila fino in cima e incassa l’affitto.
+4642|Novità: Evoluzione delle vie e Distintivi pedina
+4643|Padroneggia tutte le vie di un quartiere e i tuoi edifici lì cambieranno per sempre. Guarda gli otto hotel in cima al Portafoglio.
+4644|Le tue pedine ora ottengono distintivi di bronzo, argento e oro. Li trovi in Collezione.

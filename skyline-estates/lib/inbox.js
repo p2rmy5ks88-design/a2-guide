@@ -10,14 +10,17 @@
   try{const c=JSON.parse(localStorage.getItem(KEY)||'null');if(c&&Array.isArray(c.messages)&&c.read&&typeof c.read==='object')box=c}catch(e){}
   const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(box))}catch(e){}};
   const ok=m=>m&&typeof m.id==='string'&&/^[A-Za-z0-9_-]{1,40}$/.test(m.id)&&typeof m.title==='string'&&m.title.length<=60&&typeof m.body==='string'&&m.body.length<=600;
-  const live=()=>box.messages.filter(m=>!m.until||m.until>Date.now());
+  // News that ships with the app itself, for people who already played. Read marks work like any other message.
+  const OWN=[{id:'app-evolution',kind:'update',at:Date.UTC(2026,11,30),until:Date.UTC(2027,2,15),title:'New: Street Evolution and Token Badges',body:'Master every street in a district and your buildings there change for good. See all eight hotels at the top of Portfolio.\nYour tokens now earn Bronze, Silver and Gold badges. See them in Collection.'}];
+  const played=()=>{try{return(PREF.stats.games|0)>0}catch(e){return false}};
+  const live=()=>[...(played()?OWN:[]),...box.messages].filter(m=>!m.until||m.until>Date.now());
   const unread=()=>live().filter(m=>!box.read[m.id]).length+reqs.filter(r=>!box.read['fr-'+r.code]).length;
   // Friend requests (rankings.js brings them): who asked, with Accept and Decline. They are never stored on the device.
   function requests(list,answer,words){reqs=(Array.isArray(list)?list:[]).filter(r=>r&&typeof r.code==='string'&&/^[A-Za-z0-9]{4,20}$/.test(r.code)&&typeof r.name==='string').slice(0,20);if(answer)act=answer;if(words)why=words;
     if(answer){const ids=new Set(reqs.map(r=>'fr-'+r.code));Object.keys(box.read).forEach(k=>{if(k.startsWith('fr-')&&!ids.has(k))delete box.read[k]});save()}bell()}
   function take(j){const ib=j&&j.inbox;if(!ib||ib.version!==1||!Array.isArray(ib.messages))return;
     box.messages=ib.messages.filter(ok).slice(0,20).map(m=>({id:m.id,title:m.title,body:m.body,kind:KINDS[m.kind]?m.kind:'news',at:Number.isSafeInteger(m.at)?m.at:0,...(Number.isSafeInteger(m.until)?{until:m.until}:{}),...(m.pinned===true?{pinned:true}:{})}));
-    const ids=new Set(box.messages.map(m=>m.id));Object.keys(box.read).forEach(k=>{if(!ids.has(k)&&!k.startsWith('fr-'))delete box.read[k]});save();bell()}
+    const ids=new Set(box.messages.map(m=>m.id));Object.keys(box.read).forEach(k=>{if(!ids.has(k)&&!k.startsWith('fr-')&&!k.startsWith('app-'))delete box.read[k]});save();bell()}
   function when(at){if(!at)return'';try{return new Date(at).toLocaleDateString(undefined,{day:'numeric',month:'short'})}catch(e){return''}}
   async function open(){const L=live();const ask=reqs.map(r=>`<div class="ib-m ib-fr${box.read['fr-'+r.code]?'':' new'}" data-fr="${esc(r.code)}"><span class="ib-k" aria-hidden="true">👋</span><span class="ib-t"><b>${esc(r.name)}</b><small>Friend request</small></span><span class="ib-b"><button type="button" class="btn pri" data-y>Accept</button><button type="button" class="btn" data-n>Decline</button></span></div>`).join('');
     const html=ask+(L.length?L.map(m=>{const k=KINDS[m.kind]||KINDS.news,n=!box.read[m.id];

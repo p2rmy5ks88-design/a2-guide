@@ -154,3 +154,10 @@
 4635|{#0} / {#1} XP para o nível {#2}
 4636|Nível da temporada {#0} / {#1}
 4637|troféus
+4638|NOVO
+4639|Evoluídas
+4640|Seus prédios neste distrito usam este visual
+4641|Para dominar uma rua, seja dono dela, construa até o topo e receba aluguel nela.
+4642|Novo: Evolução de ruas e Insígnias do peão
+4643|Domine todas as ruas de um distrito e seus prédios lá mudam para sempre. Veja os oito hotéis no topo do Portfólio.
+4644|Seus peões agora ganham insígnias de bronze, prata e ouro. Veja em Coleção.

@@ -154,3 +154,10 @@
 4635|{#0} / {#1} XP till nivå {#2}
 4636|Säsongsnivå {#0} / {#1}
 4637|troféer
+4638|NYTT
+4639|Utvecklade
+4640|Dina byggnader i distriktet har det här utseendet
+4641|Bemästra en gata genom att äga den, bygga hela vägen upp och ta hyra där.
+4642|Nytt: Gatuevolution och Pjäsmärken
+4643|Bemästra alla gator i ett distrikt så ändras dina byggnader där för gott. Se alla åtta hotellen överst i Portfölj.
+4644|Dina pjäser får nu brons-, silver- och guldmärken. Se dem i Samling.

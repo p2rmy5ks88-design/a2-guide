@@ -154,3 +154,10 @@
 4635|{#0} / {#1} XP ke level {#2}
 4636|Tingkat musim {#0} / {#1}
 4637|trofi
+4638|BARU
+4639|Berevolusi
+4640|Bangunanmu di distrik ini memakai tampilan ini
+4641|Untuk menguasai jalan, miliki, bangun sampai puncak, dan kumpulkan sewa di sana.
+4642|Baru: Evolusi Jalan dan Lencana Bidak
+4643|Kuasai semua jalan di sebuah distrik dan bangunanmu di sana berubah selamanya. Lihat kedelapan hotel di bagian atas Portofolio.
+4644|Bidakmu kini mendapat lencana perunggu, perak, dan emas. Lihat di Koleksi.

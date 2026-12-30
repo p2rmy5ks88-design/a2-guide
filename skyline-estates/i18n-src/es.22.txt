@@ -154,3 +154,10 @@
 4635|{#0} / {#1} XP para el nivel {#2}
 4636|Nivel de temporada {#0} / {#1}
 4637|trofeos
+4638|NUEVO
+4639|Evolucionadas
+4640|Tus edificios en este distrito usan este aspecto
+4641|Para dominar una calle, sé su dueño, constrúyela hasta arriba y cobra alquiler en ella.
+4642|Nuevo: Evolución de calles e Insignias de ficha
+4643|Domina todas las calles de un distrito y tus edificios allí cambiarán para siempre. Mira los ocho hoteles en la parte superior de Portafolio.
+4644|Tus fichas ahora ganan insignias de bronce, plata y oro. Míralas en Colección.

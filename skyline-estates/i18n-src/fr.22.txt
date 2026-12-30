@@ -154,3 +154,10 @@
 4635|{#0} / {#1} XP pour le niveau {#2}
 4636|Palier de saison {#0} / {#1}
 4637|trophées
+4638|NOUVEAU
+4639|Évolués
+4640|Tes bâtiments de ce quartier ont ce style
+4641|Pour maîtriser une rue, possède-la, construis-la jusqu’en haut et touche des loyers.
+4642|Nouveau : Évolution des rues et Badges du pion
+4643|Maîtrise toutes les rues d’un quartier et tes bâtiments y changent pour de bon. Découvre les huit hôtels en haut du Portefeuille.
+4644|Tes pions gagnent maintenant des badges de bronze, d’argent et d’or. Retrouve-les dans Collection.

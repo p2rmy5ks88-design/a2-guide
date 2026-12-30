@@ -154,3 +154,10 @@
 4635|{#2}. seviyeye {#0} / {#1} XP
 4636|Sezon kademesi {#0} / {#1}
 4637|kupa
+4638|YENİ
+4639|Evrimleşen
+4640|Bu bölgedeki binaların bu görünümü kullanıyor
+4641|Bir sokakta ustalaşmak için ona sahip ol, en üste kadar inşa et ve kira topla.
+4642|Yeni: Sokak Evrimi ve Piyon Rozetleri
+4643|Bir bölgedeki tüm sokaklarda ustalaş, oradaki binaların kalıcı olarak değişsin. Sekiz otelin hepsi Portföyün en üstünde.
+4644|Piyonların artık bronz, gümüş ve altın rozet kazanıyor. Koleksiyonda gör.
