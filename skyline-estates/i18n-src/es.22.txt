@@ -80,3 +80,12 @@
 4561|{@0}: ahora los visitantes te pagan {#0}
 4562|{@0} cayó en {@1}. Cobras {#0}
 4563|Solo una calle Monumento puede subir más que un Edificio alto. Consigue todo el distrito para elegir su Monumento.
+4564|Todos en la Clasificación pueden ver tu ficha completa.
+4565|Solo amigos
+4566|Mostrar a todos
+4567|Mostrar mi ficha completa
+4568|¿Mostrar tu ficha completa a todos?
+4569|Todos en la Clasificación verán tu ficha, trofeos, victorias, progreso de Carrera, colección y propiedades. Puedes cambiarlo cuando quieras.
+4570|Solo los amigos pueden ver los trofeos y la colección de este jugador.
+4571|Mostrar mi ficha completa a todos
+4572|Lo verán todos en la Clasificación, no solo tus amigos.

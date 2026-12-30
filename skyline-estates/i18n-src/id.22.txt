@@ -80,3 +80,12 @@
 4561|{@0}: pengunjung kini membayarmu {#0}
 4562|{@0} berhenti di {@1}. Kamu menerima {#0}
 4563|Hanya jalan Landmark yang bisa lebih tinggi dari Gedung tinggi. Miliki seluruh distrik untuk memilih Landmark-nya.
+4564|Semua orang di Peringkat bisa melihat kartu lengkapmu.
+4565|Hanya teman
+4566|Tampilkan ke semua
+4567|Tampilkan kartu lengkapku
+4568|Tampilkan kartu lengkapmu ke semua?
+4569|Semua orang di Peringkat akan melihat bidak, trofi, kemenangan, progres Karier, koleksi, dan propertimu. Kamu bisa mengubahnya kapan saja.
+4570|Hanya teman yang bisa melihat trofi dan koleksi pemain ini.
+4571|Tampilkan kartu lengkapku ke semua
+4572|Semua orang di Peringkat akan melihatnya, bukan hanya temanmu.

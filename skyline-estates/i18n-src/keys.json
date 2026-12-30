@@ -4562,5 +4562,14 @@
 "Losses",
 "{@0}: visitors now pay you {#0}",
 "{@0} landed on {@1}. You collect {#0}",
-"Only a Landmark street can go higher than a High-rise. Own the whole district to choose its Landmark."
+"Only a Landmark street can go higher than a High-rise. Own the whole district to choose its Landmark.",
+"Everyone in Rankings can see your full card.",
+"Friends only",
+"Show to everyone",
+"Show my full card",
+"Show your full card to everyone?",
+"Everyone in Rankings will see your token, trophies, wins, Career progress, collection and estate. You can change this at any time.",
+"Only friends can see this player’s trophies and collection.",
+"Show my full card to everyone",
+"Everyone in Rankings will see it, not only your friends."
 ]

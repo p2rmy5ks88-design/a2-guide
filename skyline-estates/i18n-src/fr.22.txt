@@ -80,3 +80,12 @@
 4561|{@0} : les visiteurs te paient maintenant {#0}
 4562|{@0} est tombé sur {@1}. Tu touches {#0}
 4563|Seule une rue Monument peut dépasser le Grand immeuble. Possède tout le quartier pour choisir son Monument.
+4564|Tout le monde dans le Classement peut voir ta fiche complète.
+4565|Amis seulement
+4566|Montrer à tous
+4567|Montrer ma fiche complète
+4568|Montrer ta fiche complète à tous ?
+4569|Tout le monde dans le Classement verra ton pion, tes trophées, tes victoires, ta Carrière, ta collection et ton domaine. Tu peux changer cela à tout moment.
+4570|Seuls les amis voient les trophées et la collection de ce joueur.
+4571|Montrer ma fiche complète à tous
+4572|Tout le monde dans le Classement la verra, pas seulement tes amis.

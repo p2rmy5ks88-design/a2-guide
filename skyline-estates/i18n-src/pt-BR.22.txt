@@ -80,3 +80,12 @@
 4561|{@0}: agora os visitantes pagam {#0} a você
 4562|{@0} parou em {@1}. Você recebe {#0}
 4563|Só uma rua Marco pode passar de Prédio alto. Tenha o distrito inteiro para escolher o Marco.
+4564|Todos no Ranking podem ver seu cartão completo.
+4565|Só amigos
+4566|Mostrar a todos
+4567|Mostrar meu cartão completo
+4568|Mostrar seu cartão completo a todos?
+4569|Todos no Ranking verão seu peão, troféus, vitórias, progresso na Carreira, coleção e propriedades. Você pode mudar isso quando quiser.
+4570|Só amigos podem ver os troféus e a coleção deste jogador.
+4571|Mostrar meu cartão completo a todos
+4572|Todos no Ranking vão ver, não só seus amigos.

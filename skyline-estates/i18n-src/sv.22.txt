@@ -80,3 +80,12 @@
 4561|{@0}: besökare betalar dig nu {#0}
 4562|{@0} hamnade på {@1}. Du får {#0}
 4563|Bara en Landmärkesgata kan bli högre än ett Höghus. Äg hela distriktet för att välja dess Landmärke.
+4564|Alla i Topplistan kan se hela ditt kort.
+4565|Bara vänner
+4566|Visa för alla
+4567|Visa hela mitt kort
+4568|Visa hela ditt kort för alla?
+4569|Alla i Topplistan ser din pjäs, troféer, vinster, karriär, samling och dina fastigheter. Du kan ändra det när som helst.
+4570|Bara vänner kan se spelarens troféer och samling.
+4571|Visa hela mitt kort för alla
+4572|Alla i Topplistan ser det, inte bara dina vänner.

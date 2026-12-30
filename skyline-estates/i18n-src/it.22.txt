@@ -80,3 +80,12 @@
 4561|{@0}: ora i visitatori ti pagano {#0}
 4562|{@0} è finito su {@1}. Incassi {#0}
 4563|Solo una via Monumento può superare l’Edificio alto. Possiedi tutto il quartiere per scegliere il suo Monumento.
+4564|Tutti in Classifica possono vedere la tua scheda completa.
+4565|Solo amici
+4566|Mostra a tutti
+4567|Mostra la scheda completa
+4568|Mostrare la scheda completa a tutti?
+4569|Tutti in Classifica vedranno pedina, trofei, vittorie, Carriera, collezione e proprietà. Puoi cambiare idea in qualsiasi momento.
+4570|Solo gli amici vedono trofei e collezione di questo giocatore.
+4571|Mostra la mia scheda completa a tutti
+4572|La vedranno tutti in Classifica, non solo i tuoi amici.

@@ -27,7 +27,7 @@ function composeCompetition({db,verifyIdToken,clock=Date.now,allowedOrigins=new 
  const livingCity=createLivingCityService({db,verifyIdToken,clock});
  const weekend=createWeekendService({db,verifyIdToken,clock}),social=createSocialService({db,verifyIdToken,clock});
  livingCity.socialView=(t,b)=>social.view(t,b);livingCity.socialAct=(t,b)=>social.act(t,b);
- const rankings=createRankingsService({db,verifyIdToken,social,clock}),rankingRoutes={'/v3/rankings/view':'view','/v3/rankings/join':'join','/v3/rankings/ping':'ping','/v3/rankings/leave':'leave','/v3/rankings/friend':'friend','/v3/rankings/block':'block','/v3/rankings/unblock':'unblock','/v3/rankings/report':'report','/v3/rankings/friends':'friends','/v3/rankings/share':'share','/v3/rankings/unshare':'unshare'};
+ const rankings=createRankingsService({db,verifyIdToken,social,clock}),rankingRoutes={'/v3/rankings/view':'view','/v3/rankings/join':'join','/v3/rankings/ping':'ping','/v3/rankings/leave':'leave','/v3/rankings/friend':'friend','/v3/rankings/block':'block','/v3/rankings/unblock':'unblock','/v3/rankings/report':'report','/v3/rankings/friends':'friends','/v3/rankings/card':'card','/v3/rankings/share':'share','/v3/rankings/unshare':'unshare'};
  const eraser=createEraseService({db,verifyIdToken,clock});livingCity.eraseAccount=(t,b)=>eraser.erase(t,b);
  livingCity.weekendView=(t,b)=>weekend.view(t,b);livingCity.weekendClaim=(t,b)=>weekend.claim(t,b);
  const verifyIdentity=identityVerifier(verifyIdToken);
