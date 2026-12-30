@@ -92,3 +92,23 @@
 4573|Ora siete amici.
 4574|Richiesta rifiutata.
 4575|Qualcosa è andato storto. Riprova.
+4576|Maestria degli edifici
+4577|Esattore d’affitti
+4578|Finisci partite possedendo questa via
+4579|Partite in cui l’hai costruita fino in cima
+4580|Visitatori che ti hanno pagato l’affitto qui
+4581|Maestria bronzo
+4582|Maestria argento
+4583|Maestria oro
+4584|Non ancora padroneggiata
+4585|Via padroneggiata
+4586|Via padroneggiata!
+4587|Quartiere padroneggiato!
+4588|Maestria del quartiere
+4589|Padroneggia tutte le vie del quartiere
+4590|{#0} di {#1} passi fatti
+4591|Fatto ✓
+4592|+{#0} monete
+4593|+{#0} altri
+4594|Maestria degli edifici: +{#0} monete
+4595|Vie padroneggiate

@@ -92,3 +92,23 @@
 4573|Vous êtes maintenant amis.
 4574|Demande refusée.
 4575|Un problème est survenu. Réessaie.
+4576|Maîtrise des bâtiments
+4577|Collecteur de loyers
+4578|Termine des parties en possédant cette rue
+4579|Parties où tu l’as construite jusqu’en haut
+4580|Visiteurs qui t’ont payé un loyer ici
+4581|Maîtrise bronze
+4582|Maîtrise argent
+4583|Maîtrise or
+4584|Pas encore maîtrisée
+4585|Rue maîtrisée
+4586|Rue maîtrisée !
+4587|Quartier maîtrisé !
+4588|Maîtrise du quartier
+4589|Maîtrise toutes les rues de ce quartier
+4590|{#0} étapes sur {#1}
+4591|Fait ✓
+4592|+{#0} pièces
+4593|+{#0} de plus
+4594|Maîtrise des bâtiments : +{#0} pièces
+4595|Rues maîtrisées

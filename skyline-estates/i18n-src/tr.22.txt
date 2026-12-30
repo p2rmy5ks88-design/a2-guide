@@ -92,3 +92,23 @@
 4573|Artık arkadaşsınız.
 4574|İstek reddedildi.
 4575|Bir sorun oluştu. Tekrar dene.
+4576|Bina Ustalığı
+4577|Kira toplayıcı
+4578|Bu sokağa sahipken maç bitir
+4579|En üste kadar inşa ettiğin maçlar
+4580|Burada sana kira ödeyen ziyaretçiler
+4581|Bronz ustalık
+4582|Gümüş ustalık
+4583|Altın ustalık
+4584|Henüz ustalaşılmadı
+4585|Sokakta ustalaşıldı
+4586|Sokakta ustalaştın!
+4587|Bölgede ustalaştın!
+4588|Bölge ustalığı
+4589|Bu bölgedeki her sokakta ustalaş
+4590|{#1} adımdan {#0} tamam
+4591|Tamam ✓
+4592|+{#0} jeton
+4593|+{#0} tane daha
+4594|Bina Ustalığı: +{#0} jeton
+4595|Ustalaşılan sokaklar

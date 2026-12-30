@@ -16,7 +16,7 @@ const fail=(s,c)=>{throw new ServiceError(s,c)},level=xp=>Math.floor((1+Math.sqr
 function fields(b,allowed){if(!b||typeof b!=='object'||Array.isArray(b)||Object.keys(b).some(k=>!allowed.includes(k)))fail(400,'invalid-fields')}
 function card(b){const {xp,tok,tl,ch}=b;if(!Number.isSafeInteger(xp)||xp<0||typeof tok!=='string'||!TOK.test(tok)||!Number.isInteger(tl)||tl<1||tl>6||!CH.test(ch||''))fail(400,'invalid-card');return{name:nickname(b.name),xp:Math.min(xp,MAX_XP),tok,tl,ch}}
 // The profile a player shares with friends. Counts and known item ids only, each within the game's own limits.
-const COUNTS={wins:1e6,games:1e6,p:200,g:200,s:200,b:200,aw:200,dice:60,fin:60,surr:60,lands:40},LATER={on:1e6,ow:1e6,cw:20},SLUG=/^[a-z0-9_-]{1,40}$/i,FRAME=/^(c:)?[a-z0-9_-]{1,40}$/;
+const COUNTS={wins:1e6,games:1e6,p:200,g:200,s:200,b:200,aw:200,dice:60,fin:60,surr:60,lands:40},LATER={on:1e6,ow:1e6,cw:20,ms:2000},SLUG=/^[a-z0-9_-]{1,40}$/i,FRAME=/^(c:)?[a-z0-9_-]{1,40}$/;
 function profile(b){const out=card(b);if(b.fx!=null){if(typeof b.fx!=='string'||!TOK.test(b.fx))fail(400,'invalid-card');out.fx=b.fx}
  if(b.fr!=null){if(typeof b.fr!=='string'||!FRAME.test(b.fr))fail(400,'invalid-card');out.fr=b.fr}
  for(const [k,max] of Object.entries(COUNTS)){if(!Number.isSafeInteger(b[k])||b[k]<0||b[k]>max)fail(400,'invalid-card');out[k]=b[k]}

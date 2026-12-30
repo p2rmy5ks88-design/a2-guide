@@ -92,3 +92,23 @@
 4573|Nu är ni vänner.
 4574|Förfrågan avböjdes.
 4575|Något gick fel. Försök igen.
+4576|Byggmästarskap
+4577|Hyresindrivare
+4578|Avsluta matcher som ägare av gatan
+4579|Matcher där du byggt den hela vägen upp
+4580|Besökare som betalat dig hyra här
+4581|Bronsnivå
+4582|Silvernivå
+4583|Guldnivå
+4584|Ännu inte bemästrad
+4585|Gatan bemästrad
+4586|Gatan är bemästrad!
+4587|Distriktet är bemästrat!
+4588|Bemästra distriktet
+4589|Bemästra alla gator i distriktet
+4590|{#0} av {#1} steg klara
+4591|Klart ✓
+4592|+{#0} mynt
+4593|+{#0} till
+4594|Byggmästarskap: +{#0} mynt
+4595|Bemästrade gator

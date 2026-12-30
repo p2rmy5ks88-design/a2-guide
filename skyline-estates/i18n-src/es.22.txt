@@ -92,3 +92,23 @@
 4573|Ahora sois amigos.
 4574|Solicitud rechazada.
 4575|Algo salió mal. Inténtalo de nuevo.
+4576|Maestría de edificios
+4577|Cobrador de alquiler
+4578|Termina partidas siendo dueño de esta calle
+4579|Partidas en las que la construiste hasta arriba
+4580|Visitantes que te pagaron alquiler aquí
+4581|Maestría de bronce
+4582|Maestría de plata
+4583|Maestría de oro
+4584|Aún sin maestría
+4585|Calle dominada
+4586|¡Calle dominada!
+4587|¡Distrito dominado!
+4588|Maestría del distrito
+4589|Domina todas las calles de este distrito
+4590|{#0} de {#1} pasos hechos
+4591|Hecho ✓
+4592|+{#0} monedas
+4593|+{#0} más
+4594|Maestría de edificios: +{#0} monedas
+4595|Calles dominadas

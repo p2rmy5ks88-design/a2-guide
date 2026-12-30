@@ -92,3 +92,23 @@
 4573|Kalian sekarang berteman.
 4574|Permintaan ditolak.
 4575|Terjadi kesalahan. Coba lagi.
+4576|Penguasaan Bangunan
+4577|Penagih sewa
+4578|Selesaikan pertandingan sambil memiliki jalan ini
+4579|Pertandingan saat kamu membangunnya sampai puncak
+4580|Pengunjung yang membayarmu sewa di sini
+4581|Penguasaan perunggu
+4582|Penguasaan perak
+4583|Penguasaan emas
+4584|Belum dikuasai
+4585|Jalan dikuasai
+4586|Jalan dikuasai!
+4587|Distrik dikuasai!
+4588|Penguasaan distrik
+4589|Kuasai semua jalan di distrik ini
+4590|{#0} dari {#1} langkah selesai
+4591|Selesai ✓
+4592|+{#0} koin
+4593|+{#0} lagi
+4594|Penguasaan Bangunan: +{#0} koin
+4595|Jalan dikuasai

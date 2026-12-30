@@ -92,3 +92,23 @@
 4573|Ihr seid jetzt Freunde.
 4574|Anfrage abgelehnt.
 4575|Etwas ist schiefgelaufen. Versuch es noch einmal.
+4576|Gebäude-Meisterschaft
+4577|Mieteintreiber
+4578|Beende Partien als Besitzer dieser Straße
+4579|Partien, in denen du sie ganz ausgebaut hast
+4580|Besucher, die dir hier Miete gezahlt haben
+4581|Bronze-Meisterschaft
+4582|Silber-Meisterschaft
+4583|Gold-Meisterschaft
+4584|Noch nicht gemeistert
+4585|Straße gemeistert
+4586|Straße gemeistert!
+4587|Viertel gemeistert!
+4588|Viertel-Meisterschaft
+4589|Meistere alle Straßen dieses Viertels
+4590|{#0} von {#1} Stufen geschafft
+4591|Fertig ✓
+4592|+{#0} Münzen
+4593|+{#0} weitere
+4594|Gebäude-Meisterschaft: +{#0} Münzen
+4595|Gemeisterte Straßen

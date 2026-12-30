@@ -92,3 +92,23 @@
 4573|Agora vocês são amigos.
 4574|Pedido recusado.
 4575|Algo deu errado. Tente de novo.
+4576|Maestria de prédios
+4577|Cobrador de aluguel
+4578|Termine partidas sendo dono desta rua
+4579|Partidas em que você construiu até o topo
+4580|Visitantes que pagaram aluguel a você aqui
+4581|Maestria bronze
+4582|Maestria prata
+4583|Maestria ouro
+4584|Ainda sem maestria
+4585|Rua dominada
+4586|Rua dominada!
+4587|Distrito dominado!
+4588|Maestria do distrito
+4589|Domine todas as ruas deste distrito
+4590|{#0} de {#1} etapas feitas
+4591|Feito ✓
+4592|+{#0} moedas
+4593|+{#0} a mais
+4594|Maestria de prédios: +{#0} moedas
+4595|Ruas dominadas
