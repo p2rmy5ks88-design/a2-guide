@@ -17,6 +17,7 @@ function extract(){
  max.stat={};for(const k of STAT_KEYS)if(n(P.stats?.[k]))max.stat[k]=n(P.stats[k]);
  max.league={best:n(P.leagueBest)};
  if(S&&Number.isSafeInteger(S.n)){max.sxp={[String(S.n)]:n(S.sxp)};flags.sf=keys(S.cf).map(t=>S.n+'.'+t);flags.sp=keys(S.cp).map(t=>S.n+'.'+t);flags.pass=S.prem?[String(S.n)]:[]}
+ try{const st=window.SkylineBuildingMastery?.pack();if(st&&Object.keys(st).length)max.contract=bag(st)}catch(e){} // streets: rarity, mastery and claimed rewards
  flags.ach=keys(P.ach);flags.champ=keys(P.champ);flags.cach=[];for(const [c,b] of Object.entries(P.cach||{}))if(ID.test(c))for(const id of keys(b))flags.cach.push(c+'.'+id);
  flags.camp=keys(P.spot?.flags); // City Spotlight receipts and claims: a union never double counts
  eq.tok=ID.test(P.tok||'')?P.tok:null;for(const s of ['fin','dice','surr','frame','char','roof'])eq[s]=ID.test(P.eq?.[s]||'')?P.eq[s]:null;
@@ -32,6 +33,7 @@ function apply(t,{debt=0}={}){
   for(const [tk,v] of Object.entries(t.max.tokXp||{})){const r=P.tokenMastery.tokens[tk]||={};if(!((r.xp||0)>=v))r.xp=v}
   for(const [tk,v] of Object.entries(t.max.tokGames||{})){const r=P.tokenMastery.tokens[tk]||={};if(!((r.games||0)>=v))r.games=v}}
  P.stats=P.stats||{};raise(P.stats,t.max.stat);if((t.max.league?.best||0)>(P.leagueBest||0))P.leagueBest=t.max.league.best;
+ try{window.SkylineBuildingMastery?.unpack(t.max.contract)}catch(e){console.warn('Streets from the account',e)}
  const S=P.season;if(S&&Number.isSafeInteger(S.n)){const sn=String(S.n);if((t.max.sxp?.[sn]||0)>(S.sxp||0))S.sxp=t.max.sxp[sn];S.cf=S.cf||{};S.cp=S.cp||{};
   for(const f of t.flags.sf||[]){const [a,b]=f.split('.');if(a===sn&&!S.cf[b])S.cf[b]=now}for(const f of t.flags.sp||[]){const [a,b]=f.split('.');if(a===sn&&!S.cp[b])S.cp[b]=now}if((t.flags.pass||[]).includes(sn))S.prem=true}
  P.ach=P.ach||{};for(const id of t.flags.ach||[])P.ach[id]=P.ach[id]||now;P.champ=P.champ||{};for(const id of t.flags.champ||[])P.champ[id]=P.champ[id]||now;
@@ -101,7 +103,7 @@ const status={last:''};
 if(!CFG.enabled||!Engine||typeof PREF==='undefined')return;
 if(['private-testing','ios-release'].includes(CFG.channel)&&!(window.Capacitor?.isNativePlatform?.()&&window.Capacitor.getPlatform?.()==='ios'))return;
 const engine=Engine.createCloudProfile({storage:localStorage,http:http(),account:()=>window.SkylineAccounts?.player?.()||null,
- adapter:{extract,apply,backup,owner:()=>PREF.cloudOwner||null,localOnly:()=>PREF.cloudLocalOnly===true,setOwner:v=>{PREF.cloudOwner=v||undefined;rawSave()},restoreDevice},ask,notify});
+ adapter:{extract,apply,backup,owner:()=>PREF.cloudOwner||null,localOnly:()=>PREF.cloudLocalOnly===true,setOwner:v=>{if(v&&PREF.cloudOwner&&PREF.cloudOwner!==v)window.SkylineBuildingMastery?.clear();PREF.cloudOwner=v||undefined;rawSave()},restoreDevice},ask,notify});
 let tick=null;const later=()=>{clearTimeout(tick);tick=setTimeout(()=>engine.capture(),0)};
 origSave=savePref;savePref=function(){origSave();later()};
 const origAdd=addCoins;addCoins=function(n,why){if(n&&why)engine.reason(String(why));return origAdd(n,why)};

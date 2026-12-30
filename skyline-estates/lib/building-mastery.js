@@ -37,12 +37,34 @@ const names=(c,i)=>CITY_DATA[c].props[PROP_IDX.indexOf(i)][0];
   for(const i of PROP_IDX){const o=g.own[i],top=bm.b?.[i]||o&&o.o===me.id&&atTop(g,o.h)?1:0,rent=int(bm.r?.[i],500);
    if(top||rent){const d=D[i]??={};d.b=Math.min(MAX,int(d.b)+top);d.r=Math.min(MAX,int(d.r)+rent)}
    const was=before.get(i),now=street(c,i);now.s.forEach((s,k)=>{for(let x=was.s[k];x<s;x++){coins+=COINS[x];if(x===s-1)news.push({i,name:names(c,i),task:TASKS[k].n,step:s,full:now.full&&!was.full})}});
-   const gr=SQ[i].g,paid=(PREF.estateDistricts??={})[c]??=[];if(now.full&&!paid.includes(gr)&&district(c,gr).have===GROUPS[gr].length){paid.push(gr);coins+=DISTRICT;news.unshift({i,name:CITY_DATA[c].gname[gr],district:true})}}
+   const gr=SQ[i].g,paid=(PREF.estateDistricts??={})[c]??=[];if(now.full&&!was.full&&!paid.includes(gr)&&district(c,gr).have===GROUPS[gr].length){paid.push(gr);coins+=DISTRICT;news.unshift({i,name:CITY_DATA[c].gname[gr],district:true})}}
   if(coins)addCoins(coins,'Building Mastery');else savePref();
   if(news.length)out.streets={news:news.sort((a,b)=>!!b.district-!!a.district||!!b.full-!!a.full||b.step-a.step),coins}}}catch(e){console.warn('Building Mastery',e)}
  return out}}
 // Lines for the results card: at most two, then how many more.
 function results(res){const S=res&&res.streets;if(!S)return'';return S.news.slice(0,2).map(x=>`<span class="bm-new">🏅 <b>${E(x.name)}</b> <span>${x.district?'District mastered!':x.full?'Street mastered!':x.task}</span>${x.district||x.full?'':` <span>${MED[x.step-1]}</span>`}</span>`).join('')+(S.news.length>2?`<span class="bm-new">+${S.news.length-2} more</span>`:'')+`<span class="bm-new">Building Mastery: +${nf(S.coins)} Coins</span>`}
+
+/* ---------- account save ----------
+   Streets travel with the player's account as plain highest-wins numbers (cloud-glue.js stores them in the profile's
+   'contract' values, which every deployed account server already accepts). Per street: o matches owned, b built to the
+   top, r rent visits, l rarity (1 = collected). Per city: m<n> milestone and d<district> rewards already paid, so a
+   second device never pays them again. */
+const GR=Object.keys(GROUPS),each=(o,f)=>{for(const c of Object.keys(o||{}))if(CITY_DATA[c]&&o[c])f(c,o[c])};
+function pack(){const out={},put=(k,v)=>{if(int(v))out['e.'+k]=int(v)};
+ each(PREF.estateMastery,(c,m)=>PROP_IDX.forEach(i=>put(c+'.'+i+'.o',m[i])));
+ each(PREF.estateDeeds,(c,m)=>PROP_IDX.forEach(i=>{put(c+'.'+i+'.b',m[i]?.b);put(c+'.'+i+'.r',m[i]?.r)}));
+ each(PREF.estateOwned,(c,l)=>{if(Array.isArray(l))PROP_IDX.forEach(i=>{if(l.includes(i))put(c+'.'+i+'.l',1)})});
+ each(PREF.estateRarity,(c,m)=>PROP_IDX.forEach(i=>{if(m[i]>1)put(c+'.'+i+'.l',Math.min(5,m[i]))}));
+ each(PREF.estateMilestones,(c,l)=>{if(Array.isArray(l))l.forEach(n=>put(c+'.m'+n,1))});
+ each(PREF.estateDistricts,(c,l)=>{if(Array.isArray(l))l.forEach(g=>{if(GR.includes(g))put(c+'.d'+g,1)})});return out}
+function unpack(vals){for(const [k,v0] of Object.entries(vals||{})){const p=k.split('.'),v=int(v0);if(p[0]!=='e'||!v||p.length<3||p.length>4||!Object.hasOwn(CITY_DATA,p[1]))continue;const c=p[1];
+  if(p.length===3){const n=+p[2].slice(1),g=p[2].slice(1);const add=(box,x)=>{const l=((PREF[box]??={})[c]??=[]);if(!l.includes(x))l.push(x)};if(p[2][0]==='m'&&[5,10,15,22].includes(n))add('estateMilestones',n);else if(p[2][0]==='d'&&GR.includes(g))add('estateDistricts',g);continue}
+  const i=+p[2];if(!PROP_IDX.includes(i))continue;const up=(o,key)=>{if(!(int(o[key])>=v))o[key]=v};
+  if(p[3]==='o')up((PREF.estateMastery??={})[c]??={},i);
+  else if(p[3]==='b'||p[3]==='r')up(((PREF.estateDeeds??={})[c]??={})[i]??={},p[3]);
+  else if(p[3]==='l'){const l=((PREF.estateOwned??={})[c]??=[]);if(!l.includes(i))l.push(i);const q=((PREF.estateRarity??={})[c]??={});if(v>1&&!(q[i]>=v))q[i]=Math.min(5,v)}}}
+// Another account takes over this device (its full backup is already made): its streets must not mix with the last one's.
+function clear(){for(const k of ['estateMastery','estateDeeds','estateOwned','estateRarity','estateMilestones','estateDistricts','estatePerk','estateFavourites','estateTitle'])delete PREF[k]}
 
 /* ---------- the screen ---------- */
 async function open(i,c=known(setup.city)){const s=street(c,i),g=SQ[i].g,d=district(c,g),lvl=s.s[0],C=CITY_DATA[c],top=s.n[1]?5:s.n[0]?3:1;
@@ -78,5 +100,5 @@ const st=document.createElement('style');st.id='skyline-building-mastery';st.tex
 .bm-dist{border-color:#e9c46a99}.bm-dist>i{grid-row:auto}.bm-dist.done{background:linear-gradient(90deg,#4a3b12,#0b2131)}
 @media(max-height:430px){.bm-modal .mh{font-size:18px;margin:0}.bm-body{margin:4px 0 0}.bm-tasks{gap:5px}.bm-modal{padding:8px 14px 10px!important}.bm-task{padding:4px 9px;gap:2px 9px}.bm-task>i{width:32px;height:32px;font-size:18px}.bm-task div>small{font-size:11px;line-height:1.15}.bm-task{grid-template-columns:32px minmax(0,1fr) auto}.bm-left img{max-height:32vh}}
 html.light .bm-left{background:radial-gradient(circle at 50% 40%,#fff,#dfe9f0 74%);color:#13284a}html.light .bm-left p{color:#42566f}html.light .bm-task{background:#fff;border-color:#d3dbe4;color:#13284a}html.light .bm-task>i{background:#e6eef4}html.light .bm-task div>small,html.light .bm-n small{color:#526781!important}html.light .bm-bar{background:#dbe4eb}html.light .bm-n{color:#7a5410}html.light .bm-steps em{background:#dbe4eb;color:#526781}html.light .bm-steps .s0{background:#c98548;color:#1a0f04}html.light .bm-steps .s1{background:#aebac3;color:#1b2430}html.light .bm-steps .s2{background:#e9c46a;color:#1a1406}html.light .bm-dist.done{background:#fff3d2}`;document.head.append(st);
-window.SkylineBuildingMastery=Object.freeze({TASKS,COINS,DISTRICT,street,mastered,district,total,open,results,sheet,plaque});
+window.SkylineBuildingMastery=Object.freeze({TASKS,COINS,DISTRICT,street,mastered,district,total,open,results,sheet,plaque,pack,unpack,clear});
 })();

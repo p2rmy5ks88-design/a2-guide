@@ -52,6 +52,16 @@ const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.jso
  // 6. Reload keeps owner and state; no double counting.
  await A.page.reload();await A.page.waitForFunction(()=>typeof SkylineCloud==='object');await A.page.evaluate(()=>SkylineCloud.sync());
  check('reload keeps the same balance',await A.page.evaluate(()=>PREF.coins)===800&&(await profile.get('alice')).coins===800);
+ // 6b. Streets (collected, rarity, Building Mastery and claimed rewards) follow the account, highest value wins.
+ {await A.page.evaluate(async()=>{PREF.estateOwned={skyline:[1,2,4]};PREF.estateRarity={skyline:{1:4,2:2}};PREF.estateMastery={skyline:{1:15,2:15,4:3}};PREF.estateDeeds={skyline:{1:{b:12,r:100},2:{b:5,r:41}}};PREF.estateMilestones={skyline:[5]};PREF.estateDistricts={skyline:['navy']};savePref();await new Promise(r=>setTimeout(r,50));await SkylineCloud.sync()});
+  const srv=(await profile.get('alice')).max.contract;check('streets are saved to the account',srv['e.skyline.1.l']===4&&srv['e.skyline.4.l']===1&&srv['e.skyline.1.b']===12&&srv['e.skyline.2.r']===41&&srv['e.skyline.m5']===1&&srv['e.skyline.dnavy']===1);
+  const seen=await B.page.evaluate(async()=>{PREF.estateMastery={skyline:{4:7}};savePref();await new Promise(r=>setTimeout(r,50));await SkylineCloud.sync();return{own:PREF.estateOwned.skyline.slice().sort(),lv:PREF.estateRarity.skyline,full:SkylineBuildingMastery.mastered('skyline',1),o:PREF.estateMastery.skyline,claimed:PREF.estateMilestones.skyline,d:PREF.estateDistricts.skyline,coins:PREF.coins}});
+  check('a second phone shows the same streets and cannot claim their rewards again',JSON.stringify(seen)===JSON.stringify({own:[1,2,4],lv:{1:4,2:2},full:true,o:{1:15,2:15,4:7},claimed:[5],d:['navy'],coins:800}));
+  await A.page.evaluate(()=>SkylineCloud.sync());check('the higher count comes back to the first phone',await A.page.evaluate(()=>PREF.estateMastery.skyline[4]===7&&PREF.estateDeeds.skyline[2].b===5));
+  await A.page.evaluate(()=>SkylineBuildingMastery.unpack({'e.nowhere.1.o':5,'e.skyline.3.o':5,'e.skyline.1.x':5,'e.skyline.m6':1,'e.skyline.dfoo':1,'e.skyline.1.l':99,'x.skyline.1.o':5}));check('unknown street data is ignored',await A.page.evaluate(()=>!PREF.estateMastery.nowhere&&!PREF.estateMastery.skyline[3]&&PREF.estateMilestones.skyline.length===1&&PREF.estateDistricts.skyline.length===1&&PREF.estateRarity.skyline[1]===5));
+  await A.page.evaluate(()=>{PREF.estateRarity.skyline[1]=4;savePref()});
+  const C=await device({coins:7,cloudOwner:'someone',estateOwned:{skyline:[21,23]},estateMastery:{skyline:{21:15}}},{uid:'carol'});await C.page.getByRole('button',{name:'Use this account',exact:true}).click();await C.page.waitForFunction(()=>PREF.cloudOwner==='carol');await C.page.evaluate(()=>SkylineCloud.sync());
+  check('another account on the same phone starts without the first one\'s streets',await C.page.evaluate(()=>!PREF.estateMastery&&!PREF.estateOwned)&&!(await profile.get('carol')).max.contract);await C.ctx.close()}
  // 7. Real account-section Restore handler, with the old page saving as Safari
  // backgrounds it. The restored local test resources must never become cloud deltas.
  async function recoveryPanel(page){await page.evaluate(()=>{
