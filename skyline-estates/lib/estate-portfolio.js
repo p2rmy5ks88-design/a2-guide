@@ -42,7 +42,7 @@ function maxCost(R){let sc=0;for(const r of R)if(r.collected)for(let l=r.lv+1;l<
 function weekKey(d=new Date()){const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));const day=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-day);const y=t.getUTCFullYear(),w=Math.ceil(((t-Date.UTC(y,0,1))/864e5+1)/7);return y+'-W'+w}
 function weekly(){const key=weekKey(),gs=Object.keys(GROUPS);let w=PREF.estateWeek;if(!w||w.key!==key){const n=+key.split('W')[1]||0;w={key,g:gs[n%gs.length],count:0,claimed:false};PREF.estateWeek=w}return w}
 const badge=lv=>`<span class="ep2-rar" style="--r:${RCO[lv-1]}">${RNAME[lv-1]}</span>`;
-const medal=ml=>ml?`<span class="ep2-medal m${ml}" title="${MNAME[ml]} mastery">${['','🥉','🥈','🥇'][ml]}</span>`:'';
+const medal=ml=>ml?`<img class="ep2-medal m${ml}" src="items/board/medal-${ml}.webp" alt="${MNAME[ml]} mastery" title="${MNAME[ml]} mastery">`:'';
 const chip=r=>`<i class="ep2-chip${r.collected?'':' missing'}" style="--r:${RCO[r.lv-1]}" aria-hidden="true">${r.collected?r.lv===5?'♛':r.lv:''}</i>`;
 
 function page(T){
@@ -238,7 +238,7 @@ const css=document.createElement('style');css.id='skyline-estate-portfolio';css.
 #title .ep2-street{display:flex;flex-direction:column;gap:4px;align-items:flex-start;min-height:44px;padding:10px 12px;border:1px solid #42667a;border-top:4px solid var(--r);border-radius:13px;background:#0d2a3b;color:#eef6f5;text-align:left;cursor:pointer}
 #title .ep2-street b{font-size:14px}#title .ep2-street em{font-style:normal;font-size:12px;color:#9fbac3}#title .ep2-street .ep2-ready{color:#8ff0b8;font-weight:800}
 #title .ep2-rar,.ep2-sheet .ep2-rar{display:inline-block;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--r) 25%,transparent);border:1px solid var(--r);color:#fff;font:800 11px/1.4 system-ui,sans-serif;vertical-align:middle}
-#title .ep2-medal,.ep2-sheet .ep2-medal{margin-left:4px;font-size:14px;vertical-align:middle}
+#title .ep2-medal,.ep2-sheet .ep2-medal{margin-left:4px;width:20px;height:20px;object-fit:contain;vertical-align:middle}
 #title .ep2-miles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
 #title .ep2-mile{display:flex;flex-direction:column;gap:3px;padding:10px 12px;border:1px solid #36586b;border-radius:14px;background:#0c2435}
 #title .ep2-mile b{color:#fff1cf;font-size:14px}#title .ep2-mile span{font-size:11.5px;color:#a9c8cf}#title .ep2-mile em{font-style:normal;font-size:12px;color:#d9c08a}

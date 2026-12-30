@@ -17,7 +17,7 @@ html.mt #ui #roster .pcard.cur .pn{max-width:150px;flex-wrap:nowrap}html.mt #ui 
 html.mt #ui #roster .tag{flex:none;white-space:nowrap}
 html.mt #ui #tools{gap:4px;flex-wrap:wrap-reverse;align-content:flex-start;max-height:calc(100% - 158px - env(safe-area-inset-bottom,0px))}
 html.mt #ui #round{font-size:12px;padding:5px 12px}html.mt #ui #round .rst{display:block}html.mt #ui #round .rsep{display:none}
-html.mt #ui #roster .pcard.cur{margin-top:5px;padding-top:7px}html.mt #ui #roster .nowtag{top:-8px}
+html.mt #ui #roster .pcard.cur{margin-top:5px;padding-top:7px}html.mt #ui #roster .nowtag{top:-8px;left:auto;right:5px;max-width:calc(100% - 8px);overflow:hidden;text-overflow:ellipsis}
 html.mt #ui #log{transition:opacity .3s}
 html.mt #ui #log.calm-log{width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;color:transparent!important;overflow:hidden;font-size:0;transform:none}
 html.mt #ui #log.calm-log::before{content:'';position:absolute;inset:12px;background:linear-gradient(#f4d28b,#f4d28b) 0 1px/100% 2.5px no-repeat,linear-gradient(#f4d28b,#f4d28b) 0 50%/100% 2.5px no-repeat,linear-gradient(#f4d28b,#f4d28b) 0 calc(100% - 1px)/65% 2.5px no-repeat}
