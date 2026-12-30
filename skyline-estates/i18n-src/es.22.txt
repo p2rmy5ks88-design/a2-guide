@@ -120,3 +120,24 @@
 4601|ha evolucionado!
 4602|Dominaste todas las calles de aquí. Tus edificios en este distrito ya tienen su propio diseño.
 4603|¡Genial!
+4604|Insignia de ficha
+4605|Viajero
+4606|Pasa por la Salida con esta ficha
+4607|Cierra tratos con esta ficha
+4608|Pujador
+4609|Gana subastas con esta ficha
+4610|Coleccionista
+4611|Compra propiedades con esta ficha
+4612|Construye con esta ficha
+4613|En camino
+4614|Termina partidas con esta ficha
+4615|Ganador
+4616|Gana partidas con esta ficha
+4617|Aún sin insignia
+4618|Insignia de bronce
+4619|Insignia de plata
+4620|Insignia de oro
+4621|Insignia de ficha: +{#0} monedas
+4622|Falta {#0} paso para la próxima insignia.
+4623|Faltan {#0} pasos para la próxima insignia.
+4624|Las insignias son solo un adorno. Nunca cambian el poder de una ficha.

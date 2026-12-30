@@ -120,3 +120,24 @@
 4601|berevolusi!
 4602|Kamu menguasai semua jalan di sini. Bangunanmu di distrik ini kini punya desain sendiri.
 4603|Mantap!
+4604|Lencana Bidak
+4605|Penglaju
+4606|Lewati Start dengan bidak ini
+4607|Selesaikan pertukaran dengan bidak ini
+4608|Penawar
+4609|Menangkan lelang dengan bidak ini
+4610|Kolektor
+4611|Beli properti dengan bidak ini
+4612|Membangun dengan bidak ini
+4613|Di perjalanan
+4614|Selesaikan pertandingan dengan bidak ini
+4615|Pemenang
+4616|Menangkan pertandingan dengan bidak ini
+4617|Belum ada lencana
+4618|Lencana perunggu
+4619|Lencana perak
+4620|Lencana emas
+4621|Lencana bidak: +{#0} koin
+4622|{#0} langkah lagi untuk lencana berikutnya.
+4623|{#0} langkah lagi untuk lencana berikutnya.
+4624|Lencana hanya hiasan. Tidak pernah mengubah kekuatan bidak.

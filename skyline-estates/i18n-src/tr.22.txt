@@ -120,3 +120,24 @@
 4601|evrim geçirdi!
 4602|Buradaki her sokakta ustalaştın. Bu bölgedeki binaların artık kendi tasarımına sahip.
 4603|Harika!
+4604|Piyon Rozeti
+4605|Yolcu
+4606|Bu piyonla Başlangıçtan geç
+4607|Bu piyonla takas yap
+4608|Teklifçi
+4609|Bu piyonla açık artırma kazan
+4610|Koleksiyoncu
+4611|Bu piyonla mülk satın al
+4612|Bu piyonla inşa et
+4613|Yollarda
+4614|Bu piyonla maç bitir
+4615|Kazanan
+4616|Bu piyonla maç kazan
+4617|Henüz rozet yok
+4618|Bronz rozet
+4619|Gümüş rozet
+4620|Altın rozet
+4621|Piyon rozeti: +{#0} jeton
+4622|Sonraki rozete {#0} adım kaldı.
+4623|Sonraki rozete {#0} adım kaldı.
+4624|Rozetler sadece gösteriş içindir. Piyonun gücünü asla değiştirmez.

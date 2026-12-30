@@ -150,6 +150,7 @@ jobs:
           t 'node skyline-estates/tests/rent-notes-browser.cjs'
           t 'node skyline-estates/tests/friend-inbox-browser.cjs'
           t 'node skyline-estates/tests/building-mastery-browser.cjs'
+          t 'node skyline-estates/tests/token-badges-browser.cjs'
           t 'node skyline-estates/tests/career-model.cjs'
           t 'node skyline-estates/tests/origins-round-study.cjs'
           t 'node skyline-estates/tests/living-city-parity.cjs 6 2'

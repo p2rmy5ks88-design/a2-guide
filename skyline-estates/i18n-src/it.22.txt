@@ -120,3 +120,24 @@
 4601|si è evoluto!
 4602|Hai padroneggiato tutte le vie qui. I tuoi edifici in questo quartiere hanno ora un loro stile.
 4603|Ottimo!
+4604|Distintivo pedina
+4605|Pendolare
+4606|Passa dal Via con questa pedina
+4607|Concludi scambi con questa pedina
+4608|Offerente
+4609|Vinci aste con questa pedina
+4610|Collezionista
+4611|Compra proprietà con questa pedina
+4612|Costruisci con questa pedina
+4613|In viaggio
+4614|Finisci partite con questa pedina
+4615|Vincitore
+4616|Vinci partite con questa pedina
+4617|Ancora nessun distintivo
+4618|Distintivo di bronzo
+4619|Distintivo d’argento
+4620|Distintivo d’oro
+4621|Distintivo pedina: +{#0} monete
+4622|Manca {#0} passo al prossimo distintivo.
+4623|Mancano {#0} passi al prossimo distintivo.
+4624|I distintivi sono solo estetici. Non cambiano mai il potere di una pedina.

@@ -120,3 +120,24 @@
 4601|hat sich entwickelt!
 4602|Du hast hier jede Straße gemeistert. Deine Gebäude in diesem Viertel haben jetzt ihr eigenes Design.
 4603|Super!
+4604|Figuren-Abzeichen
+4605|Pendler
+4606|Komm mit dieser Figur über Start
+4607|Schließ mit dieser Figur Tauschgeschäfte ab
+4608|Bieter
+4609|Gewinne mit dieser Figur Auktionen
+4610|Sammler
+4611|Kaufe mit dieser Figur Grundstücke
+4612|Baue mit dieser Figur
+4613|Unterwegs
+4614|Beende Partien mit dieser Figur
+4615|Sieger
+4616|Gewinne Partien mit dieser Figur
+4617|Noch kein Abzeichen
+4618|Bronze-Abzeichen
+4619|Silber-Abzeichen
+4620|Gold-Abzeichen
+4621|Figuren-Abzeichen: +{#0} Münzen
+4622|Noch {#0} Stufe bis zum nächsten Abzeichen.
+4623|Noch {#0} Stufen bis zum nächsten Abzeichen.
+4624|Abzeichen sind nur Schmuck. Sie ändern nie die Kraft einer Figur.

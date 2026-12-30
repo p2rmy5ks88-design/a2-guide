@@ -120,3 +120,24 @@
 4601|har utvecklats!
 4602|Du har bemästrat alla gator här. Dina byggnader i distriktet har nu en egen design.
 4603|Toppen!
+4604|Pjäsmärke
+4605|Pendlare
+4606|Passera Start med pjäsen
+4607|Gör byten med pjäsen
+4608|Budgivare
+4609|Vinn auktioner med pjäsen
+4610|Samlare
+4611|Köp fastigheter med pjäsen
+4612|Bygg med pjäsen
+4613|På väg
+4614|Avsluta matcher med pjäsen
+4615|Vinnare
+4616|Vinn matcher med pjäsen
+4617|Inget märke än
+4618|Bronsmärke
+4619|Silvermärke
+4620|Guldmärke
+4621|Pjäsmärke: +{#0} mynt
+4622|{#0} steg kvar till nästa märke.
+4623|{#0} steg kvar till nästa märke.
+4624|Märken är bara för syns skull. De ändrar aldrig pjäsens kraft.

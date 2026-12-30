@@ -120,3 +120,24 @@
 4601|a évolué !
 4602|Tu as maîtrisé toutes les rues d’ici. Tes bâtiments de ce quartier ont maintenant leur propre style.
 4603|Super !
+4604|Badge du pion
+4605|Voyageur
+4606|Passe par le Départ avec ce pion
+4607|Conclus des échanges avec ce pion
+4608|Enchérisseur
+4609|Gagne des enchères avec ce pion
+4610|Collectionneur
+4611|Achète des propriétés avec ce pion
+4612|Construis avec ce pion
+4613|En route
+4614|Termine des parties avec ce pion
+4615|Vainqueur
+4616|Gagne des parties avec ce pion
+4617|Pas encore de badge
+4618|Badge de bronze
+4619|Badge d’argent
+4620|Badge d’or
+4621|Badge du pion : +{#0} pièces
+4622|Encore {#0} étape pour le prochain badge.
+4623|Encore {#0} étapes pour le prochain badge.
+4624|Les badges sont décoratifs. Ils ne changent jamais le pouvoir d’un pion.

@@ -120,3 +120,24 @@
 4601|evoluiu!
 4602|Você dominou todas as ruas daqui. Seus prédios neste distrito agora têm design próprio.
 4603|Ótimo!
+4604|Insígnia do peão
+4605|Viajante
+4606|Passe pelo Início com este peão
+4607|Feche trocas com este peão
+4608|Licitante
+4609|Vença leilões com este peão
+4610|Colecionador
+4611|Compre propriedades com este peão
+4612|Construa com este peão
+4613|Na estrada
+4614|Termine partidas com este peão
+4615|Vencedor
+4616|Vença partidas com este peão
+4617|Ainda sem insígnia
+4618|Insígnia de bronze
+4619|Insígnia de prata
+4620|Insígnia de ouro
+4621|Insígnia do peão: +{#0} moedas
+4622|Falta {#0} etapa para a próxima insígnia.
+4623|Faltam {#0} etapas para a próxima insígnia.
+4624|As insígnias são só visuais. Nunca mudam o poder do peão.
