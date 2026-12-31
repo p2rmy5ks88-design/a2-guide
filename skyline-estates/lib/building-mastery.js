@@ -39,7 +39,9 @@ const names=(c,i)=>CITY_DATA[c].props[PROP_IDX.indexOf(i)][0];
    const was=before.get(i),now=street(c,i);now.s.forEach((s,k)=>{for(let x=was.s[k];x<s;x++){coins+=COINS[x];if(x===s-1)news.push({i,name:names(c,i),task:TASKS[k].n,step:s,full:now.full&&!was.full})}});
    const gr=SQ[i].g,paid=(PREF.estateDistricts??={})[c]??=[];if(now.full&&!was.full&&!paid.includes(gr)&&district(c,gr).have===GROUPS[gr].length){paid.push(gr);coins+=DISTRICT;news.unshift({i,name:CITY_DATA[c].gname[gr],district:true})}}
   if(coins)addCoins(coins,'Building Mastery');else savePref();
-  if(news.length)out.streets={news:news.sort((a,b)=>!!b.district-!!a.district||!!b.full-!!a.full||b.step-a.step),coins}}}catch(e){console.warn('Building Mastery',e)}
+  // The district that moved most, for the one Street Evolution line on the results card.
+  const evo=Object.keys(GROUPS).map(gr=>{const l=GROUPS[gr],done=l.reduce((n,i)=>n+street(c,i).done,0);return{g:gr,done,all:l.length*9,plus:done-l.reduce((n,i)=>n+before.get(i).done,0)}}).filter(x=>x.plus>0).sort((a,b)=>b.plus-a.plus||b.done/b.all-a.done/a.all)[0]||null;
+  if(news.length)out.streets={evo,news:news.sort((a,b)=>!!b.district-!!a.district||!!b.full-!!a.full||b.step-a.step),coins}}}catch(e){console.warn('Building Mastery',e)}
  return out}}
 // Lines for the results card: at most two, then how many more.
 function results(res){const S=res&&res.streets;if(!S)return'';return S.news.slice(0,2).map(x=>`<span class="bm-new">🏅 <b>${E(x.name)}</b> <span>${x.district?'District mastered!':x.full?'Street mastered!':x.task}</span>${x.district||x.full?'':` <span>${MED[x.step-1]}</span>`}</span>`).join('')+(S.news.length>2?`<span class="bm-new">+${S.news.length-2} more</span>`:'')+`<span class="bm-new">Building Mastery: +${nf(S.coins)} Coins</span>`}

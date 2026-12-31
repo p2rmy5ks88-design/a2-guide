@@ -103,7 +103,7 @@
     if(options?.html?.includes('class="endgrid"')){
       const earned=lastResult?.game===G?Math.max(0,balance()-(finishBalance??(balance()-lastResult.amount))):0;
       const note='<div class="sc-result"><b>Saved SC rewards: '+fmtSC(earned)+'</b><small>Final standings show match net worth, not a wallet deposit.'+(G?.scAssisted?' Practice complete: no trophies, career wins or building-upgrade eligibility were awarded. Play without the practice bonus to progress.':'')+'</small></div>';
-      options={...options,html:options.html+note};
+      if(earned>0||G?.scAssisted)options={...options,html:options.html+note}; // nothing saved: no box to say so
     }
     return oldModal.apply(this,[options]);
   };

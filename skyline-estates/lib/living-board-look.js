@@ -70,7 +70,7 @@ function refreshShadows(){try{if(typeof FAST!=='undefined'&&FAST)return;if(!S3||
 /* ---------- ownership rim on the plot base ---------- */
 {const _fb=famBase;famBase=function(p,col,mort){const r=_fb.apply(this,arguments);try{if(col&&!mort){const F=FM();
   // A bright band in the owner's colour around the top of the base, readable from the overview camera.
-  const rim=mat(col,{spec:.35,em:.32});bBox(p,rim,0,.094,.31,.62,.014,.022);bBox(p,rim,0,.094,-.31,.62,.014,.022);bBox(p,rim,.31,.094,0,.022,.014,.62);bBox(p,rim,-.31,.094,0,.022,.014,.62)}}catch(e){}return r}}
+  const rim=mat(col,{spec:.35,em:.32});for(const s of[-1,1]){bBox(p,rim,0,.09,s*.308,.652,.024,.036);bBox(p,rim,s*.308,.09,0,.036,.024,.652)}}}catch(e){}return r}}
 
 {const _uc=updateCell;updateCell=function(i,anim){const r=_uc.apply(this,arguments);try{if(!(typeof FAST!=='undefined'&&FAST)&&S3&&S3.plots&&S3.plots[i])castShadow(i)}catch(e){}return r}}
 

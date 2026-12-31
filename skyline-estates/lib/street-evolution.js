@@ -92,6 +92,8 @@ function strip(c){const got=GK.filter(g=>unlocked(c,g)).length;return`<section c
 
 const alive=(box,n)=>{const im=box?.querySelector('img');const LV=window.SkylineTokenLive;if(!im||!LV)return;const go=()=>{if(im.isConnected)LV.start(im,'evo-'+n)};requestAnimationFrame(go);box.onclick=()=>{if(LV.state()?.slug!=='evo-'+n)go();if(LV.poke())try{sfx('tap')}catch(e){}}};
 const live=(n,cls='')=>`<span class="evo-live ${cls}"><img src="${pic(n)}" alt=""></span>`;
+// Results screen: one line for the district that moved most in this match. A tap opens it large.
+function result(res){const e=res?.mastery?.streets?.evo;if(!e||!GROUPS[e.g])return'';const u=e.done>=e.all;return`<button type="button" class="evo-res${u?' got':''}" data-evo-view="${e.g}" style="--g:${GC[e.g]}"><img src="${pic(number(e.g))}" alt=""><span><small>Street Evolution</small><b>${esc(CITY_DATA[known(G?.set?.city)].gname[e.g])}</b><i class="evo-bar" aria-hidden="true"><i style="width:${e.done/e.all*100}%"></i></i></span><span class="evo-rn"><b>${e.done} / ${e.all}</b><em>+${e.plus}</em></span></button>`}
 // One design up close: the hotel, and every street that still needs work. A street opens its Building Mastery.
 async function view(g,c=known(setup.city)){if(!GROUPS[g])return;window.SkylineNews?.done('evo');document.querySelectorAll('.ep2-evo .sn-tag').forEach(x=>x.remove());const u=unlocked(c,g),d=B.district(c,g),C=CITY_DATA[c];
  const shown=modal({cls:'wide bm-modal evo-view',html:`<div class="bm-head"><div class="mh">Street Evolution</div><span>${esc(C.gname[g])}</span><div class="slotbar"></div></div><div class="bm-body"><div class="bm-left${u?' full':''}" style="--g:${GC[g]}">${live(number(g))}<b class="bm-pill m${u?4:0}">${u?'Unlocked':'Locked'}</b><p>${u?'Your buildings in this district use this look':'Master every street here to unlock this look'}</p></div>
@@ -116,7 +118,9 @@ html.calm .evo-stage *{animation-duration:.01s!important}@media(prefers-reduced-
 html.light #title .ep2-evo h3{color:#13284a}html.light .ep2-evo{background:linear-gradient(100deg,#fff8e6,#fff)}html.light .evo-row button{background:#fff;color:#13284a}#title .ep2-evo .evo-row small{color:#f4d28b}html.light #title .ep2-evo .evo-row small,html.light #title .ep2-evo header>span:last-child{color:#7a5410}html.light .evo-bar{background:#13284a22}html.light .evo-bar i{background:#2f8f5f}
 @media(max-height:500px){.ep2-evo{padding:6px 10px 7px}.ep2-evo header{margin-bottom:3px}.evo-row button{padding:2px 3px 3px;gap:1px}.evo-pic{width:42px;height:42px}}
 @media(max-width:700px){#title .ep2-evo{order:-1}}
+.evo-res{display:flex;align-items:center;gap:10px;width:100%;min-height:56px;margin:8px 0 4px;padding:4px 12px 4px 6px;border-radius:14px;border:1px solid #d6aa5a;background:linear-gradient(100deg,#1d4352,#10263a);color:#f2f5f7;font:inherit;text-align:left;cursor:pointer}.evo-res>img{width:52px;height:52px;object-fit:contain;flex:none}.evo-res>span:first-of-type{flex:1;min-width:0;display:grid;gap:2px}.evo-res small{font-size:11.5px;color:#c7d5e2}.evo-res b{font-size:14.5px;line-height:1.15}.evo-res .evo-bar{width:100%;height:6px}.evo-rn{display:grid;justify-items:end;white-space:nowrap}.evo-rn em{font-style:normal;font-weight:800;font-size:14px;color:#7fe0a8}
+html.light .evo-res{background:linear-gradient(100deg,#fff8e6,#fff);color:#13284a}html.light .evo-res small{color:#4a5f7a}html.light .evo-rn em{color:#1f7a4d}
 .evo-st{width:100%;min-height:44px;font:inherit;text-align:left;cursor:pointer}.evo-st .bm-bar{grid-column:2/-1}.evo-st .bm-n em{font-style:normal;font-size:16px}.evo-view .bm-left p{max-width:200px}
 `;document.head.append(st);
-window.SkylineStreetEvolution=Object.freeze({strip,view,live,alive,look,on,unlocked,number,pic,picture,mask,row,toggle,reveal,districts:GK});
+window.SkylineStreetEvolution=Object.freeze({strip,view,result,live,alive,look,on,unlocked,number,pic,picture,mask,row,toggle,reveal,districts:GK});
 })();
