@@ -154,6 +154,7 @@ jobs:
           t 'node skyline-estates/tests/whats-new-browser.cjs'
           t 'node skyline-estates/tests/late-rent-browser.cjs'
           t 'node skyline-estates/tests/token-drive-browser.cjs'
+          t 'node skyline-estates/tests/song-name-browser.cjs'
           t 'node skyline-estates/tests/career-model.cjs'
           t 'node skyline-estates/tests/origins-round-study.cjs'
           t 'node skyline-estates/tests/living-city-parity.cjs 6 2'
