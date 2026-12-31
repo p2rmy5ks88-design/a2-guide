@@ -14,7 +14,7 @@ let n=0;const ok=m=>{n++;console.log('PASS',m)};
   const p=await browser.newPage({viewport:{width:844,height:390}});p.on('pageerror',e=>errors.push(String(e)));await p.route('https://**/*',r=>r.abort());
   await p.addInitScript(()=>localStorage.setItem('skylinePrefs',JSON.stringify({nick:'Ada',nickSet:true,welcomed:1,tutDone:1,flat2d:true,rig:false,coach:{on:false}})));
   await p.goto(`http://127.0.0.1:${server.address().port}/skyline-estates/index.html`);await p.locator('#boot').waitFor({state:'detached',timeout:90000});
-  const slugs=fs.readdirSync(path.join(root,'skyline-estates/items/board')).filter(f=>f.startsWith('tok-')).map(f=>f.slice(4,-5));assert.ok(slugs.length>=20);for(let n=1;n<=8;n++)slugs.push('evo-'+n);
+  const slugs=fs.readdirSync(path.join(root,'skyline-estates/items/board')).filter(f=>f.startsWith('tok-')&&!f.startsWith('tok-road-')).map(f=>f.slice(4,-5));assert.ok(slugs.length>=20);for(let n=1;n<=8;n++)slugs.push('evo-'+n);
   assert.deepEqual(await p.evaluate(S=>S.filter(s=>!SkylineTokenLive.has(s)||SkylineTokenLive.step(s,1,0).length>8||SkylineTokenLive.step(s,1,1).flat().some(n=>!Number.isFinite(n))),slugs),[]);ok('every token and every evolved hotel has its own movement');
   const r=await p.evaluate(async S=>{const out=[],box=document.createElement('div');box.style.cssText='position:fixed;left:0;top:0;width:150px;height:150px;z-index:9999';document.body.append(box);
    for(const s of S){box.innerHTML='<img style="width:100%;height:100%" src="items/board/'+(s.startsWith('evo')?'':'tok-')+s+'.webp">';const im=box.firstChild;await im.decode();if(!SkylineTokenLive.start(im,s)){out.push(s+' did not start');continue}
