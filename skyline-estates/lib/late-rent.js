@@ -7,7 +7,10 @@ if(window.SkylineLateRent||typeof rentFor!=='function'||typeof newGame!=='functi
 const STEPS=[[40,2],[50,3],[60,4]],WARN=2,AHEAD=10; // the round box says it from 10 rounds before
 const on=(g=G)=>!!(g&&g.lateRent===1&&!g.online&&g.set&&(g.set.mode||'classic')==='classic');
 const at=r=>STEPS.reduce((x,[n,m])=>r>=n?m:x,1),times=(g=G)=>on(g)?at(g.round):1;
-{const _n=newGame;newGame=function(cfg){const r=_n.apply(this,arguments);if(cfg?.set?.mode==='classic'&&!cfg.set.career&&!cfg.set.maxRounds&&G)G.lateRent=1;return r}}
+// Marked only for a match set up on this device: an online room's first state must be exactly what the server expects.
+let here=false;
+if(typeof startFromSetup==='function'){const _s=startFromSetup;startFromSetup=function(){here=true;try{return _s.apply(this,arguments)}finally{here=false}}}
+{const _n=newGame;newGame=function(cfg){const r=_n.apply(this,arguments);if(here&&cfg?.set?.mode==='classic'&&!cfg.set.career&&!cfg.set.maxRounds&&G)G.lateRent=1;return r}}
 {const _r=rentFor;rentFor=function(){const r=_r.apply(this,arguments);return r?r*times():r}}
 const tell=(t,s)=>{log(`${t} ${s}`);if(FAST||typeof el!=='function')return;document.querySelectorAll('.lr-ban').forEach(b=>b.remove());const b=el('div','evban lr-ban',`<b>${esc(t)}</b><span>${esc(s)}</span>`);b.setAttribute('role','status');document.body.append(b);setTimeout(()=>b.classList.add('bye'),4200);setTimeout(()=>b.remove(),4700)};
 {const _a=advanceTurn;advanceTurn=function(){const was=G.round,x=_a.apply(this,arguments);if(G.round!==was&&on()&&!G.over){
