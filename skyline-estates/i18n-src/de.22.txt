@@ -161,3 +161,16 @@
 4642|Neu: Straßen-Evolution und Figuren-Abzeichen
 4643|Meistere alle Straßen eines Viertels, und deine Gebäude dort verändern sich dauerhaft. Alle acht Hotels siehst du oben im Portfolio.
 4644|Deine Figuren verdienen jetzt Bronze-, Silber- und Gold-Abzeichen. Du findest sie in der Sammlung.
+4645|Spiele, bis nur ein Vermieter übrig ist. Ab Runde 40 steigt die Miete.
+4646|Miete ×{#0}
+4647|Miete steigt bald
+4648|In {#0} Runden verdoppelt sich jede Miete auf dem Brett.
+4649|Jede Miete ist jetzt höher. In {#0} Runden steigt sie wieder.
+4650|Jede Miete bleibt höher, bis jemand gewinnt.
+4651|Spiele, bis nur ein Vermieter übrig ist. Ab Runde 40 verdoppelt sich die Miete und steigt dann weiter.
+4652|Miete ×{#0} ab Runde {#1}
+4653|deine Genehmigung: {#0} Extra-Rabatt aufs Bauen
+4654|Neutraler Markt
+4655|nächstes in Runde {#0}
+4656|Bauen in {@0} kostet {#0} weniger
+4657|Straßenmiete in {@0} {#0}

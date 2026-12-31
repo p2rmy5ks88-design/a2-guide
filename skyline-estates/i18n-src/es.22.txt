@@ -161,3 +161,16 @@
 4642|Nuevo: Evolución de calles e Insignias de ficha
 4643|Domina todas las calles de un distrito y tus edificios allí cambiarán para siempre. Mira los ocho hoteles en la parte superior de Portafolio.
 4644|Tus fichas ahora ganan insignias de bronce, plata y oro. Míralas en Colección.
+4645|Juega hasta que quede un solo casero. El alquiler sube desde la ronda 40.
+4646|Alquiler ×{#0}
+4647|El alquiler sube pronto
+4648|En {#0} rondas, todos los alquileres del tablero se duplican.
+4649|Todos los alquileres son más altos ahora. Vuelven a subir en {#0} rondas.
+4650|Todos los alquileres son más altos hasta que alguien gane.
+4651|Juega hasta que quede un solo casero. El alquiler se duplica desde la ronda 40 y sigue subiendo.
+4652|Alquiler ×{#0} desde ronda {#1}
+4653|tu permiso: {#0} extra de descuento al construir
+4654|Mercado neutral
+4655|próximo en la ronda {#0}
+4656|construir en {@0} cuesta {#0} menos
+4657|alquiler de calles en {@0} {#0}

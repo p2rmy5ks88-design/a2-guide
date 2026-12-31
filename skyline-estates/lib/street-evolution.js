@@ -79,7 +79,7 @@ if(BB){
   for(const s of[-1,1]){bBox(p,K.tower,s*.13,y+.28,Z+.176,.045,.6,.008);bBox(p,K.tower,s*.196,y+.28,Z,.008,.6,.16);bBox(p,K.gold,s*.075,y+.2,Z+.18,.018,1.02,.014)}bBox(p,K.tower,0,y+.2,Z+.18,.12,.92,.01);for(const s of[-.03,.03])bBox(p,K.gold,s,y+.2,Z+.188,.008,1.0,.008);
   for(let k=0;k<3;k++)for(const s of[-1,1])bBox(p,K.gold,s*(.05+k*.035),y+1.08-k*.07,Z+.14,.02,.2-k*.04,.02);at(p,'cone4',K.gold,0,y+1.56,Z,.055,.16,.055);at(p,'cone4',K.gold,0,y+1.45,Z,.055,.07,.055,[Math.PI,0,0]);bBox(p,K.lamp,0,y+1.4,Z,.05,.03,.05);gate(p,K,.12,.2);garden(p,K,false);for(const s of[-1,1])at(p,'cone',K.leaf,s*.25,y+.12,.24,.042,.24,.042);return y+1.66}];
  BB.evolved={kit:kits,tower:TOWER};
- if(typeof updateCell==='function'){const _u=updateCell;updateCell=function(i){const was=BB.look;BB.look=SQ[i]?.t==='prop'?inMatch(i):0;try{return _u.apply(this,arguments)}finally{BB.look=was}}}
+ if(typeof updateCell==='function'){const _u=updateCell;updateCell=function(i){const was=BB.look,wr=BB.roof,street=SQ[i]?.t==='prop';BB.look=street?inMatch(i):0;BB.roof=street?GC[SQ[i].g]:null;try{return _u.apply(this,arguments)}finally{BB.look=was;BB.roof=wr}}}
 }
 
 /* ---------- mastery screen and the reveal ---------- */

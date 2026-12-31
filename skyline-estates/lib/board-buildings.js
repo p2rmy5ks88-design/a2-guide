@@ -57,9 +57,9 @@ const MODEL=[
    bBox(p,K.wall,s*.2,y,.262,.14,.09,.025);bBox(p,K.wood,s*.08,y,.262,.1,.075,.012);bush(p,K,s*.2,y,.225,.045,.06);bush(p,K,s*.245,y,.225,.035,.075);bBox(p,K.solar,s*.13,y+h+.03,-.1,.14,.012,.16)}
   for(const s of[-1,1])for(const j of[.07,.3])bBox(p,K.lamp,s*.281,y+j,-.04,.006,.12,.05);return y+h+.08},
  // 3 · three rows of balconies, solar roof
- (p,K,F)=>{const y=Y0,fl=.2,n=3,h=fl*n;bBox(p,K.path,0,y,0,.58,.012,.58);bBox(p,K.side,0,y,-.07,.53,h,.36);for(const x of[-.27,-.09,.09,.27]){bBox(p,K.trim,x,y,-.045,.026,h+.055,.43)}
+ (p,K,F,R)=>{const y=Y0,fl=.2,n=3,h=fl*n;if(R)bBox(p,R,0,y+h-.045,.168,.53,.05,.014);bBox(p,K.path,0,y,0,.58,.012,.58);bBox(p,K.side,0,y,-.07,.53,h,.36);for(const x of[-.27,-.09,.09,.27]){bBox(p,K.trim,x,y,-.045,.026,h+.055,.43)}
   for(let i=0;i<3;i++){const x=(i-1)*.18;for(let k=0;k<n;k++){const yy=y+k*fl;bBox(p,(i+k*2)%4===1?K.flatDim:K.flat,x,yy,.112,.155,fl-.015,.012);if(k){bBox(p,K.trim,x,yy-.018,.155,.16,.022,.09);bBox(p,K.rail,x,yy+.004,.197,.155,.06,.006);bBox(p,K.gold,x,yy+.064,.197,.158,.006,.009);bush(p,K,x+(k%2?.055:-.055),yy,.17,.024,.045);bBox(p,K.leaf,x+(k%2?.055:-.055),yy-.03,.204,.04,.05,.012)}}
-   bBox(p,K.wood,x-.035,y,.121,.05,.14,.008);bBox(p,K.trim,x,y+h-.01,-.045,.18,.022,.42);at(p,'box',K.solar,x,y+h+.045,-.08,.135,.012,.22,[.28,0,0]);bBox(p,K.pot,x,y,.255,.12,.035,.06);bush(p,K,x-.03,y+.02,.255,.032);bush(p,K,x+.03,y+.02,.255,.038,.05)}
+   bBox(p,K.wood,x-.035,y,.121,.05,.14,.008);bBox(p,R||K.trim,x,y+h-.01,-.045,.18,.022,.42);if(R)at(p,'box',R,x,y+h+.05,-.055,.15,.016,.35,[.2,0,0]);else at(p,'box',K.solar,x,y+h+.045,-.08,.135,.012,.22,[.28,0,0]);bBox(p,K.pot,x,y,.255,.12,.035,.06);bush(p,K,x-.03,y+.02,.255,.032);bush(p,K,x+.03,y+.02,.255,.038,.05)}
   tree(p,K,.26,y,.25,.24);tree(p,K,-.265,y,.25,.27);return y+h+.08},
  // 4 · boutique hotel, tiled roof pavilion
  (p,K,F)=>{const y=Y0,h=.8;bBox(p,K.path,0,y,0,.58,.012,.58);bBox(p,K.hside,0,y,-.03,.46,h,.42);bBox(p,K.hotel,0,y,.183,.45,h,.012);
@@ -82,10 +82,12 @@ const MODEL=[
   for(const s of[-1,1]){palm(p,K,s*.245,y,.245,.3);palm(p,K,s*.17,y,.265,.22);palm(p,K,s*.26,y,.17,.24);bBox(p,K.pot,s*.21,y,.245,.13,.03,.06);bush(p,K,s*.21,y+.01,.25,.04)}return y+1.62}];
 function merged(key,make){const C=S3.BC||(S3.BC=new Map());let e=C.get(key);if(!e){const g=new Node(),top=make(g);mergeStatic(g,[]);e={top,parts:g.kids.map(k=>[k.geo,k.mat])};C.set(key,e)}
   const n=new Node();e.parts.forEach(([g,m])=>n.add(new Node(g,m)));return[n,e.top]}
-boardHouse=function(b,lv,col,mort){try{const[base]=merged('b'+col+(mort?1:0),g=>{famBase(g,col,mort);return 0});const EV=API.evolved,n=EV&&lv>0&&!mort?API.look|0:0;const[h,top]=n?merged('e'+n+'h'+lv,g=>lv===5?EV.tower[n](g,EV.kit(n)):MODEL[lv](g,EV.kit(n),FM())):merged('h'+lv,g=>MODEL[lv](g,kit(),FM()));b.add(base,h);b.rise=h;b.lv=lv;return top}catch(e){console.warn('Board buildings:',e);b.kids.length=0;b.rise=null;return _plain.apply(this,arguments)}};
+// A High rise carries the colour of its street on the roof (owner request 31 Dec 2026): the frame shows who owns it, the roof where it stands.
+const roofMat=c=>(S3.BR||(S3.BR={}))[c]||(S3.BR[c]=mat(c,{spec:.25,em:.1}));
+boardHouse=function(b,lv,col,mort){try{const[base]=merged('b'+col+(mort?1:0),g=>{famBase(g,col,mort);return 0});const EV=API.evolved,rf=lv===3&&!mort&&API.roof||'',R=rf?roofMat(rf):null,n=EV&&lv>0&&!mort?API.look|0:0;const[h,top]=n?merged('e'+n+'h'+lv+rf,g=>lv===5?EV.tower[n](g,EV.kit(n)):MODEL[lv](g,EV.kit(n),FM(),R)):merged('h'+lv+rf,g=>MODEL[lv](g,kit(),FM(),R));b.add(base,h);b.rise=h;b.lv=lv;return top}catch(e){console.warn('Board buildings:',e);b.kids.length=0;b.rise=null;return _plain.apply(this,arguments)}};
 /* Homes pop up; the Skyline Tower climbs out of its base. Upgrades keep the base still. */
 boardRise=function(b,top,sameOwner){if(!b.rise)return false;if(quiet())return true;const h=b.rise,tower=b.lv===5;if(!sameOwner){b.sc(1,.01,1);tween(300,t=>b.sc(1,Math.max(.01,t),1),eOut)}
   if(tower){h.p=[0,-top,0];tween(1500,t=>{h.p=[0,-top*(1-t),0]},eOut)}else{h.sc(.86,.01,.86);tween(560,t=>h.sc(.86+.14*t,Math.max(.01,t),.86+.14*t),eBack)}return true};
 // look: 1-8 while an evolved street is drawn (street-evolution.js), 0 otherwise.
-const API=window.SkylineBoardBuildings={look:0,evolved:null,kit,draws:lv=>{const e=S3&&S3.BC&&S3.BC.get('h'+lv);return e?e.parts.length:0}};
+const API=window.SkylineBoardBuildings={look:0,roof:null,evolved:null,kit,draws:lv=>{const e=S3&&S3.BC&&[...S3.BC].find(([k])=>k.startsWith('h'+lv))?.[1];return e?e.parts.length:0}};
 })();

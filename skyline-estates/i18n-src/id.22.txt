@@ -161,3 +161,16 @@
 4642|Baru: Evolusi Jalan dan Lencana Bidak
 4643|Kuasai semua jalan di sebuah distrik dan bangunanmu di sana berubah selamanya. Lihat kedelapan hotel di bagian atas Portofolio.
 4644|Bidakmu kini mendapat lencana perunggu, perak, dan emas. Lihat di Koleksi.
+4645|Main sampai tersisa satu tuan tanah. Sewa naik mulai ronde 40.
+4646|Sewa ×{#0}
+4647|Sewa segera naik
+4648|Dalam {#0} ronde, semua sewa di papan berlipat dua.
+4649|Semua sewa kini lebih tinggi. Naik lagi dalam {#0} ronde.
+4650|Semua sewa lebih tinggi sampai ada yang menang.
+4651|Main sampai tersisa satu tuan tanah. Sewa berlipat dua mulai ronde 40, lalu terus naik.
+4652|Sewa ×{#0} mulai ronde {#1}
+4653|izinmu: diskon bangun ekstra {#0}
+4654|Pasar netral
+4655|berikutnya di ronde {#0}
+4656|membangun di {@0} lebih murah {#0}
+4657|sewa jalan di {@0} {#0}

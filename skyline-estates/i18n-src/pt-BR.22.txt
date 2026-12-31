@@ -161,3 +161,16 @@
 4642|Novo: Evolução de ruas e Insígnias do peão
 4643|Domine todas as ruas de um distrito e seus prédios lá mudam para sempre. Veja os oito hotéis no topo do Portfólio.
 4644|Seus peões agora ganham insígnias de bronze, prata e ouro. Veja em Coleção.
+4645|Jogue até restar um só proprietário. O aluguel sobe a partir da rodada 40.
+4646|Aluguel ×{#0}
+4647|O aluguel vai subir
+4648|Em {#0} rodadas, todos os aluguéis do tabuleiro dobram.
+4649|Todos os aluguéis estão mais altos agora. Sobem de novo em {#0} rodadas.
+4650|Todos os aluguéis ficam mais altos até alguém vencer.
+4651|Jogue até restar um só proprietário. O aluguel dobra a partir da rodada 40 e continua subindo.
+4652|Aluguel ×{#0} na rodada {#1}
+4653|sua licença: {#0} extra de desconto na construção
+4654|Mercado neutro
+4655|próximo na rodada {#0}
+4656|construir em {@0} custa {#0} menos
+4657|aluguel das ruas em {@0} {#0}

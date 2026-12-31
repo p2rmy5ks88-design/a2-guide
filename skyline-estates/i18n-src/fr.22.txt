@@ -161,3 +161,16 @@
 4642|Nouveau : Évolution des rues et Badges du pion
 4643|Maîtrise toutes les rues d’un quartier et tes bâtiments y changent pour de bon. Découvre les huit hôtels en haut du Portefeuille.
 4644|Tes pions gagnent maintenant des badges de bronze, d’argent et d’or. Retrouve-les dans Collection.
+4645|Joue jusqu’à ce qu’il ne reste qu’un propriétaire. Les loyers montent dès la manche 40.
+4646|Loyer ×{#0}
+4647|Les loyers vont monter
+4648|Dans {#0} manches, tous les loyers du plateau doublent.
+4649|Tous les loyers sont plus élevés. Ils remontent dans {#0} manches.
+4650|Tous les loyers restent plus élevés jusqu’à la victoire.
+4651|Joue jusqu’à ce qu’il ne reste qu’un propriétaire. Les loyers doublent dès la manche 40, puis montent encore.
+4652|Loyer ×{#0} dès manche {#1}
+4653|ton permis : {#0} de réduction en plus
+4654|Marché neutre
+4655|prochain à la manche {#0}
+4656|construire à {@0} coûte {#0} de moins
+4657|loyers des rues à {@0} {#0}

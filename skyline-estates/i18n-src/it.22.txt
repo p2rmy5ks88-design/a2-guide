@@ -161,3 +161,16 @@
 4642|Novità: Evoluzione delle vie e Distintivi pedina
 4643|Padroneggia tutte le vie di un quartiere e i tuoi edifici lì cambieranno per sempre. Guarda gli otto hotel in cima al Portafoglio.
 4644|Le tue pedine ora ottengono distintivi di bronzo, argento e oro. Li trovi in Collezione.
+4645|Gioca finché resta un solo proprietario. L’affitto sale dal round 40.
+4646|Affitto ×{#0}
+4647|L’affitto salirà presto
+4648|Tra {#0} round ogni affitto sul tabellone raddoppia.
+4649|Ogni affitto ora è più alto. Salirà di nuovo tra {#0} round.
+4650|Ogni affitto resta più alto finché qualcuno vince.
+4651|Gioca finché resta un solo proprietario. L’affitto raddoppia dal round 40, poi continua a salire.
+4652|Affitto ×{#0} dal round {#1}
+4653|il tuo permesso: {#0} di sconto extra
+4654|Mercato neutro
+4655|prossimo al round {#0}
+4656|costruire a {@0} costa {#0} in meno
+4657|affitto delle vie a {@0} {#0}

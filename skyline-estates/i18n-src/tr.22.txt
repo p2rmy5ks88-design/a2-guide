@@ -161,3 +161,16 @@
 4642|Yeni: Sokak Evrimi ve Piyon Rozetleri
 4643|Bir bölgedeki tüm sokaklarda ustalaş, oradaki binaların kalıcı olarak değişsin. Sekiz otelin hepsi Portföyün en üstünde.
 4644|Piyonların artık bronz, gümüş ve altın rozet kazanıyor. Koleksiyonda gör.
+4645|Tek ev sahibi kalana kadar oyna. Kira 40. turdan itibaren artar.
+4646|Kira ×{#0}
+4647|Kira yakında artacak
+4648|{#0} tur sonra tahtadaki tüm kiralar ikiye katlanır.
+4649|Tüm kiralar artık daha yüksek. {#0} tur sonra yine artar.
+4650|Biri kazanana kadar tüm kiralar daha yüksek.
+4651|Tek ev sahibi kalana kadar oyna. Kira 40. turdan itibaren ikiye katlanır, sonra artmaya devam eder.
+4652|{#1}. turdan kira ×{#0}
+4653|iznin: inşaatta ek {#0} indirim
+4654|Nötr piyasa
+4655|sonraki {#0}. turda
+4656|{@0} bölgesinde inşaat {#0} daha ucuz
+4657|{@0} sokak kirası {#0}

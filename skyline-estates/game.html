@@ -4027,7 +4027,7 @@ const TOKEN_LV=[null,
   {name:'Legendary',col:'#e2b13c',ui:'#c9921a',cost:4000,pay:.15,rr:2,pass:1,txt:'Gold finish with a glowing base · Payday +15% · 2 re-rolls · Lucky Pass'},
   {name:'Mythic',col:'#b3122f',ui:'#c8203c',cost:12000,pay:.2,rr:2,pass:1,shield:1,coinX:.25,xpX:0,req:{wins:15,lvl:15},aura:'mythic',
     txt:'Crimson finish with a pulsing ember aura · Payday +20% · 2 re-rolls · Lucky Pass · Rent Shield (your first rent bill each game is halved) · +25% coins from every game with this token · Mythic title'},
-  {name:'Chaotic',col:'#2a1048',ui:'linear-gradient(90deg,#ff3f6c,#ffb02e,#3fd0ff,#8f3fd8)',cost:30000,pay:.25,rr:3,pass:2,shield:1,coinX:.5,xpX:.25,surge:1,req:{wins:40,lvl:30,league:'diamond'},aura:'chaos',
+  {name:'Chaotic',col:'#2a1048',ui:'linear-gradient(90deg,#ff3f6c,#ffb02e,#3fd0ff,#8f3fd8)',cost:30000,pay:.25,rr:3,pass:2,shield:1,coinX:.5,xpX:.25,surge:1,req:{wins:30,lvl:30,league:'diamond'},aura:'chaos',
     txt:'Shifting rainbow aura with orbiting sparks · Payday +25% · 3 re-rolls · 2 Lucky Passes · Rent Shield · Chaos Surge (your first trip past Start each game pays triple) · +50% coins and +25% XP from every game with this token · Chaotic title'}];
 
 // Each token has a distinct path built from the existing bounded perk mechanics.
@@ -4080,7 +4080,7 @@ const fusedDonor=t=>{const f=PREF.forge&&PREF.forge.fused&&PREF.forge.fused[t];c
 
 /* ================= TOKEN MASTERY: DEVICE PROFILE ================= */
 // Completed games only. Existing owned tiers are retained; future games use the earned tier.
-const TOKEN_MASTERY=[null,{xp:0,wins:0},{xp:200,wins:1},{xp:600,wins:3},{xp:1400,wins:7},{xp:3000,wins:15},{xp:6000,wins:40}];
+const TOKEN_MASTERY=[null,{xp:0,wins:0},{xp:200,wins:1},{xp:600,wins:3},{xp:1400,wins:7},{xp:3000,wins:15},{xp:6000,wins:30}];
 const masteryCount=n=>Number.isSafeInteger(n)&&n>=0?Math.min(n,1000000000):0;
 function tokenMastery(t,profile=PREF){const r=profile.tokenMastery?.tokens?.[t]||{};return{xp:masteryCount(r.xp),games:masteryCount(r.games),wins:masteryCount(profile.tokWins?.[t])}}
 function earnedTokenStage(t,profile=PREF){return Math.max(1,Math.min(6,masteryCount(profile.tokLv?.[t])||1))}
@@ -4107,7 +4107,7 @@ function grantTokenMastery(g,w,coins=0){if(!g||!g.over||g.sim||FAST)return null;
 /* ================= END TOKEN MASTERY ================= */
 
 /* ================= COLLECTION ECONOMY ================= */
-const TOKEN_UPGRADE=[null,{coins:0,wins:0},{coins:300,wins:1},{coins:900,wins:3},{coins:2400,wins:8},{coins:6000,wins:20},{coins:12000,wins:40}];
+const TOKEN_UPGRADE=[null,{coins:0,wins:0},{coins:300,wins:1},{coins:900,wins:3},{coins:2400,wins:8},{coins:6000,wins:20},{coins:12000,wins:30}];
 const ESTATE_UPGRADE=[null,{coins:0,wins:0},{coins:200,wins:1},{coins:600,wins:3},{coins:1600,wins:6},{coins:4000,wins:12}];
 /* Match coins were raised 15× on 21 Nov 2026 (owner decision): win 7,500, second 3,300, other finishes 1,875.
    Career boards multiply this base again, so they stay the better place to farm. */
@@ -4279,7 +4279,7 @@ function tokenHowText(t){const h=TOKEN_HOW[t]||{};if(h.holiday)return window.Sky
 function rewardText(r){if(!r)return 'Badge';const out=[];if(r.coins)out.push(fmtC(r.coins));if(r.token)out.push(TOKNAME[r.token]+' '+r.token);if(r.surr){const s=SURROUND_PREMIUM.find(x=>x.id===r.surr);out.push(s.name+' surround')}if(r.city)out.push(CITY_DATA[r.city].name);return out.join(' + ')}
 const achQ=[];let achBusy=false;
 function achAward(id){const a=ACH.find(x=>x.id===id);if(!a||achDone(a))return;PREF.ach[id]=Date.now();if(a.reward&&a.reward.surr)grantItem('surr',a.reward.surr);savePref();achQ.push(a);achShow();if(a.reward&&a.reward.coins)addCoins(a.reward.coins,a.name);if(typeof addXP==='function')addXP(150,a.name)}
-async function achShow(){if(achBusy||FAST)return;achBusy=true;while(achQ.length){while(typeof achHold==='function'&&achHold())await new Promise(r=>setTimeout(r,350));const a=achQ.shift();const b=el('div','achpop'+(a.tier?' t'+a.tier:''),`<span class="trophy">${a.tier?TIER_INFO[a.tier][1]:a.icon||a.medal||(a.lvl?'⭐':a.daily?'📅':'🏆')}</span><span><small>${a.kind||(a.lvl?'Level up':a.daily?'Daily':a.city?esc(CITY_DATA[a.city].name)+' achievement':a.medal?'City medal':(a.tier?TIER_INFO[a.tier][0]+' trophy':'Achievement unlocked'))}</small><b>${esc(a.name)}</b>${a.reward?`<em>${esc(rewardText(a.reward))}</em>`:a.xpText?`<em>${esc(a.xpText)}</em>`:a.xp?`<em>+${a.xp} XP${a.coins?' · +'+a.coins+' '+COIN:''}</em>`:''}</span>`);document.body.append(b);sfx('win');await new Promise(r=>setTimeout(r,3400));b.classList.add('bye');await new Promise(r=>setTimeout(r,400));b.remove()}achBusy=false}
+async function achShow(){if(achBusy||FAST)return;achBusy=true;while(achQ.length){while(typeof achHold==='function'&&achHold())await new Promise(r=>setTimeout(r,350));const a=achQ.shift();const b=el('div','achpop'+(a.tier?a.tier==='b'?' tbz':' t'+a.tier:''),`<span class="trophy">${a.tier?TIER_INFO[a.tier][1]:a.icon||a.medal||(a.lvl?'⭐':a.daily?'📅':'🏆')}</span><span><small>${a.kind||(a.lvl?'Level up':a.daily?'Daily':a.city?esc(CITY_DATA[a.city].name)+' achievement':a.medal?'City medal':(a.tier?TIER_INFO[a.tier][0]+' trophy':'Achievement unlocked'))}</small><b>${esc(a.name)}</b>${a.reward?`<em>${esc(rewardText(a.reward))}</em>`:a.xpText?`<em>${esc(a.xpText)}</em>`:a.xp?`<em>+${a.xp} XP${a.coins?' · +'+a.coins+' '+COIN:''}</em>`:''}</span>`);document.body.append(b);sfx('win');await new Promise(r=>setTimeout(r,3400));b.classList.add('bye');await new Promise(r=>setTimeout(r,400));b.remove()}achBusy=false}
 function achBump(){ACH.forEach(a=>{if(a.s&&!achDone(a)&&achProg(a)>=a.goal)achAward(a.id)});if(typeof charCheck==='function'&&!FAST)charCheck()}
 function trackable(){return G&&!G.sim&&!FAST}
 const localHumans=()=>G.players.filter(p=>!p.ai&&!p.bankrupt&&(!G.online||p.uid===NET.me));
@@ -7233,7 +7233,7 @@ function ev2Banner(e){const t=ev2Text(e),b=el('div','evban ev2ban',`<b>${esc(t.t
 function ev2Chip(){let c=$('#ev2chip');if(!G||!G.set||!G.set.events2||G.over||G.sim){if(c)c.remove();return}
   if(!c){c=el('button','ev2chip');c.id='ev2chip';c.type='button';c.onclick=()=>{sfx('tap');ev2Info()};$('#ui').append(c)}
   const e=G.ev2,s=ev2State(e);
-  if(e&&s!=='ended'){const t=ev2Text(e);c.className='ev2chip'+(s==='active'?' on':'');c.innerHTML=`<b>${esc(t.title)}</b><span>${esc(t.eff)} · ${esc(ev2Left(e))}</span>`}
+  if(e&&s!=='ended'){const t=ev2Text(e);c.className='ev2chip'+(s==='active'?' on':'');c.innerHTML=`<b>${esc(t.title)}</b><span><i>${esc(t.eff)}</i> · <i>${esc(ev2Left(e))}</i></span>`}
   else{c.className='ev2chip idle';c.innerHTML=`<b>🏙️ Strategic events</b><span>Next event in round ${G.ev2Next||EV2_FIRST}</span>`}}
 function ev2Info(){if(!G)return;const e=G.ev2,s=ev2State(e),live=e&&s!=='ended';
   const rows=live?e.targets.map(i=>{const o=G.own[i],ow=o.o>=0?P(o.o):null,extra=e.kind==='rent'?`rent now ${o.o>=0&&!o.m?fmt(rentFor(i,7)):'—'}`:`build now ${fmt(SQ[i].h-Math.round(SQ[i].h*e.pct/100))} (was ${fmt(SQ[i].h)})`;
@@ -7342,7 +7342,7 @@ SUBS.progress.unshift(['spotlight','Spotlight']);SEC_OF.spotlight='progress';
 {const _pp=paneP;paneP=function(T){const r=_pp.apply(this,arguments);try{const S=spotNow();if(S&&!T.querySelector('.spban')){const n=Math.min(SPOT_GOAL,spotCount(S.id)),R=roofDef(S.reward),b=el('button','spban',`<i>🌆</i><span><small>City Spotlight · ${esc(S.cityName)}</small><b>${spotClaimable()?'Reward ready: '+esc(R.name):`${n} / ${SPOT_GOAL} matches → ${esc(R.name)}`}</b></span><em>→</em>`);b.type='button';b.onclick=()=>homeTab('spotlight');const host=T.querySelector('.hero, .herotxt')||T.firstElementChild;if(host)host.append(b);else T.prepend(b)}}catch(e){}return r}}
 (function(){const st=document.createElement('style');st.textContent=`
 #ui .ev2chip{position:absolute;top:max(10px,env(safe-area-inset-top,0px));right:calc(max(16px,env(safe-area-inset-right,0px)) + 62px);max-width:clamp(170px,24vw,320px);display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:6px 14px;border-radius:14px;border:1px solid #c9a75a88;background:#0d2433e6;color:#f4ecd8;font:600 12px/1.25 var(--body);text-align:left;box-shadow:0 4px 14px #0006;cursor:pointer}
-#ui .ev2chip b{font-size:12.5px;color:#f2cf78;max-width:100%}#ui .ev2chip span{opacity:.92;max-width:100%;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#ui .ev2chip b{font-size:12.5px;color:#f2cf78;max-width:100%}#ui .ev2chip i{font-style:normal}#ui .ev2chip span{opacity:.92;max-width:100%;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 #ui .ev2chip.on{border-color:#f2cf78;box-shadow:0 0 0 2px #f2cf7855,0 4px 14px #0006}#ui .ev2chip.idle b{color:#cfe0ea}
 .ev2ban{background:#10283a!important;border:2px solid #f2cf78}.ev2deed{margin:8px 10px 0;padding:7px 9px;border-radius:9px;background:#fff4d6;color:#3b2a06;font-size:12px;line-height:1.35}.ev2deed b{color:#7a4b00}
 .ev2modal table.ev2t{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}.ev2modal .ev2t td{padding:5px 6px;border-bottom:1px solid #ffffff1a}.ev2sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
@@ -7389,7 +7389,7 @@ setTimeout(()=>{try{const c=(new URLSearchParams(location.search).get('join')||'
 <script src="./lib/tour-skins.js"></script><script src="./lib/classic-fx.js"></script><script src="./lib/hub-design.js"></script>
 <script src="./lib/collection-ladder.js"></script>
 <script src="./lib/season-live.js"></script><script src="./lib/inbox.js"></script><script src="./lib/i18n.js"></script><script src="./lib/season-design.js"></script>
-<script src="./lib/power-ups.js"></script><script src="./lib/career.js"></script><script src="./lib/landmarks.js"></script><script src="./lib/collection-tokens.js"></script><script src="./lib/token-forge.js"></script><script src="./lib/vault.js"></script><script src="./lib/rankings.js"></script><script src="./lib/board-buildings.js"></script><script src="./lib/match-tidy.js"></script><script src="./lib/career-scenes.js"></script><script src="./lib/token-trails.js"></script><script src="./lib/token-live.js"></script><script src="./lib/rent-notes.js"></script><script src="./lib/whats-new.js"></script><script src="./lib/building-mastery.js"></script><script src="./lib/street-evolution.js"></script><script src="./lib/token-badges.js"></script>
+<script src="./lib/power-ups.js"></script><script src="./lib/career.js"></script><script src="./lib/landmarks.js"></script><script src="./lib/collection-tokens.js"></script><script src="./lib/token-forge.js"></script><script src="./lib/vault.js"></script><script src="./lib/rankings.js"></script><script src="./lib/board-buildings.js"></script><script src="./lib/match-tidy.js"></script><script src="./lib/career-scenes.js"></script><script src="./lib/token-trails.js"></script><script src="./lib/token-live.js"></script><script src="./lib/rent-notes.js"></script><script src="./lib/late-rent.js"></script><script src="./lib/whats-new.js"></script><script src="./lib/building-mastery.js"></script><script src="./lib/street-evolution.js"></script><script src="./lib/token-badges.js"></script>
 <script src="./lib/cloud-config.js"></script>
 <script src="./lib/account-controller.js"></script>
 <script src="./lib/account-firebase.js"></script>

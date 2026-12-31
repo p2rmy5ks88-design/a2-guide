@@ -49,13 +49,13 @@ const set=(e,o)=>{for(const k in o)if(o[k]===''){if(e.style.getPropertyValue(k))
 const box=e=>{const r=e.getBoundingClientRect(),u=U.getBoundingClientRect();return rot()?{l:r.top-u.top,t:u.right-r.right,r:r.bottom-u.top,b:u.right-r.left,w:r.height,h:r.width}:{l:r.left-u.left,t:r.top-u.top,r:r.right-u.left,b:r.bottom-u.top,w:r.width,h:r.height}};
 const on=e=>{if(!e||e.hidden)return false;const c=getComputedStyle(e);return c.display!=='none'&&c.visibility!=='hidden'&&e.getClientRects().length>0};
 const zoom=e=>+getComputedStyle(e).zoom||1;
-const PLACED={prompt:['max-width'],roster:['top','max-height'],tools:['top','max-height','gap'],round:['max-width'],radio:['left','bottom'],log:['left','max-width','transform'],toast:['top','left','max-width'],boardKitChip:['right','max-width','font-size'],auroraChip:['right','max-width','font-size'],timer:['right','top'],duelTimer:['right','top']};
+const PLACED={prompt:['max-width'],roster:['top','max-height'],tools:['top','max-height','gap'],round:['max-width'],radio:['left','bottom'],log:['left','max-width','transform'],toast:['top','left','max-width'],boardKitChip:['right','max-width','font-size'],auroraChip:['right','max-width','font-size'],ev2chip:['right','max-width','font-size'],timer:['right','top'],duelTimer:['right','top']};
 const clear=()=>{for(const id in PLACED){const e=$id(id);if(e)set(e,Object.fromEntries(PLACED[id].map(k=>[k,''])))}const h=document.querySelector('#skyAssist .sa-hint');if(h)set(h,{left:'',top:'',transform:'','max-width':''});};
 function tidy(){
  const iw=innerWidth,ih=innerHeight,W0=rot()?ih:iw,H0=rot()?iw:ih,phone=W0>H0&&H0<=500;
  if(root.classList.contains('mt')!==phone){root.classList.toggle('mt',phone);if(!phone)clear()}
  if(!phone||U.hidden||typeof G==='undefined'||!G||!U.offsetWidth)return;
- const ub=box(U),W=ub.w,H=ub.h,P=$id('prompt'),R=$id('roster'),T=$id('tools'),A=$id('acts'),N=$id('round'),as=$id('skyAssist'),chip=[$id('boardKitChip'),$id('auroraChip')].find(on);
+ const ub=box(U),W=ub.w,H=ub.h,P=$id('prompt'),R=$id('roster'),T=$id('tools'),A=$id('acts'),N=$id('round'),as=$id('skyAssist'),chip=[$id('boardKitChip'),$id('auroraChip'),$id('ev2chip')].find(on);
  const acts=on(A)&&A.children.length?box(A):null;set(T,{top:'','max-height':'none'});let tb=box(T);const sr=W-tb.r,sl=box(N).l;
  // right column: tools stop above the action buttons (and leave their usual room free between turns)
  // they start a little higher when that keeps them in one column

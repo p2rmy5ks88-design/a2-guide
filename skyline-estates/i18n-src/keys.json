@@ -4643,5 +4643,18 @@
 "Own a street, build it all the way up and collect rent there to master it.",
 "New: Street Evolution and Token Badges",
 "Master every street in a district and your buildings there change for good. See all eight hotels at the top of Portfolio.",
-"Your tokens now earn Bronze, Silver and Gold badges. See them in Collection."
+"Your tokens now earn Bronze, Silver and Gold badges. See them in Collection.",
+"Play until one landlord is left standing. Rent rises from round 40.",
+"Rent ×{#0}",
+"Rent rises soon",
+"In {#0} rounds, every rent on the board doubles.",
+"Every rent on the board is higher now. It rises again in {#0} rounds.",
+"Every rent on the board is higher until someone wins.",
+"Play until one landlord is left standing. Rent doubles from round 40, then keeps rising.",
+"Rent ×{#0} from round {#1}",
+"your permit: extra {#0} off building",
+"Neutral market",
+"next in round {#0}",
+"building in {@0} costs {#0} less",
+"street rent in {@0} {#0}"
 ]
