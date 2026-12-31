@@ -174,3 +174,5 @@
 4655|próximo na rodada {#0}
 4656|construir em {@0} custa {#0} menos
 4657|aluguel das ruas em {@0} {#0}
+4658|{@0} tirou {#0} + {#1}
+4659|{@0} tirou {#0} + {#1} (dupla)

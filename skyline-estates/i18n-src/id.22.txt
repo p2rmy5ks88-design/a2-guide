@@ -174,3 +174,5 @@
 4655|berikutnya di ronde {#0}
 4656|membangun di {@0} lebih murah {#0}
 4657|sewa jalan di {@0} {#0}
+4658|{@0} mendapat {#0} + {#1}
+4659|{@0} mendapat {#0} + {#1} (kembar)

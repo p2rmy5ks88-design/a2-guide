@@ -174,3 +174,5 @@
 4655|sonraki {#0}. turda
 4656|{@0} bölgesinde inşaat {#0} daha ucuz
 4657|{@0} sokak kirası {#0}
+4658|{@0} {#0} + {#1} attı
+4659|{@0} {#0} + {#1} attı (çift)

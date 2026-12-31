@@ -174,3 +174,5 @@
 4655|prossimo al round {#0}
 4656|costruire a {@0} costa {#0} in meno
 4657|affitto delle vie a {@0} {#0}
+4658|{@0} ha fatto {#0} + {#1}
+4659|{@0} ha fatto {#0} + {#1} (doppio)

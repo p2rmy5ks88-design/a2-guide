@@ -174,3 +174,5 @@
 4655|prochain à la manche {#0}
 4656|construire à {@0} coûte {#0} de moins
 4657|loyers des rues à {@0} {#0}
+4658|{@0} a fait {#0} + {#1}
+4659|{@0} a fait {#0} + {#1} (double)

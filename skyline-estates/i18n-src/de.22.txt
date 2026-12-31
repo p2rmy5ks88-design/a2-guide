@@ -174,3 +174,5 @@
 4655|nächstes in Runde {#0}
 4656|Bauen in {@0} kostet {#0} weniger
 4657|Straßenmiete in {@0} {#0}
+4658|{@0} würfelte {#0} + {#1}
+4659|{@0} würfelte {#0} + {#1} (Pasch)

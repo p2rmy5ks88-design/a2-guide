@@ -18,6 +18,8 @@ html.mt #ui #roster .tag{flex:none;white-space:nowrap}
 html.mt #ui #tools{gap:4px;flex-wrap:wrap-reverse;align-content:flex-start;max-height:calc(100% - 158px - env(safe-area-inset-bottom,0px))}
 html.mt #ui #round{font-size:12px;padding:5px 12px}html.mt #ui #round .rst{display:block}html.mt #ui #round .rsep{display:none}
 html.mt #ui #roster .pcard.cur{margin-top:5px;padding-top:7px}html.mt #ui #roster .nowtag{top:-8px;left:auto;right:5px;max-width:calc(100% - 8px);overflow:hidden;text-overflow:ellipsis}
+/* the dice result keeps to the corner: the moving token is in the middle of the screen (owner report 31 Dec 2026) */
+#ui #diceHud{left:auto;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 76px);transform:scale(.6);transform-origin:100% 100%}#ui #diceHud.on{transform:none}html.mt #ui #diceHud{box-sizing:border-box;gap:8px;padding:6px 10px 6px 6px}html.mt #ui #diceHud .dface{width:40px;height:40px}html.mt #ui #diceHud b{min-width:32px;font-size:26px}@media(max-width:740px){html.mt #ui #diceHud{gap:5px;padding:4px 8px 4px 4px;border-radius:14px}html.mt #ui #diceHud .dface{width:32px;height:32px;padding:4px}html.mt #ui #diceHud b{min-width:26px;font-size:21px}html.mt #ui #diceHud em{font-size:9.5px;padding:2px 6px;letter-spacing:0}}
 html.mt #ui #log{transition:opacity .3s}
 html.mt #ui #log.calm-log{width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;color:transparent!important;overflow:hidden;font-size:0;transform:none}
 html.mt #ui #log.calm-log::before{content:'';position:absolute;inset:12px;background:linear-gradient(#f4d28b,#f4d28b) 0 1px/100% 2.5px no-repeat,linear-gradient(#f4d28b,#f4d28b) 0 50%/100% 2.5px no-repeat,linear-gradient(#f4d28b,#f4d28b) 0 calc(100% - 1px)/65% 2.5px no-repeat}
@@ -49,7 +51,7 @@ const set=(e,o)=>{for(const k in o)if(o[k]===''){if(e.style.getPropertyValue(k))
 const box=e=>{const r=e.getBoundingClientRect(),u=U.getBoundingClientRect();return rot()?{l:r.top-u.top,t:u.right-r.right,r:r.bottom-u.top,b:u.right-r.left,w:r.height,h:r.width}:{l:r.left-u.left,t:r.top-u.top,r:r.right-u.left,b:r.bottom-u.top,w:r.width,h:r.height}};
 const on=e=>{if(!e||e.hidden)return false;const c=getComputedStyle(e);return c.display!=='none'&&c.visibility!=='hidden'&&e.getClientRects().length>0};
 const zoom=e=>+getComputedStyle(e).zoom||1;
-const PLACED={prompt:['max-width'],roster:['top','max-height'],tools:['top','max-height','gap'],round:['max-width'],radio:['left','bottom'],log:['left','max-width','transform'],toast:['top','left','max-width'],boardKitChip:['right','max-width','font-size'],auroraChip:['right','max-width','font-size'],ev2chip:['right','max-width','font-size'],timer:['right','top'],duelTimer:['right','top']};
+const PLACED={prompt:['max-width'],roster:['top','max-height'],tools:['top','max-height','gap'],round:['max-width'],radio:['left','bottom'],log:['left','max-width','transform'],toast:['top','left','max-width'],boardKitChip:['right','max-width','font-size'],auroraChip:['right','max-width','font-size'],ev2chip:['right','max-width','font-size'],timer:['right','top'],duelTimer:['right','top'],diceHud:['right','bottom']};
 const clear=()=>{for(const id in PLACED){const e=$id(id);if(e)set(e,Object.fromEntries(PLACED[id].map(k=>[k,''])))}const h=document.querySelector('#skyAssist .sa-hint');if(h)set(h,{left:'',top:'',transform:'','max-width':''});};
 function tidy(){
  const iw=innerWidth,ih=innerHeight,W0=rot()?ih:iw,H0=rot()?iw:ih,phone=W0>H0&&H0<=500;
@@ -82,11 +84,15 @@ function tidy(){
  const note=$id('toast');if(note){const w=band(40);set(note,{top:y,left:x0+w/2,'max-width':w})}
  // bottom row: round box · radio · log or trophy · action buttons
  if(on(radio))set(radio,{left:(rb?rb.r+GAP+2:sl),bottom:H-(rb?rb.b:H-12)});
- const b0=(on(radio)?box(radio).r:rb?rb.r:sl)+GAP+2,b1=(acts?acts.l:W-sr)-GAP-2,bw=b1-b0;
+ const b0=(on(radio)?box(radio).r:rb?rb.r:sl)+GAP+2,D=$id('diceHud'),low=H-(rb?rb.b:H-12);let edge=acts?acts.l-GAP-2:W-sr;
+ // the dice result sits in the bottom right corner, or beside the action buttons
+ if(on(D)&&D.classList.contains('on')){set(D,{right:W-edge,bottom:low});edge-=D.offsetWidth+GAP+2}
+ const b1=acts||edge<W-sr?edge:W-sr-GAP-2,bw=b1-b0;
  if(on(L)){if(L.classList.contains('calm-log'))set(L,{left:b0,transform:'none','max-width':''});else{set(L,{'max-width':Math.max(44,bw),transform:'none'});const lw=Math.min(bw,box(L).w);set(L,{left:b0+Math.max(0,Math.min(bw-lw,(W-lw)/2-b0))})}}
  for(const a of document.querySelectorAll('.achpop')){if(bw>=210)set(a,{left:b0+bw/2,'max-width':bw,bottom:''});else{const lift=H-Math.min(rb?rb.t:H,acts?acts.t:H)+GAP,l=listR+GAP+2,m=leftOf(H-lift-60,H-lift)-GAP;set(a,{left:(l+m)/2,'max-width':m-l,bottom:lift})}}
 }
 function soon(){if(queued)return;queued=1;requestAnimationFrame(()=>{queued=0;try{if(typeof FAST==='undefined'||!FAST)tidy()}catch(e){console.warn('Match layout',e)}})}
+{const D=$id('diceHud');if(D)new MutationObserver(soon).observe(D,{attributes:true,attributeFilter:['class']})}
 const watch=new MutationObserver(soon),seen=new WeakSet(),opts={childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden']};
 const follow=()=>{for(const id of['ui','skyAssist','boardKitChip','auroraChip','duelTimer']){const e=$id(id);if(e&&!seen.has(e)){seen.add(e);watch.observe(e,opts)}}};
 new MutationObserver(()=>{follow();soon()}).observe(document.body,{childList:true});follow();

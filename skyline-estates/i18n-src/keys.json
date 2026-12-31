@@ -4656,5 +4656,7 @@
 "Neutral market",
 "next in round {#0}",
 "building in {@0} costs {#0} less",
-"street rent in {@0} {#0}"
+"street rent in {@0} {#0}",
+"{@0} rolled {#0} + {#1}",
+"{@0} rolled {#0} + {#1} (doubles)"
 ]

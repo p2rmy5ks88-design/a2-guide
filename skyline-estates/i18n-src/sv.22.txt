@@ -174,3 +174,5 @@
 4655|nästa i runda {#0}
 4656|att bygga i {@0} kostar {#0} mindre
 4657|gatuhyran i {@0} {#0}
+4658|{@0} slog {#0} + {#1}
+4659|{@0} slog {#0} + {#1} (lika)
