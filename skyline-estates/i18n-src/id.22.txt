@@ -77,3 +77,102 @@
 4558|Hanya temanmu yang melihat bidak, trofi, kemenangan, progres Karier, koleksi, dan propertimu. Kamu bisa berhenti kapan saja.
 4559|Hanya temanmu yang melihat bidak, trofi, kemenangan, progres Karier, koleksi, dan propertimu.
 4560|Kalah
+4561|{@0}: pengunjung kini membayarmu {#0}
+4562|{@0} berhenti di {@1}. Kamu menerima {#0}
+4563|Hanya jalan Landmark yang bisa lebih tinggi dari Gedung tinggi. Miliki seluruh distrik untuk memilih Landmark-nya.
+4564|Semua orang di Peringkat bisa melihat kartu lengkapmu.
+4565|Hanya teman
+4566|Tampilkan ke semua
+4567|Tampilkan kartu lengkapku
+4568|Tampilkan kartu lengkapmu ke semua?
+4569|Semua orang di Peringkat akan melihat bidak, trofi, kemenangan, progres Karier, koleksi, dan propertimu. Kamu bisa mengubahnya kapan saja.
+4570|Hanya teman yang bisa melihat trofi dan koleksi pemain ini.
+4571|Tampilkan kartu lengkapku ke semua
+4572|Semua orang di Peringkat akan melihatnya, bukan hanya temanmu.
+4573|Kalian sekarang berteman.
+4574|Permintaan ditolak.
+4575|Terjadi kesalahan. Coba lagi.
+4576|Penguasaan Bangunan
+4577|Penagih sewa
+4578|Selesaikan pertandingan sambil memiliki jalan ini
+4579|Pertandingan saat kamu membangunnya sampai puncak
+4580|Pengunjung yang membayarmu sewa di sini
+4581|Penguasaan perunggu
+4582|Penguasaan perak
+4583|Penguasaan emas
+4584|Belum dikuasai
+4585|Jalan dikuasai
+4586|Jalan dikuasai!
+4587|Distrik dikuasai!
+4588|Penguasaan distrik
+4589|Kuasai semua jalan di distrik ini
+4590|{#0} dari {#1} langkah selesai
+4591|Selesai ✓
+4592|+{#0} koin
+4593|+{#0} lagi
+4594|Penguasaan Bangunan: +{#0} koin
+4595|Jalan dikuasai
+4596|Evolusi Jalan
+4597|Distrik ini punya desain bangunan sendiri
+4598|Kuasai semua jalan di sini untuk membuka tampilan ini
+4599|Tampilan evolusi
+4600|Tampilan asli
+4601|berevolusi!
+4602|Kamu menguasai semua jalan di sini. Bangunanmu di distrik ini kini punya desain sendiri.
+4603|Mantap!
+4604|Lencana Bidak
+4605|Penglaju
+4606|Lewati Start dengan bidak ini
+4607|Selesaikan pertukaran dengan bidak ini
+4608|Penawar
+4609|Menangkan lelang dengan bidak ini
+4610|Kolektor
+4611|Beli properti dengan bidak ini
+4612|Membangun dengan bidak ini
+4613|Di perjalanan
+4614|Selesaikan pertandingan dengan bidak ini
+4615|Pemenang
+4616|Menangkan pertandingan dengan bidak ini
+4617|Belum ada lencana
+4618|Lencana perunggu
+4619|Lencana perak
+4620|Lencana emas
+4621|Lencana bidak: +{#0} koin
+4622|{#0} langkah lagi untuk lencana berikutnya.
+4623|{#0} langkah lagi untuk lencana berikutnya.
+4624|Lencana hanya hiasan. Tidak pernah mengubah kekuatan bidak.
+4625|{#0} lagi
+4626|Kemenangan tercatat
+4627|Hasil bagus tercatat
+4628|Posisi terakhir: trofi dikurangi
+4629|Tidak ada trofi untuk posisi ini: menang, atau posisi 2 di permainan 3+ pemain
+4630|Musim {#0}: {#1} 🏆
+4631|total {#0}
+4632|🏆 Bagikan kemenangan
+4633|Bagikan kotaku
+4634|{#0} XP bidak
+4635|{#0} / {#1} XP ke level {#2}
+4636|Tingkat musim {#0} / {#1}
+4637|trofi
+4638|BARU
+4639|Berevolusi
+4640|Bangunanmu di distrik ini memakai tampilan ini
+4641|Untuk menguasai jalan, miliki, bangun sampai puncak, dan kumpulkan sewa di sana.
+4642|Baru: Evolusi Jalan dan Lencana Bidak
+4643|Kuasai semua jalan di sebuah distrik dan bangunanmu di sana berubah selamanya. Lihat kedelapan hotel di bagian atas Portofolio.
+4644|Bidakmu kini mendapat lencana perunggu, perak, dan emas. Lihat di Koleksi.
+4645|Main sampai tersisa satu tuan tanah. Sewa naik mulai ronde 40.
+4646|Sewa ×{#0}
+4647|Sewa segera naik
+4648|Dalam {#0} ronde, semua sewa di papan berlipat dua.
+4649|Semua sewa kini lebih tinggi. Naik lagi dalam {#0} ronde.
+4650|Semua sewa lebih tinggi sampai ada yang menang.
+4651|Main sampai tersisa satu tuan tanah. Sewa berlipat dua mulai ronde 40, lalu terus naik.
+4652|Sewa ×{#0} mulai ronde {#1}
+4653|izinmu: diskon bangun ekstra {#0}
+4654|Pasar netral
+4655|berikutnya di ronde {#0}
+4656|membangun di {@0} lebih murah {#0}
+4657|sewa jalan di {@0} {#0}
+4658|{@0} mendapat {#0} + {#1}
+4659|{@0} mendapat {#0} + {#1} (kembar)

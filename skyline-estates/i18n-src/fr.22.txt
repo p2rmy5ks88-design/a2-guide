@@ -77,3 +77,102 @@
 4558|Seuls vos amis verront votre pion, vos trophées, vos victoires, votre Carrière, votre collection et votre domaine. Vous pouvez arrêter à tout moment.
 4559|Seuls vos amis verront votre pion, vos trophées, vos victoires, votre Carrière, votre collection et votre domaine.
 4560|Défaites
+4561|{@0} : les visiteurs te paient maintenant {#0}
+4562|{@0} est tombé sur {@1}. Tu touches {#0}
+4563|Seule une rue Monument peut dépasser le Grand immeuble. Possède tout le quartier pour choisir son Monument.
+4564|Tout le monde dans le Classement peut voir ta fiche complète.
+4565|Amis seulement
+4566|Montrer à tous
+4567|Montrer ma fiche complète
+4568|Montrer ta fiche complète à tous ?
+4569|Tout le monde dans le Classement verra ton pion, tes trophées, tes victoires, ta Carrière, ta collection et ton domaine. Tu peux changer cela à tout moment.
+4570|Seuls les amis voient les trophées et la collection de ce joueur.
+4571|Montrer ma fiche complète à tous
+4572|Tout le monde dans le Classement la verra, pas seulement tes amis.
+4573|Vous êtes maintenant amis.
+4574|Demande refusée.
+4575|Un problème est survenu. Réessaie.
+4576|Maîtrise des bâtiments
+4577|Collecteur de loyers
+4578|Termine des parties en possédant cette rue
+4579|Parties où tu l’as construite jusqu’en haut
+4580|Visiteurs qui t’ont payé un loyer ici
+4581|Maîtrise bronze
+4582|Maîtrise argent
+4583|Maîtrise or
+4584|Pas encore maîtrisée
+4585|Rue maîtrisée
+4586|Rue maîtrisée !
+4587|Quartier maîtrisé !
+4588|Maîtrise du quartier
+4589|Maîtrise toutes les rues de ce quartier
+4590|{#0} étapes sur {#1}
+4591|Fait ✓
+4592|+{#0} pièces
+4593|+{#0} de plus
+4594|Maîtrise des bâtiments : +{#0} pièces
+4595|Rues maîtrisées
+4596|Évolution des rues
+4597|Ce quartier a son propre style de bâtiments
+4598|Maîtrise toutes les rues d’ici pour débloquer ce style
+4599|Style évolué
+4600|Style d’origine
+4601|a évolué !
+4602|Tu as maîtrisé toutes les rues d’ici. Tes bâtiments de ce quartier ont maintenant leur propre style.
+4603|Super !
+4604|Badge du pion
+4605|Voyageur
+4606|Passe par le Départ avec ce pion
+4607|Conclus des échanges avec ce pion
+4608|Enchérisseur
+4609|Gagne des enchères avec ce pion
+4610|Collectionneur
+4611|Achète des propriétés avec ce pion
+4612|Construis avec ce pion
+4613|En route
+4614|Termine des parties avec ce pion
+4615|Vainqueur
+4616|Gagne des parties avec ce pion
+4617|Pas encore de badge
+4618|Badge de bronze
+4619|Badge d’argent
+4620|Badge d’or
+4621|Badge du pion : +{#0} pièces
+4622|Encore {#0} étape pour le prochain badge.
+4623|Encore {#0} étapes pour le prochain badge.
+4624|Les badges sont décoratifs. Ils ne changent jamais le pouvoir d’un pion.
+4625|{#0} de plus
+4626|Victoire enregistrée
+4627|Belle place enregistrée
+4628|Dernière place : trophées retirés
+4629|Pas de trophée pour cette place : gagne ou finis 2e à 3 joueurs ou plus
+4630|Saison {#0} : {#1} 🏆
+4631|total {#0}
+4632|🏆 Partager ma victoire
+4633|Partager ma ville
+4634|{#0} XP du pion
+4635|{#0} / {#1} XP pour le niveau {#2}
+4636|Palier de saison {#0} / {#1}
+4637|trophées
+4638|NOUVEAU
+4639|Évolués
+4640|Tes bâtiments de ce quartier ont ce style
+4641|Pour maîtriser une rue, possède-la, construis-la jusqu’en haut et touche des loyers.
+4642|Nouveau : Évolution des rues et Badges du pion
+4643|Maîtrise toutes les rues d’un quartier et tes bâtiments y changent pour de bon. Découvre les huit hôtels en haut du Portefeuille.
+4644|Tes pions gagnent maintenant des badges de bronze, d’argent et d’or. Retrouve-les dans Collection.
+4645|Joue jusqu’à ce qu’il ne reste qu’un propriétaire. Les loyers montent dès la manche 40.
+4646|Loyer ×{#0}
+4647|Les loyers vont monter
+4648|Dans {#0} manches, tous les loyers du plateau doublent.
+4649|Tous les loyers sont plus élevés. Ils remontent dans {#0} manches.
+4650|Tous les loyers restent plus élevés jusqu’à la victoire.
+4651|Joue jusqu’à ce qu’il ne reste qu’un propriétaire. Les loyers doublent dès la manche 40, puis montent encore.
+4652|Loyer ×{#0} dès manche {#1}
+4653|ton permis : {#0} de réduction en plus
+4654|Marché neutre
+4655|prochain à la manche {#0}
+4656|construire à {@0} coûte {#0} de moins
+4657|loyers des rues à {@0} {#0}
+4658|{@0} a fait {#0} + {#1}
+4659|{@0} a fait {#0} + {#1} (double)

@@ -77,3 +77,102 @@
 4558|Piyonunu, kupalarını, galibiyetlerini, Kariyer ilerlemeni, koleksiyonunu ve mülklerini yalnızca arkadaşların görür. İstediğin zaman durdurabilirsin.
 4559|Piyonunu, kupalarını, galibiyetlerini, Kariyer ilerlemeni, koleksiyonunu ve mülklerini yalnızca arkadaşların görür.
 4560|Yenilgi
+4561|{@0}: ziyaretçiler artık sana {#0} öder
+4562|{@0}, {@1} karesine geldi. {#0} alırsın
+4563|Yalnızca Simge yapı sokağı Yüksek binadan daha yükseğe çıkabilir. Simge yapıyı seçmek için tüm bölgeye sahip ol.
+4564|Sıralamadaki herkes kartının tamamını görebilir.
+4565|Yalnızca arkadaşlar
+4566|Herkese göster
+4567|Kartımın tamamını göster
+4568|Kartının tamamı herkese gösterilsin mi?
+4569|Sıralamadaki herkes piyonunu, kupalarını, galibiyetlerini, Kariyer ilerlemeni, koleksiyonunu ve mülklerini görür. Bunu istediğin zaman değiştirebilirsin.
+4570|Bu oyuncunun kupalarını ve koleksiyonunu yalnızca arkadaşları görebilir.
+4571|Kartımın tamamını herkese göster
+4572|Yalnızca arkadaşların değil, Sıralamadaki herkes görür.
+4573|Artık arkadaşsınız.
+4574|İstek reddedildi.
+4575|Bir sorun oluştu. Tekrar dene.
+4576|Bina Ustalığı
+4577|Kira toplayıcı
+4578|Bu sokağa sahipken maç bitir
+4579|En üste kadar inşa ettiğin maçlar
+4580|Burada sana kira ödeyen ziyaretçiler
+4581|Bronz ustalık
+4582|Gümüş ustalık
+4583|Altın ustalık
+4584|Henüz ustalaşılmadı
+4585|Sokakta ustalaşıldı
+4586|Sokakta ustalaştın!
+4587|Bölgede ustalaştın!
+4588|Bölge ustalığı
+4589|Bu bölgedeki her sokakta ustalaş
+4590|{#1} adımdan {#0} tamam
+4591|Tamam ✓
+4592|+{#0} jeton
+4593|+{#0} tane daha
+4594|Bina Ustalığı: +{#0} jeton
+4595|Ustalaşılan sokaklar
+4596|Sokak Evrimi
+4597|Bu bölgenin kendine özgü bina tasarımı var
+4598|Bu görünümü açmak için buradaki her sokakta ustalaş
+4599|Evrimleşmiş görünüm
+4600|Eski görünüm
+4601|evrim geçirdi!
+4602|Buradaki her sokakta ustalaştın. Bu bölgedeki binaların artık kendi tasarımına sahip.
+4603|Harika!
+4604|Piyon Rozeti
+4605|Yolcu
+4606|Bu piyonla Başlangıçtan geç
+4607|Bu piyonla takas yap
+4608|Teklifçi
+4609|Bu piyonla açık artırma kazan
+4610|Koleksiyoncu
+4611|Bu piyonla mülk satın al
+4612|Bu piyonla inşa et
+4613|Yollarda
+4614|Bu piyonla maç bitir
+4615|Kazanan
+4616|Bu piyonla maç kazan
+4617|Henüz rozet yok
+4618|Bronz rozet
+4619|Gümüş rozet
+4620|Altın rozet
+4621|Piyon rozeti: +{#0} jeton
+4622|Sonraki rozete {#0} adım kaldı.
+4623|Sonraki rozete {#0} adım kaldı.
+4624|Rozetler sadece gösteriş içindir. Piyonun gücünü asla değiştirmez.
+4625|{#0} tane daha
+4626|Galibiyet kaydedildi
+4627|İyi derece kaydedildi
+4628|Son sıra: kupa düşüldü
+4629|Bu sıraya kupa yok: kazan ya da 3+ kişilik maçta 2. ol
+4630|Sezon {#0}: {#1} 🏆
+4631|toplam {#0}
+4632|🏆 Galibiyetimi paylaş
+4633|Şehrimi paylaş
+4634|{#0} piyon XP
+4635|{#2}. seviyeye {#0} / {#1} XP
+4636|Sezon kademesi {#0} / {#1}
+4637|kupa
+4638|YENİ
+4639|Evrimleşen
+4640|Bu bölgedeki binaların bu görünümü kullanıyor
+4641|Bir sokakta ustalaşmak için ona sahip ol, en üste kadar inşa et ve kira topla.
+4642|Yeni: Sokak Evrimi ve Piyon Rozetleri
+4643|Bir bölgedeki tüm sokaklarda ustalaş, oradaki binaların kalıcı olarak değişsin. Sekiz otelin hepsi Portföyün en üstünde.
+4644|Piyonların artık bronz, gümüş ve altın rozet kazanıyor. Koleksiyonda gör.
+4645|Tek ev sahibi kalana kadar oyna. Kira 40. turdan itibaren artar.
+4646|Kira ×{#0}
+4647|Kira yakında artacak
+4648|{#0} tur sonra tahtadaki tüm kiralar ikiye katlanır.
+4649|Tüm kiralar artık daha yüksek. {#0} tur sonra yine artar.
+4650|Biri kazanana kadar tüm kiralar daha yüksek.
+4651|Tek ev sahibi kalana kadar oyna. Kira 40. turdan itibaren ikiye katlanır, sonra artmaya devam eder.
+4652|{#1}. turdan kira ×{#0}
+4653|iznin: inşaatta ek {#0} indirim
+4654|Nötr piyasa
+4655|sonraki {#0}. turda
+4656|{@0} bölgesinde inşaat {#0} daha ucuz
+4657|{@0} sokak kirası {#0}
+4658|{@0} {#0} + {#1} attı
+4659|{@0} {#0} + {#1} attı (çift)

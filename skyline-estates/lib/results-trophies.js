@@ -27,13 +27,13 @@
   if(last&&last.game===G&&options?.html?.includes('class="endgrid"')){
    const L=LEAGUES[leagueIdx()],S=season(),r=last.result;let html;
    if(r){const d=r.tr||0;
-    html=`<div class="rt-card ok" data-trophy-result="${d}"><b>${d>0?'+':''}${d} 🏆 trophies</b><small>${d>0?(r.won?'Win':'Strong finish')+' recorded':d<0?'Last place: trophies deducted':'No trophies for this finish: win, or finish 2nd in a 3+ player game'} · ${L.icon} ${esc(L.name)} league · Season ${typeof seasonDisplay==='function'?seasonDisplay(S.n):S.n}: ${nfmt(S.tr||0)} 🏆 · total ${nfmt(PREF.trophies||0)}</small></div>`;
+    html=`<div class="rt-card ok" data-trophy-result="${d}"><b>${d>0?'+':''}${d} 🏆 trophies</b><small><span>${d>0?(r.won?'Win recorded':'Strong finish recorded'):d<0?'Last place: trophies deducted':'No trophies for this finish: win, or finish 2nd in a 3+ player game'}</span> · ${L.icon} <span>${esc(L.name)}</span> · <span>Season ${typeof seasonDisplay==='function'?seasonDisplay(S.n):S.n}: ${nfmt(S.tr||0)} 🏆</span> · <span>total ${nfmt(PREF.trophies||0)}</span></small></div>`;
    }else html=`<div class="rt-card no" data-trophy-result="ineligible"><b>No trophies for this match</b><small>${esc(last.reason)}</small></div>`;
    options={...options,html:options.html.replace('<div class="endgrid">',html+'<div class="endgrid">')};
   }
   return modalBefore.apply(this,[options]);
  };
- const st=document.createElement('style');st.textContent='.rt-card{display:grid;gap:3px;margin:4px 0 8px;padding:9px 12px;border-radius:12px;border:1px solid #c9a85a;background:linear-gradient(180deg,#123049,#0b2131);color:#f2f5f7}.rt-card b{font-size:17px;color:#f4d28b}.rt-card small{font-size:12.5px;color:#cfe0e7;line-height:1.4}.rt-card.no{border-color:#8a6b4a}.rt-card.no b{color:#ffd59a}.stand div:first-child{color:#f4d28b!important}.stand div:first-child span{color:inherit}html.light .stand div:first-child{color:#5a4108!important}.xpcard .xprow,.xpcard .xprow span{color:#304a60!important;font-weight:700}';document.head.append(st);
+ const st=document.createElement('style');st.textContent='.rt-card{display:grid;gap:3px;margin:4px 0 8px;padding:9px 12px;border-radius:12px;border:1px solid #c9a85a;background:linear-gradient(180deg,#123049,#0b2131);color:#f2f5f7}.rt-card b{font-size:17px;color:#f4d28b}.rt-card small{font-size:12.5px;color:#cfe0e7;line-height:1.4}.rt-card.no{border-color:#8a6b4a}.rt-card.no b{color:#ffd59a}.stand div:first-child{color:#f4d28b!important}.stand div:first-child span{color:inherit}html.light .stand div:first-child{color:#5a4108!important}.xpcard .xprow,.xpcard .xprow span{color:#304a60!important;font-weight:700}.xpcard>small{color:#304a60!important}';document.head.append(st);
  // Short landscape screens: keep four standings visible above the sticky action footer.
  const compact=document.createElement('style');compact.textContent=`
  @media (orientation:landscape) and (max-height:520px){

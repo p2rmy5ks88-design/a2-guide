@@ -77,3 +77,102 @@
 4558|Nur deine Freunde sehen deine Figur, Trophäen, Siege, Karriere, Sammlung und deinen Besitz. Du kannst das jederzeit beenden.
 4559|Nur deine Freunde sehen deine Figur, Trophäen, Siege, Karriere, Sammlung und deinen Besitz.
 4560|Niederlagen
+4561|{@0}: Besucher zahlen dir jetzt {#0}
+4562|{@0} ist auf {@1} gelandet. Du bekommst {#0}
+4563|Nur eine Wahrzeichen-Straße kann höher als ein Hochhaus werden. Besitze das ganze Viertel, um sein Wahrzeichen zu wählen.
+4564|Alle in der Rangliste können deine ganze Karte sehen.
+4565|Nur Freunde
+4566|Allen zeigen
+4567|Ganze Karte zeigen
+4568|Ganze Karte allen zeigen?
+4569|Alle in der Rangliste sehen deine Figur, Trophäen, Siege, Karriere, Sammlung und deinen Besitz. Du kannst das jederzeit ändern.
+4570|Nur Freunde sehen Trophäen und Sammlung dieses Spielers.
+4571|Meine ganze Karte allen zeigen
+4572|Alle in der Rangliste sehen sie, nicht nur deine Freunde.
+4573|Ihr seid jetzt Freunde.
+4574|Anfrage abgelehnt.
+4575|Etwas ist schiefgelaufen. Versuch es noch einmal.
+4576|Gebäude-Meisterschaft
+4577|Mieteintreiber
+4578|Beende Partien als Besitzer dieser Straße
+4579|Partien, in denen du sie ganz ausgebaut hast
+4580|Besucher, die dir hier Miete gezahlt haben
+4581|Bronze-Meisterschaft
+4582|Silber-Meisterschaft
+4583|Gold-Meisterschaft
+4584|Noch nicht gemeistert
+4585|Straße gemeistert
+4586|Straße gemeistert!
+4587|Viertel gemeistert!
+4588|Viertel-Meisterschaft
+4589|Meistere alle Straßen dieses Viertels
+4590|{#0} von {#1} Stufen geschafft
+4591|Fertig ✓
+4592|+{#0} Münzen
+4593|+{#0} weitere
+4594|Gebäude-Meisterschaft: +{#0} Münzen
+4595|Gemeisterte Straßen
+4596|Straßen-Evolution
+4597|Dieses Viertel hat sein eigenes Gebäudedesign
+4598|Meistere alle Straßen hier, um diesen Look freizuschalten
+4599|Neuer Look
+4600|Alter Look
+4601|hat sich entwickelt!
+4602|Du hast hier jede Straße gemeistert. Deine Gebäude in diesem Viertel haben jetzt ihr eigenes Design.
+4603|Super!
+4604|Figuren-Abzeichen
+4605|Pendler
+4606|Komm mit dieser Figur über Start
+4607|Schließ mit dieser Figur Tauschgeschäfte ab
+4608|Bieter
+4609|Gewinne mit dieser Figur Auktionen
+4610|Sammler
+4611|Kaufe mit dieser Figur Grundstücke
+4612|Baue mit dieser Figur
+4613|Unterwegs
+4614|Beende Partien mit dieser Figur
+4615|Sieger
+4616|Gewinne Partien mit dieser Figur
+4617|Noch kein Abzeichen
+4618|Bronze-Abzeichen
+4619|Silber-Abzeichen
+4620|Gold-Abzeichen
+4621|Figuren-Abzeichen: +{#0} Münzen
+4622|Noch {#0} Stufe bis zum nächsten Abzeichen.
+4623|Noch {#0} Stufen bis zum nächsten Abzeichen.
+4624|Abzeichen sind nur Schmuck. Sie ändern nie die Kraft einer Figur.
+4625|{#0} weitere
+4626|Sieg gespeichert
+4627|Gute Platzierung gespeichert
+4628|Letzter Platz: Trophäen abgezogen
+4629|Keine Trophäen für diesen Platz: gewinne oder werde Zweiter bei 3+ Spielern
+4630|Saison {#0}: {#1} 🏆
+4631|gesamt {#0}
+4632|🏆 Sieg teilen
+4633|Meine Skyline teilen
+4634|{#0} Figuren-EP
+4635|{#0} / {#1} EP bis Stufe {#2}
+4636|Saisonstufe {#0} / {#1}
+4637|Trophäen
+4638|NEU
+4639|Entwickelt
+4640|Deine Gebäude in diesem Viertel haben diesen Look
+4641|Um eine Straße zu meistern, besitze sie, baue sie ganz aus und kassiere dort Miete.
+4642|Neu: Straßen-Evolution und Figuren-Abzeichen
+4643|Meistere alle Straßen eines Viertels, und deine Gebäude dort verändern sich dauerhaft. Alle acht Hotels siehst du oben im Portfolio.
+4644|Deine Figuren verdienen jetzt Bronze-, Silber- und Gold-Abzeichen. Du findest sie in der Sammlung.
+4645|Spiele, bis nur ein Vermieter übrig ist. Ab Runde 40 steigt die Miete.
+4646|Miete ×{#0}
+4647|Miete steigt bald
+4648|In {#0} Runden verdoppelt sich jede Miete auf dem Brett.
+4649|Jede Miete ist jetzt höher. In {#0} Runden steigt sie wieder.
+4650|Jede Miete bleibt höher, bis jemand gewinnt.
+4651|Spiele, bis nur ein Vermieter übrig ist. Ab Runde 40 verdoppelt sich die Miete und steigt dann weiter.
+4652|Miete ×{#0} ab Runde {#1}
+4653|deine Genehmigung: {#0} Extra-Rabatt aufs Bauen
+4654|Neutraler Markt
+4655|nächstes in Runde {#0}
+4656|Bauen in {@0} kostet {#0} weniger
+4657|Straßenmiete in {@0} {#0}
+4658|{@0} würfelte {#0} + {#1}
+4659|{@0} würfelte {#0} + {#1} (Pasch)

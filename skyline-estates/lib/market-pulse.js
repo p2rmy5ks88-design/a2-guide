@@ -65,8 +65,8 @@ async function mpOffer(p){const e=ev2Active();
 }
 {const previous=playTurn;playTurn=function(p){if(!mpOn())return previous(p);return mpOffer(p).then(()=>previous(p))}}
 {const previous=ev2Chip;ev2Chip=function(){previous();if(!mpOn())return;const c=$('#ev2chip');if(!c)return;
- const e=ev2Active();if(!e){c.innerHTML=`<b>📊 Market Pulse</b><span>Neutral market · next in round ${G.ev2Next||3}</span>`;return}
- const p=P(G.turn),s=c.querySelector('span');if(s&&mpPermit(p.id,e))s.textContent+=' · your permit: extra 10% off building';
+ const e=ev2Active();if(!e){c.innerHTML=`<b>📊 Market Pulse</b><span><i>Neutral market</i> · <i>next in round ${G.ev2Next||3}</i></span>`;return}
+ const p=P(G.turn),s=c.querySelector('span');if(s&&mpPermit(p.id,e))s.insertAdjacentHTML('beforeend',' · <i>your permit: extra 10% off building</i>');
 }}
 {const previous=ev2Info;ev2Info=function(){if(!mpOn())return previous();const e=ev2Active(),t=e?ev2Text(e):null;
  const next=EV2_GROUPS[(G.ev2n||0)%EV2_GROUPS.length],nextD=EV2_DEFS[MP_IDS[(G.ev2n||0)%3]];

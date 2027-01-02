@@ -12,12 +12,12 @@ function bag(src,valid=KEY){const o={};for(const [k,v] of Object.entries(src||{}
 // Tokens are stored under their emoji, which the profile's own token fields refuse, so until 30 Dec 2026 they never
 // reached the account and every sync removed the ones a player owned. They now travel by plain name in the profile's
 // 'contract' values (highest wins; the deployed server accepts them and older apps ignore them):
-//   t.<name>.u owned   .l level   .w wins   .x XP   .g matches
+//   t.<name>.u owned   .l level   .w wins   .x XP   .g matches   .k its own badge task
 const TOK=typeof TOK_SLUG==='object'?TOK_SLUG:{},TOK_OF=Object.fromEntries(Object.entries(TOK).map(([t,s])=>[s,t]));
 function packTokens(){const P=PREF,o={},put=(s,k,v)=>{if(n(v)>0)o['t.'+s+'.'+k]=n(v)};
- for(const [t,s] of Object.entries(TOK)){const m=P.tokenMastery?.tokens?.[t];put(s,'u',P.inv?.tok?.[t]?1:0);if(n(P.tokLv?.[t])>1)put(s,'l',Math.min(6,P.tokLv[t]));put(s,'w',P.tokWins?.[t]);put(s,'x',m?.xp);put(s,'g',m?.games)}return o}
+ for(const [t,s] of Object.entries(TOK)){const m=P.tokenMastery?.tokens?.[t];put(s,'u',P.inv?.tok?.[t]?1:0);if(n(P.tokLv?.[t])>1)put(s,'l',Math.min(6,P.tokLv[t]));put(s,'w',P.tokWins?.[t]);put(s,'x',m?.xp);put(s,'g',m?.games);put(s,'k',P.tokBadge?.[t])}return o}
 function unpackTokens(vals,now){const P=PREF;for(const [key,v0] of Object.entries(vals||{})){const [a,s,k,x]=key.split('.'),t=Object.hasOwn(TOK_OF,s||'')?TOK_OF[s]:null,v=n(v0);if(a!=='t'||!t||x!==undefined||!v)continue;const up=(o,f)=>{if(!(n(o[f])>=v))o[f]=v};
-  if(k==='u')(P.inv.tok||={})[t]||=now;else if(k==='l'){if(v<=6)up(P.tokLv||={},t)}else if(k==='w')up(P.tokWins||={},t);
+  if(k==='u')(P.inv.tok||={})[t]||=now;else if(k==='l'){if(v<=6)up(P.tokLv||={},t)}else if(k==='w')up(P.tokWins||={},t);else if(k==='k')up(P.tokBadge||={},t);
   else if(k==='x'||k==='g'){if(P.tokenMastery?.version!==1)P.tokenMastery={version:1,tokens:{},receipts:{}};up(((P.tokenMastery.tokens||={})[t]||={}),k==='x'?'xp':'games')}}}
 // Gives back tokens an earlier sync removed: from the device backup made when this progress moved to the account, from the
 // holiday reward receipt, and wherever the token still carries levels, wins or matches of its own.
@@ -35,6 +35,7 @@ function extract(){
  max.stat={};for(const k of STAT_KEYS)if(n(P.stats?.[k]))max.stat[k]=n(P.stats[k]);
  max.league={best:n(P.leagueBest)};
  if(S&&Number.isSafeInteger(S.n)){max.sxp={[String(S.n)]:n(S.sxp)};flags.sf=keys(S.cf).map(t=>S.n+'.'+t);flags.sp=keys(S.cp).map(t=>S.n+'.'+t);flags.pass=S.prem?[String(S.n)]:[]}
+ try{const st=window.SkylineBuildingMastery?.pack();if(st&&Object.keys(st).length)max.contract=bag(st)}catch(e){} // streets: rarity, mastery and claimed rewards
  {const t=packTokens();if(Object.keys(t).length)max.contract={...max.contract,...bag(t)}}
  flags.ach=keys(P.ach);flags.champ=keys(P.champ);flags.cach=[];for(const [c,b] of Object.entries(P.cach||{}))if(ID.test(c))for(const id of keys(b))flags.cach.push(c+'.'+id);
  flags.camp=keys(P.spot?.flags); // City Spotlight receipts and claims: a union never double counts
@@ -51,6 +52,7 @@ function apply(t,{debt=0}={}){
   for(const [tk,v] of Object.entries(t.max.tokXp||{})){const r=P.tokenMastery.tokens[tk]||={};if(!((r.xp||0)>=v))r.xp=v}
   for(const [tk,v] of Object.entries(t.max.tokGames||{})){const r=P.tokenMastery.tokens[tk]||={};if(!((r.games||0)>=v))r.games=v}}
  P.stats=P.stats||{};raise(P.stats,t.max.stat);if((t.max.league?.best||0)>(P.leagueBest||0))P.leagueBest=t.max.league.best;
+ try{window.SkylineBuildingMastery?.unpack(t.max.contract)}catch(e){console.warn('Streets from the account',e)}
  unpackTokens(t.max.contract,now);
  const S=P.season;if(S&&Number.isSafeInteger(S.n)){const sn=String(S.n);if((t.max.sxp?.[sn]||0)>(S.sxp||0))S.sxp=t.max.sxp[sn];S.cf=S.cf||{};S.cp=S.cp||{};
   for(const f of t.flags.sf||[]){const [a,b]=f.split('.');if(a===sn&&!S.cf[b])S.cf[b]=now}for(const f of t.flags.sp||[]){const [a,b]=f.split('.');if(a===sn&&!S.cp[b])S.cp[b]=now}if((t.flags.pass||[]).includes(sn))S.prem=true}
@@ -122,8 +124,8 @@ if(!CFG.enabled||!Engine||typeof PREF==='undefined')return;
 if(['private-testing','ios-release'].includes(CFG.channel)&&!(window.Capacitor?.isNativePlatform?.()&&window.Capacitor.getPlatform?.()==='ios'))return;
 const engine=Engine.createCloudProfile({storage:localStorage,http:http(),account:()=>window.SkylineAccounts?.player?.()||null,
  adapter:{extract,apply,backup,owner:()=>PREF.cloudOwner||null,localOnly:()=>PREF.cloudLocalOnly===true,setOwner:v=>{
-  // A different account takes over this device (its full backup is already made): tokens must not mix.
-  if(v&&PREF.cloudOwner&&PREF.cloudOwner!==v&&PREF.cloudOwner!=='local-device-backup'){PREF.inv.tok={};PREF.tokLv={};PREF.tokWins={};delete PREF.tokenMastery;delete PREF.forge}
+  // A different account takes over this device (its full backup is already made): tokens and streets must not mix.
+  if(v&&PREF.cloudOwner&&PREF.cloudOwner!==v&&PREF.cloudOwner!=='local-device-backup'){PREF.inv.tok={};PREF.tokLv={};PREF.tokWins={};delete PREF.tokenMastery;delete PREF.forge;delete PREF.tokBadge;window.SkylineBuildingMastery?.clear()}
   PREF.cloudOwner=v||undefined;rawSave()},restoreDevice},ask,notify});
 try{restoreTokens()}catch(e){console.warn('Tokens',e)}
 let tick=null;const later=()=>{clearTimeout(tick);tick=setTimeout(()=>engine.capture(),0)};

@@ -38,6 +38,21 @@ const LIFE={
  pot:{base:.82,move:(t,k)=>{const r=Math.max(0,sin(t*1.9))+k;return[bend(.5,.44,0,-1,.05,.014*r*sin(t*31),0,-.012*r*Math.abs(sin(t*23)))]},fx:(p,k)=>{p('steam',.3,.34,.4+k);p('steam',.68,.34,.4+k);p('steam',.5,.22,.25+k)}},
  barrel:{base:.8,move:(t,k)=>[bend(.5,.83,0,-1,.6,.022*sin(t*1.8)+.07*k*sin(t*7),0,-.004*Math.abs(sin(t*3.6)))],fx:(p,k)=>{p('spark',.42,.08,.12+k);p('spark',.66,.4,.08+k)}}
 };
+// The eight evolved hotels (owner request 30 Dec 2026). The house itself only stretches on a tap; palms sway, windows twinkle and each city has its own touch.
+const tall=(k,t,y=.76,side=0)=>bend(.5,y,0,-1,.7,side*.006*sin(t*1.2),0,-.05*k*Math.abs(sin(t*8)));
+const palm=(x,y,t,k,r=.065)=>part(x,y,r,r*.95,.15,.13*sin(t*1.7+x*9)+.3*k*sin(t*9+x*5),.004*sin(t*1.7+x*9));
+const lit=(p,k,L)=>L.forEach(q=>p('win',q[0],q[1],.16+.8*k));
+const joy=(p,k,x,y)=>{if(k>.15){p('spark',x,y,5*k);p('spark',x-.16,y+.1,2*k);p('spark',x+.16,y+.1,2*k)}};
+Object.assign(LIFE,{
+ 'evo-1':{base:.75,move:(t,k)=>[tall(k,t),palm(.26,.65,t,k),palm(.345,.68,t,k),palm(.57,.685,t,k),palm(.75,.66,t,k)],fx:(p,k)=>{lit(p,k,[[.47,.35],[.47,.5],[.64,.45],[.31,.58],[.69,.56],[.46,.7]]);p('spark',.53,.06,.12);joy(p,k,.53,.08)}},
+ 'evo-2':{base:.75,move:(t,k)=>[tall(k,t),part(.61,.35,.2,.3,.1,0,.007*sin(t*1.5),0,.022*sin(t*1.5)+.04*k*sin(t*8)),palm(.23,.6,t,k),palm(.575,.665,t,k),palm(.77,.61,t,k)],fx:(p,k)=>{lit(p,k,[[.6,.33],[.58,.45],[.62,.55],[.4,.35],[.46,.68],[.7,.7]]);p('spark',.74,.05,.12);joy(p,k,.72,.06)}},
+ 'evo-3':{base:.75,move:(t,k)=>[tall(k,t),part(.5,.31,.16,.13,.3,0,0,0,.012*sin(t*1.6)+.06*k*Math.abs(sin(t*8))),part(.285,.42,.07,.06,.3,0,0,0,.07*k*Math.abs(sin(t*8+1))),part(.695,.42,.07,.06,.3,0,0,0,.07*k*Math.abs(sin(t*8+2))),palm(.2,.65,t,k),palm(.35,.685,t,k),palm(.575,.7,t,k),palm(.775,.655,t,k)],fx:(p,k)=>{lit(p,k,[[.5,.43],[.48,.6],[.3,.6],[.69,.6],[.47,.72]]);p('spark',.49,.17,.16);p('spark',.28,.35,.06);p('spark',.69,.35,.06);joy(p,k,.49,.18)}},
+ 'evo-4':{base:.75,move:(t,k)=>[tall(k,t),palm(.35,.08,t,k,.07),palm(.68,.215,t,k),palm(.2,.645,t,k),palm(.59,.665,t,k),palm(.795,.66,t,k),palm(.715,.545,t,k,.045)],fx:(p,k)=>{lit(p,k,[[.4,.28],[.4,.44],[.65,.33],[.66,.45],[.46,.69],[.63,.7]]);p('note',.5,.1,.05+k);joy(p,k,.55,.08)}},
+ 'evo-5':{base:.76,move:(t,k)=>[tall(k,t),palm(.24,.665,t,k),palm(.665,.7,t,k)],fx:(p,k)=>{lit(p,k,[[.47,.28],[.47,.42],[.47,.56],[.29,.38],[.6,.4],[.31,.52],[.6,.54],[.46,.7]]);p('steam',.36,.16,.18+k);p('steam',.68,.17,.18+k);joy(p,k,.53,.05)}},
+ 'evo-6':{base:.76,move:(t,k)=>[tall(k,t),part(.48,.24,.09,.09,.4,0,0,0,.03*k*Math.abs(sin(t*9)))],fx:(p,k)=>{lit(p,k,[[.48,.25],[.48,.41],[.48,.54],[.31,.33],[.62,.34],[.3,.5],[.62,.5],[.47,.7]]);p('spark',.42,.06,.09);p('spark',.6,.06,.09);joy(p,k,.52,.06)}},
+ 'evo-7':{base:.76,move:(t,k)=>[tall(k,t),part(.255,.69,.075,.05,.2,.05*sin(t*1.6),.004*sin(t*1.6)+.012*k*sin(t*12)),part(.495,.69,.05,.045,.2,.05*sin(t*1.6+1),.004*sin(t*1.6+1)+.012*k*sin(t*12)),part(.69,.72,.075,.05,.2,.05*sin(t*1.6+2),.004*sin(t*1.6+2)+.012*k*sin(t*12))],fx:(p,k)=>{lit(p,k,[[.36,.4],[.36,.55],[.62,.4],[.62,.55],[.5,.27]]);p('neon',.3,.15,.12+k);p('neon',.62,.14,.12+k);p('petal',.25,.67,.28+2*k);p('petal',.69,.69,.28+2*k);p('petal',.5,.67,.14+k);joy(p,k,.5,.06)}},
+ 'evo-8':{base:.76,move:(t,k)=>[tall(k,t),part(.495,.08,.05,.07,.3,0,0,0,.05*Math.max(0,sin(t*2))+.12*k*Math.abs(sin(t*9)))],fx:(p,k,t)=>{lit(p,k,[[.5,.33],[.5,.45],[.5,.57],[.36,.48],[.64,.48],[.5,.68]]);if(sin(t*2)>.7)p('glow',.495,.08,.9);p('spark',.495,.06,.2);joy(p,k,.495,.06)}}
+});
 const VS='attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0.,1.);}';
 const FS=`precision highp float;varying vec2 v;uniform sampler2D s;uniform vec4 A[${MAX}];uniform vec4 B[${MAX}];uniform vec4 C[${MAX}];uniform float g;uniform float base;
 vec2 rot(vec2 p,float a){float c=cos(a),n=sin(a);return vec2(c*p.x+n*p.y,-n*p.x+c*p.y);}
@@ -49,7 +64,7 @@ void main(){vec2 p=v;for(int i=0;i<${MAX};i++){vec4 a=A[i],b=B[i],c=C[i];if(b.w<
 const P={smoke:{n:26,life:2.1,r:[.02,.085],vy:-.16,vx:-.05,c:'225,228,235',a:.5},steam:{n:18,life:1.6,r:[.012,.05],vy:-.13,vx:.01,c:'255,255,255',a:.42},dust:{n:16,life:.9,r:[.012,.05],vy:-.03,vx:-.16,c:'214,196,160',a:.4},
  flame:{n:40,life:.32,r:[.034,.006],vy:.34,vx:0,c:'255,176,46',a:.85,add:1},spark:{n:14,life:.9,r:[.016,.002],vy:-.04,vx:0,spread:.16,c:'255,226,130',a:1,star:1},drop:{n:16,life:.7,r:[.008,.004],vy:-.16,vx:0,spread:.12,g:.55,c:'150,225,255',a:.85},
  streak:{n:12,life:.5,r:[.004,.002],vy:0,vx:-.9,c:'255,255,255',a:.55,line:.12},glow:{n:10,life:.8,r:[.03,.07],vy:0,vx:0,c:'255,236,170',a:.5,add:1},ring:{n:12,life:.8,r:[.05,.24],vy:0,vx:0,c:'255,224,138',a:.6,ring:1},
- note:{n:10,life:1.6,r:[.03,.03],vy:-.16,vx:.03,spread:.05,c:'255,224,138',a:1,tune:1},feather:{n:14,life:1.5,r:[.014,.01],vy:.09,vx:0,spread:.24,c:'214,170,84',a:.9}};
+ note:{n:10,life:1.6,r:[.03,.03],vy:-.16,vx:.03,spread:.05,c:'255,224,138',a:1,tune:1},win:{n:10,life:1.2,r:[.012,.03],vy:0,vx:0,spread:.002,c:'255,228,150',a:.75,add:1},neon:{n:10,life:1,r:[.03,.08],vy:0,vx:0,c:'70,190,255',a:.45,add:1},petal:{n:14,life:1.9,r:[.011,.008],vy:.05,vx:.05,spread:.12,c:'255,170,205',a:.95},feather:{n:14,life:1.5,r:[.014,.01],vy:.09,vx:0,spread:.24,c:'214,170,84',a:.9}};
 let now=null;
 function stop(){const s=now;now=null;if(!s)return;cancelAnimationFrame(s.raf);try{s.gl.getExtension('WEBGL_lose_context')?.loseContext()}catch(e){}s.cv.remove();s.fx.remove();s.img.style.opacity=''}
 // img: the plain picture already on the page, inside a square box. It stays there for layout and for screen readers.

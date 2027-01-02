@@ -77,3 +77,102 @@
 4558|Solo i tuoi amici vedranno pedina, trofei, vittorie, Carriera, collezione e proprietà. Puoi smettere quando vuoi.
 4559|Solo i tuoi amici vedranno pedina, trofei, vittorie, Carriera, collezione e proprietà.
 4560|Sconfitte
+4561|{@0}: ora i visitatori ti pagano {#0}
+4562|{@0} è finito su {@1}. Incassi {#0}
+4563|Solo una via Monumento può superare l’Edificio alto. Possiedi tutto il quartiere per scegliere il suo Monumento.
+4564|Tutti in Classifica possono vedere la tua scheda completa.
+4565|Solo amici
+4566|Mostra a tutti
+4567|Mostra la scheda completa
+4568|Mostrare la scheda completa a tutti?
+4569|Tutti in Classifica vedranno pedina, trofei, vittorie, Carriera, collezione e proprietà. Puoi cambiare idea in qualsiasi momento.
+4570|Solo gli amici vedono trofei e collezione di questo giocatore.
+4571|Mostra la mia scheda completa a tutti
+4572|La vedranno tutti in Classifica, non solo i tuoi amici.
+4573|Ora siete amici.
+4574|Richiesta rifiutata.
+4575|Qualcosa è andato storto. Riprova.
+4576|Maestria degli edifici
+4577|Esattore d’affitti
+4578|Finisci partite possedendo questa via
+4579|Partite in cui l’hai costruita fino in cima
+4580|Visitatori che ti hanno pagato l’affitto qui
+4581|Maestria bronzo
+4582|Maestria argento
+4583|Maestria oro
+4584|Non ancora padroneggiata
+4585|Via padroneggiata
+4586|Via padroneggiata!
+4587|Quartiere padroneggiato!
+4588|Maestria del quartiere
+4589|Padroneggia tutte le vie del quartiere
+4590|{#0} di {#1} passi fatti
+4591|Fatto ✓
+4592|+{#0} monete
+4593|+{#0} altri
+4594|Maestria degli edifici: +{#0} monete
+4595|Vie padroneggiate
+4596|Evoluzione delle vie
+4597|Questo quartiere ha un suo stile di edifici
+4598|Padroneggia tutte le vie qui per sbloccare questo stile
+4599|Stile evoluto
+4600|Stile originale
+4601|si è evoluto!
+4602|Hai padroneggiato tutte le vie qui. I tuoi edifici in questo quartiere hanno ora un loro stile.
+4603|Ottimo!
+4604|Distintivo pedina
+4605|Pendolare
+4606|Passa dal Via con questa pedina
+4607|Concludi scambi con questa pedina
+4608|Offerente
+4609|Vinci aste con questa pedina
+4610|Collezionista
+4611|Compra proprietà con questa pedina
+4612|Costruisci con questa pedina
+4613|In viaggio
+4614|Finisci partite con questa pedina
+4615|Vincitore
+4616|Vinci partite con questa pedina
+4617|Ancora nessun distintivo
+4618|Distintivo di bronzo
+4619|Distintivo d’argento
+4620|Distintivo d’oro
+4621|Distintivo pedina: +{#0} monete
+4622|Manca {#0} passo al prossimo distintivo.
+4623|Mancano {#0} passi al prossimo distintivo.
+4624|I distintivi sono solo estetici. Non cambiano mai il potere di una pedina.
+4625|{#0} altri
+4626|Vittoria registrata
+4627|Buon piazzamento registrato
+4628|Ultimo posto: trofei tolti
+4629|Nessun trofeo per questo posto: vinci o arriva 2º con 3+ giocatori
+4630|Stagione {#0}: {#1} 🏆
+4631|totale {#0}
+4632|🏆 Condividi la vittoria
+4633|Condividi la mia città
+4634|{#0} XP pedina
+4635|{#0} / {#1} XP al livello {#2}
+4636|Livello stagione {#0} / {#1}
+4637|trofei
+4638|NUOVO
+4639|Evoluti
+4640|I tuoi edifici in questo quartiere hanno questo stile
+4641|Per padroneggiare una via, possiedila, costruiscila fino in cima e incassa l’affitto.
+4642|Novità: Evoluzione delle vie e Distintivi pedina
+4643|Padroneggia tutte le vie di un quartiere e i tuoi edifici lì cambieranno per sempre. Guarda gli otto hotel in cima al Portafoglio.
+4644|Le tue pedine ora ottengono distintivi di bronzo, argento e oro. Li trovi in Collezione.
+4645|Gioca finché resta un solo proprietario. L’affitto sale dal round 40.
+4646|Affitto ×{#0}
+4647|L’affitto salirà presto
+4648|Tra {#0} round ogni affitto sul tabellone raddoppia.
+4649|Ogni affitto ora è più alto. Salirà di nuovo tra {#0} round.
+4650|Ogni affitto resta più alto finché qualcuno vince.
+4651|Gioca finché resta un solo proprietario. L’affitto raddoppia dal round 40, poi continua a salire.
+4652|Affitto ×{#0} dal round {#1}
+4653|il tuo permesso: {#0} di sconto extra
+4654|Mercato neutro
+4655|prossimo al round {#0}
+4656|costruire a {@0} costa {#0} in meno
+4657|affitto delle vie a {@0} {#0}
+4658|{@0} ha fatto {#0} + {#1}
+4659|{@0} ha fatto {#0} + {#1} (doppio)

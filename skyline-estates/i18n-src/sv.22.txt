@@ -77,3 +77,102 @@
 4558|Bara dina vänner ser din pjäs, troféer, vinster, karriär, samling och dina fastigheter. Du kan sluta när du vill.
 4559|Bara dina vänner ser din pjäs, troféer, vinster, karriär, samling och dina fastigheter.
 4560|Förluster
+4561|{@0}: besökare betalar dig nu {#0}
+4562|{@0} hamnade på {@1}. Du får {#0}
+4563|Bara en Landmärkesgata kan bli högre än ett Höghus. Äg hela distriktet för att välja dess Landmärke.
+4564|Alla i Topplistan kan se hela ditt kort.
+4565|Bara vänner
+4566|Visa för alla
+4567|Visa hela mitt kort
+4568|Visa hela ditt kort för alla?
+4569|Alla i Topplistan ser din pjäs, troféer, vinster, karriär, samling och dina fastigheter. Du kan ändra det när som helst.
+4570|Bara vänner kan se spelarens troféer och samling.
+4571|Visa hela mitt kort för alla
+4572|Alla i Topplistan ser det, inte bara dina vänner.
+4573|Nu är ni vänner.
+4574|Förfrågan avböjdes.
+4575|Något gick fel. Försök igen.
+4576|Byggmästarskap
+4577|Hyresindrivare
+4578|Avsluta matcher som ägare av gatan
+4579|Matcher där du byggt den hela vägen upp
+4580|Besökare som betalat dig hyra här
+4581|Bronsnivå
+4582|Silvernivå
+4583|Guldnivå
+4584|Ännu inte bemästrad
+4585|Gatan bemästrad
+4586|Gatan är bemästrad!
+4587|Distriktet är bemästrat!
+4588|Bemästra distriktet
+4589|Bemästra alla gator i distriktet
+4590|{#0} av {#1} steg klara
+4591|Klart ✓
+4592|+{#0} mynt
+4593|+{#0} till
+4594|Byggmästarskap: +{#0} mynt
+4595|Bemästrade gator
+4596|Gatuevolution
+4597|Distriktet har en egen byggnadsdesign
+4598|Bemästra alla gator här för att låsa upp utseendet
+4599|Utvecklat utseende
+4600|Ursprungligt utseende
+4601|har utvecklats!
+4602|Du har bemästrat alla gator här. Dina byggnader i distriktet har nu en egen design.
+4603|Toppen!
+4604|Pjäsmärke
+4605|Pendlare
+4606|Passera Start med pjäsen
+4607|Gör byten med pjäsen
+4608|Budgivare
+4609|Vinn auktioner med pjäsen
+4610|Samlare
+4611|Köp fastigheter med pjäsen
+4612|Bygg med pjäsen
+4613|På väg
+4614|Avsluta matcher med pjäsen
+4615|Vinnare
+4616|Vinn matcher med pjäsen
+4617|Inget märke än
+4618|Bronsmärke
+4619|Silvermärke
+4620|Guldmärke
+4621|Pjäsmärke: +{#0} mynt
+4622|{#0} steg kvar till nästa märke.
+4623|{#0} steg kvar till nästa märke.
+4624|Märken är bara för syns skull. De ändrar aldrig pjäsens kraft.
+4625|{#0} till
+4626|Vinst registrerad
+4627|Bra placering registrerad
+4628|Sista plats: troféer dras av
+4629|Inga troféer för den här placeringen: vinn, eller kom tvåa med minst 3 spelare
+4630|Säsong {#0}: {#1} 🏆
+4631|totalt {#0}
+4632|🏆 Dela min vinst
+4633|Dela min skyline
+4634|{#0} pjäs-XP
+4635|{#0} / {#1} XP till nivå {#2}
+4636|Säsongsnivå {#0} / {#1}
+4637|troféer
+4638|NYTT
+4639|Utvecklade
+4640|Dina byggnader i distriktet har det här utseendet
+4641|Bemästra en gata genom att äga den, bygga hela vägen upp och ta hyra där.
+4642|Nytt: Gatuevolution och Pjäsmärken
+4643|Bemästra alla gator i ett distrikt så ändras dina byggnader där för gott. Se alla åtta hotellen överst i Portfölj.
+4644|Dina pjäser får nu brons-, silver- och guldmärken. Se dem i Samling.
+4645|Spela tills en hyresvärd är kvar. Hyran stiger från runda 40.
+4646|Hyra ×{#0}
+4647|Hyran stiger snart
+4648|Om {#0} rundor fördubblas all hyra på brädet.
+4649|All hyra är högre nu. Den stiger igen om {#0} rundor.
+4650|All hyra förblir högre tills någon vinner.
+4651|Spela tills en hyresvärd är kvar. Hyran fördubblas från runda 40 och fortsätter stiga.
+4652|Hyra ×{#0} från runda {#1}
+4653|ditt bygglov: {#0} extra rabatt
+4654|Neutral marknad
+4655|nästa i runda {#0}
+4656|att bygga i {@0} kostar {#0} mindre
+4657|gatuhyran i {@0} {#0}
+4658|{@0} slog {#0} + {#1}
+4659|{@0} slog {#0} + {#1} (lika)

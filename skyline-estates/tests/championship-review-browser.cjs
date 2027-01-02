@@ -26,7 +26,7 @@ async function open(browser,vp,ui){
      assert.deepEqual(await page.locator('#seRounds button').allTextContents(),['20','30','40','45'],'active Custom screen Championship choices');
      await page.locator('#seRounds button').filter({hasText:/^40$/}).click();
      assert.equal(await page.evaluate(()=>setup.rounds),40,'40-round option updates live setup');
-     assert.match(await page.locator('[data-mode="classic"]').innerText(),/Unlimited rounds/);
+     assert.match(await page.locator('[data-mode="classic"]').innerText(),/until one landlord is left standing/);
      assert.match(await page.evaluate(()=>onlineCfgSummary({mode:'timed',rounds:30,cash:1600})),/^Round limit/,'online timed mode retains legacy name');
      await page.screenshot({path:path.join(out,engine+'-custom-'+vp.width+'-'+ui+'.png'),fullPage:false});
      await page.evaluate(ui=>{

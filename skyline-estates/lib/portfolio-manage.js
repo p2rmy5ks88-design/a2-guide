@@ -14,7 +14,7 @@
  function reasons(p,i,ro){
   const s=SQ[i],o=G.own[i],isP=s.t==='prop',out={};
   if(ro){out.all=G.over?'Match finished: property changes are closed.':'View only: actions open on your own turn.';return out}
-  if(isP&&!o.m&&o.h<5&&!canBuild(p.id,i))out.build=whyNoBuild(p,i,0)||'Building is not available right now.';
+  if(isP&&!o.m&&o.h<5&&!canBuild(p.id,i))out.build=(typeof lc==='function'&&lc()&&o.h===3&&!lcCanSky(i)?'Only a Landmark street can go higher than a High-rise. Own the whole district to choose its Landmark.':'')||whyNoBuild(p,i,0)||'Building is not available right now.';
   if(isP&&o.h&&!canSell(p.id,i))out.sell=o.h===5&&G.houses<4?'The bank has too few houses to break up this tower.':'Sell evenly: start with the most developed street in the district.';
   if(!o.m&&!canMortgage(p.id,i))out.mort='Sell this district’s buildings before mortgaging.';
   if(o.m&&!canUnmort(p.id,i))out.redeem=`Needs ${fmt(unmCost(i)-p.cash)} more match cash (you have ${fmt(p.cash)}).`;
@@ -22,11 +22,11 @@
  }
  openAssets=function(p,opts={}){
   if(opts.debt)return previous.apply(this,arguments);
-  const ro=!!opts.readonly||!!G?.over;let filter=opts.filter||'all';
+  const ro=!!opts.readonly||!!G?.over;let filter=opts.filter||'all',built=null;
   return modal({cls:'pf2 pfm',tdef:ro?undefined:'done',html:'<div class="pfm-top"><h2></h2><button class="pfm-x" aria-label="Close">✕</button></div><div class="pfm-stats"></div><div class="pfm-tabs" role="tablist"></div><div class="pfm-list" role="tabpanel"></div>',onMount:(pn,close)=>{
    pn.closest('.ov')?.classList.add('pf2ov','pfmov');
    pn.querySelector('.pfm-x').onclick=()=>close('done');
-   const act=(fn,i)=>{fn();sfx('buy');renderRoster();try{updateTools()}catch{}save();draw();const row=pn.querySelector(`[data-square="${i}"]`);row?.classList.add('pfm-flash')};
+   const act=(fn,i)=>{const R=window.SkylineRent;R?.clear();fn();built=R?.last()||null;sfx('buy');renderRoster();try{updateTools()}catch{}save();draw();const row=pn.querySelector(`[data-square="${i}"]`);row?.classList.add('pfm-flash')};
    function draw(){
     const list=propsOf(p.id),mort=list.filter(i=>G.own[i].m),can=ro?[]:list.filter(i=>canBuild(p.id,i));
     const sets=Object.keys(GROUPS).map(g=>({g,all:GROUPS[g],mine:GROUPS[g].filter(i=>G.own[i].o===p.id)}));
@@ -53,22 +53,22 @@
    const goTo=i=>{close('done');setTimeout(()=>{try{camFocus(i)}catch{}highlight(i)},250)};
    const pin='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg>';
    const locate=i=>{const b=el('button','pfm-btn ghost pfm-loc',pin);b.setAttribute('aria-label','Locate '+SQ[i].n+' on the board');b.title='Locate';b.onclick=()=>goTo(i);return b};
-   const picture=(i,h)=>{const t=SQ[i].t;return t==='prop'?`<img class="pfm-pic" src="items/board/bld-${h}.webp" alt="" width="52" height="52" decoding="async">`:`<span class="pfm-pic pfm-ico" aria-hidden="true">${t==='rail'?'🚆':/water/i.test(SQ[i].n)?'💧':'⚡'}</span>`};
+   const picture=(i,h)=>{const t=SQ[i].t;return t==='prop'?`<img class="pfm-pic" src="${window.SkylineStreetEvolution?SkylineStreetEvolution.picture(i,h):`items/board/bld-${h}.webp`}" alt="" width="52" height="52" decoding="async">`:`<span class="pfm-pic pfm-ico" aria-hidden="true">${t==='rail'?'🚆':/water/i.test(SQ[i].n)?'💧':'⚡'}</span>`};
    // A street that would complete the set: tap to trade with its owner, or to see where it is while nobody owns it.
    function goneChip(j){const o=G.own[j],owner=o.o>=0?P(o.o):null,deal=owner&&!ro&&!owner.bankrupt&&typeof openTrade==='function',b=el('button','pfm-chip'+(deal?' deal':''));
     b.innerHTML=`<b>${esc(SQ[j].n)}</b><small>${bit(owner?esc(owner.name):'Unowned')}${deal?' · '+bit('Offer trade'):owner?'':' · '+fmt(SQ[j].p)}</small>`;
     b.onclick=()=>{if(!deal)return goTo(j);close('done');setTimeout(()=>{try{openTrade(p)}catch{toast('Trading isn’t available right now')}},250)};return b}
    function propRow(i){
     const s=SQ[i],o=G.own[i],isP=s.t==='prop',why=reasons(p,i,ro),r=el('div','pfm-row'+(o.m?' is-mort':''));r.dataset.square=String(i);r.style.setProperty('--pc',groupColour(i));
-    const rent=o.m?'No rent while mortgaged':isP||s.t==='rail'?`<span class="pfm-nb">${bit('Rent')} ${fmt(rentFor(i,7))}</span>`:'Rent 4–10× dice';
-    r.innerHTML=`${picture(i,isP?o.h:0)}<span class="pfm-info"><b>${esc(s.n)}</b><small>${o.m?'<em class="bad">Mortgaged</em>':bit(isP?level(o):'Owned')} · ${rent}</small>${isP?`<span class="pfm-pips" aria-label="${level(o)}">${[1,2,3,4].map(k=>`<i class="${o.h===5||o.h>=k?'on':''}"></i>`).join('')}<i class="tower ${o.h===5?'on':''}"></i></span>`:''}</span><small class="pfm-why"></small><span class="pfm-acts"></span>`;
+    const rent=o.m?'No rent while mortgaged':isP||s.t==='rail'?`<span class="pfm-rent">${bit('Rent')} ${built&&built.i===i&&built.from!==rentFor(i,7)?`<s>${fmt(built.from)}</s> → `:''}<b>${fmt(rentFor(i,7))}</b></span>`:`<span class="pfm-rent">${bit('Rent 4–10× dice')}</span>`;
+    r.innerHTML=`${picture(i,isP?o.h:0)}<span class="pfm-info"><b>${esc(s.n)}</b><small>${o.m?'<em class="bad">Mortgaged</em>':bit(isP?level(o):'Owned')}${o.m?' · '+rent:''}</small>${o.m?'':rent}${isP?`<span class="pfm-pips" aria-label="${level(o)}">${[1,2,3,4].map(k=>`<i class="${o.h===5||o.h>=k?'on':''}"></i>`).join('')}<i class="tower ${o.h===5?'on':''}"></i></span>`:''}</span><small class="pfm-why"></small><span class="pfm-acts"></span>`;
     r.querySelector('.pfm-info').after(locate(i));const full=isP&&GROUPS[s.g].every(j=>G.own[j].o===p.id);
     const A=r.querySelector('.pfm-acts'),W=r.querySelector('.pfm-why'),notes=[];
     const btn=(label,cls,ok,fn,note,tag,name)=>{const b=el('button','pfm-btn '+cls,label);b.disabled=!ok;if(name){b.setAttribute('aria-label',name);b.title=b.textContent}if(tag&&ok)b.dataset[tag]=String(i);b.onclick=()=>{if(!b.disabled)act(fn,i)};A.append(b);if(!ok&&note)notes.push(note)};
     if(!ro){
      // Only what can be done right now gets a button. A complete set (or free-for-all) says why building has to wait;
      // an incomplete one is explained once, on the set itself.
-     if(canBuild(p.id,i)){const c=devCost(p.id,i);btn(`${o.h===4?'Build tower':'Build house'}<small>${fmt(c)} · rent → ${fmt(s.r[o.h+1])}</small>`,'gold',true,()=>build(p.id,i),'','quickBuild',o.h===4?'Build tower':'Build house')}
+     if(canBuild(p.id,i)){const c=devCost(p.id,i);btn(`${o.h===4?'Build tower':'Build house'}<small>${fmt(c)} · rent → ${fmt(window.SkylineRent?SkylineRent.next(i):s.r[o.h+1])}</small>`,'gold',true,()=>build(p.id,i),'','quickBuild',o.h===4?'Build tower':'Build house')}
      else if(why.build&&(full||FFA()))notes.push(why.build);
      if(isP&&o.h&&canSell(p.id,i))btn(`Sell <small>+${fmt(s.h/2)}</small>`,'dark',true,()=>sell(p.id,i),'',null,`Sell +${fmt(s.h/2)}`);
      if(o.m){btn(`Redeem <small>${fmt(unmCost(i))}</small>`,'gold',canUnmort(p.id,i),()=>unmortgage(p.id,i),why.redeem,null,`Redeem ${fmt(unmCost(i))}`)}

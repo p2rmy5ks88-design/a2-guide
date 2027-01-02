@@ -8,7 +8,8 @@ if(window.SkylineBoardRadio)return;
 const LIST=[['youre-my-home','You’re My Home'],['red-room','Red Room'],['chances-trap','Chances Trap'],['grinding-all-my-life','Grinding All My Life'],
  ['mans-not-hot','Man’s Not Hot'],['area-don-lock','Area Don Lock'],['papa-devine-bella','Papa Devine Bella'],['bigstan-in-love','Bigstan in Love (Stan-tastic)'],
  ['dusty-shoes','Dusty Shoes'],['sanctuary-and-battlefield','Sanctuary and Battlefield'],['lifestyle','Lifestyle'],['comfort','Comfort'],['intro','Intro'],['bad','Bad'],
- ['priority','Priority'],['skyline-estates','Skyline Estates'],['dum-da-dum-answer-am','Dum Da Dum Answer Am']];
+ ['priority','Priority'],['skyline-estates','Skyline Estates'],['dum-da-dum-answer-am','Dum Da Dum Answer Am'],
+ ['higher','Higher'],['golden-hour','Golden Hour'],['top-floor-remix','Top Floor (Remix)']];
 const STATION='SKYLINE FM 101.1',PKEY='skylinePrefs';
 const native=!!((window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform())||window.SKYLINE_DESKTOP);
 const bases=native?['audio/fm/','../eko-estates/audio/fm/']:['../eko-estates/audio/fm/','audio/fm/'];

@@ -77,3 +77,102 @@
 4558|Solo tus amigos verán tu ficha, trofeos, victorias, progreso de Carrera, colección y propiedades. Puedes parar cuando quieras.
 4559|Solo tus amigos verán tu ficha, trofeos, victorias, progreso de Carrera, colección y propiedades.
 4560|Derrotas
+4561|{@0}: ahora los visitantes te pagan {#0}
+4562|{@0} cayó en {@1}. Cobras {#0}
+4563|Solo una calle Monumento puede subir más que un Edificio alto. Consigue todo el distrito para elegir su Monumento.
+4564|Todos en la Clasificación pueden ver tu ficha completa.
+4565|Solo amigos
+4566|Mostrar a todos
+4567|Mostrar mi ficha completa
+4568|¿Mostrar tu ficha completa a todos?
+4569|Todos en la Clasificación verán tu ficha, trofeos, victorias, progreso de Carrera, colección y propiedades. Puedes cambiarlo cuando quieras.
+4570|Solo los amigos pueden ver los trofeos y la colección de este jugador.
+4571|Mostrar mi ficha completa a todos
+4572|Lo verán todos en la Clasificación, no solo tus amigos.
+4573|Ahora sois amigos.
+4574|Solicitud rechazada.
+4575|Algo salió mal. Inténtalo de nuevo.
+4576|Maestría de edificios
+4577|Cobrador de alquiler
+4578|Termina partidas siendo dueño de esta calle
+4579|Partidas en las que la construiste hasta arriba
+4580|Visitantes que te pagaron alquiler aquí
+4581|Maestría de bronce
+4582|Maestría de plata
+4583|Maestría de oro
+4584|Aún sin maestría
+4585|Calle dominada
+4586|¡Calle dominada!
+4587|¡Distrito dominado!
+4588|Maestría del distrito
+4589|Domina todas las calles de este distrito
+4590|{#0} de {#1} pasos hechos
+4591|Hecho ✓
+4592|+{#0} monedas
+4593|+{#0} más
+4594|Maestría de edificios: +{#0} monedas
+4595|Calles dominadas
+4596|Evolución de calles
+4597|Este distrito tiene su propio diseño de edificios
+4598|Domina todas las calles de aquí para desbloquear este aspecto
+4599|Aspecto evolucionado
+4600|Aspecto original
+4601|ha evolucionado!
+4602|Dominaste todas las calles de aquí. Tus edificios en este distrito ya tienen su propio diseño.
+4603|¡Genial!
+4604|Insignia de ficha
+4605|Viajero
+4606|Pasa por la Salida con esta ficha
+4607|Cierra tratos con esta ficha
+4608|Pujador
+4609|Gana subastas con esta ficha
+4610|Coleccionista
+4611|Compra propiedades con esta ficha
+4612|Construye con esta ficha
+4613|En camino
+4614|Termina partidas con esta ficha
+4615|Ganador
+4616|Gana partidas con esta ficha
+4617|Aún sin insignia
+4618|Insignia de bronce
+4619|Insignia de plata
+4620|Insignia de oro
+4621|Insignia de ficha: +{#0} monedas
+4622|Falta {#0} paso para la próxima insignia.
+4623|Faltan {#0} pasos para la próxima insignia.
+4624|Las insignias son solo un adorno. Nunca cambian el poder de una ficha.
+4625|{#0} más
+4626|Victoria registrada
+4627|Buen puesto registrado
+4628|Último puesto: se restan trofeos
+4629|Sin trofeos por este puesto: gana o queda 2.º en una partida de 3 o más jugadores
+4630|Temporada {#0}: {#1} 🏆
+4631|total {#0}
+4632|🏆 Compartir mi victoria
+4633|Compartir mi skyline
+4634|{#0} XP de ficha
+4635|{#0} / {#1} XP para el nivel {#2}
+4636|Nivel de temporada {#0} / {#1}
+4637|trofeos
+4638|NUEVO
+4639|Evolucionadas
+4640|Tus edificios en este distrito usan este aspecto
+4641|Para dominar una calle, sé su dueño, constrúyela hasta arriba y cobra alquiler en ella.
+4642|Nuevo: Evolución de calles e Insignias de ficha
+4643|Domina todas las calles de un distrito y tus edificios allí cambiarán para siempre. Mira los ocho hoteles en la parte superior de Portafolio.
+4644|Tus fichas ahora ganan insignias de bronce, plata y oro. Míralas en Colección.
+4645|Juega hasta que quede un solo casero. El alquiler sube desde la ronda 40.
+4646|Alquiler ×{#0}
+4647|El alquiler sube pronto
+4648|En {#0} rondas, todos los alquileres del tablero se duplican.
+4649|Todos los alquileres son más altos ahora. Vuelven a subir en {#0} rondas.
+4650|Todos los alquileres son más altos hasta que alguien gane.
+4651|Juega hasta que quede un solo casero. El alquiler se duplica desde la ronda 40 y sigue subiendo.
+4652|Alquiler ×{#0} desde ronda {#1}
+4653|tu permiso: {#0} extra de descuento al construir
+4654|Mercado neutral
+4655|próximo en la ronda {#0}
+4656|construir en {@0} cuesta {#0} menos
+4657|alquiler de calles en {@0} {#0}
+4658|{@0} sacó {#0} + {#1}
+4659|{@0} sacó {#0} + {#1} (dobles)
