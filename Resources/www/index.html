@@ -358,10 +358,19 @@ a{color:var(--accent)}
     </div>
 
     <div id="m-heroes" hidden style="display:grid;gap:12px">
-      <div><h2>Heroes</h2><p class="lede">Tier lists disagree, so three are shown side by side. PocketGamer (re-checked 1 Dec 2026, unchanged since 1 Nov) is the most recent: it puts Nezha and Wukong at SS and Rick and Morty at S+, and drops Cleo, Helix and Loki to B.</p></div>
+      <div><h2>Heroes</h2><p class="lede">What each hero does, when to use them and where to get them. Tap a hero for details.</p></div>
       <input class="search" id="heroSearch" type="search" placeholder="Search heroes" aria-label="Search heroes">
+      <div class="setpick" role="group" aria-label="Filter heroes by how you get them" id="heroGet">
+        <button type="button" aria-pressed="true" data-get="all">All</button><button type="button" aria-pressed="false" data-get="farm">Farmable</button><button type="button" aria-pressed="false" data-get="event">Events</button><button type="button" aria-pressed="false" data-get="paid">Paid</button>
+      </div>
+      <div id="heroCards" style="display:grid;gap:10px"></div>
+      <div class="card"><h3>Where shards come from</h3><dl class="kv" id="shardSrc"></dl>
+        <h3>Shards per star</h3><div class="tablewrap"><table><thead id="shardHead"></thead><tbody id="shardRows"></tbody></table></div>
+        <p style="margin:0">3★ opens your first resonance slot and 6★ the second. Every new hero costs 50 shards to unlock.</p>
+        <span class="src">Source: <span data-src="hubsh"></span>, in-game event shops (Dec 2026 – Jan 2027)</span></div>
+      <div><h2>Tier lists compared</h2><p class="lede">Tier lists disagree, so three are shown side by side. PocketGamer and AllClash both added Gilgamesh and Enkidu in December 2026.</p></div>
       <div class="tablewrap"><table>
-        <thead><tr><th>Hero</th><th>AllClash<br>Sep 26</th><th>AllThings<br>v1.1.6</th><th>PocketGamer<br>1 Dec 26</th><th>Known for</th></tr></thead>
+        <thead><tr><th>Hero</th><th>AllClash<br>20 Dec 26</th><th>AllThings<br>v1.1.6</th><th>PocketGamer<br>15 Dec 26</th></tr></thead>
         <tbody id="heroRows"></tbody>
       </table></div>
       <p class="src">AllClash notes any hero can run any build; gear and runes matter more. Blank = not ranked by that source.</p>
@@ -743,14 +752,17 @@ ol.mixwhy{padding-left:20px;list-style:decimal}
 .farm-tile.top{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,var(--raised))}
 .farm-tile b{font-size:1rem}.farm-tile span:last-child{font-size:.82rem;color:color-mix(in srgb,var(--fg) 72%,transparent);line-height:1.45}
 .farm-k{font:700 .62rem var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.rar-Legendary{color:#E8B04B}.rar-Epic{color:#C08CF5}.rar-Rare{color:#7CB8F0}
+#m-heroes table{min-width:0;width:100%}#m-heroes th,#m-heroes td{padding-left:10px;padding-right:6px}#m-heroes th{letter-spacing:.02em;font-size:.68rem}
+#heroCards summary>div{flex:1;min-width:0}
 </style>
 <script>
 /* =================== DATA (edit here when the meta shifts) =================== */
 const SOURCES = {
-  ac:  ["AllClash — Best Characters (13 Oct 2026)","https://www.allclash.com/best-characters-in-archero-2/"],
+  ac:  ["AllClash — Best Characters (20 Dec 2026)","https://www.allclash.com/best-characters-in-archero-2/"],
   pgg: ["Pro Game Guides — Tier List v1.1.9","https://progameguides.com/archero-2/archero-2-tier-list/"],
   at:  ["AllThings.How — Tier List v1.1.6","https://allthings.how/archero-2-tier-list-june-2026-best-characters-gear-and-skills/"],
-  pg:  ["PocketGamer — Tier List (1 Dec 2026, v1.1.9)","https://www.pocketgamer.com/archero-2/tier-list/"],
+  pg:  ["PocketGamer — Tier List (15 Dec 2026, v1.2.0)","https://www.pocketgamer.com/archero-2/tier-list/"],
   wiko:["Game Vault Wiki — Oracle Build","https://archero-2.game-vault.net/wiki/Guide:Archer_Build"],
   hubr:["Archero 2 Hub — Rune Builds","https://archero2hub.com/en/rune/combination"],
   hube:["Archero 2 Hub — Etched Rune Guide","https://archero2hub.com/en/guide/etched-rune"],
@@ -797,6 +809,14 @@ const SOURCES = {
   ytxmas:["YouTube — New Anniversary and Christmas Event News (Grinnn, Dec 2025)","https://www.youtube.com/watch?v=XDldCNBCLhM"],
   appvh:["App Store — Version history (v1.1.9, 17 Sep 2026)","https://apps.apple.com/ky/app/archero-2/id6502820653"],
   dc120:["Official Discord #game-updates — v1.2.0 patch notes (8 Dec 2026)",""],
+  dqh: ["DQ Wiki — Archero 2 Heroes","https://dqservice.fyi/wiki/archero2/en/heroes/"],
+  ugt: ["UR Game Tips — Character Tier List (Sep 2026)","https://urgametips.com/archero-2-character-tier-list/"],
+  hubsh:["Archero 2 Hub — Shards per Star & Sources","https://archero2hub.com/en/character/shard-table"],
+  mtres:["mTurboGamer — Resonance Guide (Oct 2026)","https://mturbogamer.com/2026/10/archero-2-resonance-guide/"],
+  mtotta:["mTurboGamer — Otta Guide (Nov 2026)","https://mturbogamer.com/2026/11/archero-2-otta/"],
+  pgguide:["PocketGamer — Archero 2 Guide","https://www.pocketgamer.com/archero-2/guide/"],
+  wkenk:["Archero 2 Wiki (Miraheze) — Enkidu","https://archerov2.miraheze.org/wiki/Enkidu"],
+  inghost:["In-game Ghostly Path rules, match and Contract Mystling Shop pages (2 Jan 2027)",""],
   ingrush:["In-game Treasure Rush rules, chest and Exchange Shop pages (27 Dec 2026)",""],
   gprush:["Google Play event — Treasure Rush","https://play.google.com/store/apps/eventdetails/4831402272733299123"],
   dcit:["Official Discord #game-updates — Island Treasure Hunt optimization (from 2 Jan 2027)",""],
@@ -818,7 +838,7 @@ const HEROES = [
   ["Rick","S","","S+",""],
   ["Cleo","S","","B","Burst damage; core resonance for every set; Jungle and Plant pick."],
   ["Demon King Atreus","S","S","S","Solid defensive base stats. Buffed in v1.2.0: every skill level stronger for survival and damage."],
-  ["Otta","A+","A","A","Best in Close builds per AllClash. Likely the 'Tata' in Hub's resonance lists (2★+)."],
+  ["Otta","A+","A","A","Best in Close builds per AllClash. Some guides call him Tata."],
   ["Nezha","A","SS","SS",""],
   ["Phynx","A","A","A",""],
   ["Loki","A","","B","Attack-speed buffs; premium PvP. Shards in Peak Arena shop."],
@@ -829,10 +849,43 @@ const HEROES = [
   ["Hela","B","A","A","Raises party attack power; premium PvP."],
   ["Helix","C+","","B","Absolute Counter: more ATK and ATK SPD as HP drops. Top F2P PvP pick."],
   ["Seraph","C","","S","At 8★ boosts Valkyrie and skill proc rates; helps roll Tracking Eye."],
-  ["Gilgamesh","","","","NEW in v1.2.0 (Legendary): blades circle him and drive off enemies that get close. Not ranked yet."],
-  ["Enkidu","","","","NEW in v1.2.0 (Epic): fights harder the more dangerous the enemy. Not ranked yet."],
+  ["Gilgamesh","S","","SS","New in v1.2.0. Strongest in Close builds per AllClash (S+)."],
+  ["Enkidu","A","","S","New in v1.2.0. Strongest in Combo builds per AllClash (A+)."],
   ["Nyanja","D+","A","A","Extra Movement Speed, starts with Swift Wind. AllClash: Blast/Close B, Combo C."],
   ["Alex","D+","","B","At 8★ guaranteed crits after taking damage; budget PvP."]
+];
+
+/* name: [group, skill, what it does, when to use, how to get, sources]. group: farm = shards you can buy regularly, event, paid */
+const HERO_INFO = {
+  Morty:["event","\"Oh, Jeez\" Adventure","Removes debuffs from nearby allies and charges up a drone-cannon phase.","Team modes where allies stay close, and long fights where the cannons can charge.","Rick and Morty collab event only.",["ugt","hubsh"]],
+  Rick:["event","Garage Inventions","Switches between freezing a line of enemies, a small black hole and an area bomb.","Crowds: his gadgets hit and control many enemies at once.","Rick and Morty collab event only.",["ugt","hubsh"]],
+  Thor:["event","Storm's Judgment","His weapon detaches and attacks by itself, so you can keep moving.","The safest all-rounder: dodge and deal damage at the same time. Also a top Magic Plant Defense pick.","Limited-time Legendary events. From 2 Jan 2027 also in the Island Treasure shop at 300,000 points.",["dqh","ugt","dcit"]],
+  Artemis:["event","Silvermoon Hunt","Summons a Hawk Sprite that marks enemies so sprites hurt them more.","Sprite builds.","Limited-time Legendary events. Island Treasure shop at 400,000 points from 2 Jan 2027.",["dqh","ugt","dcit"]],
+  Demeter:["event","Harvest Battlefield","Creates Wheatfields and Plant Bombs; plants summoned inside a field become twins.","Plant builds only, and mostly late game.","Limited-time Legendary events. Island Treasure shop at 400,000 points from 2 Jan 2027.",["dqh","ugt","dcit"]],
+  Wukong:["event","Monkey Brethren","Fights with permanent monkey clones. At 5★ every clone makes you stronger and tougher.","Worth it from 5★. Also a core resonance hero for all three S-tier sets.","Limited-time Legendary events. Island Treasure shop at 300,000 points from 2 Jan 2027.",["dqh","ugt","dcit"]],
+  Gilgamesh:["event","Eternal Dominion","Blades circle him and push back enemies that come close.","Circle builds and close-range fighting.","Celestial Dominion Summon (from 19 Dec 2026). The wiki lists limited-time events as the only source.",["dc120","dqh","ac"]],
+  Cleo:["event","Ember Throne","Adds fire to attacks. From 2★, repeated fire hits mark an enemy for a cross-shaped explosion.","Burst damage with fast, frequent hits. Core resonance hero for every set.","Limited-time Legendary events. Island Treasure shop at 300,000 points from 2 Jan 2027.",["dqh","ugt","dcit"]],
+  "Demon King Atreus":["event","Demon King Energy","Starts with a shield that raises elemental and critical damage while it holds.","Elemental builds, and players who can protect the shield early on.","Island Treasure shop: at 100,000 points from 2 Jan 2027.",["ugt","dcit"]],
+  Otta:["farm","Brutality","Crits more often against healthy enemies. Later stars let crits finish off weak minions.","Clearing chapters, and the easiest Legendary to build for free.","Island Treasure shop (5 shards for 2 Treasure Coins) and the Guild Expedition shop (5 shards a week).",["dqh","ugt","mtotta"]],
+  Nezha:["event","Cosmic Hoop","Leaves a burning trail where she walks. Later stars add homing hoops.","Chapters with enemies that chase you: lead them through the fire.","Limited-time events.",["dqh","ugt"]],
+  Phynx:["event","Desert Tribunal","Elemental damage also makes enemies bleed.","Elemental builds, and as a support pick in Magic Plant Defense.","Limited-time events.",["dqh","ugt"]],
+  Enkidu:["event","Behemoth Slayer","Fights harder the more dangerous the enemy is.","Bosses and elites.","Limited-time events. Epic universal shards also raise his stars.",["dc120","wkenk"]],
+  Loki:["farm","Fervent Rhythm","Moving can trigger Focus State, a short attack boost.","PvP: his own bonus is +5% damage to players.","Peak Arena shop.",["dqh","ugt"]],
+  Dracoola:["paid","Lifesteal","Attacks can heal him. From 2★, extra healing powers up the next attack.","Long fights such as Shackled Jungle, and PvP. Healing won't save you from one big hit.","Paid unlock (about $30 in PocketGamer's guide). Epic shards for stars: Arena shop.",["dqh","ugt","pgguide"]],
+  Seraph:["paid","Divine Favor","50% chance to meet the Valkyrie at the start of a run. At 8★, better skills appear more often.","Chapter runs where getting the right skills matters most.","Paid unlock (about $30 in PocketGamer's guide). Epic shards for stars: Arena shop.",["dqh","ugt","pgguide"]],
+  Rolla:["event","Frostsinger","Attacks can freeze enemies. Later stars weaken them after they thaw.","Beginners in chapters: frozen enemies can't hurt you.","Free in a limited event when she was released. Epic shards for stars: Arena shop.",["ugt","ac","hubsh"]],
+  "Hou Yi":["event","Sunpiercer","Gains attack speed for every boss he defeats in a run. Later stars add attack and count elites.","Long runs with many bosses. He starts slow in short fights.","Limited-time events. Rare shards for stars: Guild shop.",["dqh","ugt","hubsh"]],
+  Mymu:["farm","Immortal Curse","Keeps fighting for a while after his HP first hits zero, but slower and weaker.","Learning hard stages, where you need a second chance.","No source lists his first unlock. Rare shards are sold in the Guild shop.",["ugt","hubsh"]],
+  Hela:["farm","Hadean Blessing","Raises attack for herself and nearby allies. Later stars add healing and crits.","Team modes.","Guild shop.",["dqh","ugt"]],
+  Helix:["farm","Absolute Counter","Gains attack as his HP drops, up to +20%.","Budget PvP, and skilled players who can survive on low HP.","Bought with gems. Rare shards for stars: Guild shop.",["dqh","ugt","hubsh"]],
+  Nyanja:["farm","Cloudfooted","Moves faster and pushes nearby enemies away with Swift Wind.","Dodging and keeping swarms off you, including in Magic Plant Defense.","Launch Carnival Phase 2. Rare shards for stars: Guild shop.",["dqh","ugt","mtres"]],
+  Alex:["farm","Braveheart","Gets more from healing hearts. Later stars add attack speed after a crit.","Your first hero. Fine for early chapters.","You start with him. Rare shards for stars: Guild shop.",["pg","ugt","hubsh"]]
+};
+const SHARD_COST = {"Rare & Epic":[50,50,100,100,150,150,200,300,500],Legendary:[50,50,50,50,100,100,100,150,150]};
+const SHARD_SRC = [
+  ["Rare","Guild shop: 900 points each. Guild Expedition: a 50-shard choice chest every 12 weeks. All-Star Cup qualifiers: 10 a season. Treasure Rush shop: 5 of your choice for 450 points."],
+  ["Epic","Arena shop: 5,400 points each. Battle pass: 50 a month. All-Star Cup qualifiers: 5 a season. Treasure Rush shop: 5 of your choice for 1,800 points. Contract Mystling Shop: 1 random for 360 coins (max 20)."],
+  ["Legendary","Legendary hero events and Island Treasure. Universal Legendary shards only raise heroes you already own."]
 ];
 
 const SETS = {
@@ -1051,9 +1104,10 @@ const CHECKED = {
   "mode:normal":"2026-10-17","mode:hard":"2026-10-17","mode:invasion":"2026-10-17","mode:tower":"2026-10-17","mode:seal":"2026-10-17",
   "mode:plant":"2026-10-17","mode:arena":"2026-10-17","mode:peak":"2026-10-17","mode:jungle":"2026-10-17","mode:tide":"2026-10-17",
   "event:Angler's Bounty (Fishing)":"2026-10-18","event:All-Star Cup":"2026-10-18","event:Island Treasure (Dice)":"2026-10-17",
-  "runes":"2026-12-08","mode:plant":"2026-12-11","event:2nd Anniversary: Two Years Together":"2026-12-08","event:Island Treasure (Dice)":"2026-12-08","event:Rumble Ladder":"2026-12-08","event:All-Star Cup":"2026-12-08","heroes":"2026-11-09","event:Halloween: Ghostly Path":"2026-11-09","event:Airship Trade":"2026-10-20","event:Treasure Rush":"2026-12-27","chapters":"2026-10-17"
+  "runes":"2026-12-08","mode:plant":"2026-12-11","event:2nd Anniversary: Two Years Together":"2026-12-08","event:Island Treasure (Dice)":"2026-12-08","event:Rumble Ladder":"2026-12-08","event:All-Star Cup":"2026-12-08","heroes":"2027-01-02","event:Ghostly Path":"2027-01-02","event:Airship Trade":"2026-10-20","event:Treasure Rush":"2026-12-27","chapters":"2026-10-17"
 };
 const CHANGELOG = [
+  ["2027-01-02","Hero guide & Ghostly Path",["Heroes: what each of the 23 heroes does, when to use them and where to get them, with a Farmable, Events and Paid filter","Shard sources and the cost of every star","Gilgamesh and Enkidu now ranked (PocketGamer 15 Dec, AllClash 20 Dec)","New Ghostly Path event card: rules, board picture, tips and chests"]],
   ["2026-12-27","Treasure Rush",["New event card from the in-game rules: shared chests, Final Prize, Priority Draw and the Exchange Shop","Chest calculator: tickets, gems and when Priority Draw starts","How to reach the 10 shards that unlock a Mythic artifact","Player result added: about 26,000 points from roughly one full chest"]],
   ["2026-12-12","Modes",["Best chapters to farm: Hard 5 for runes and gear, timed and bridge chapters, plus where scrolls, shovels and gold come from"]],
   ["2026-12-12","Mixed Build details",["Confirmed from the full video: Griffin Amulet for PvP, why each piece is used, the Wukong skin requirement and the fastest way to build it"]],
@@ -1206,6 +1260,25 @@ const RUNEPKG = {echoes:"Main weapon (Arrow of Echoes)",orb:"Orb / Circle",strik
 
 /* =================== EVENTS =================== */
 const EVENTS = [
+  {name:"Ghostly Path",cyc:"limited",label:"Anniversary week 3 · 2 – 8 Jan 2027 (UTC)",src:["inghost","ythal1","ythal2"],visual:"ghost",
+   what:"A quick 1v1 against another player. You move left and right behind a row of number gates and send ghosts up the board. Gates multiply your ghosts, and your ghosts break the enemy's towers. Destroy the Main Tower first and you win. The mode first appeared at Halloween 2026.",
+   tips:[["The Main Tower has 100 HP and each side tower 50. Only the Main Tower ends the match early.",1],
+         ["A match lasts up to 90 seconds. If nobody wins by then, the player who destroyed more towers wins; if that's equal, the one with more total tower HP left.",1],
+         ["The gates slide sideways. Follow the best gate instead of standing still.",0],
+         ["A +4 gate can beat a ×3 gate. If ghosts pass one at a time, +4 turns 1 into 5, but ×3 only into 3.",0],
+         ["Gates with an upward arrow seem to upgrade your ghosts into bigger ones. Take them when the lane ahead is blocked.",0],
+         ["Ghosts from both sides fight when they meet. If the enemy fills one lane, switch to another and hit the tower they left open.",0],
+         ["In the last 30 seconds both sides attack 25% faster. Get ahead on towers before then, and keep defending your Main Tower.",1],
+         ["Chests use your best score this event, so a loss never takes a reward away. The ranking uses your current points.",1],
+         ["If you want a high rank, stop after a good streak. If you only want the chests, keep playing.",0],
+         ["There is a credit score on the event page, so don't quit matches early.",0],
+         ["The last 10 minutes of the event are locked while results are counted.",1]],
+   setup:[["Chests seen so far","400 points: 3 Chromatic Keys · 450: 3,000 anniversary coins · 500: 1,000 Contract Mystling Shop coins · 550: 5 heart items"],
+          ["Points","One win gave 40 points at around 250. We don't know yet how much a loss costs."],
+          ["Still to confirm","The chests below 400, whether hero power matters, and the ranking rewards. Send a screenshot or tap Report outdated."]],
+   buy:[["With Contract Mystling Shop coins","Pan's Flute Shard 3,000 (max 3, marked Value) · Universal Legendary Artifact Shard 450 (max 10) · Random Epic Character Shard 360 (max 20) · Universal Epic Artifact Shard 225 (max 30)"]],
+   spend:"Nothing to buy for the matches themselves in what we've seen.",
+   f2p:"Aim for 500 points first: that chest pays 1,000 Contract Mystling Shop coins."},
   {name:"2nd Anniversary: Two Years Together",cyc:"limited",label:"12 Dec 2026 – 8 Jan 2027 (UTC) · v1.2.0",src:["dc120","asxmas"],visual:"anniv",
    what:"The Christmas and 2nd Anniversary celebration arrives with v1.2.0. It runs in four stages from 12 December to 8 January, with a new Legendary hero (Gilgamesh), a new Legendary Mystling (Starhorn Calf), Anniversary Artifacts and three phases of Carnival tasks. All times are UTC.",
    tips:[["Week 1 (19 Dec) brings the Celestial Dominion Summon with Gilgamesh, the new Legendary hero whose blades circle him and push enemies back. Save summon currency for it if you want him.",1],
@@ -1365,13 +1438,6 @@ const EVENTS = [
          ["Spin milestones: 145 → Legendary artifact, 200 → Epic S gear, 300 → Legendary rune, 400 → Legendary Blessing rune.",1],
          ["The Luck Meter carries over to the next Demon King event.",1]],
    buy:[],spend:"",f2p:"Do every task and stage daily."},
-  {name:"Halloween: Ghostly Path",cyc:"limited",label:"Seasonal · ended Nov 2026",src:["ythal1","ythal2"],
-   what:"Habby's 2026 Halloween event, now over. Video guides call its mode Ghostly Path and covered it week by week. No written guide ever covered its rules or rewards.",
-   tips:[["The event runs in weekly stages; Grinnn has a separate guide for week 2.",1],
-         ["Check the event's ⓘ page for each week's tasks before spending; limited skins and items usually sit at the top milestones.",0],
-         ["Seasonal events tend to return yearly, so anything you miss may come back next Halloween.",0]],
-   setup:[["Still to confirm","Dates, currency, milestones, shop and best build. Send screenshots of the ⓘ and rewards pages, or tap Report outdated."]],
-   buy:[],spend:"Hold gems until you've seen the milestone rewards.",f2p:""},
   {name:"Starmoon Vow (Mid-Autumn)",cyc:"limited",label:"Seasonal · ended 2 Oct 2026",src:["pgg"],
    what:"Ran 19 Sep–2 Oct 2026 with Legendary skins for Artemis and Demeter, the Fullmoon Pool fishing ground and the Dragon Gate Koi Mystling.",
    tips:[["Seasonal events tend to return yearly; save gems ahead of them.",0]],
@@ -1993,7 +2059,7 @@ const ANNIV = [
   ["12 Dec","Hype Week",["Timed Hunt: the whole server fights a special Anniversary boss together and shares hunt rewards"]],
   ["19 Dec","Week 1",["Celestial Dominion Summon: new Legendary hero Gilgamesh","Hero Arena returns with its own points ranking (projected win/loss points shown before each fight)","Carnival Phase I: Jingle Wishes","Guild Raid opens"]],
   ["26 Dec","Week 2",["Treasure Rush returns with the new Anniversary Artifacts","Calamity Rift: rifts can appear in Campaign, Hard or Quick Hunt; team up to beat the Rift Lord","Carnival Phase II: Spring Beasts + Server Support Pack","Guild Bounty"]],
-  ["2 Jan","Week 3",["Contract Mystling adds Starhorn Calf (new Legendary Mystling)","Ghost Trail: relaxed number-gate game","Carnival Phase III: Two Years of Joy, with a Choice 7-Day Privilege Trial Card"]]
+  ["2 Jan","Week 3",["Contract Mystling adds Starhorn Calf (new Legendary Mystling)","Ghostly Path (Ghost Trail in the patch notes): 1v1 number-gate game","Carnival Phase III: Two Years of Joy, with a Choice 7-Day Privilege Trial Card"]]
 ];
 function annivBlock(){
   const now = new Date(), yr = d => { const [dd,mm]=d.split(" "); const m={Dec:11,Jan:0}[mm]; return new Date(Date.UTC(m===0?2027:2026,m,+dd)); };
@@ -2002,6 +2068,29 @@ function annivBlock(){
     <span class="label">Schedule (UTC)</span>
     <ol class="tl">${ANNIV.map(([d,t,items],i)=>`<li class="${i===cur?"now":i<cur?"past":""}"><div class="tl-d"><b>${d}</b><span>${t}${i===cur?" · now":""}</span></div><ul>${items.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></li>`).join("")}</ol>
     <p class="src" style="margin:0">From the official v1.2.0 patch notes. Ends 8 Jan 2027.</p></div>`;
+}
+function ghostBlock(){
+  const tower=(x,y,hp,c)=>`<rect x="${x-17}" y="${y-13}" width="34" height="26" rx="6" fill="${c}"/><text x="${x}" y="${y+5}" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">${hp}</text>`;
+  const gate=(x,y,t,c="#2F6FD0")=>`<rect x="${x-26}" y="${y-11}" width="52" height="22" rx="5" fill="${c}"/><text x="${x}" y="${y+5}" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">${t}</text>`;
+  const gh=(x,y,c)=>`<path d="M${x-7} ${y+8}v-9a7 7 0 0 1 14 0v9l-3.5-3-3.5 3-3.5-3z" fill="${c}"/>`;
+  const R="#C23B4B",B="#2C7BE0",r="#FF7B86",b="#6FD3FF";
+  return `<div class="card" style="gap:10px;background:var(--raised)">
+    <h3>The board</h3>
+    <svg viewBox="0 0 300 330" role="img" aria-label="Board with three lanes. Enemy towers at the top: side towers 50, Main Tower 100. Your towers at the bottom are the same. Number gates sit between you and your towers." style="width:100%;max-width:340px;margin:0 auto;display:block;font-family:var(--f-body)">
+      <rect x="2" y="2" width="296" height="326" rx="14" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.12)"/>
+      <rect x="96" y="92" width="8" height="130" rx="4" fill="rgba(255,255,255,.18)"/><rect x="196" y="92" width="8" height="130" rx="4" fill="rgba(255,255,255,.18)"/>
+      <text x="150" y="26" text-anchor="middle" font-size="13" fill="#AEB6C6">Enemy</text>
+      ${tower(50,62,50,R)}${tower(150,52,100,R)}${tower(250,62,50,R)}
+      ${gh(150,100,r)}${gh(138,122,r)}${gh(162,122,r)}${gh(150,178,b)}${gh(150,200,b)}
+      ${gh(250,170,b)}${gh(250,145,b)}${gh(250,120,b)}
+      <text x="150" y="154" text-anchor="middle" font-size="12" fill="#AEB6C6">ghosts fight</text>
+      ${tower(50,240,50,B)}${tower(150,246,100,B)}${tower(250,240,50,B)}
+      ${gate(100,282,"+4")}${gate(200,282,"×3")}
+      <text x="42" y="287" text-anchor="middle" font-size="16" fill="#AEB6C6">◀</text><text x="258" y="287" text-anchor="middle" font-size="16" fill="#AEB6C6">▶</text>
+      <text x="150" y="316" text-anchor="middle" font-size="13" fill="#AEB6C6">You: move left and right</text>
+    </svg>
+    <ol style="margin:0;padding-left:20px;display:grid;gap:6px"><li>Line up behind a good gate. Your ghosts multiply as they pass.</li><li>They run up the lane and fight any enemy ghosts they meet.</li><li>The ones that get through damage a tower.</li><li>Break the Main Tower in the middle to win.</li></ol>
+  </div>`;
 }
 /* Treasure Rush chest calculator — numbers from the in-game rules and shop */
 const RUSH_GEM = 280, RUSH_LOCK = {80:20,120:30};
@@ -2078,7 +2167,7 @@ function renderEvents(){
     <summary><div><h3>${esc(e.name)}${e.early?` <span class="tag t-inf">Early info</span>`:""}</h3><div class="sub">${esc(e.label)}</div></div><span class="cyc">${esc(e.cyc)}</span></summary>
     <div class="body">
       <p style="margin:0">${esc(e.what)}</p>
-      ${e.visual==="fish"?fishVisual()+coreBlock():e.visual==="dice"?diceBlock():e.visual==="airship"?airshipBlock():e.visual==="anniv"?annivBlock():e.visual==="rush"?rushBlock():""}
+      ${e.visual==="fish"?fishVisual()+coreBlock():e.visual==="dice"?diceBlock():e.visual==="airship"?airshipBlock():e.visual==="anniv"?annivBlock():e.visual==="rush"?rushBlock():e.visual==="ghost"?ghostBlock():""}
       ${e.tips.length?`<div style="display:grid;gap:6px"><span class="label">Tips</span><ul class="reasons">${e.tips.map(([t,s])=>`<li style="grid-template-columns:1fr"><span><span class="tag ${s?"t-src":"t-inf"}">${s?"Sourced":"Inferred"}</span> ${esc(t)}</span></li>`).join("")}</ul></div>`:""}
       ${e.setup?`<div style="display:grid;gap:6px"><span class="label">Recommended setup</span><dl class="kv">${e.setup.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl></div>`:""}
       ${e.buy.length?`<div style="display:grid;gap:6px"><span class="label">What to buy</span><dl class="kv">${e.buy.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl></div>`:""}
@@ -2166,13 +2255,27 @@ function openNews(){ showTab("more"); $$('[data-mview]').forEach(x=>{ const on=x
 document.querySelector('[aria-label="More sections"]').addEventListener("click", e=>{
   const b=e.target.closest("button"); if(!b) return;
   $$('[data-mview]').forEach(x=>{ x.setAttribute("aria-pressed",String(x===b)); $("#m-"+x.dataset.mview).hidden = x!==b; }); });
-function renderHeroes(q=""){
-  const rows = HEROES.filter(h=>h[0].toLowerCase().includes(q.toLowerCase()));
+let heroGet = "all";
+const GET_LABEL = {farm:"Farmable",event:"Event",paid:"Paid"};
+function renderHeroes(q=$("#heroSearch").value){
+  const t = q.trim().toLowerCase(), named = HEROES.filter(h=>h[0].toLowerCase().includes(t));
   const tc = t => t[0]==="S" ? "tS" : t[0]==="A" ? "tA" : t[0]==="B" ? "tB" : "tC";
   const cell = t => t?`<td class="t ${tc(t)}">${t}</td>`:`<td class="t src">—</td>`;
-  $("#heroRows").innerHTML = rows.map(h=>`<tr><td><b>${esc(h[0])}</b></td>${cell(h[1])}${cell(h[2])}${cell(h[3])}<td>${esc(h[4]||"—")}</td></tr>`).join("")
-    || `<tr><td colspan="5" class="empty">No hero matches “${esc(q)}”.</td></tr>`;
+  const none = `No hero matches “${esc(q)}”.`;
+  $("#heroRows").innerHTML = named.map(h=>`<tr><td><b>${esc(h[0])}</b></td>${cell(h[1])}${cell(h[2])}${cell(h[3])}</tr>`).join("") || `<tr><td colspan="4" class="empty">${none}</td></tr>`;
+  const list = named.filter(h=>heroGet==="all"||HERO_INFO[h[0]][0]===heroGet);
+  $("#heroCards").innerHTML = list.map(h=>{ const [g,sk,does,use,get,src]=HERO_INFO[h[0]], st=HERO_STARS[h[0]], rar=rarityOf(h[0]);
+    return `<details class="fold"><summary><div><h3>${esc(h[0])}</h3><div class="sub"><b class="rar-${rar}">${rar}</b> · ${esc(sk)}</div></div><span class="cyc">${GET_LABEL[g]}</span></summary>
+    <div class="body"><dl class="kv"><dt>What it does</dt><dd>${esc(does)}</dd><dt>Use for</dt><dd>${esc(use)}</dd><dt>How to get</dt><dd>${esc(get)}</dd>${h[4]?`<dt>Good to know</dt><dd>${esc(h[4])}</dd>`:""}</dl>
+    ${st?`<div style="display:grid;gap:6px"><span class="label">Star upgrades</span><dl class="kv">${Object.entries(st).map(([k,v])=>`<dt>${k}★</dt><dd>${esc(v)}</dd>`).join("")}</dl></div>`:""}
+    <span class="src">Source: ${src.map(srcFull).join(", ")}</span></div></details>`; }).join("") || `<p class="empty">${named.length?"No hero in this group matches.":none}</p>`;
 }
+$("#heroGet").addEventListener("click", e=>{ const b=e.target.closest("button"); if(!b) return; heroGet=b.dataset.get;
+  $$("#heroGet button").forEach(x=>x.setAttribute("aria-pressed",String(x===b))); renderHeroes(); });
+$("#shardSrc").innerHTML = SHARD_SRC.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join("");
+$("#shardHead").innerHTML = `<tr><th>Step</th>${Object.keys(SHARD_COST).map(k=>`<th>${esc(k)}</th>`).join("")}</tr>`;
+$("#shardRows").innerHTML = SHARD_COST.Legendary.map((_,i)=>`<tr><td>${i?i+"★":"Unlock"}</td>${Object.values(SHARD_COST).map(c=>`<td>${c[i]}</td>`).join("")}</tr>`).join("")
+  + `<tr><td><b>Total</b></td>${Object.values(SHARD_COST).map(c=>`<td><b>${c.reduce((x,y)=>x+y,0).toLocaleString("en-US")}</b></td>`).join("")}</tr>`;
 
 /* =================== TABS & EVENTS =================== */
 $("#verPill").textContent = GAME.ver; $("#verDate").textContent = "Checked "+fmtDate(GAME.checked);
